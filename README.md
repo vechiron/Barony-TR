@@ -93,7 +93,7 @@ Oyunu kapatın, pencerede **Kaldır**'a basın: oyunun özgün dosyaları yedekt
 
 | dosya (sürüm 1.0.0) | SHA-256 |
 |---|---|
-| `BaronyTR-Kurulum.exe` | `2793d65331417dee41c5444da1228229a1cd3874b3a00e9fb39fd53e6486ad72` |
+| `BaronyTR-Kurulum.exe` | `f2a5bae9d020e6090aa373d7297370f96f7f70f83ae270365f14967daedce19a` |
 | `Node.js-LICENSE.txt` | `ed34dd8e3f0a78dbaf00d0444ce8e285b015b765379c2e17880455f70370f8e9` |
 
 ## Sorun bildirme

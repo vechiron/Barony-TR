@@ -1826,8 +1826,8 @@ Be inventive. Every item has its use.#
 1378 Sunucuda yer yok.#
 1379 Oyun sürümleri farklı.#
 1380 Bu lobi için kayıtlı oyun gerekmiyor.#
-1381 Ev sahibi kayıtlı bir oyunu sürdürüyor -
-Sende buna uyan bir kayıt yok.#
+1381 Ev sahibi kayıtlı oyundan devam
+ediyor. Sende uyumlu kayıt yok.#
 1382 Kayıtlı oyunlar birbirini tutmuyor.#
 1383 Kayıtlı oyunlar birbirini tutmuyor.#
 1384 Sunucudan geçersiz yanıt geldi.#
@@ -5390,8 +5390,8 @@ istediğine emin misin?#
 5471 LAN sunucusuna katıldın.#
 5472 Steam üzerinden lobiye katıldın.#
 5473 Epic Online üzerinden lobiye katıldın.#
-5474 Oyun kolunu Oyuncu %d için kullanmak istiyorsan kolda A'ya bas,
-yalnızca fare ve klavye kullanacaksan buraya tıkla
+5474 Oyuncu %d oyun kolu kullanacaksa kolda A'ya bas,
+yalnızca fare ve klavye kullanacaksa buraya tıkla
 
 
 
@@ -5511,8 +5511,8 @@ Daha sonra yeniden dene.#
 5567 Steam lobisi kurulamadı.#
 5568 Lobi kurulamadı:
 Çevrimiçi oynayamazsın.#
-5569 Öteki platformlardakiler de katılsın diye
-Epic Online üzerinden mi kurulsun?#
+5569 Öteki platformlardakiler de
+katılabilsin mi? (Epic Online)#
 5570 %hu portunda UDP soketi
 açılamadı.#
 
@@ -5620,8 +5620,8 @@ Sonlandır#
 Bu karakter temelli kaybolacak.#
 5637 Tamam#
 5638 İptal#
-5639 Yeniden başlamak istediğine emin misin?
-Bu macera sonsuza dek kaybolacak.#
+5639 Baştan başlarsan bu macera
+sonsuza dek kaybolur. Emin misin?#
 5640 Bu denemeye baştan başlamak
 istediğine emin misin?#
 5641 Baştan Başla#
@@ -5981,8 +5981,8 @@ Aç#
 Gönder#
 5922 Yeni Atölye
 Modunu Gönder#
-5923 Yeni dosya seçilmedi:
-Yalnızca etiketler ve sürüm değişecek.#
+5923 Yeni dosya seçilmedi: yalnızca
+etiketler ve sürüm değişecek.#
 5924 Yeni dosyalar yüklenecek,
 etiketler ve sürüm değişecek.#
 5925 Devam Et#

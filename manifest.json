@@ -550,7 +550,7 @@
   "lang/en.txt": {
    "tur": "metin",
    "ozgun": "dcf60e447c9af1daf84ebbb081810fa4d1c403a9",
-   "bizim": "7b61f9bc9f064e6b80c6eded6a1d74756f04c9818988b8803961d29800643b09"
+   "bizim": "696eeeddfb89172bb049bf0d5f181dd404b1e3b70a8b4699378f904cf8f209e9"
   },
   "lang/item_names.json": {
    "tur": "metin",
@@ -686,7 +686,7 @@
    "tur": "fark",
    "secmeli": true,
    "ozgun": "1664f0e09622596732119362dc8d13e52bbf5c1d",
-   "bizim": "6458ef434b73401f150c666ac84056c927c3428fdd7cb612129885bff0322e8b"
+   "bizim": "8340b62747e4a8627173accde93c3194ad8869f3f3d3734f2b81ad7cf85bc1c6"
   }
  }
 }
