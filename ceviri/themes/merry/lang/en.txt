@@ -394,7 +394,7 @@ Noel Baba'nın yardımcılarının düşmanısın!#
 4358 dev kar topu#
 5120 Eşyaların, Noel ağaçlarının ve konuşmaların üstünde çıkan baloncukların boyutunu ayarlar.#
 5122 Bölünmüş ekranda eşyaların, Noel ağaçlarının ve konuşmaların üstünde çıkan baloncukların boyutunu ayarlar.#
-5715 Elfler sana gülüyor!
-Bunu yanlarına mı bırakacaksın?#
+5715 Oyundan çıkmak istediğinden
+emin misin?#
 5805 Dev Kar Topu#
 5959 Hediye Kutusu#

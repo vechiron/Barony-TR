@@ -4,7 +4,7 @@
   "books/A Brief Survey of Goblins.txt": {
    "tur": "metin",
    "ozgun": "644630d1cc618584d0714b500cea9e2307d48839",
-   "bizim": "af79962b9db35fd9eeb3527c554614d3202067575f565abe773182058fd355d5"
+   "bizim": "e0252c8ae69578846ad1dd4f385600cf2a5e8c7114e0bb6a3d9ce1992d8fde7a"
   },
   "books/Assessing the ZAP Brigade.txt": {
    "tur": "metin",
@@ -34,12 +34,12 @@
   "books/compiled_books.json": {
    "tur": "metin",
    "ozgun": "be97428dac14b3d915a859fca7861bb0e809c77c",
-   "bizim": "8cbee0f27f12b5477b04cac5cc049aebbb5569a42974b95dd36c78290f16d47e"
+   "bizim": "e0958e82485bb3a3acafe2e195ec3880d06eda8f87041bfe68d69b988bafb2de"
   },
   "books/Concerning the Undead.txt": {
    "tur": "metin",
    "ozgun": "1138153694d7f6b1e11ae63df593a300d7369f61",
-   "bizim": "b53f07771bd595ed5a6f5cf1b7217f3ba56ee4233669b47feede74405984625e"
+   "bizim": "c8d358acb04a5bb3707e37b7bcbbb285ff81842bcdfeb2338e79121239fad0e5"
   },
   "books/Controlling Goblins.txt": {
    "tur": "metin",
@@ -79,7 +79,7 @@
   "books/Newspaper Clipping.txt": {
    "tur": "metin",
    "ozgun": "dd257f060e11705d9a4a563a093ee913f31b5876",
-   "bizim": "3f9c2bab9b52547f16f39619a6063abb722b445d1064d48fd2ad61ec23adc05a"
+   "bizim": "5e27415b50ceafa05b504e8ab5eeab176448b0f269f0a76ae8faecc04349b774"
   },
   "books/On Giantism, Vol 1.txt": {
    "tur": "metin",
@@ -104,7 +104,7 @@
   "books/Surviving the Mines.txt": {
    "tur": "metin",
    "ozgun": "4a11ccf48a2e80b6609319b175b79e9268f397e3",
-   "bizim": "bceea8fe0181b259cbae83e303c740342566014d58b03073e11477f21940a730"
+   "bizim": "28505b6a20a29c2418f6b41b17243d9fac37353591ca91342c397e0c42eb3577"
   },
   "books/The Adventurer Who Went To Hell.txt": {
    "tur": "metin",
@@ -134,7 +134,7 @@
   "books/The Lusty Goblin Maid.txt": {
    "tur": "metin",
    "ozgun": "2a2b218c407a26616a4fb97a0218592089343b36",
-   "bizim": "5034582d24adbfd5054362211a981511ec52c9f0fc2c3b13d8c7af14796314ff"
+   "bizim": "cd9e5ea6f91e6172443fac560d3fde8f02ade5533e18e488a3feb9835dccebd1"
   },
   "books/The Meaning of the Labyrinth.txt": {
    "tur": "metin",
@@ -144,7 +144,7 @@
   "books/The Pirate King.txt": {
    "tur": "metin",
    "ozgun": "2561a9b673794739d9f7166f298481c4f7e96079",
-   "bizim": "92ff774a65408d4fa22c06edd3137634e63118d212312f17a915529bdae87961"
+   "bizim": "14c55534d2e247e3a9e6b74d03b3ffd4cd423ad69f00f351479171ce147edf52"
   },
   "books/To Emily.txt": {
    "tur": "metin",
@@ -379,7 +379,7 @@
   "data/story/EndingEvil.json": {
    "tur": "metin",
    "ozgun": "0c4374041290aae97f73c19051d9c2d264c89641",
-   "bizim": "096b921c6dc1dc03c0626de82f7d8ef14a5af1e0cbe73402bbcf559785bf574c"
+   "bizim": "539262eeb3ba857d0e215f151a8edf2293317e243aa687599acd9b81993e6825"
   },
   "data/story/EndingHuman.json": {
    "tur": "metin",
@@ -550,7 +550,7 @@
   "lang/en.txt": {
    "tur": "metin",
    "ozgun": "dcf60e447c9af1daf84ebbb081810fa4d1c403a9",
-   "bizim": "a2c3d204c798e072707c92dfe20a2622ffde5380e5d99dd33f48a69e56afcf91"
+   "bizim": "5279539fae613fa7b25207b0f56b79588c24b3c13f2b03737c66c189f622077a"
   },
   "lang/item_names.json": {
    "tur": "metin",
@@ -660,7 +660,7 @@
   "themes/merry/lang/en.txt": {
    "tur": "metin",
    "ozgun": "32837fe2f9168c9f7c9b032a69d19750ba265cfc",
-   "bizim": "d06d7d06df770ed40e3d4cd82a9006f17fc88b62371f559b75aefae118c60f66"
+   "bizim": "8bf6015c37394d9abb4860da527d9d7a0e41af48c3c0b41ba438d653b8aa2261"
   },
   "themes/merry/lang/item_names.json": {
    "tur": "metin",

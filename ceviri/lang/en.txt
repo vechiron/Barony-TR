@@ -271,7 +271,7 @@ verdim ha!#
 200 Hakça bir alışveriş oldu.#
 201 Eh, ondan ayrılabilirim
 sanırım.#
-202 Peki, ama bir kuruş
+202 Peki ama bir kuruş
 aşağısı olmaz!#
 
 
@@ -339,7 +339,7 @@ gerekenin tersini yapar.#
 sana ilişmez!#
 
 222 Her silah bir değildir.
-Tahtası, bronzu zayıf olur,
+Tahtası, bronzu zayıf olur
 ama çeliği pek güçlüdür.#
 
 223 İksirlerin etkisi zamanla
@@ -2978,7 +2978,7 @@ büyü yansıtman bozuldu!#
 2622 "Boş ver. Önemli değil."#
 
 2623 "Minotor'a gerek var mı, kardeşim?"#
-2624 "Yok, kardeşim, ama izlemesi hoşuma gidiyor."#
+2624 "Yok, kardeşim ama izlemesi hoşuma gidiyor."#
 
 2625 "Sence Minotor'u görünce kaçarlar mı, kardeşim?"#
 2626 "Umurumda değil, kardeşim. Sen yine de gönder."#
@@ -3040,7 +3040,7 @@ büyü yansıtman bozuldu!#
 2703 %s
  Önce Baron'u devirdin, şimdi de eğlencede benim gibi bir soytarıyı geride bıraktın!#
 2704 %s
- Artık biraz keyfine bakarsın ama, değil mi %s?#
+ Ama artık biraz keyfine bakarsın, değil mi %s?#
 2705 %s
  ...#
 
@@ -5273,19 +5273,16 @@ Oda kodu geçersiz.#
 5376 Goblin#
 5377 Böceksi#
 
-5378 Açlık Kapalı#
-5379 Rastgele Minotor
-Kapalı#
+5378 Açlık Devre Dışı#
+5379 Minotor Devre Dışı#
 5380 Can Kurtaran
 Muska Açık#
-5381 Ölünce Eşya Kalır#
-5382 Rastgele Tuzak Kapalı#
+5381 Ölünce Eşyaları Koru#
+5382 Tuzaklar Devre Dışı#
 5383 Dost Ateşi Kapalı#
-5384 Klasik Son
-Açık#
-5385 Zorlu Mod
-Açık#
-5386 Hileler Açık#
+5384 Klasik Mod#
+5385 Zorlu Mod#
+5386 Hileler Aktif#
 
 5387 BAŞARIMLAR KAPALI
 (MODLU)#
@@ -5643,79 +5640,82 @@ istediğine emin misin?#
 
 # quit messages
 
-5700 Gidiyorsun, öyle mi?
-Defol o zaman, bir daha da gelme!#
-5701 İyi be, tamam#
-5702 Asla!#
-5703 Yaramaz goblincikler
-minik kalbini mi kırdı?#
+5700 Oyundan çıkmak istediğinden
+emin misin?#
+5701 Evet#
+5702 Hayır#
+5703 Oyundan çıkmak istediğinden
+emin misin?#
 5704 Evet#
 5705 Hayır#
-5706 İptal et bütün planlarını.
-Beklerim.#
-5707 Çok beklersin#
-5708 Peki#
-5709 Zaten o lich'i öldüremezdin.#
-5710 Haklısın#
-5711 Öyle mi?#
-5712 Kaybettin diye mi kızdın?
-Biraz pratik yap!#
-5713 Köpürdüm#
-5714 Tamam#
-5715 Gnomlar sana gülüyor!
-Bunu yanlarına mı bırakacaksın?#
-5716 Evet :(#
-5717 Yok artık!#
-5718 Şimdi gitme! Köşeyi dönünce
-kaya tuzağı var!#
-5719 Ezsin beni#
-5720 Sağ ol ya#
-5721 Ayıp laf ettiğini
-annene söylerim.#
-5722 Kaka#
-5723 Dur, yapma#
-5724 Lütfen gitme!
-Daha yağmalanacak hazineler var!#
-5725 Bana ne#
-5726 Ganimet!#
-5727 Dua et de minotoru
-gerçek hayatta çağıramıyorum.#
-5728 Yazık olmuş#
-5729 Haklısın#
-5730 Zehir gibi bir inceleme yazmaya mı?#
-5731 ... evet#
-5732 Ne alaka!#
-5733 Ben de olsam giderdim.
-Bu oyun Minecraft'ın aynısı.#
-5734 sjsjsj#
-5735 Ayıp oluyor#
-5736 Peki, anlaşıldı.
-Yarın beni burada bulursan ne âlâ.#
-5737 Aman be#
-5738 Canımsın!#
-5739 Şimdi bırakma, bir sonrakinde
-kesin kazanıyordun.#
-5740 Yalan atma#
-5741 Sahi mi?#
-5742 Ödlek bir maceracı
-tam şu anda bırakırdı.#
-5743 Ödlek vakti#
-5744 Değilim!#
-5745 Bir maceracı mahsur kaldı,
-yardımını bekliyor!#
-5746 Kime ne#
-5747 Varım!#
-5748 "Efendim?" diyen oyunu bırakır.#
-5749 Efendim?#
-5750 Yemezler#
-5751 Bırakamazsın.
-Blöf yapıyorsun.#
-5752 Görürsün#
-5753 Yakaladın#
-5754 Bir şey daha de,
-seni bu oyundan atarım.#
-5755 Bir şey#
-5756 ...#
+5706 Oyundan çıkmak istediğinden
+emin misin?#
+5707 Evet#
+5708 Hayır#
+5709 Oyundan çıkmak istediğinden
+emin misin?#
+5710 Evet#
+5711 Hayır#
+5712 Oyundan çıkmak istediğinden
+emin misin?#
+5713 Evet#
+5714 Hayır#
+5715 Oyundan çıkmak istediğinden
+emin misin?#
+5716 Evet#
+5717 Hayır#
+5718 Oyundan çıkmak istediğinden
+emin misin?#
+5719 Evet#
+5720 Hayır#
+5721 Oyundan çıkmak istediğinden
+emin misin?#
+5722 Evet#
+5723 Hayır#
+5724 Oyundan çıkmak istediğinden
+emin misin?#
+5725 Evet#
+5726 Hayır#
+5727 Oyundan çıkmak istediğinden
+emin misin?#
+5728 Evet#
+5729 Hayır#
+5730 Oyundan çıkmak istediğinden
+emin misin?#
+5731 Evet#
+5732 Hayır#
+5733 Oyundan çıkmak istediğinden
+emin misin?#
+5734 Evet#
+5735 Hayır#
+5736 Oyundan çıkmak istediğinden
+emin misin?#
+5737 Evet#
+5738 Hayır#
+5739 Oyundan çıkmak istediğinden
+emin misin?#
+5740 Evet#
+5741 Hayır#
+5742 Oyundan çıkmak istediğinden
+emin misin?#
+5743 Evet#
+5744 Hayır#
+5745 Oyundan çıkmak istediğinden
+emin misin?#
+5746 Evet#
+5747 Hayır#
+5748 Oyundan çıkmak istediğinden
+emin misin?#
+5749 Evet#
+5750 Hayır#
+5751 Oyundan çıkmak istediğinden
+emin misin?#
+5752 Evet#
+5753 Hayır#
+5754 Oyundan çıkmak istediğinden
+emin misin?#
+5755 Evet#
+5756 Hayır#
 
 5757 Görüntü düzgün mü?
 %llu...#
@@ -6577,7 +6577,7 @@ grubun son puanını düşürür.#
 6341 Yardım aldın. (%d Puan)#
 6342 Yardım Eşyaları#
 6343 İlk kattaki Yardım Sunağı'ndan eşya alıp zorluğu ayarlayabilirsin.#
-6344 Yardım Eşyaları Açık#
+6344 Yardım Eşyaları Aktif#
 6345 Yardım Eşyaları açık#
 6346 Yardım Eşyaları kapalı#
 6347 Seni bekleyen macerayı kolaylaştırmak
