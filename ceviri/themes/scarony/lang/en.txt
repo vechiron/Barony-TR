@@ -1,0 +1,370 @@
+# English language file
+# all entries must contain a string number, followed by a space, followed by a string, ended by a pound character
+# lines beginning with pound character are a comment
+# blank lines are ignored
+
+95 Yaratık#
+116 Yaratıklar#
+158 Ash#
+159 Bateman#
+160 Chucky#
+161 Damien#
+162 Eggers#
+163 Freddy#
+164 Ghostface#
+165 Hannibal#
+166 Ichabod#
+167 Jigsaw#
+168 Krueger#
+169 Leatherface#
+170 Myers#
+171 Norman#
+172 Orlok#
+173 Pennywise#
+174 Qliphoth#
+176 Slender#
+177 Torrence#
+178 Umibozu#
+179 Voorhees#
+180 Wilkes#
+181 Xing Tian#
+182 Ygor#
+183 Zito#
+190 Şekerci#
+194 Şeker mi, şaka mı?#
+195 BÖÖ!#
+196 Demek geldin!#
+217 Çoğu insan hayatta
+olduğuna şükretmez.
+Ama sen öyle değilsin.
+Artık değilsin.#
+221 Uzak durursan yaratık
+sana ilişmez!#
+224 Korku filmi sever misin?#
+227 Hayaletlerin en hası
+benim, bebeğim. Hadi,
+binyılımı şenlendir!#
+228 Şeker çuvalının dibinde
+erimiş şeker olabilir.
+Bir havluyla silinmeyi unutma.#
+230 Sıçanlar pek cömert!
+Koca koca çikolata verirler.#
+233 Yerinde olsam bayat
+şeker yemezdim. Hassas
+midelere fazla gelir.#
+255 Tuzağa düşmüş alevli bir ruh görüyorsun.#
+260 Bir ruh çukuru görüyorsun.#
+270 Ödüllü, dev gibi bir bal kabağı görüyorsun.#
+274 İşkence için yapılmış bir masa görüyorsun.#
+405 Büyün dev bal kabağını paramparça etti!#
+455 Üstüne koca bir bal kabağı yuvarlandı!#
+456 Bal kabağını itmeye gücün yetmiyor.#
+457 Çukurdan kayıp bir ruhu kandırıp çıkardın.#
+458 Ruh alevleri söndü.#
+467 Kazanın suyu bayatlamış.#
+473 Kazan ekipmanını kutsadı.#
+474 Bu kazandan artık hayır gelmez.#
+477 İşkence masası kandan yapış yapış.#
+485 İşte Johnny geldi!!#
+
+486 Yiyecek, içecek, hayaletler
+  olacak... belki birkaç da
+  cinayet. Hepiniz davetlisiniz.#
+
+487 Burada Blake yatıyor
+  Fren yerine gaza bastı#
+
+488 Burada Vlad yatıyor. Ağzına
+  hiç... şarap koymadı.#
+
+489 Bir oğlanın en iyi dostu
+  annesidir.#
+
+490 Ruhuna Fatiha#
+
+491 Hepimiz bazen biraz
+  deliririz.#
+
+492 Ölmek -- gerçekten ölü olmak
+  Ne muhteşem olmalı.#
+
+493 Yukarıda öleceksin.#
+
+494 Annen burada. Mesaj bırakmak
+  ister misin?
+  Ona ulaştırırım.#
+
+495 Günah asla ölmez.#
+
+496 Burada Ingrid yatıyor
+  İskelet gördü, ödü koptu#
+
+497 Cehennemde yer kalmayınca
+  ölüler yeryüzünde
+  dolaşacak.#
+
+498 Hep iş, hiç eğlence:
+  Jack sıkıcı biri oldu.#
+
+499 Gel, bizimle oyna.
+  Hep... hep...
+  ve hep.#
+
+500 Kork. Çok
+  kork.#
+
+501 Bazen ölü olmak daha iyidir.#
+
+538 "Biliyor muydun?"
+"Ciğerini biraz bakla ve güzel bir Chianti'yle yedim."
+"Vallahi doğru!"#
+539 "Biliyor muydun?"
+"Ben senin bir numaralı hayranınım."
+"Vallahi doğru!"#
+540 "Biliyor muydun?"
+"Dökülmeyecekse masum kan neye yarar?"
+"Vallahi doğru!"#
+541 "Biliyor muydun?"
+"Ölü insanlar görüyorum."
+"Vallahi doğru!"#
+542 "Biliyor muydun?"
+"Geçen yaz ne yaptığını biliyorum."
+"Vallahi doğru!"#
+543 "Biliyor muydun?"
+"Öcüyü öldüremezsin."
+"Vallahi doğru!"#
+544 "Biliyor muydun?"
+"Herkesin bir kez iyice korkmaya hakkı var."
+"Vallahi doğru!"#
+545 "Biliyor muydun?"
+"Kötülük gerçektir."
+"Vallahi doğru!"#
+546 "Biliyor muydun?"
+"Asla 'Hemen dönerim' dememelisin."
+"Vallahi doğru!"#
+547 "Biliyor muydun?"
+"Ruhunu paramparça edeceğiz."
+"Vallahi doğru!"#
+548 "Biliyor muydun?"
+"Kimine meleğiz, kimine iblis."
+"Vallahi doğru!"#
+549 "Biliyor muydun?"
+"Nefesini çığlığa sakla."
+"Vallahi doğru!"#
+550 "Biliyor muydun?"
+"Ne yaparsan yap, sakın uyuma."
+"Vallahi doğru!"#
+551 "Biliyor muydun?"
+"Ben daha çok cinayet ve infaz işindeyim."
+"Vallahi doğru!"#
+552 "Biliyor muydun?"
+"Bizim aile hep et işindeydi."
+"Vallahi doğru!"#
+553 "Biliyor muydun?"
+"Sen tam ahırda sergilenecek bir şeysin."
+"Vallahi doğru!"#
+554 "Biliyor muydun?"
+"Psikopatlar gün ışığı vurunca patlamaz."
+"Vallahi doğru!"#
+555 "Biliyor muydun?"
+"Eminim gece çok daha korkunçtur."
+"Vallahi doğru!"#
+556 "Biliyor muydun?"
+"Üstüne kırmızı bulaşmış."
+"Vallahi doğru!"#
+557 "Biliyor muydun?"
+"Latince yazıyı okuma."
+"Vallahi doğru!"#
+558 "Biliyor muydun?"
+"Yani ayıyı görmezden mi geleceğiz?"
+"Vallahi doğru!"#
+559 "Biliyor muydun?"
+"Çocuklara en son ne zaman baktın?"
+"Vallahi doğru!"#
+560 "Biliyor muydun?"
+"Cehennem yalnızca bir söz. Gerçeği daha beter."
+"Vallahi doğru!"#
+561 "Biliyor muydun?"
+"İçimde bir his var... tuhaf bir his."
+"Vallahi doğru!"#
+562 "Biliyor muydun?"
+"Yedi gün."
+"Vallahi doğru!"#
+563 "Biliyor muydun?"
+"Artık eskisi gibi inanmıyorlar."
+"Vallahi doğru!"#
+564 "Biliyor muydun?"
+"Perili olan, ev değil."
+"Vallahi doğru!"#
+565 "Biliyor muydun?"
+"Burada, aşağıda hepimiz süzülürüz."
+"Vallahi doğru!"#
+566 "Biliyor muydun?"
+"Ben hiçbir zaman senin annen olmak istemedim."
+"Vallahi doğru!"#
+567 "Biliyor muydun?"
+"Canavara benzer bir hâlim mi var?"
+"Vallahi doğru!"#
+568 "Biliyor muydun?"
+"Bu şeyin yayılması için travma gerek."
+"Vallahi doğru!"#
+569 "Biliyor muydun?"
+"Çoğunlukla gece çıkarlar. Çoğunlukla."
+"Vallahi doğru!"#
+589 Ruh alevini duvardan aldın.#
+663 Bal kabağını parçaladın!#
+716 Yuvarlanan koca bal kabaklarının boğuk gümbürtüsünü duyuyorsun.#
+764 Bir çuvalı mideye indirdin:
+ %s.#
+801 Karalanmış eski bir not:
+ "ben en kötü yaratk
+  kimse köprüye para vermio#
+802   yeterinje korkunç diilim
+  içtim içtim kendimi öldürdm
+  yaratk boguldu"#
+886 Makas üstündeyken şeker çuvallarını açabilirsin.#
+908 Öğk! Bu şeker bozulmuş!#
+916 Fazla şekerden miden bulandı.#
+917 GEĞĞ! Çok fazla şeker yedin!#
+
+
+# tinned food
+
+918 yapış yapış#
+919 sakız gibi#
+920 çıtır çıtır#
+921 jöleli#
+922 acılı#
+923 ekşi#
+924 vıcık vıcık#
+925 bayat#
+926 şekerle kaplı#
+927 sırlı#
+928 renkli şeker kaplı#
+929 çizgi film temalı#
+930 süper kahramanlı#
+931 canavar temalı#
+932 kek gibi#
+933 erimiş#
+934  çikolata#
+935  bitter çikolata#
+936  beyaz çikolata#
+937  akide şekeri#
+938  lolipop#
+939  çekme şeker#
+940  limonlu top şeker#
+941  meyveli kare şeker#
+942  karamelli kurabiye#
+943  meyveli burgu şeker#
+944  yumuşak çikolata#
+945  maltlı top şeker#
+946  yoğurtlu üzüm#
+947  fındıklı kare#
+948  pudra şekeri#
+949  vanilyalı kurabiye#
+950  yanında meyan köküyle#
+951  yanında çubuk şekerle#
+952  yanında ballı şekerle#
+953  yanında hindistan cevizli çikolatayla#
+954  yanında yulaflı kurabiyeyle#
+955  yanında düğme şekerle#
+956  yanında acı tarçınla#
+957  yap-ye takımı#
+958  yanında tarihi geçmiş vitaminle#
+959  yanında portakallı jelibonla#
+960  yanında fıstık biçimli lokumla#
+961  yanında ufalanmış krakerle#
+962  yanında hayvan biçimli kurabiyeyle#
+963  yanında pudingle#
+964  yanında karamel parçalarıyla#
+965  yanında nane şekeriyle#
+966 Eriyen şekerden parmakların kayganlaştı, tuttuğun kayıyor.#
+
+1002 Jiletli %+2d #
+1003 Tarihi Geçmiş %+2d #
+1004 Bayat %+2d #
+1005 Biraz Bayat %+2d #
+1028 %d Jiletli %+2d #
+1029 %d Tarihi Geçmiş %+2d #
+1030 %d Bayat %+2d #
+1031 %d Biraz Bayat %+2d #
+1054 Bozulmuş #
+1055 Tarihi Geçmiş #
+1056 Bayat #
+1057 Biraz Bayat #
+1080 %d Bozulmuş #
+1081 %d Tarihi Geçmiş #
+1082 %d Bayat #
+1083 %d Biraz Bayat #
+1093 Makas olmadan çuvalı açamazsın.#
+1505 bal kabağının altında turta hamuruna döndü.#
+1515 yaratığın dibine girip tokadı yedi.#
+1910 Trick or Treat!#
+1911 Happy Happy Halloween, Silver Shamrock#
+1912 PSL Season!#
+1913 Handbook for the Recently Diseased#
+1914 The Ghost With the Most#
+1915 I'll Be Right Back!#
+1916 It's Coming From Inside the House!#
+1917 Just In Time for Pie#
+1918 Wolf-Man's Got Nards!#
+1919 BOGUS!#
+1920 Mummy Came in My House!#
+1921 That's Why All the Weirdos Are Out!#
+1922 Dead Man's Toe!#
+1923 Candyman! Candyman! Candyman!#
+1924 Bloody Mary! Bloody Mary!#
+1925 Come Play With Us, Danny#
+1926 They're Only Noodles, Michael#
+1927 What's This? What's This?#
+1928 9, 10, Never Sleep Again#
+1929 It's Only a Dream!#
+1930 It's Just a Puzzle Box!#
+1931 It Was My First Funeral#
+1932 The Rules of the Game Are Very Clear#
+1933 We're Friends 'Til the End!#
+1934 A Mask Tells Us More Than a Face#
+1935 Have You Come to Sing Pumpkin Carols?#
+1936 Something Wicked This Way Comes#
+1937 Creature in the dungeon!#
+1938 Everyone's Entitled to One Good Scare#
+1939 Sticky Fingers, Tired Feet...#
+1946 NOTE: Only removes randomly generated traps, such as pumpkins and arrow traps along 
+the edges and hallways of levels. Traps will only be found inside rooms that have 
+been designed to contain them.#
+2367 Sembol avucundan kayıyor, geri alamıyorsun!#
+2368 Sembolü yuvaya yerleştirdin...#
+2370 Sembol havalanmaya başladı!#
+2377 Bir kaidenin üstünde gizemli bir sembol görüyorsun.#
+2494 Kafesin zemini ölmüş mahkûmların kemikleriyle dolu.#
+2495 Kafes zayıfmış ama içindekiler daha da zayıfmış.#
+2497 Kayışlı bir yatak görüyorsun.#
+2499 Kasvetli bir hapishane kafesi görüyorsun.#
+2506 hücre#
+2821 %s
+ Hayaleti şu kaideye koyduğunda içindeki gücü hissettim.#
+2823 %s
+ Herx'in hayaletinden yayılan gücün bir kısmını yakalayabildim.#
+2824 %s
+ Bu geçit, hayaletin gücüyle Mağaralar'ın mührünü delip geçiyor.#
+2834 %s
+ Ben yalnızca bu diyarın en nadir
+ eserleriyle ilgilenirim.            
+ Özellikle de Herx'in çaldığı Cadılar Bayramı sembolleriyle.#
+2836 %s
+ Benim gibi üst düzey bir lonca
+ üyesi, o büyücülerin değerli 
+ sembollerini geri vermek için 
+ onları son kuruşuna kadar soyabilir!#
+3974 Koca bal kabağı o yöne itilemez.#
+4006 Ruh alevini sök#
+4007 Ruh alevini al#
+4021 Bal kabağını it#
+4022 Sembolü al#
+4024 Ruhu kandır#
+4126 Sembolü doğrudan bana ver.
+Altın gibi formalitelere
+hiç gerek yok, haydi!#
+4349 bal kabağı tuzağı#
+4358 bal kabağı#
+5805 Dev Bal Kabağı#

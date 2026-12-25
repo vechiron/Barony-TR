@@ -1,0 +1,12 @@
+{
+	"version": 1,
+	"adjectives": {
+		"food_status": {
+			"broken": "Çürük",
+			"decrepit": "Geçen Yıldan Kalma",
+			"worn": "Artık",
+			"serviceable": "El Değiştirmiş",
+			"excellent": "Taze"
+		}
+	}
+}

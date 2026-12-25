@@ -1,0 +1,30 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+        "*3Önüne çıkan her iblisi biçe biçe ilerleyip bir an bile duraksamadan\n",
+        "geçide atlıyorsun. Görünüşe göre ölümlü ölümsüz hiçbir varlık\n",
+        "gücüne karşı koyamaz.\n^",
+        "*3Birden kendini bitkin hâlde, uçsuz bucaksız beyaz bir salonda buluyorsun.\n",
+        "Dev sütunlar gözünün erişemeyeceği yüksekliğe uzanıyor. Soluğunda ağır bir\n",
+        "kan kokusu var ama daha da kan dökmen gerekecek gibi görünüyor.\n",
+        "*2Bu doğaüstü yer Minotorlarla, İblislerle, hatta Baphomet'le boy ölçüşebilir mi?\n",
+        "Odaya büyük bir büyünün aktığını sezip ürküyorsun. Bir ses gürlüyor:\n^",
+        "*3\"Gücünü de güce olan açlığını da gördük. Burada beklenmiyordun.\n",
+        "Yine de yırtıcılığın ve kararlılığın bizi etkiledi. Şu teklifi\n",
+        "düşünmeni istiyoruz, ey güçlü...\"\n^",
+        "*3Ses konuştukça, söylediklerini ya geri çevirmek istemiyorsun ya da\n",
+        "çeviremiyorsun. Sonunda ölümlü varlığında anlatılmaz bir değişim oluyor,\n",
+        "silinip gittiğini hissediyorsun...\n^",
+        "*3Ölümlü dünyadan silinirken büyük bir zihnin üstün gücünü seziyorsun.\n",
+        "Birinci çağ kapanıyor, kaos çağı başlıyor. Zamanının yaklaştığından\n",
+        "ve amacına ulaşacağından eminsin."
+    ],
+    "images": [
+        "*images/ui/Main Menus/Story/black.png",
+        "*images/ui/Main Menus/Story/NoEternals.png",
+        "*images/ui/Main Menus/Story/Eternals.png",
+        "*images/ui/Main Menus/Story/white.png",
+        "*images/ui/Main Menus/Story/black.png"
+    ]
+}

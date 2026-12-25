@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+        "Baron'u yenip mor küresini kaideye yerleştirdikten sonra\n",
+        "geçide adım atıyorsun. Güçlü bir büyü bedenini ürpertiyor.\n^",
+        "Beyaz bir ışık çakıyor, bedenin taşınıyor.^ Hamlet madenlerinin önünde\n",
+        "beliriyor, lanetli karanlığın topraklardan sıyrılışını izliyorsun.\n",
+        "Kırlara ılık bir gün ışığı yayılıyor. Madenin kapıları ardına kadar açılınca\n",
+        "halk özgürlüğüne alışa alışa sokaklara koşuyor.\n^",
+        "Yakındaki binalara koşup saklanacak ve sonraki adımını düşünecek\n",
+        "bir yer arıyorsun. Burada sana göre fazla insan var.\n^",
+        "Hana benzeyen bir yere zorla giriyorsun. Geceyi, her yandan eğlence sesleri\n",
+        "gelirken, rahat bir yatağın örtüleri altında geçiriyorsun.\n^",
+        "İnsanlar handa eğlenirken Herx'inkinden bile büyük bir gücün sözünü\n",
+        "duyuyorsun. Büyücüler Loncası'nda saklanıyormuş...\n^",
+        "Yatakhanedeki kapak bir lağıma iniyor.\n",
+        "İnsanların gitmesini bekliyorsun..."
+    ],
+    "images": [
+        "*images/ui/Main Menus/Story/black.png",
+        "*images/ui/Main Menus/Story/white.png",
+        "*images/ui/Main Menus/Story/Hamlet_Rescue.png",
+        "*images/ui/Main Menus/Story/MagiciansGuild.png",
+        "*images/ui/Main Menus/Story/black.png",
+        "*images/ui/Main Menus/Story/PowerWaiting.png",
+        "*images/ui/Main Menus/Story/black.png"
+    ]
+}

@@ -1,0 +1,1782 @@
+{
+	"version": 1,
+	"default_attributes": {
+		"font_color": {
+			"r": 239,
+			"g": 237,
+			"b": 235,
+			"a": 255
+		},
+		"font_outline_color": {
+			"r": 50,
+			"g": 29,
+			"b": 25,
+			"a": 255
+		},
+		"font_highlight_color": {
+			"r": 18,
+			"g": 196,
+			"b": 131,
+			"a": 255
+		},
+		"font_highlight2_color": {
+			"r": 64,
+			"g": 192,
+			"b": 255,
+			"a": 255
+		}
+	},
+	"script_entries": {
+		"tutorial1z": {
+			"sign": [
+				"Yürümek için$$$$",
+				"tuşlarını kullan.",
+				"",
+				"Bakıp dönmek için$ oynat.",
+				"",
+				"Nesnelerle etkileşmek",
+				"için$ tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0
+					],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						1
+					],
+					[
+						1,
+						2
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Move Forward"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Move Left"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Move Backward"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Move Right"
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/Glyphs/Mouse/Mouse_Base_00.png",
+					"sizex": 22,
+					"sizey": 40
+				},
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				}
+			]
+		},
+		"tutorial1z_gamepad": {
+			"sign": [
+				"Yürümek için$ eğ.",
+				"",
+				"Bakıp dönmek için$ eğ.",
+				"",
+				"Nesnelerle etkileşmek",
+				"için$ tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0,
+						2
+					],
+					[],
+					[
+						0,
+						1,
+						3
+					],
+					[],
+					[
+						1
+					],
+					[
+						1,
+						2
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/Glyphs/Stick_PS_L_00.png",
+					"sizex": 34,
+					"sizey": 34
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/Glyphs/Stick_PS_R_00.png",
+					"sizex": 34,
+					"sizey": 34
+				},
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				}
+			]
+		},
+		"tutorial1a": {
+			"sign": [
+				"Duraklatma menüsü",
+				"için$ tuşuna bas.",
+				"",
+				"Denemeden çıkmak için:",
+				"",
+				"[ Denemeler Salonu'na Dön ]"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[
+						1,
+						2,
+						3
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Pause Game"
+				}
+			]
+		},
+		"tutorial1b": {
+			"sign": [
+				"Kılıcı kuşan: ATK değerin",
+				"artar, düşmanları",
+				"daha çabuk öldürürsün.",
+				"",
+				"$"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial1/sign_sword.png",
+					"sizex": 74,
+					"sizey": 74
+				}
+			]
+		},
+		"tutorial1c": {
+			"sign": [
+				"$",
+				"Kalkan kuşanırsan AC",
+				"kazanır, az hasar alırsın.",
+				"",
+				"Savunmak için$ basılı tut,",
+				"AC daha da artar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						2
+					],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/shieldequip.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial1/sign_shield.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "Defend"
+				}
+			]
+		},
+		"tutorial1d": {
+			"sign": [
+				"Yatağın yanındaki parmaklığı",
+				"bu şalter açıp kapatır.",
+				"$",
+				"Şaltere bakıp$",
+				"tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1
+					]
+				],
+				"word_highlights2": [
+					[
+						2
+					],
+					[
+						1
+					],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/lever.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial1/sign_levergate.png",
+					"sizex": 189,
+					"sizey": 87
+				},
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				}
+			]
+		},
+		"tutorial1e": {
+			"sign": [
+				"Duvardaki meşaleleri",
+				"$ ile topla.",
+				"$",
+				"Kuşandığın meşale yolunu",
+				"aydınlatır ama bir süre",
+				"sonra yanıp biter."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/torchget.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				},
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial1/sign_torch.png",
+					"sizex": 74,
+					"sizey": 74
+				}
+			]
+		},
+		"tutorial1e2": {
+			"sign": [
+				"Karakter ekranını",
+				"$ ile aç.",
+				"Eşyaları$ ile kullan,",
+				"$ ile tutup taşı.",
+				"Çıkmak için yeniden$",
+				"ya da$ tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						1
+					],
+					[
+						1,
+						2
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						0
+					],
+					[
+						2,
+						3
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/torch_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Character Status"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuLeftClick"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Character Status"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuCancel"
+				}
+			]
+		},
+		"tutorial1e2_gamepad": {
+			"sign": [
+				"Karakter ekranını",
+				"$ ile aç.",
+				"",
+				"Çantada$$$$",
+				"ile gezin.",
+				"",
+				"Eşyayı$ ile kullan,",
+				"$ ile tut ve yerleştir.",
+				"Kapatmak için$ ya da$"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0,
+						1
+					],
+					[
+						1
+					],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						1,
+						2,
+						4
+					],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/torch_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Character Status"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuLeft"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuUp"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuDown"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuRight"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuAlt1"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Character Status"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuCancel"
+				}
+			]
+		},
+		"tutorial1f": {
+			"sign": [
+				"Bazı eldivenler silahsız",
+				"verdiğin hasarı artırır.",
+				"",
+				"Silahsız saldırmak için",
+				"silahını çıkar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"word_highlights2": [
+					[
+						1,
+						2
+					],
+					[
+						1
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial1g": {
+			"sign": [
+				"Düşmanlar düzenli bir",
+				"tempoyla saldırır.",
+				"",
+				"Darbe gelene kadar savun,",
+				"sonra hızla saldır ve",
+				"hasar almamak için",
+				"yeniden savun."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						3
+					],
+					[
+						1,
+						2
+					],
+					[],
+					[
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/block-attack.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial1h": {
+			"sign": [
+				"Eşyaları kısayol çubuğuna",
+				"$ ile sürükle ya da üstüne",
+				"gelip $-$ tuşlarına ata.",
+				"",
+				"Kullanmak için $-$ tuşuna",
+				"bas ya da$ $ ile seçip",
+				"$ tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						1,
+						2
+					],
+					[
+						1,
+						5
+					],
+					[
+						0,
+						3
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						3,
+						4
+					],
+					[
+						1,
+						2
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/hotbarassign_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/Glyphs/KeyboardGlyphs/Rendered/Numbers/Unpressed_Text_1_00.png",
+					"sizex": 26,
+					"sizey": 26
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/Glyphs/KeyboardGlyphs/Rendered/Numbers/Unpressed_Text_0_00.png",
+					"sizex": 26,
+					"sizey": 26
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/Glyphs/KeyboardGlyphs/Rendered/Numbers/Unpressed_Text_1_00.png",
+					"sizex": 26,
+					"sizey": 26
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/Glyphs/KeyboardGlyphs/Rendered/Numbers/Unpressed_Text_0_00.png",
+					"sizex": 26,
+					"sizey": 26
+				},
+				{
+					"type": "input_glyph",
+					"value": "Hotbar Left"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Hotbar Right"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Hotbar Up / Select"
+				}
+			]
+		},
+		"tutorial1h_gamepad": {
+			"sign": [
+				"Çantandaki eşyayı$",
+				"ile tut,$ ile kısayol",
+				"çubuğuna geç. Yerleştirmek",
+				"için yeniden$ tuşuna bas.",
+				"",
+				"Çanta kapalıyken$$",
+				"ya da$ basılı tutarsan$",
+				"ve$ kısayolları açılır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						2
+					],
+					[
+						2,
+						3
+					],
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/hotbarassign_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuAlt1"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuPageRight"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuAlt1"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Hotbar Left"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Hotbar Up / Select"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Hotbar Right"
+				},
+				{
+					"type": "input_glyph",
+					"value": "HotbarFacebarModifierLeft"
+				},
+				{
+					"type": "input_glyph",
+					"value": "HotbarFacebarModifierRight"
+				}
+			]
+		},
+		"tutorial1ha": {
+			"sign": [
+				"Kalkan ile meşaleyi",
+				"aynı anda tutamazsın!",
+				"",
+				"Çabuk değiştirmek için",
+				"kısayol çubuğunu kullan."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/hotswap_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial1ha_gamepad": {
+			"sign": [
+				"Kalkan ile meşaleyi",
+				"aynı anda tutamazsın!",
+				"",
+				"Çabuk değiştirmek için",
+				"kısayol çubuğunu kullan."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/hotswap_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial1i": {
+			"sign": [
+				"Saldırmak için$ hafifçe bas.",
+				"",
+				"Kritik vuruş için silahın",
+				"titreyene kadar$",
+				"tuşunu basılı tut."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0,
+						2,
+						3
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0
+					],
+					[
+						0,
+						1,
+						2
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/attacks.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				}
+			]
+		},
+		"tutorial1i2": {
+			"sign": [
+				"Sağdaki karakter sayfasını",
+				"$ ile aç.",
+				"",
+				"ATK gibi nitelikleri öğrenmek",
+				"için$ ile üstlerine gel."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						1
+					],
+					[],
+					[],
+					[
+						1,
+						2,
+						3
+					]
+				],
+				"word_highlights2": [
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[
+						0
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/atk_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Character Status"
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/Glyphs/Mouse/Mouse_Base_00.png",
+					"sizex": 22,
+					"sizey": 40
+				}
+			]
+		},
+		"tutorial1i2_gamepad": {
+			"sign": [
+				"Sağdaki karakter sayfasını",
+				"$ ile aç.",
+				"",
+				"$ tuşuna iki kez bas,",
+				"ATK gibi bir niteliğe git ve",
+				"öğrenmek için$",
+				"tuşunu basılı tut."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						1
+					],
+					[],
+					[
+						1,
+						2,
+						3
+					],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					]
+				],
+				"word_highlights2": [
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/atk_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Character Status"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuPageRight"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				}
+			]
+		},
+		"tutorial1j": {
+			"sign": [
+				"Saldırı, savunma ve",
+				"silah türleri üzerine",
+				"bilgin sınanacak.",
+				"",
+				"Her denemenin sonunda",
+				"bir son sınav vardır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial1jz": {
+			"sign": [
+				"Sağındaki kapıdan bak,",
+				"düşmanın saldırı",
+				"temposunu izle.",
+				"",
+				"Hazır olunca",
+				"solundaki kapıdan geç."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0
+					],
+					[
+						1
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial1kz": {
+			"sign": [
+				"Ekipman yıpranır",
+				"ve sonunda kırılabilir.",
+				"",
+				"Nitelikleri düşen silahlar",
+				"daha az hasar verir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						1
+					],
+					[
+						2
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1,
+						2
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial1ky": {
+			"sign": [
+				"Silah becerileri silahın",
+				"hasarını artırır.",
+				"Beceri yükseldikçe silahlar",
+				"daha geç yıpranır.",
+				"",
+				"Hepsini beceri listesinden",
+				"öğrenebilirsin.",
+				"",
+				"$$$$$$$$"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						1
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/skillslist_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Swords02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Maces02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Polearms02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Axes02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Ranged02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Unarmed02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Blocking02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial1ky_gamepad": {
+			"sign": [
+				"Silah becerileri silahın",
+				"hasarını artırır.",
+				"Beceri yükseldikçe silahlar",
+				"daha geç yıpranır.",
+				"",
+				"Hepsini beceri listesinden",
+				"öğrenebilirsin.",
+				"",
+				"$$$$$$$$"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						1
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/skillslist_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Swords02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Maces02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Polearms02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Axes02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Ranged02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Unarmed02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Blocking02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial1k": {
+			"sign": [
+				"Savunmak, saldırının hasarını",
+				"sıfıra indirebilir.",
+				"",
+				"Ölümü geciktirmek için",
+				"gerektiği kadar$",
+				"tuşunu basılı tut."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					]
+				],
+				"word_highlights2": [
+					[
+						0,
+						2
+					],
+					[
+						0
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial1/block.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Defend"
+				}
+			]
+		},
+		"tutorial1l": {
+			"sign": [
+				"Düşman bazı silah türlerine",
+				"dirençli, bazılarına",
+				"dayanıksızdır.",
+				"$",
+				"Zaferi de yenilgiyi de",
+				"bu belirleyebilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						2,
+						3
+					],
+					[
+						0
+					],
+					[
+						0
+					],
+					[],
+					[
+						0
+					],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial1/sign_mace.png",
+					"sizex": 189,
+					"sizey": 87
+				}
+			]
+		},
+		"tutorial1m": {
+			"sign": [
+				"Saldırıları, silah türlerini,",
+				"kritik vuruşları ve",
+				"savunmayı doğru kullanmak",
+				"zindanda sağ kalmana",
+				"yardım eder."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1
+					],
+					[
+						0
+					],
+					[
+						1,
+						2
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial1mo": {
+			"sign": [
+				"Tebrikler!",
+				"Başlangıç denemesini",
+				"geçtin.",
+				"",
+				"Deneme 1:",
+				"Zindan Temelleri",
+				"ve Yakın Dövüş"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial1n": {
+			"sign": [
+				"Yerdeki kapaklar çoğu zaman",
+				"seni bir sonraki kata",
+				"götürür.",
+				"",
+				"Bu kapak ise seni Denemeler",
+				"Salonu'nun girişine götürür;",
+				"orada başka denemelere",
+				"göz atabilirsin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 64,
+					"g": 192,
+					"b": 255,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[],
+					[],
+					[
+						0,
+						1,
+						4
+					],
+					[
+						0,
+						1
+					],
+					[
+						1,
+						2
+					],
+					[]
+				]
+			},
+			"variables": []
+		}
+	}
+}

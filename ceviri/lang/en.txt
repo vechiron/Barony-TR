@@ -1,0 +1,7271 @@
+# English language file
+# all entries must contain a string number, followed by a space, followed by a string, ended by a pound character
+# lines beginning with pound character are a comment
+# blank lines are ignored
+
+1 null#
+
+# class names
+
+1900 Barbar#
+1901 Savaşçı#
+1902 Şifacı#
+1903 Haydut#
+1904 Gezgin#
+1905 Rahip#
+1906 Tüccar#
+1907 Büyücü#
+1908 Sırbilen#
+1909 Soytarı#
+
+
+# class descriptions
+
+10 DEPRECATED#
+11 DEPRECATED#
+12 DEPRECATED#
+13 DEPRECATED#
+14 DEPRECATED#
+15 DEPRECATED#
+16 DEPRECATED#
+17 DEPRECATED#
+18 DEPRECATED#
+19 DEPRECATED#
+
+
+# appearance names
+
+20 toprakbekçisi#
+21 kuzeydoğan#
+22 közdağlayan#
+23 çetinsoy#
+24 yücegözcü#
+25 kasvetocağı#
+26 alevçiçeği#
+27 yılantaşı#
+28 yelboyu#
+29 cenkkanı#
+30 değirmenyolu#
+31 güneşsapı#
+32 kilhöyük#
+33 fırtınabekçi#
+34 pazarçukur#
+35 gecetepesi#
+36 koykulesi#
+37 bileytürküsü#
+
+
+# appearance descriptions
+
+38 DEPRECATED#
+39 DEPRECATED#
+40 DEPRECATED#
+41 DEPRECATED#
+42 DEPRECATED#
+43 DEPRECATED#
+44 DEPRECATED#
+45 DEPRECATED#
+46 DEPRECATED#
+47 DEPRECATED#
+48 DEPRECATED#
+49 DEPRECATED#
+50 DEPRECATED#
+51 DEPRECATED#
+52 DEPRECATED#
+53 DEPRECATED#
+54 DEPRECATED#
+55 DEPRECATED#
+
+
+# credit titles
+
+56 DEPRECATED#
+57 DEPRECATED#
+58 DEPRECATED#
+59 DEPRECATED#
+60 DEPRECATED#
+61 DEPRECATED#
+62 DEPRECATED#
+63 DEPRECATED#
+64 DEPRECATED#
+65 DEPRECATED#
+
+
+#
+
+66 DEPRECATED#
+67 DEPRECATED#
+68 DEPRECATED#
+69 DEPRECATED#
+
+
+# baron herx subtitles
+
+70 "Yolun açık olsun fani."#
+71 "Haydi hayırlısı insan."#
+72 "E, bol şans insan."#
+73 "Hahahahaha!"#
+74 "Minotorumun karnı aç!"#
+75 "Hayvanım insan etine hasret..."#
+76 "Minotor yola çıktı..."#
+77 "Hmm... kapıma bir fani daha düştü..."#
+78 "Ahh, kavgaya biri daha katıldı..."#
+79 "Hmm... yeni bir yüz..."#
+80 "Buralarda daha fazla oyalanmasan iyi edersin fani."#
+81 "O geldiğinde hâlâ burada olursan yazık olur sana..."#
+82 "Aklın varsa burayı bir an önce terk edersin fani."#
+83 "Hmm... bu hâlâ sağ."#
+84 "Hmm, demek buraya kadar gelebildin..."#
+85 "Buralara inip de ne yapacağını sanıyorsun fani?"#
+86 "Burada bulduğum gücün ne olduğundan haberin bile yok..."#
+87 "Cesaretin varsa çık karşıma fani. Sağ kalamazsın."#
+88 "İnime gel fani, sana acı neymiş göstereyim."#
+89 "Eceline hoş geldin fani!"#
+
+
+# monster names
+
+90 hiçbir şey#
+91 İnsan#
+92 Sıçan#
+93 Goblin#
+94 Balçık#
+95 Trol#
+96 Yarasa#
+97 Örümcek#
+98 Gulyabani#
+99 İskelet#
+100 Akrep#
+101 Cin#
+102 Yengeç#
+103 Gnom#
+104 İblis#
+105 Succubus#
+106 Taklitçi#
+107 Lich#
+108 Minotor#
+109 Şeytan#
+110 Dükkâncı#
+
+
+# monster names (plural)
+
+111 hiçbir şey#
+112 İnsanlar#
+113 Sıçanlar#
+114 Goblinler#
+115 Balçıklar#
+116 Troller#
+117 Yarasalar#
+118 Örümcekler#
+119 Gulyabaniler#
+120 İskeletler#
+121 Akrepler#
+122 Cinler#
+123 Yengeçler#
+124 Gnomlar#
+125 İblisler#
+126 Succubuslar#
+127 Taklitçiler#
+128 Lichler#
+129 Minotorlar#
+130 Şeytanlar#
+131 Dükkâncılar#
+
+
+# injury types
+
+132 vurdu#
+133 vurdu#
+134 ısırdı#
+135 vurdu#
+136 seni balçığa buladı#
+137 seni yere çaldı#
+138 ısırdı#
+139 ısırdı#
+140 vurdu#
+141 vurdu#
+142 soktu#
+143 tırmaladı#
+144 kıstırdı#
+145 vurdu#
+146 seni paraladı#
+147 seni tokatladı#
+148 ısırdı#
+149 vurdu#
+150 seni yumrukladı#
+151 seni yumrukladı#
+152 vurdu#
+
+
+# server flags
+
+153 Hileler#
+154 Dost Ateşi#
+155 Minotorlar#
+156 Açlık#
+157 Tuzaklar#
+
+
+# shopkeeper names
+
+158 Adrian#
+159 Bob#
+160 Carmack#
+161 Derek#
+162 Error#
+163 Felix#
+164 Geoff#
+165 Harold#
+166 Izchak#
+167 Jesse#
+168 Ken#
+169 Luke#
+170 Marty#
+171 Norian#
+172 Oliver#
+173 Peter#
+174 Quentin#
+175 Romero#
+176 Sidney#
+177 Tom#
+178 Ulf#
+179 Vern#
+180 Wallace#
+181 Xavier#
+182 Yoshi#
+183 Zeb#
+
+
+# shop names
+
+184 Silah ve Zırh#
+185 Şapka Dükkânı#
+186 Kuyumcu#
+187 Kitapçı#
+188 İksir Dükkânı#
+189 Seçkin Asalar#
+190 Şarküteri#
+191 Hırdavatçı#
+192 Av Malzemeleri#
+193 Bakkal#
+
+
+# shopkeeper lines
+
+194 Selamlar!#
+195 Merhaba!#
+196 İyi günler!#
+
+
+# shopkeeper sells item at an unfair price
+
+197 Bak, ona iyi para
+verdim ha!#
+198 Pek isabetli seçim!#
+199 Kelepire kondun!#
+
+
+# shopkeeper sells item at a fair price
+
+200 Hakça bir alışveriş oldu.#
+201 Eh, ondan ayrılabilirim
+sanırım.#
+202 Peki, ama bir kuruş
+aşağısı olmaz!#
+
+
+# shopkeeper refuses a purchase
+
+203 Para yoksa mal da yok!#
+204 Bundan aşağıya vermem.#
+205 Paran buna yetmiyor!#
+
+
+# shopkeeper buys item at an unfair price
+
+206 Onu seve seve alırım!#
+207 Bunu senden alırım!#
+208 Aldım gitti!#
+
+
+# shopkeeper buys item at a fair price
+
+209 Eh, alayım bari.#
+210 Ona bir fiyat biçerim.#
+211 Onu senden alırım.#
+
+
+# shopkeeper refuses to buy an item
+
+212 Ben o malın alım satımını
+yapmam.#
+213 O benim işime yaramaz.#
+214 Yok! İstemem onu.#
+
+
+# shopkeeper makes an offer to buy an item
+
+215 Ona %d altın veririm.
+
+Anlaştık mı? (Envanterden
+sağ tıkla)#
+
+
+# shopkeeper chit-chat
+
+216 Derler ki çatışma yüzüğü,
+takanın çevresine kavga
+havası salarmış.#
+
+217 Kandil yağı? İp? Bomba?
+İster misin? Hepsi senin
+olsun dostum, yeter ki
+kesende yakut olsun!#
+
+218 Derler ki bazı eşyalarda
+kendine has büyüler
+varmış.#
+
+219 Balçıklar iki renk olur.
+Mavileri daha güçlüymüş,
+öyle derler.#
+
+220 Derler ki lanetli eşya
+çoğu zaman yapması
+gerekenin tersini yapar.#
+
+221 Uzak durursan troller
+sana ilişmez!#
+
+222 Her silah bir değildir.
+Tahtası, bronzu zayıf olur,
+ama çeliği pek güçlüdür.#
+
+223 İksirlerin etkisi zamanla
+geçer.#
+
+224 Resimli kitaptan uzak dur.
+Tanıdığım biri dokunmuştu,
+kendini küçücük bir adada
+tek başına buldu.#
+
+225 Becerilerin, sen onları
+kullandıkça gelişir.#
+
+226 Goblinler ne bulsa toplar.
+Güçlü eşyaları
+bulabilecekleri yerde
+bırakma!#
+
+227 Çelimsiz göründüğüme bakma,
+gizemli sanatların
+ustasıyımdır.#
+
+228 Konserve yemek elini yağ
+içinde bırakır. Bir havluyla
+silmeyi unutma.#
+
+229 Havluyla yaralarını da
+sarabilirsin.#
+
+230 Karnın mı aç? Buralarda
+herkes sıçan eti yer.#
+
+231 Akrep sokarsa felç
+olabilirsin. Aman dikkat.#
+
+232 Derler ki succubuslar
+insanın üstündekini
+çalmaya bayılır.#
+
+233 Yiyecek ne kadar bayatsa
+mideni bozma ihtimali de
+o kadar yüksektir.#
+
+234 Aynalar bazen tuhaf şeyler
+yapar.#
+
+235 Bir eşyayı kullanmadan önce
+ne olduğunu öğrenmeye bak.#
+
+
+# skill names
+
+236 Tamircilik#
+237 Gizlilik#
+238 Ticaret#
+239 Bilgi#
+240 Keramet#
+241 Liderlik#
+242 Mistisizm#
+243 Büyücülük#
+244 Menzilli#
+245 Kılıç#
+246 Topuz#
+247 Balta#
+248 Kargı#
+249 Engelleme#
+
+
+#
+
+250 DEPRECATED#
+251 DEPRECATED#
+252 DEPRECATED#
+
+
+# Left-click (entity spotting) messages
+
+253 Bir %s görüyorsun, adı %s.#
+254 Bir %s görüyorsun.#
+255 Duvara asılı bir meşale görüyorsun.#
+256 Bir kapı görüyorsun.#
+257 %s görüyorsun.#
+258 Bir altın görüyorsun.#
+259 %d altın görüyorsun.#
+260 Bir kamp ateşi görüyorsun.#
+262 Bir çeşme görüyorsun.#
+263 Bir lavabo görüyorsun.#
+264 Aşağı inen bir merdiven görüyorsun.#
+265 Yukarı çıkan bir merdiven görüyorsun.#
+266 Bir sandık görüyorsun.#
+267 Demir parmaklıklı bir kapı görüyorsun.#
+268 Bir kazık tuzağı görüyorsun.#
+269 Bir şalter kolu görüyorsun.#
+270 Bir kaya görüyorsun.#
+271 Bir mezar taşı görüyorsun.#
+272 Esrarengiz bir geçit görüyorsun.#
+273 Bir sandalye görüyorsun.#
+274 Bir masa görüyorsun.#
+
+
+# console command messages
+
+275 Sunucu ayarlarını yalnızca sunucu değiştirebilir.#
+276 Sunucu ayarları güncellendi.#
+277 Bu sunucuda hile kapalı.#
+278 '%s' diye bir eşya yok!#
+279 Sunucu, %d numaralı oyuncuyu attı (%s).#
+280 Bu adda bir oyuncu bulunamadı.#
+281 Başka bir oyuncuyu yalnızca sunucu atabilir.#
+282 Oyuncu atabilmek için çok oyunculu bir oyunda olmalısın!#
+283 Harita '%s' adıyla kaydedildi.#
+284 Bunu yalnızca sunucu yapabilir.#
+285 Sonraki kata geçiliyor...#
+286 Kamera konumu: %d, %d, %d
+ Yönü: %3.2f, %d#
+287 Çok oyunculuda noclip hep kapalıdır.#
+288 noclip AÇIK#
+289 noclip KAPATILDI#
+290 Çok oyunculuda tanrı modu hep kapalıdır.#
+291 tanrı modu AÇIK#
+292 tanrı modu KAPALI#
+293 Çok oyunculuda buda modu hep kapalıdır.#
+294 buda modu AÇIK#
+295 buda modu KAPALI#
+296 dost modu AÇIK#
+297 dost modu KAPALI#
+298 çıkış: %d, %d#
+299 Bu yalnızca tek oyunculuda çalışır.#
+300 kattaki varlık sayısı: %d#
+301 %d canavar öldürüldü.#
+302 Bir %s çağırdın!#
+303 Burada yer yok, sığmıyor: %s!#
+304 Hata! '%s' oluşturulamadı.#
+305 Tanınmayan komut: '%s'#
+
+
+# status bar
+
+306 DEPRECATED#
+307 DEPRECATED#
+
+
+# items and inventory
+
+308 DEPRECATED#
+309 DEPRECATED#
+310 DEPRECATED#
+311 DEPRECATED#
+312 DEPRECATED#
+313 DEPRECATED#
+314 DEPRECATED#
+315 DEPRECATED#
+316 DEPRECATED#
+317 DEPRECATED#
+318 DEPRECATED#
+319 Zaten tanımlı:
+ %s#
+320 Tanımlandı: "%s".#
+321 İnceleniyor: "%s"...#
+322 Büyüler#
+323 Bırak#
+324 Kuşan#
+325 Çıkar#
+326 Kuşan#
+327 Çıkar#
+328 Giy#
+329 İç#
+330 Oku#
+331 Tak#
+1881 İncele#
+332 Kullan#
+333 Yerine Koy#
+334 Hazırla#
+335 Söndür#
+336 Yak#
+337 Kur#
+338 Ye#
+339 Hazırla#
+340 İnceleniyor:     #
+341 İnceleniyor:%3.0f%%#
+342 Büyü Kitabı#
+343 Envanter#
+344 Dükkân#
+345 Sat#
+346 Eşyanın Lanetini Kaldır#
+347 Zaten lanetli değil:
+ %s#
+348 Laneti kalktı: "%s".#
+
+
+# shop gui - removed category names
+
+349 #
+350 #
+351 #
+352 #
+353 #
+354 #
+355 #
+356 #
+357 #
+358 %s hoş geldin diyor:
+%s!#
+
+
+# character sheet
+
+359 DEPRECATED#
+360 DEPRECATED#
+361 DEPRECATED#
+1200 DEPRECATED#
+1201 DEPRECATED#
+1202 DEPRECATED#
+1203 DEPRECATED#
+1204 DEPRECATED#
+1205 DEPRECATED#
+
+
+# skill levels
+
+363                   Yok#
+364                 Acemi#
+365                 Temel#
+366                Yetkin#
+367                 Uzman#
+368                  Usta#
+369                Efsane#
+
+
+# rest of the character sheet
+
+370 DEPRECATED#
+371 DEPRECATED#
+372 DEPRECATED#
+
+
+# chest inventory
+
+373 DEPRECATED#
+374 Sandıktan %s aldın.#
+
+
+# magic
+
+375 Manan yetmiyor!#
+376 Sana bir büyü isabet etti!#
+377 %s büyünle vuruldu!#
+378 %s büyünle vuruldu!#
+379 Ama sekip gitti!#
+380 Pelerinin hasar gördü!#
+381 Pelerinin paramparça oldu!#
+382 Muskan hasar gördü!#
+383 Muskan paramparça oldu!#
+384 Kalkanın hasar gördü!#
+385 Kalkanın paramparça oldu!#
+386 DEPRECATED#
+387 Büyün kapıyı paramparça etti!#
+388 Büyün sandalyeyi paramparça etti!#
+389 Büyün masayı paramparça etti!#
+390 %s bir anda şaşkına döndü!#
+391 %s bir anda şaşkına döndü!#
+392 Bir anda şaşkına döndün!#
+393 %s yavaşladı!#
+394 %s yavaşladı!#
+395 Bir anda yavaşladın!#
+396 Bir anda derin bir uykuya daldın!#
+397 %s bir anda derin bir uykuya daldı!#
+398 %s bir anda derin bir uykuya daldı!#
+399 Kapıyı kilitledin!#
+400 Büyün sandığı kilitledi!#
+401 Ne işe yaradığı anlaşılmadı...#
+402 Kapıyı açtın!#
+403 Büyün parmaklıklı kapıyı açtı!#
+404 Büyün sandığın kilidini açtı!#
+405 Büyün kayayı paramparça etti!#
+406 Sokoban tanrılarını kızdırdın!#
+407 Savunurken büyü yapamazsın!#
+408 Artık sürdürülmüyor: %s.#
+409 Büyüyü beceremedin, sönüp gitti!#
+410 Yüzerken büyü yapamazsın!#
+411 Bedeninin arındığını hissediyorsun!#
+412 Zihninde bir harita belirdi!#
+413 DEPRECATED_SPELL_NAME#
+414 DEPRECATED_SPELL_NAME#
+415 DEPRECATED_SPELL_NAME#
+416 DEPRECATED_SPELL_NAME#
+417 DEPRECATED_SPELL_NAME#
+418 DEPRECATED_SPELL_NAME#
+419 DEPRECATED_SPELL_NAME#
+420 DEPRECATED_SPELL_NAME#
+421 DEPRECATED_SPELL_NAME#
+422 DEPRECATED_SPELL_NAME#
+423 DEPRECATED_SPELL_NAME#
+424 DEPRECATED_SPELL_NAME#
+425 DEPRECATED_SPELL_NAME#
+426 DEPRECATED_SPELL_NAME#
+427 DEPRECATED_SPELL_NAME#
+428 DEPRECATED_SPELL_NAME#
+429 DEPRECATED_SPELL_NAME#
+430 DEPRECATED_SPELL_NAME#
+431 DEPRECATED_SPELL_NAME#
+432 DEPRECATED_SPELL_NAME#
+433 DEPRECATED_SPELL_NAME#
+434 DEPRECATED_SPELL_NAME#
+435 DEPRECATED_SPELL_NAME#
+436 DEPRECATED_SPELL_NAME#
+437 DEPRECATED_SPELL_NAME#
+438 DEPRECATED_SPELL_NAME#
+439 %s büyüsünü zaten biliyorsun!#
+440 Bu büyü seni aşıyor!#
+441 %s büyüsünü öğrendin.#
+442 Hazırlanan büyü: %s.#
+443 Kendini daha iyi hissediyorsun.#
+444 Canın bir an gidip geldi.#
+445 Canının çekildiğini hissediyorsun!#
+
+
+# arrows
+
+446 %s atışınla vuruldu!#
+447 Ama kılı bile kıpırdamadı!#
+448 %s atışınla vuruldu!#
+449 Ama kılı bile kıpırdamadı!#
+450 Ama kılı bile kıpırdamadı!#
+451 Sana bir ok saplandı!#
+452 Ama zırhından sekti!#
+453 Ok seni zehirledi!#
+
+
+# traps and furniture
+
+454 Ayı kapanına yakalandın!#
+455 Üstüne kaya yuvarlandı!#
+456 Kayayı itmeye gücün yetmiyor.#
+457 Ateşten bir meşale çektin.#
+458 Ateş söndü.#
+459 Sandığın kapağı ardına kadar açıldı!#
+460 Sandığı çarparak kapattın!#
+461 Biri sandığı kapattı!#
+462 Sandık kilitli!#
+463 Sandığa %s koydun.#
+464 Kapıyı açtın.#
+465 Kapıyı kapattın.#
+466 Kapı kilitli!#
+467 Çeşme kurumuş.#
+468 Suyla baştan aşağı ıslandın.#
+469 Bir succubus çağırdın!#
+470 Çeşmeden su içtin.#
+471 Serin su içini ferahlattı.#
+472 Bu bir kutsal su çeşmesi!#
+473 Çeşme ekipmanını kutsadı.#
+474 Çeşme kurudu!#
+475 Bu kapı başka bir yerden açılıyor.#
+476 Şimdi oturacak zaman değil.#
+477 Sinirden masaya bir yumruk indirdin.#
+
+
+# Easter egg messages
+
+478 Bu, başka tür bir oyunda işe yarardı.#
+479 İçinden maden kazıp eşya üretmek geldi, sonra geçti.#
+480 Bu tuhaf alet bu dünyadan değil.#
+481 Bir şey ürettiğin yok, buna da ihtiyacın yok.#
+482 Kıt akıllılar bunu bizim evrenimizden sanır.#
+
+
+# Gold
+
+483 Bir altın aldın.#
+484 %d altın aldın.#
+
+
+# headstone messages
+
+485 "Burada Johnny Maya yatıyor
+  Kabarıp kalkamadım, kusura bakma"#
+
+486 "Burada karım yatıyor
+  Varsın yatsın!
+  O da rahat etti, ben de"#
+
+487 "Burada Blake yatıyor
+  Fren yerine gaza bastı"#
+
+488 "Burada Tuhaf Ed yatıyor
+  Kargosu geldi, kendisi gitti"#
+
+489 "Huzur İçinde Yatsın"#
+
+490 "Ruhuna Fatiha"#
+
+491 "Sum quod eris"#
+
+492 "İskeleden atladı Sör Jim
+  Meğer yüzme bilmezmiş"#
+
+493 "Burada Mary Poppins yatıyor
+  Şemsiyesi delikmiş, sonu o oldu"#
+
+494 "Burada Horace P. Fetch yatıyor
+  Goblinler en sonunda yakaladı"#
+
+495 "Burada Julian yatıyor
+  Beslediği trolden dayak yedi"#
+
+496 "Burada Ingrid yatıyor
+  İskelet gördü, ödü koptu"#
+
+497 "Burada Sör Robin yatıyor
+  Yiğitçe tabanları yağladı"#
+
+498 "Burada Tom yatıyor
+  Rus ruletinde kaybetti"#
+
+499 "Burada Mitch yatıyor
+  Hakkından bir lich geldi"#
+
+500 "Burada Proto Pegasus yatıyor
+  Egzozuna patates tıkanmıştı"#
+
+501 Bu mezar taşında yazı yok.#
+
+502 Ölülerin huzurunu bozdun!#
+
+
+# item messages
+
+503 %s, kilitli şeyleri açabilir.#
+
+504 %s aldın.#
+
+
+# ladder and portal messages
+
+505 Yola devam etmek için bütün grup burada olmalı.#
+506 Merdivenden indin.#
+507 Grubunla birlikte merdivenden indin.#
+508 O yoldan geri dönemezsin.#
+509 %s çıkışta.#
+510 Geçitten geçtin.#
+511 Grubunla birlikte geçitten geçtin.#
+
+
+# herx darkness line
+
+512 Kafanın içinde bir ses duyuyorsun...
+"Karanlığın bu gizli tekniğini bozabilir misin?"#
+
+
+# monster chat
+
+513 %s diyor ki:#
+514 %s cevap vermedi.#
+515 %s cevap vermedi.#
+516 %s %s! Kelleni alacağım!#
+517 %s %s! En Garde!#
+518 Elimdesin %s %s!#
+519 Hazır ol %s %s!#
+520 Birazdan seninle ilgileneceğim!#
+521 Şu an biraz meşgulüm.#
+522 Seninle az sonra konuşuruz!#
+523 Kusura bakma, başkasıyla konuşuyorum.#
+524 Git başkasını rahatsız et!#
+525 Seve seve peşinden gelirim %s!#
+526 Düş önüme %s!#
+527 Peşindeyim %s!#
+528 Yolu göster %s!#
+529 %s peşinden gelmeye karar verdi!#
+530 Affedersin.#
+531 Pardon.#
+532 İyi günler.#
+533 Kusura bakma.#
+534 *homurtu*#
+535 Kusura bakma %s.#
+536 Üzgünüm %s. Ben başkasının peşindeyim.#
+
+# sharur lines
+
+537 Kafanın içinde bir ses duyuyorsun...#
+538 "Biliyor muydun?"
+"Tuzaklardan uğursuz bir esinti gelir, duyabilirsin."
+"Vallahi doğru!"#
+539 "Biliyor muydun?"
+"Çeşmeler bazen ekipmanını kutsar."
+"Vallahi doğru!"#
+540 "Biliyor muydun?"
+"Dükkâncılar tanımlanmamış mücevhere beş para vermez."
+"Vallahi doğru!"#
+541 "Biliyor muydun?"
+"Kral Arthur, Dyrnwyn adlı büyülü kılıcı taşır."
+"Vallahi doğru!"#
+542 "Biliyor muydun?"
+"Yere attığın eşyalarla tuzakları çalıştırabilirsin."
+"Vallahi doğru!"#
+543 "Biliyor muydun?"
+"Önce Han ateş etti."
+"Vallahi doğru!"#
+544 "Biliyor muydun?"
+"En iyi midilli, gökkuşağı midillisidir."
+"Vallahi doğru!"#
+545 "Biliyor muydun?"
+"Örümcek zehrinin etkisi on saniyede geçer."
+"Vallahi doğru!"#
+546 "Biliyor muydun?"
+"Lavabo giderlerinden yüzük çıkabilir."
+"Vallahi doğru!"#
+547 "Biliyor muydun?"
+"Jet yakıtı çelik kirişi eritemez."
+"Vallahi doğru!"#
+548 "Biliyor muydun?"
+"Gungnir asla ıskalamaz."
+"Vallahi doğru!"#
+549 "Biliyor muydun?"
+"Khryselekatos zehirli ok atar."
+"Vallahi doğru!"#
+550 "Biliyor muydun?"
+"Maden Kasabası'nda tüyler ürpertici bir sır saklı."
+"Vallahi doğru!"#
+551 "Biliyor muydun?"
+"Yeraltı dünyasına inen iki gizli yol var."
+"Vallahi doğru!"#
+552 "Biliyor muydun?"
+"Bakkallar ne versen satın alır."
+"Vallahi doğru!"#
+553 "Biliyor muydun?"
+"Bazı iksirler yalnızca belli renklerde olur."
+"Vallahi doğru!"#
+554 "Biliyor muydun?"
+"Harabelerde cehenneme inen gizli bir yol var."
+"Vallahi doğru!"#
+555 "Biliyor muydun?"
+"Gungnir, Minotor Labirenti'nde gizli."
+"Vallahi doğru!"#
+556 "Biliyor muydun?"
+"Khryselekatos yeraltı dünyasında gizli."
+"Vallahi doğru!"#
+557 "Biliyor muydun?"
+"Funny Bones, Parashu adlı baltayı taşır."
+"Vallahi doğru!"#
+558 "Biliyor muydun?"
+"Kazanan var, o da sensin!"
+"Vallahi doğru!"#
+559 "Biliyor muydun?"
+"Kankam Superfly olmadan şuradan şuraya gitmem!"
+"Vallahi doğru!"#
+560 "Biliyor muydun?"
+"Bütün tost makineleri tost yapar."
+"Vallahi doğru!"#
+561 "Biliyor muydun?"
+"O Mimiga, Sue değildi!"
+"Vallahi doğru!"#
+562 "Biliyor muydun?"
+"Sokoban'ı çözen zengin olur."
+"Vallahi doğru!"#
+563 "Biliyor muydun?"
+"Gnomlarla troller can dostudur."
+"Vallahi doğru!"#
+564 "Biliyor muydun?"
+"Dükkâncılar GERÇEKTEN birer büyü dehasıdır."
+"Vallahi doğru!"#
+565 "Biliyor muydun?"
+"Troller aslında rahat bırakılmak ister."
+"Vallahi doğru!"#
+566 "Biliyor muydun?"
+"Minotorlar da yenilmez sayılmaz."
+"Vallahi doğru!"#
+567 "Biliyor muydun?"
+"Işınlanma hastalığının çaresi yoktur."
+"Vallahi doğru!"#
+568 "Biliyor muydun?"
+"Kırılan sandıktan pek eşya çıkmaz."
+"Vallahi doğru!"#
+569 "Biliyor muydun?"
+"Aslında kaşık yok."
+"Vallahi doğru!"#
+
+# random player messages
+
+570 Tanımlandı: "%s".#
+571 Tanımlanamadı: "%s".#
+572 Düşüp öldün...#
+573 Kaynayan lavın içine düştün!#
+574 Su, alevleri söndürdü!#
+575 %s ile çarpıştın.#
+576 %s sana çarptı.#
+577 Öldün...#
+578 Grubun bir sonraki seviyeye
+ulaşırsa yeniden canlanacaksın.#
+579 *hık*#
+
+# more furniture
+
+580 Lavabo artık kullanılmaz hâlde.
+Bir tesisatçı çağırsan iyi olur!#
+581 Bak hele, gidere bir yüzük takılmış.#
+582 Musluktan bir balçık süzüldü!#
+583 Musluk suyu içini biraz ferahlattı.#
+584 Su haşlıyor!#
+585 Borulardan bir inilti geldi.
+ Musluk kırıldı!#
+586 Kazık tuzağına bastın!#
+588 Uçan bir %s sana çarptı!#
+589 Meşaleyi duvardan aldın.#
+
+# entity messages
+
+590 Bir anda tutuştun!#
+591 Büyün (görünmezlik) bozuldu!#
+592 Büyün (havada süzülme) bozuldu!#
+593 Uyandın.#
+594 Zehrin etkisi geçti.#
+595 Ayakların biraz daha yere basıyor.#
+596 Artık aklın başında.#
+597 Yeniden ayıldın.#
+598 Büyü (görünmezlik) sürdürülemedi.#
+599 Aa! Kendini yeniden görebiliyorsun!#
+600 Yeniden görebiliyorsun.#
+601 Gözlerin yaşardı.#
+602 Ellerin temizlenmiş gibi.#
+603 Yüzün gözün temizlendi.#
+604 Hızın normale döndü.#
+605 Yeniden hareket edebiliyorsun.#
+606 Büyü (havada süzülme) sürdürülemedi.#
+607 Ayakların yeniden yere bastı.#
+608 Kafandaki sesler sustu.#
+609 Miden yatıştı.#
+610 Ama hâlâ pek iyi değilsin.#
+611 Karnın acıktı.#
+612 Karnın çok acıktı!
+ Hâlsizleştin.#
+613 Açlıktan ölüyorsun!
+ Bayılmak üzeresin.#
+614 Kanaman durdu.#
+615 %s becerin gelişti.#
+616 %s becerisinde artık temel düzeydesin.#
+617 %s becerisinde artık yetkinsin.#
+618 %s becerisinde artık uzmansın.#
+619 %s becerisinde artık ustasın.#
+620 %s becerisinde artık bir efsanesin.#
+621 Canının ta kendisi büyü gücüne dönüşüyor.#
+622 Seviye atladın!#
+623 Kendini güçlü hissediyorsun!#
+624 Kendini çevik hissediyorsun!#
+625 Kendini dayanıklı hissediyorsun!#
+626 Kendini bilge hissediyorsun!#
+627 Artık gözünden bir şey kaçmıyor!#
+628 Kendini cana yakın hissediyorsun!#
+629 Artık biraz daha iyisin.#
+630 Karnın aç.#
+631 Karnın çok aç!
+ Hâlsizsin.#
+632 Açlıktan ölüyorsun!
+ Bayılmak üzeresin.#
+633 Eriyip gidiyorsun...#
+634 Birden miden fena hâlde bulandı...#
+635 Birden kustun!#
+636 Silahın elinden kaydı!#
+637 %s karanlıkta titreşti.#
+638 %s yanıp bitti.#
+639 Muskan soluk yeşil bir ışık saçtı.#
+640 Zehrin etkisi anında geçti!#
+641 Zehrin etkisi geçmişe benziyor.#
+642 Biraz kan kaybettin.#
+643 Kanaman durdu.#
+644 Yanıyor! Çok yanıyor!#
+645 %s için için yanıyor!#
+646 %s yanıp kül oldu!#
+647 Alevler söndü.#
+648 Muskan seni boğuyor!#
+649 Muskan boynunu sıktı!#
+650 Ama şansa bak! Kendi kendine kırıldı.#
+
+# the extra period here is important, make sure to leave it:
+
+651 Öldün....#
+
+
+# more entity messages
+
+652 Ama dur! Muskan parlıyor!#
+653 Ama dur! Muskan ısındı!#
+654 Hayata döndün, havada süzülmeye başladın!#
+655 Ama muskan ufalanıp toz oldu.#
+656 Tüh, kusura bakma. Bozuk çıktı galiba.#
+657 Öbür dünyada görüşürüz.#
+658 Birden uyandın!#
+659 Asanın gücü biraz azaldı.#
+660 Asanın gücü tamamen tükendi.#
+661 %s yıprandı.#
+662 %s sonunda kırıldı.#
+663 Kayayı parçaladın!#
+664 Kazman sonunda kırıldı!#
+665 Kazman hasar gördü!#
+666 Kapıya vurdun!#
+667 Sandığa vurdun!#
+668 Masaya vurdun!#
+669 Sandalyeye vurdun!#
+670 Kapı gürültüyle devrildi!#
+671 Sandık paramparça oldu!#
+672 Masa paramparça oldu!#
+673 Sandalye paramparça oldu!#
+674 kapı#
+675 sandık#
+676 masa#
+677 sandalye#
+678 Borulardan bir inilti geldi.#
+679 Silahın hasar gördü!#
+680 Silahın çarpmanın etkisiyle kırıldı!#
+681 %s hasar gördü!#
+682 %s paramparça oldu!#
+683 Dyrnwyn seni tutuşturdu!#
+684 Seni akrep soktu!#
+685 Zehir felç edici!#
+686 Örümcek ısırırken zehrini akıttı!#
+687 Zehir damarlarına yayılıyor!#
+688 Hey! Succubus eşyanı çaldı: %s!#
+689 %s kritik darbe yedi!#
+690 %s darbeni yedi!#
+691 Kılı bile kıpırdamadı!#
+692 %s yere serildi!#
+693 %s kritik darbe yedi!#
+694 %s darbeni yedi!#
+695 Kılı bile kıpırdamadı!#
+696 Kılı bile kıpırdamadı!#
+697 %s yere serildi!#
+698 %s %s!#
+699 %s %s!#
+700 DEPRECATED#
+701 Kanaman var!#
+702 %s kanıyor!#
+703 %s kanıyor!#
+704 Kazman sonunda kırıldı!#
+705 Kazman hasar gördü!#
+706 Bu duvar kırılmayacak kadar sert.#
+707 Bir an sarsılır gibi oldun, sonra geçti.#
+708 Bir an nerede olduğunu şaşırdın.#
+
+
+# general game messages
+
+709 Yükleniyor...#
+710 Zindanın %d. katına hoş geldin.#
+711 Hoş geldin! Burası: %s.#
+712 Kayaya inen kazmaların sesini duyuyorsun.#
+713 Uzaktan kalabalık sokakların uğultusu geliyor.#
+714 Uzaktan ilahi sesleri geliyor.#
+715 Uzakta rüzgâr uğulduyor.#
+716 Yuvarlanan kayaların boğuk gümbürtüsünü duyuyorsun.#
+717 Uzaktan karnı aç bir minotorun böğürtüsü geliyor.#
+718 Uzaktan esrarlı bir uğultu geliyor.#
+719 Uzaktan acı dolu çığlıklar geliyor.#
+720 %s peşinden sonraki kata geldi.#
+721 %s dostun peşinden sonraki kata geldi.#
+722 %s sana veda etti!#
+723 %s dostun sana veda etti!#
+724 %d numaralı oyuncunun (%s) bağlantısı geri geldi.
+ Oyundan atılmayacak.#
+725 %d numaralı oyuncu (%s) sunucuya yanıt vermiyor.
+ %d saniye sonra oyundan atılacak...#
+726 %d numaralı oyuncunun (%s) bağlantısı koptu.
+ Oyundan atılıyor.#
+727 Çantanda buna yer kalmadı:
+ %s!#
+728 Sunucu bağlantısı geri geldi.
+ Bağlantın kesilmeyecek.#
+729 Sunucu yanıt vermiyor.
+ %d saniye sonra bağlantın kesilecek...#
+730 Sunucu bağlantısı koptu.
+ Oyundan çıkılıyor.#
+731
+Connection to server lost.
+
+Press 'Okay' to return to the main menu.#
+732 Tamam#
+733 Rastgele Karakter#
+734 Barony'ye hoş geldin, %s.#
+735 DEPRECATED#
+736 DEPRECATED#
+737 DEPRECATED#
+738 Lütfen bu oyunun korsanını kullanma!
+
+Emeğimiz ancak senin gibi oyuncuların
+desteğiyle yaşar.
+
+Teşekkürler!#
+739 Sen: #
+740 Öldün#
+
+
+# init messages
+
+741 Resimler yükleniyor...#
+742 Modeller yükleniyor...#
+743 Zemin dokuları yükleniyor...#
+744 Sesler yükleniyor...#
+745 Modeller yükleniyor... (%d/%d)#
+746 Beden parçaları yükleniyor...#
+747 Eşyalar yükleniyor...#
+748 Müzik yükleniyor...#
+749 Arayüz yükleniyor...#
+
+
+# item usage messages
+
+750 Bunu içemezsin. Boğuluyorsun!#
+751 Daha son yediğini kusuyorsun!#
+752 Tadı su gibi.#
+753 Tadı serin su gibi.
+ Vallahi insanın içini açıyor!#
+755 İçini bir sıkıntı bastı.#
+756 Bunu yiyemezsin. Boğuluyorsun!#
+757 Daha son yediğini kusuyorsun!#
+758 Vay, fena çarptı!#
+759 Keyfin yerine geldi!#
+760 Tadı meyve suyu gibi.#
+761 Öğk! Tadı zehir gibi.#
+762 Kafan allak bullak oldu!#
+763 Bedeninin arındığını hissediyorsun!#
+764 Bir konserve açıp yedin:
+ %s.#
+765 Hiçbir şey göremiyorsun!#
+766 Birden kendini göremez oldun!#
+767 Havada süzülmeye başladın!#
+768 Birden çok hızlandın!#
+769 Hızın normale döndü.#
+770 Ah! Bu şey yakıyor!#
+771 Eyvah! Kıpırdayamıyorsun!#
+772 Tadı ilaç gibi.#
+773 Kendini daha iyi hissediyorsun.#
+774 İçine gizemli bir gücün dolduğunu hissediyorsun.#
+775 Gözlerin görmezken parşömen okuyamazsın.#
+
+
+# mail
+
+776 Bir mektup:
+ "Ben Moe. Senden hoşlanıyorum Maggie...
+  o kadar ki... seni...
+  akşam yemeğinde... yemek istiyorum."#
+
+780 Bir mektup:
+ "İmdat!
+  Lord Jabu Jabu'nun karnında#
+781   seni bekliyorum.
+    --Ruto.
+  Not: Sakın babama söyleme!"#
+
+786 Bir mektup:
+ "Madenlerden çıkarılan bakırı iki katına çıkarın.
+  Gnomlar her zamanki miktarın üstüne çıkan
+  her parça için fazladan para verecek."#
+
+790 Bir mektup:
+
+ "İki kat olsun dert, iki kat keder;
+  Yan ateş yan, kayna kazan, yeter!"#
+
+793 Bir reklam kâğıdı:
+
+ "%s sunar: %s
+  Diyarın en seçkin malları burada!"#
+
+796 Karalanmış eski bir not:
+
+ "Karanlıkta yatmış,
+  ölümü bekliyorum."#
+
+799 Karalanmış eski bir not:
+
+ "Dopefish yaşıyor!"#
+
+801 Karalanmış eski bir not:
+ "ben en kötü trol
+  kimse köprüye para vermio#
+802   yeterinje korkunç diilim
+  içtim içtim kendimi öldürdm
+  trol boguldu"#
+
+807 Bir mektup:
+ "Şeytan'ın Burcu'na düzenlediğimiz keşif,
+  zindanın sakinleriyle girdiğimiz uzun bir
+  çatışmanın ardından başarısız oldu."#
+
+811 Elle yazılmış bir not:
+ "Mizana direğinden kuzeydoğuya on adım;#
+812   Ambara inen 27 basamak;
+  Sonra sağa beş adım;
+  'X' işaretli yeri kaz"#
+
+816 Bir mektup:
+
+ "Bir at! Bir at! Bir ata krallığımı veririm!"#
+
+817 Elle yazılmış bir not:
+
+ "Haydi millet, ufaktan yollanalım!"#
+
+818 Bir mektup:
+ "Hükümdarlar 'biz' diye konuşur; bu bir gelenektir.
+  TEBAAMIZA SESLENİRKEN DE SESİMİZ
+  İŞTE BU KADAR GÜR ÇIKAR!!!"#
+
+822 Bir mektup:
+
+ "yüz yüz acıktım"#
+
+824 Elle yazılmış bir not:
+
+ "İnsanların gülüşünde hançer gizlidir."#
+
+826 Elle yazılmış bir not:
+
+ "Aman kimse duymasın."#
+
+828 Elle yazılmış bir not:
+
+ "ARKANDA!"#
+
+830 Bir mektup:
+ "Farelerle insanların bütün sözleri içinde
+  en hüzünlüsü şudur:
+  'Olabilirdi.'"#
+
+834 Kan lekeli bir not:
+
+ "Evet Avatar, evine dönmenin yolunu ara!"#
+
+836 Kırıntı içinde bir mektup:
+
+ "Haşla, ez, güvece kat!"#
+
+838 Elle yazılmış bir not:
+
+ "Hayat, yaşayanların elinde ziyan oluyor derler."#
+
+840 Karalanmış bir not:
+
+ "Bu çörekler harika! En sevdiğim de reçelli!
+  Reçelli çöreğin üstüne çörek tanımam."#
+
+843 Karalanmış bir not:
+
+ "Hah, buldum! Emektar kızartma tavamı
+  kurutma tavası yaparım!"#
+
+846 Bir mektup:
+
+ "Lütfen bir önceki mektubu dikkate almayın."#
+
+
+# scrolls
+
+848 Okuduğun parşömen yok olup gitti.#
+849 Bu bir tanımlama parşömeniymiş!#
+850 Ama üstünde tanımlanmamış eşya yok...#
+851 Çevreni bir ışık halkası sardı!#
+852 Bu parşömende yazı yok.#
+853 Elinde bir an sıcaklık hissettin.#
+854 Silahın uğursuz bir ışıkla parladı.#
+855 Silahın mavi bir ışıkla parladı.#
+856 Silahından göz alıcı mavi bir ışık fışkırdı.#
+857 Teninde bir an sıcaklık hissettin.#
+858 %s uğursuz bir ışıkla parladı.#
+859 %s mavi bir ışıkla parladı.#
+860 %s göz alıcı mavi bir ışıkla parladı.#
+861 Sanki biri sana yardım ediyor.#
+862 Bir an tuhaf oldun.#
+863 Parşömen tüte tüte küle döndü!#
+864 Parşömenden çepeçevre alevler fışkırdı!#
+865 Birden önünde bir ziyafet belirdi!#
+866 Karnın guruldadı ama geçti.#
+867 Yiyecek kesen hafifledi!#
+868 Zihninde bir harita belirdi!#
+869 Ha? Ne? Neredeyim ben?#
+870 Bir karıncalanma hissettin ama geçti.#
+871 %s titredi.#
+872 %s daha iyi görünüyor!#
+873 Tenin bir an kaşındı.#
+874 %s titredi.#
+875 %s birden kırıldı!#
+876 Bir an nerede olduğunu şaşırdın.#
+877 Öfkeli bir %s çağırdın!#
+878 Öfkeli %s çağırdın!#
+879 Dost bir %s çağırdın!#
+880  "Emrindeyim efendim."#
+881 Dost %s çağırdın!#
+882  "Emrindeyiz efendim."#
+
+
+# more items
+
+883 Havluyla üstünü başını sildin.#
+884 Havluyu yarana sardın.#
+885 Kanaman durdu.#
+886 Konserve açacağı üstündeyken konserveleri açabilirsin.#
+887 Tüh!#
+888 Ayna elinden kaydı.
+ Tuzla buz oldu!#
+889 Aynaya baktın...#
+890 Birden bambaşka bir yere sürüklendin!#
+891 Canavara benzemişsin!
+ Ayna tuzla buz oldu!#
+892 Bir an kör olduğunu unuttun.#
+893 Aynada kimse yok.#
+894 heeey, aslanım! *hık*#
+895 heeey, güzelim! *hık*#
+896 BU da kim?#
+897 Benzin atmış!#
+898 Miden pek iyi görünmüyor.#
+899 Yüzün gözün batmış!#
+900 Bir deri bir kemik kalmışsın.#
+901 Karnın acıkmışa benziyor.#
+902 Yine her zamanki gibi çirkinsin.#
+903 Yine her zamanki gibi yakışıklısın!#
+904 Yine her zamanki gibi güzelsin!#
+905 Ayı kapanı birden kırıldı!#
+906 Ayı kapanını kurdun.#
+907 %s yedin.#
+908 Öğk! Bu bozulmuş!#
+909 Turta suratına fırladı!
+ *ŞLAP*#
+910 Yüzün gözün krema içinde!#
+911 Mmm, nefis!#
+912 Karnın hâlâ aç.#
+913 Daha tam doymadın.#
+914 Oh, %s ilaç gibi geldi!#
+915 Of. Tıka basa doydun.#
+916 Fazla yemekten miden bulandı.#
+917 GEĞĞ! Çok fazla yedin!#
+
+
+# tinned food
+
+918 püre edilmiş#
+919 şekerlemesi yapılmış#
+920 sotelenmiş#
+921 tavada çevrilmiş#
+922 tuzlanmış#
+923 ızgarada pişmiş#
+924 yağda kızarmış#
+925 kıyılmış#
+926 közlenmiş#
+927 kurutulmuş#
+928 ev yapımı#
+929 haşlanmış#
+930 fırınlanmış#
+931 tütsülenmiş#
+932 salamura#
+933 çıtır kızarmış#
+934  kertenkele#
+935  yılan balığı#
+936  jambon#
+937  sığır eti#
+938  domuz pastırması#
+939  hindi#
+940  tavuk#
+941  somon#
+942  alabalık#
+943  keçi#
+944  kuzu#
+945  yılan#
+946  kalamar#
+947  yengeç#
+948  bıldırcın#
+949  at#
+950  yanında soğanla#
+951  sos içinde#
+952  yanında fasulyeyle#
+953  yanında mısırla#
+954  yanında havuçla#
+955  yanında hamur köftesiyle#
+956  yanında turpla#
+957  yanında bezelyeyle#
+958  kendi suyunda#
+959  yanında brokoliyle#
+960  yanında şalgamla#
+961  yanında pancarla#
+962  yanında patatesle#
+963  yanında pilavla#
+964  yanında kerevizle#
+965  yanında ıspanakla#
+966 Ellerin yağ içinde kaldı, tuttuğun kayıyor.#
+
+
+# yet more items
+
+967 Birden üstüne bir erkeklik geldi!#
+968 Birden üstüne bir kadınlık geldi!#
+969 Muska un ufak oldu!#
+970 Gözlerin görmezken kitap okuyamazsın!#
+971 Büyü kitabı birden küle döndü!#
+972 Büyülerinden birini unuttun!#
+973 Aklın bir an dağıldı.#
+
+
+# potion colors
+
+974 Mavi#
+975 Sarı#
+976 Kahverengi#
+977 Turuncu#
+978 Kırmızı#
+979 Yeşil#
+980 Mor#
+981 Beyaz#
+
+
+# item quality strings
+
+982 Kırık %+2d #
+983 Harap %+2d #
+984 Yıpranmış %+2d #
+985 İş Görür %+2d #
+986 Mükemmel %+2d #
+987 Parçalanmış %+2d #
+988 Çatlak %+2d #
+989 Kaba %+2d #
+990 Kusurlu %+2d #
+991 Kusursuz %+2d #
+992 Buharlaşmış %s %+2d #
+993 Bulanık %s %+2d #
+994 Dalgalı %s %+2d #
+995 Sade %s %+2d #
+996 Köpüklü %s %+2d #
+997 Paramparça %+2d #
+998 Yırtık %+2d #
+999 Solmuş %+2d #
+1000 İşaretli %+2d #
+1001 Yepyeni %+2d #
+1002 Çürük %+2d #
+1003 Küflü %+2d #
+1004 Bayat %+2d #
+1005 Biraz Bayat %+2d #
+1006 Taze %+2d #
+1007 "%s" kopyası#
+1008 %d Kırık %+2d #
+1009 %d Harap %+2d #
+1010 %d Yıpranmış %+2d #
+1011 %d İş Görür %+2d #
+1012 %d Mükemmel %+2d #
+1013 %d Parçalanmış %+2d #
+1014 %d Çatlak %+2d #
+1015 %d Kaba %+2d #
+1016 %d Kusurlu %+2d #
+1017 %d Kusursuz %+2d #
+1018 %d Buharlaşmış %s %+2d #
+1019 %d Bulanık %s %+2d #
+1020 %d Dalgalı %s %+2d #
+1021 %d Sade %s %+2d #
+1022 %d Köpüklü %s %+2d #
+1023 %d Paramparça %+2d #
+1024 %d Yırtık %+2d #
+1025 %d Solmuş %+2d #
+1026 %d İşaretli %+2d #
+1027 %d Yepyeni %+2d #
+1028 %d Çürük %+2d #
+1029 %d Küflü %+2d #
+1030 %d Bayat %+2d #
+1031 %d Biraz Bayat %+2d #
+1032 %d Taze %+2d #
+1033 %d "%s" kopyası #
+1034 Kırık #
+1035 Harap #
+1036 Yıpranmış #
+1037 İş Görür #
+1038 Mükemmel #
+1039 Parçalanmış #
+1040 Çatlak #
+1041 Kaba #
+1042 Kusurlu #
+1043 Kusursuz #
+1044 Buharlaşmış %s #
+1045 Bulanık %s #
+1046 Dalgalı %s #
+1047 Sade %s #
+1048 Köpüklü %s #
+1049 Paramparça #
+1050 Yırtık #
+1051 Solmuş #
+1052 İşaretli #
+1053 Yepyeni #
+1054 Çürük #
+1055 Küflü #
+1056 Bayat #
+1057 Biraz Bayat #
+1058 Taze #
+1059 %s, üstünde yazan: %s#
+1060 %d Kırık #
+1061 %d Harap #
+1062 %d Yıpranmış #
+1063 %d İş Görür #
+1064 %d Mükemmel #
+1065 %d Parçalanmış #
+1066 %d Çatlak #
+1067 %d Kaba #
+1068 %d Kusurlu #
+1069 %d Kusursuz #
+1070 %d Buharlaşmış %s #
+1071 %d Bulanık %s #
+1072 %d Dalgalı %s #
+1073 %d Sade %s #
+1074 %d Köpüklü %s #
+1075 %d Paramparça #
+1076 %d Yırtık #
+1077 %d Solmuş #
+1078 %d İşaretli #
+1079 %d Yepyeni #
+1080 %d Çürük #
+1081 %d Küflü #
+1082 %d Bayat #
+1083 %d Biraz Bayat #
+1084 %d Taze #
+1085 %s, üstünde yazan: %s#
+1086 %d "%s" kopyası #
+
+
+# more item messages
+
+1087 Olmuyor. Lanetli!#
+1088 %s bıraktın.#
+1089 Çıkaramıyorsun:
+ %s. Lanetli!#
+1090 %s kuşandın.#
+1091 %s çıkardın.#
+1092 %s hiçbir işe yaramıyor!#
+1093 Konserve açacağı olmadan konserveyi açamazsın.#
+1094 Muskayı taktın.#
+1095 Muska birden boynunu sıktı!#
+1096 "Selam! Ben Sharur, konuşan topuz!"#
+
+
+# lockpicks and keys
+
+1097 Sandığın kilidini açtın.#
+1098 Sandığı kilitledin.#
+1099 Kapının kilidini açtın.#
+1100 Kapıyı kilitledin.#
+1101 %s, kilitli şeyleri açabilir.#
+1102 Sandığın kilidini açamadın.#
+1103 Maymuncuğun hasar gördü.#
+1104 Maymuncuğun kırıldı.#
+1105 Bu sandığın kilidi zaten açık.#
+1106 Kapının kilidini açamadın.#
+1107 Bu kapının kilidi zaten açık.#
+
+
+# random stuff
+
+1108 Mağaraları doğaüstü bir karanlık kaplamış.#
+1109 Grubunun azmi sayesinde hayattasın.#
+1110 Kolu çektin.#
+1111 Sunucu ayarları güncellendi.#
+1112 Kaç fani!
+ Baphomet can veriyor ama uşakları burada.
+ Gücümüz seninle olsun!#
+1113 DİKKAT!
+ Minotoru salıverdin!#
+1114 ZAP Tugayı geldi!
+ "Korkma %s. Minotor gelirse nöbetteyiz."#
+1115 DİKKAT!
+ Minotor geldi!#
+1116 Kafanın içinde bir ses duyuyorsun...#
+1117 zaman = %4d ms#
+1118 %s oyunu durdurdu.#
+1119 %s oyunu sürdürdü.#
+1120 %s oyundan ayrıldı.#
+1121 Kendiliğinden kaydediliyor...#
+1122 %s ile alışverişe başladın.#
+1123 %s satın aldın, %d altın verdin.#
+1124 Satamıyorsun:
+ %s. Lanetli!#
+1125 %s sattın, %d altın aldın.#
+
+# some window and button text
+
+1126
+The remote server has shut down.
+
+Press 'Okay' to return to the main menu.#
+1127
+You have been kicked from the game server.
+
+Press 'Okay' to return to the main menu.#
+1128
+     Are you sure you
+       want to quit?#
+1129
+            Are you sure you
+         want to end this game?
+
+       As you have perished, your
+       save file will be deleted.#
+1130
+          Are you sure you
+     want to restart this game?#
+1131
+         Are you sure you want
+          to quit to desktop?
+
+     Progress has been saved at the
+       start of the current level.#
+1132 Lobi listesi alınıyor...#
+1133 Öldün. Oyun bitti.
+
+#
+1134 Ekipmanın tanımlandı.
+#
+1135 Toplam puan: #
+1136 Tebrikler!
+En yüksek puanlar arasına girdin.
+
+#
+1137
+
+
+
+#
+1138     Oyunu Yeniden Başlat   #
+1139 Ana Menüye Dön#
+1140 Öldün.
+#
+1141 Ama grubun sonraki kata sağ çıkarsa
+yeniden dirileceksin.
+
+#
+1142 Grubunun geri kalanı da öldüğü için devam etmek
+istiyorsanız ev sahibi yeni bir oyun kurmalı
+ya da bu oyunu baştan başlatmalı.#
+1143 Toplam puan: #
+1144    Tamam   #
+
+
+# death tips
+
+1145
+Beware of all unidentified items. They may
+damage rather than aid you.#
+1146
+Never engage enemies while weak. You may be
+easily overwhelmed.#
+1147
+Use darkness to hide yourself from enemies.#
+1148
+Rats make a good food source early on.#
+1149
+Do not be discouraged. Learn from your
+mistakes and you will eventually succeed.#
+1150
+Hold the left mouse button to perform a
+critical strike.#
+1151
+Raise your shield for a large defensive boost.#
+1152
+Make use of your minimap to navigate the
+dungeon's treacherous mazes.#
+1153
+Shift click on hotbar items to instantly
+remove them.#
+1154
+Your character's skill with a weapon has a
+large effect on your effectiveness with it.#
+1155
+Exercise your different skills to increase
+them.#
+1156
+Baron Herx loves to talk about his minotaur
+when it is nearby.#
+1157
+Do you hear the sound of a rock rolling in the
+distance? RUN!#
+1158
+Potions can be thrown at enemies to varying
+effect.#
+1159
+Be inventive. Every item has its use.#
+
+
+# more random text
+
+1160  sana çarptı.#
+1161 İncele#
+1162 Bırak#
+1300 Ayı kapanını etkisiz hâle getirdin.#
+1301 Büyünün yapılmasını engelledin!#
+1302 %s diyor ki:#
+
+
+# main menu
+
+1303 DEPRECATED#
+1304 DEPRECATED#
+1305 DEPRECATED#
+1306 DEPRECATED#
+1307 DEPRECATED#
+1308 DEPRECATED#
+1309 DEPRECATED#
+1310 DEPRECATED#
+1311 DEPRECATED#
+1312 DEPRECATED#
+1313 DEPRECATED#
+
+1314 Evet#
+1315 Hayır#
+1316 DEPRECATED#
+1317 DEPRECATED#
+
+# character creation
+
+1318 DEPRECATED#
+1319 DEPRECATED#
+1320 DEPRECATED#
+1321 DEPRECATED#
+1322 DEPRECATED#
+1323 DEPRECATED#
+1324 DEPRECATED#
+1325 DEPRECATED#
+1326 DEPRECATED#
+1327 DEPRECATED#
+1328 DEPRECATED#
+1329 DEPRECATED#
+1330 DEPRECATED#
+1331 DEPRECATED#
+1332 DEPRECATED#
+1333 DEPRECATED#
+
+# lobby browser
+
+1334 DEPRECATED#
+1335 DEPRECATED#
+1336 DEPRECATED#
+1337 DEPRECATED#
+
+# settings window
+
+1338 DEPRECATED#
+1339 DEPRECATED#
+1340 DEPRECATED#
+1341 DEPRECATED#
+1342 DEPRECATED#
+1343 DEPRECATED#
+1344 DEPRECATED#
+1345 DEPRECATED#
+1346 DEPRECATED#
+1347 DEPRECATED#
+
+1348 DEPRECATED#
+1349 DEPRECATED#
+
+1350 DEPRECATED#
+1351 DEPRECATED#
+1352 DEPRECATED#
+1353 DEPRECATED#
+1354 DEPRECATED#
+1355 DEPRECATED#
+1356 DEPRECATED#
+1357 DEPRECATED#
+1358 DEPRECATED#
+1359 DEPRECATED#
+1360 DEPRECATED#
+1361 DEPRECATED#
+1362 DEPRECATED#
+1363 DEPRECATED#
+1364 DEPRECATED#
+
+1365 DEPRECATED#
+1366 DEPRECATED#
+1367 DEPRECATED#
+
+1368 DEPRECATED#
+1369 DEPRECATED#
+1370 DEPRECATED#
+1371 DEPRECATED#
+1372 DEPRECATED#
+1373 DEPRECATED#
+1374 DEPRECATED#
+
+
+# multiplayer windows
+
+1375 DEPRECATED#
+1376 DEPRECATED#
+1377 DEPRECATED#
+
+1378 Sunucuda yer yok.#
+1379 Oyun sürümleri farklı.#
+1380 Bu lobi için kayıtlı oyun gerekmiyor.#
+1381 Ev sahibi kayıtlı bir oyunu sürdürüyor -
+Sende buna uyan bir kayıt yok.#
+1382 Kayıtlı oyunlar birbirini tutmuyor.#
+1383 Kayıtlı oyunlar birbirini tutmuyor.#
+1384 Sunucudan geçersiz yanıt geldi.#
+
+1385 DEPRECATED#
+1386 DEPRECATED#
+1387 DEPRECATED#
+1388 DEPRECATED#
+
+
+# highscore window
+
+1389 DEPRECATED#
+1390 DEPRECATED#
+1391 DEPRECATED#
+1392 DEPRECATED#
+1393 DEPRECATED#
+1394 DEPRECATED#
+1395 DEPRECATED#
+1396 DEPRECATED#
+1397 DEPRECATED#
+1398 DEPRECATED#
+1399 DEPRECATED#
+1400 DEPRECATED#
+1401 DEPRECATED#
+1402 DEPRECATED#
+1403 DEPRECATED#
+1404 DEPRECATED#
+1405 DEPRECATED#
+1406 DEPRECATED#
+1407 DEPRECATED#
+1408 DEPRECATED#
+1409 DEPRECATED#
+1410 DEPRECATED#
+1411 DEPRECATED#
+1412 DEPRECATED#
+1413 DEPRECATED#
+
+
+# text crawl sequences
+
+1414 DEPRECATED#
+1415 DEPRECATED#
+1416 DEPRECATED#
+1417 DEPRECATED#
+1418 DEPRECATED#
+1419 DEPRECATED#
+1420 DEPRECATED#
+1421 DEPRECATED#
+1422 DEPRECATED#
+1423 DEPRECATED#
+1424 DEPRECATED#
+1425 DEPRECATED#
+1426 DEPRECATED#
+1427 DEPRECATED#
+1428 DEPRECATED#
+1429 DEPRECATED#
+1430 DEPRECATED#
+1431 DEPRECATED#
+1432 DEPRECATED#
+
+# even more button and window text
+
+1433 DEPRECATED#
+1434 DEPRECATED#
+1435 DEPRECATED#
+1436 DEPRECATED#
+1437 DEPRECATED#
+1438 DEPRECATED#
+1439 DEPRECATED#
+1440 DEPRECATED#
+1441 DEPRECATED#
+1442 DEPRECATED#
+1443 DEPRECATED#
+1444 DEPRECATED#
+1445 DEPRECATED#
+1446 DEPRECATED#
+1447 DEPRECATED#
+1448 DEPRECATED#
+1449 DEPRECATED#
+1450 DEPRECATED#
+1451 DEPRECATED#
+1452 DEPRECATED#
+1453 DEPRECATED#
+1454 DEPRECATED#
+1455 DEPRECATED#
+1456 DEPRECATED#
+1457 DEPRECATED#
+1458 DEPRECATED#
+1459 DEPRECATED#
+1460 DEPRECATED#
+1461 DEPRECATED#
+1462 DEPRECATED#
+1463 DEPRECATED#
+1464 DEPRECATED#
+1465 DEPRECATED#
+1466 DEPRECATED#
+1467 DEPRECATED#
+
+# obituary messages
+
+1499 %s ekibinden %s %s#
+1500 durduk yere öldü.#
+1501 büyü kulesinin attığı büyüyle havaya uçtu.#
+1502 tavandaki büyü tuzağına yakalanıp havaya uçtu.#
+1503 ok tuzağına yakalandı.#
+1504 ayı kapanına basıp öldü.#
+1505 üstüne yuvarlanan kayadan kaçamadı.#
+1506 lavda yüzmeye kalktı.#
+1507 kazık tuzağına basıp öldü.#
+1508 uçan bir %s yüzünden can verdi.#
+1509 kendi soyundan birinin ihanetine uğradı: %s.#
+1510 kendi soyundan birinin ihanetine uğradı: %s.#
+1511 öfkeli bir insanın elinde feci şekilde can verdi.#
+1512 sıradan bir sıçana yem oldu.#
+1513 bir goblinin elinde acımasızca doğrandı.#
+1514 vıcık vıcık bir balçığın içinde eriyip gitti.#
+1515 trolün dibine girip tokadı yedi.#
+1516 aç örümceğe güzel bir akşam yemeği oldu.#
+1517 yaşayan ölülere katılmaya karar verdi.#
+1518 korkunç bir iskelet görüp ödü koptu.#
+1519 öfkeli akreple arkadaş olmaya kalktı.#
+1520 uçan cinlerin pek cana yakın olmadığını unuttu.#
+1521 açgözlü bir gnoma soyuldu.#
+1522 bir iblisin elinde dörde bölündü.#
+1523 boş yere succubusun gönlünü çelmeye çalıştı.#
+1524 Baron'un gazabına uğradı.#
+1525 minotorun altında pestile döndü.#
+1526 cehennemi boyladı. Hem de sahiden.#
+1527 soyguna kalkışıp yüzüne gözüne bulaştırdı.#
+1528 bir çağırma ayini denerken can verdi.#
+1529 bir çağırma ayini denerken can verdi.#
+1530 perhizi biraz fazla uzattı.#
+1531 zehre yenik düştü.#
+1532 kan kaybından öldü.#
+1533 yanıp kömür oldu.#
+1534 boğularak öldü.#
+1535 tuhaf iksiri içip öldü.#
+
+# some random strings
+
+1536 DEPRECATED#
+1537 DEPRECATED#
+1538 DEPRECATED#
+1539 DEPRECATED#
+1540 DEPRECATED#
+1541 DEPRECATED#
+1542 DEPRECATED#
+1543 DEPRECATED#
+1544 DEPRECATED#
+
+# item names
+
+1545 DEPRECATED_ITEM_NAME#
+1546 DEPRECATED_ITEM_NAME#
+1547 DEPRECATED_ITEM_NAME#
+1548 DEPRECATED_ITEM_NAME#
+1549 DEPRECATED_ITEM_NAME#
+1550 DEPRECATED_ITEM_NAME#
+1551 DEPRECATED_ITEM_NAME#
+1552 DEPRECATED_ITEM_NAME#
+1553 DEPRECATED_ITEM_NAME#
+1554 DEPRECATED_ITEM_NAME#
+1555 DEPRECATED_ITEM_NAME#
+1556 DEPRECATED_ITEM_NAME#
+1557 DEPRECATED_ITEM_NAME#
+1558 DEPRECATED_ITEM_NAME#
+1559 DEPRECATED_ITEM_NAME#
+1560 DEPRECATED_ITEM_NAME#
+1561 DEPRECATED_ITEM_NAME#
+1562 DEPRECATED_ITEM_NAME#
+1563 DEPRECATED_ITEM_NAME#
+1564 DEPRECATED_ITEM_NAME#
+1565 DEPRECATED_ITEM_NAME#
+1566 DEPRECATED_ITEM_NAME#
+1567 DEPRECATED_ITEM_NAME#
+1568 DEPRECATED_ITEM_NAME#
+1569 DEPRECATED_ITEM_NAME#
+1570 DEPRECATED_ITEM_NAME#
+1571 DEPRECATED_ITEM_NAME#
+1572 DEPRECATED_ITEM_NAME#
+1573 DEPRECATED_ITEM_NAME#
+1574 DEPRECATED_ITEM_NAME#
+1575 DEPRECATED_ITEM_NAME#
+1576 DEPRECATED_ITEM_NAME#
+1577 DEPRECATED_ITEM_NAME#
+1578 DEPRECATED_ITEM_NAME#
+1579 DEPRECATED_ITEM_NAME#
+1580 DEPRECATED_ITEM_NAME#
+1581 DEPRECATED_ITEM_NAME#
+1582 DEPRECATED_ITEM_NAME#
+1583 DEPRECATED_ITEM_NAME#
+1584 DEPRECATED_ITEM_NAME#
+1585 DEPRECATED_ITEM_NAME#
+1586 DEPRECATED_ITEM_NAME#
+1587 DEPRECATED_ITEM_NAME#
+1588 DEPRECATED_ITEM_NAME#
+1589 DEPRECATED_ITEM_NAME#
+1590 DEPRECATED_ITEM_NAME#
+1591 DEPRECATED_ITEM_NAME#
+1592 DEPRECATED_ITEM_NAME#
+1593 DEPRECATED_ITEM_NAME#
+1594 DEPRECATED_ITEM_NAME#
+1595 DEPRECATED_ITEM_NAME#
+1596 DEPRECATED_ITEM_NAME#
+1597 DEPRECATED_ITEM_NAME#
+1598 DEPRECATED_ITEM_NAME#
+1599 DEPRECATED_ITEM_NAME#
+1600 DEPRECATED_ITEM_NAME#
+1601 DEPRECATED_ITEM_NAME#
+1602 DEPRECATED_ITEM_NAME#
+1603 DEPRECATED_ITEM_NAME#
+1604 DEPRECATED_ITEM_NAME#
+1605 DEPRECATED_ITEM_NAME#
+1606 DEPRECATED_ITEM_NAME#
+1607 DEPRECATED_ITEM_NAME#
+1608 DEPRECATED_ITEM_NAME#
+1609 DEPRECATED_ITEM_NAME#
+1610 DEPRECATED_ITEM_NAME#
+1611 DEPRECATED_ITEM_NAME#
+1612 DEPRECATED_ITEM_NAME#
+1613 DEPRECATED_ITEM_NAME#
+1614 DEPRECATED_ITEM_NAME#
+1615 DEPRECATED_ITEM_NAME#
+1616 DEPRECATED_ITEM_NAME#
+1617 DEPRECATED_ITEM_NAME#
+1618 DEPRECATED_ITEM_NAME#
+1619 DEPRECATED_ITEM_NAME#
+1620 DEPRECATED_ITEM_NAME#
+1621 DEPRECATED_ITEM_NAME#
+1622 DEPRECATED_ITEM_NAME#
+1623 DEPRECATED_ITEM_NAME#
+1624 DEPRECATED_ITEM_NAME#
+1625 DEPRECATED_ITEM_NAME#
+1626 DEPRECATED_ITEM_NAME#
+1627 DEPRECATED_ITEM_NAME#
+1628 DEPRECATED_ITEM_NAME#
+1629 DEPRECATED_ITEM_NAME#
+1630 DEPRECATED_ITEM_NAME#
+1631 DEPRECATED_ITEM_NAME#
+1632 DEPRECATED_ITEM_NAME#
+1633 DEPRECATED_ITEM_NAME#
+1634 DEPRECATED_ITEM_NAME#
+1635 DEPRECATED_ITEM_NAME#
+1636 DEPRECATED_ITEM_NAME#
+1637 DEPRECATED_ITEM_NAME#
+1638 DEPRECATED_ITEM_NAME#
+1639 DEPRECATED_ITEM_NAME#
+1640 DEPRECATED_ITEM_NAME#
+1641 DEPRECATED_ITEM_NAME#
+1642 DEPRECATED_ITEM_NAME#
+1643 DEPRECATED_ITEM_NAME#
+1644 DEPRECATED_ITEM_NAME#
+1645 DEPRECATED_ITEM_NAME#
+1646 DEPRECATED_ITEM_NAME#
+1647 DEPRECATED_ITEM_NAME#
+1648 DEPRECATED_ITEM_NAME#
+1649 DEPRECATED_ITEM_NAME#
+1650 DEPRECATED_ITEM_NAME#
+1651 DEPRECATED_ITEM_NAME#
+1652 DEPRECATED_ITEM_NAME#
+1653 DEPRECATED_ITEM_NAME#
+1654 DEPRECATED_ITEM_NAME#
+1655 DEPRECATED_ITEM_NAME#
+1656 DEPRECATED_ITEM_NAME#
+1657 DEPRECATED_ITEM_NAME#
+1658 DEPRECATED_ITEM_NAME#
+1659 DEPRECATED_ITEM_NAME#
+1660 DEPRECATED_ITEM_NAME#
+1661 DEPRECATED_ITEM_NAME#
+1662 DEPRECATED_ITEM_NAME#
+1663 DEPRECATED_ITEM_NAME#
+1664 DEPRECATED_ITEM_NAME#
+1665 DEPRECATED_ITEM_NAME#
+1666 DEPRECATED_ITEM_NAME#
+1667 DEPRECATED_ITEM_NAME#
+1668 DEPRECATED_ITEM_NAME#
+1669 DEPRECATED_ITEM_NAME#
+1670 DEPRECATED_ITEM_NAME#
+1671 DEPRECATED_ITEM_NAME#
+1672 DEPRECATED_ITEM_NAME#
+1673 DEPRECATED_ITEM_NAME#
+1674 DEPRECATED_ITEM_NAME#
+1675 DEPRECATED_ITEM_NAME#
+1676 DEPRECATED_ITEM_NAME#
+1677 DEPRECATED_ITEM_NAME#
+1678 DEPRECATED_ITEM_NAME#
+1679 DEPRECATED_ITEM_NAME#
+1680 DEPRECATED_ITEM_NAME#
+1681 DEPRECATED_ITEM_NAME#
+1682 DEPRECATED_ITEM_NAME#
+1683 DEPRECATED_ITEM_NAME#
+1684 DEPRECATED_ITEM_NAME#
+1685 DEPRECATED_ITEM_NAME#
+1686 DEPRECATED_ITEM_NAME#
+1687 DEPRECATED_ITEM_NAME#
+1688 DEPRECATED_ITEM_NAME#
+1689 DEPRECATED_ITEM_NAME#
+1690 DEPRECATED_ITEM_NAME#
+1691 DEPRECATED_ITEM_NAME#
+1692 DEPRECATED_ITEM_NAME#
+1693 DEPRECATED_ITEM_NAME#
+1694 DEPRECATED_ITEM_NAME#
+1695 DEPRECATED_ITEM_NAME#
+1696 DEPRECATED_ITEM_NAME#
+1697 DEPRECATED_ITEM_NAME#
+1698 DEPRECATED_ITEM_NAME#
+1699 DEPRECATED_ITEM_NAME#
+1700 DEPRECATED_ITEM_NAME#
+1701 DEPRECATED_ITEM_NAME#
+1702 DEPRECATED_ITEM_NAME#
+1703 DEPRECATED_ITEM_NAME#
+1704 DEPRECATED_ITEM_NAME#
+1705 DEPRECATED_ITEM_NAME#
+1706 DEPRECATED_ITEM_NAME#
+1707 DEPRECATED_ITEM_NAME#
+1708 DEPRECATED_ITEM_NAME#
+1709 DEPRECATED_ITEM_NAME#
+1710 DEPRECATED_ITEM_NAME#
+1711 DEPRECATED_ITEM_NAME#
+1712 DEPRECATED_ITEM_NAME#
+1713 DEPRECATED_ITEM_NAME#
+1714 DEPRECATED_ITEM_NAME#
+1715 DEPRECATED_ITEM_NAME#
+1716 DEPRECATED_ITEM_NAME#
+1717 DEPRECATED_ITEM_NAME#
+1718 DEPRECATED_ITEM_NAME#
+1719 DEPRECATED_ITEM_NAME#
+1720 DEPRECATED_ITEM_NAME#
+1721 DEPRECATED_ITEM_NAME#
+1722 DEPRECATED_ITEM_NAME#
+1723 DEPRECATED_ITEM_NAME#
+1724 DEPRECATED_ITEM_NAME#
+1725 DEPRECATED_ITEM_NAME#
+1726 DEPRECATED_ITEM_NAME#
+1727 DEPRECATED_ITEM_NAME#
+1728 DEPRECATED_ITEM_NAME#
+1729 DEPRECATED_ITEM_NAME#
+1730 DEPRECATED_ITEM_NAME#
+1731 DEPRECATED_ITEM_NAME#
+1732 DEPRECATED_ITEM_NAME#
+1733 DEPRECATED_ITEM_NAME#
+1734 DEPRECATED_ITEM_NAME#
+1735 DEPRECATED_ITEM_NAME#
+1736 DEPRECATED_ITEM_NAME#
+1737 DEPRECATED_ITEM_NAME#
+1738 DEPRECATED_ITEM_NAME#
+1739 DEPRECATED_ITEM_NAME#
+1740 DEPRECATED_ITEM_NAME#
+1741 DEPRECATED_ITEM_NAME#
+1742 DEPRECATED_ITEM_NAME#
+1743 DEPRECATED_ITEM_NAME#
+1744 DEPRECATED_ITEM_NAME#
+1745 DEPRECATED_ITEM_NAME#
+1746 DEPRECATED_ITEM_NAME#
+1747 DEPRECATED_ITEM_NAME#
+1748 DEPRECATED_ITEM_NAME#
+1749 DEPRECATED_ITEM_NAME#
+1750 DEPRECATED_ITEM_NAME#
+1751 DEPRECATED_ITEM_NAME#
+1752 DEPRECATED_ITEM_NAME#
+1753 DEPRECATED_ITEM_NAME#
+1754 DEPRECATED_ITEM_NAME#
+1755 DEPRECATED_ITEM_NAME#
+1756 DEPRECATED_ITEM_NAME#
+1757 DEPRECATED_ITEM_NAME#
+1758 DEPRECATED_ITEM_NAME#
+1759 DEPRECATED_ITEM_NAME#
+1760 DEPRECATED_ITEM_NAME#
+1761 DEPRECATED_ITEM_NAME#
+1762 DEPRECATED_ITEM_NAME#
+1763 DEPRECATED_ITEM_NAME#
+1764 DEPRECATED_ITEM_NAME#
+1765 DEPRECATED_ITEM_NAME#
+1766 DEPRECATED_ITEM_NAME#
+1767 DEPRECATED_ITEM_NAME#
+1768 DEPRECATED_ITEM_NAME#
+1769 DEPRECATED_ITEM_NAME#
+1770 DEPRECATED_ITEM_NAME#
+1771 DEPRECATED_ITEM_NAME#
+1772 DEPRECATED_ITEM_NAME#
+1773 DEPRECATED_ITEM_NAME#
+1774 DEPRECATED_ITEM_NAME#
+1775 DEPRECATED_ITEM_NAME#
+1776 DEPRECATED_ITEM_NAME#
+1777 DEPRECATED_ITEM_NAME#
+1778 DEPRECATED_ITEM_NAME#
+1779 DEPRECATED_ITEM_NAME#
+1780 DEPRECATED_ITEM_NAME#
+1781 DEPRECATED_ITEM_NAME#
+1782 DEPRECATED_ITEM_NAME#
+1783 DEPRECATED_ITEM_NAME#
+1784 DEPRECATED_ITEM_NAME#
+1785 DEPRECATED_ITEM_NAME#
+1786 DEPRECATED_ITEM_NAME#
+1787 DEPRECATED_ITEM_NAME#
+1788 DEPRECATED_ITEM_NAME#
+1789 DEPRECATED_ITEM_NAME#
+1790 DEPRECATED_ITEM_NAME#
+1791 DEPRECATED_ITEM_NAME#
+1792 DEPRECATED_ITEM_NAME#
+1793 DEPRECATED_ITEM_NAME#
+1794 DEPRECATED_ITEM_NAME#
+1795 DEPRECATED_ITEM_NAME#
+1796 DEPRECATED_ITEM_NAME#
+1797 DEPRECATED_ITEM_NAME#
+1798 DEPRECATED_ITEM_NAME#
+1799 DEPRECATED_ITEM_NAME#
+1800 DEPRECATED_ITEM_NAME#
+1801 DEPRECATED_ITEM_NAME#
+1802 DEPRECATED_ITEM_NAME#
+1803 DEPRECATED_ITEM_NAME#
+1804 DEPRECATED_ITEM_NAME#
+1805 DEPRECATED_ITEM_NAME#
+1806 DEPRECATED_ITEM_NAME#
+1807 DEPRECATED_ITEM_NAME#
+1808 DEPRECATED_ITEM_NAME#
+1809 DEPRECATED_ITEM_NAME#
+1810 DEPRECATED_ITEM_NAME#
+1811 DEPRECATED_ITEM_NAME#
+1812 DEPRECATED_ITEM_NAME#
+1813 DEPRECATED_ITEM_NAME#
+1814 DEPRECATED_ITEM_NAME#
+1815 DEPRECATED_ITEM_NAME#
+1816 DEPRECATED_ITEM_NAME#
+1817 DEPRECATED_ITEM_NAME#
+1818 DEPRECATED_ITEM_NAME#
+1819 DEPRECATED_ITEM_NAME#
+1820 DEPRECATED_ITEM_NAME#
+1821 DEPRECATED_ITEM_NAME#
+1822 DEPRECATED_ITEM_NAME#
+1823 DEPRECATED_ITEM_NAME#
+1824 DEPRECATED_ITEM_NAME#
+1825 DEPRECATED_ITEM_NAME#
+1826 DEPRECATED_ITEM_NAME#
+1827 DEPRECATED_ITEM_NAME#
+1828 DEPRECATED_ITEM_NAME#
+1829 DEPRECATED_ITEM_NAME#
+1830 DEPRECATED_ITEM_NAME#
+1831 DEPRECATED_ITEM_NAME#
+1832 DEPRECATED_ITEM_NAME#
+1833 DEPRECATED_ITEM_NAME#
+1834 DEPRECATED_ITEM_NAME#
+1835 DEPRECATED_ITEM_NAME#
+1836 DEPRECATED_ITEM_NAME#
+1837 DEPRECATED_ITEM_NAME#
+1838 DEPRECATED_ITEM_NAME#
+1839 DEPRECATED_ITEM_NAME#
+1840 DEPRECATED_ITEM_NAME#
+1841 DEPRECATED_ITEM_NAME#
+1842 DEPRECATED_ITEM_NAME#
+1843 DEPRECATED_ITEM_NAME#
+1844 DEPRECATED_ITEM_NAME#
+1845 DEPRECATED_ITEM_NAME#
+1846 DEPRECATED_ITEM_NAME#
+1847 DEPRECATED_ITEM_NAME#
+1848 DEPRECATED_ITEM_NAME#
+1849 DEPRECATED_ITEM_NAME#
+1850 DEPRECATED_ITEM_NAME#
+1851 DEPRECATED_ITEM_NAME#
+1852 DEPRECATED_ITEM_NAME#
+1853 DEPRECATED_ITEM_NAME#
+1854 DEPRECATED_ITEM_NAME#
+1855 DEPRECATED_ITEM_NAME#
+1856 DEPRECATED_ITEM_NAME#
+1857 DEPRECATED_ITEM_NAME#
+1858 DEPRECATED_ITEM_NAME#
+1859 DEPRECATED_ITEM_NAME#
+1860 DEPRECATED_ITEM_NAME#
+1861 DEPRECATED_ITEM_NAME#
+1862 DEPRECATED_ITEM_NAME#
+1863 DEPRECATED_ITEM_NAME#
+1864 DEPRECATED_ITEM_NAME#
+1865 DEPRECATED_ITEM_NAME#
+1866 DEPRECATED_ITEM_NAME#
+1867 DEPRECATED_ITEM_NAME#
+1868 DEPRECATED_ITEM_NAME#
+1869 DEPRECATED_ITEM_NAME#
+1870 DEPRECATED_ITEM_NAME#
+1871 DEPRECATED_ITEM_NAME#
+1872 DEPRECATED_ITEM_NAME#
+1873 DEPRECATED_ITEM_NAME#
+1874 DEPRECATED_ITEM_NAME#
+1875 DEPRECATED_ITEM_NAME#
+1876 DEPRECATED_ITEM_NAME#
+1877 DEPRECATED_ITEM_NAME#
+1878 DEPRECATED_ITEM_NAME#
+1879 DEPRECATED_ITEM_NAME#
+1880 DEPRECATED_ITEM_NAME#
+
+1882 DEPRECATED#
+1883 DEPRECATED#
+
+# menu subtitles
+
+1910 DEPRECATED#
+1911 DEPRECATED#
+1912 DEPRECATED#
+1913 DEPRECATED#
+1914 DEPRECATED#
+1915 DEPRECATED#
+1916 DEPRECATED#
+1917 DEPRECATED#
+1918 DEPRECATED#
+1919 DEPRECATED#
+1920 DEPRECATED#
+1921 DEPRECATED#
+1922 DEPRECATED#
+1923 DEPRECATED#
+1924 DEPRECATED#
+1925 DEPRECATED#
+1926 DEPRECATED#
+1927 DEPRECATED#
+1928 DEPRECATED#
+1929 DEPRECATED#
+1930 DEPRECATED#
+1931 DEPRECATED#
+1932 DEPRECATED#
+1933 DEPRECATED#
+1934 DEPRECATED#
+1935 DEPRECATED#
+1936 DEPRECATED#
+1937 DEPRECATED#
+1938 DEPRECATED#
+1939 DEPRECATED#
+
+# extra keybindings :)
+
+1940 DEPRECATED#
+1941 DEPRECATED#
+
+# game/server flags tooltips
+
+# Cheats.
+1942 DEPRECATED#
+1943 DEPRECATED#
+1944 DEPRECATED#
+1945 DEPRECATED#
+1946 DEPRECATED#
+
+# Gamepad settings menu stuff.
+1947 DEPRECATED#
+
+# Bifunctional bindings.
+1948 DEPRECATED#
+1949 DEPRECATED#
+1950 DEPRECATED#
+1951 DEPRECATED#
+1952 DEPRECATED#
+1953 DEPRECATED#
+1954 DEPRECATED#
+
+# Menu exclusive bindings.
+1955 DEPRECATED#
+1956 DEPRECATED#
+1957 DEPRECATED#
+1958 DEPRECATED#
+1959 DEPRECATED#
+1960 DEPRECATED#
+1961 DEPRECATED#
+1962 DEPRECATED#
+1963 DEPRECATED#
+1964 DEPRECATED#
+1965 DEPRECATED#
+1966 DEPRECATED#
+1967 DEPRECATED#
+1968 DEPRECATED#
+1969 DEPRECATED#
+1970 DEPRECATED#
+1971 DEPRECATED#
+1972 DEPRECATED#
+1973 DEPRECATED#
+
+# Game exclusive bindings.
+1974 DEPRECATED#
+1975 DEPRECATED#
+1976 DEPRECATED#
+1977 DEPRECATED#
+1978 DEPRECATED#
+1979 DEPRECATED#
+1980 DEPRECATED#
+1981 DEPRECATED#
+1982 DEPRECATED#
+1983 DEPRECATED#
+1984 DEPRECATED#
+1985 DEPRECATED#
+
+# Other bindings.
+1986 DEPRECATED#
+1987 DEPRECATED#
+1988 DEPRECATED#
+1989 DEPRECATED#
+1990 DEPRECATED#
+1991 DEPRECATED#
+
+# More stuff on the gamepad bindings screen.
+1994 DEPRECATED#
+1995 DEPRECATED#
+1996 DEPRECATED#
+
+
+1997 DEPRECATED#
+1998 DEPRECATED#
+
+# START DLC
+# monsters, reserve 2000-2049 for monster names, 2050 - 2099 for plurals, 2100-2150 for injury types
+
+2000 Kobold#
+2001 Skarabe#
+2002 Kristal Golem#
+2003 Incubus#
+2004 Vampir#
+2005 Gölge#
+2006 Kokatris#
+2007 Böceksi#
+2008 Keçi Adam#
+2009 Otomaton#
+2010 Donmuş Lich#
+2011 Ateşli Lich#
+2012 Nöbetçi Robot#
+2013 Büyü Robotu#
+2014 Jirokopter#
+2015 Kukla Robot#
+
+# monster plurals
+
+2050 Koboldlar#
+2051 Skarabeler#
+2052 Kristal Golemler#
+2053 Incubuslar#
+2054 Vampirler#
+2055 Gölgeler#
+2056 Kokatrisler#
+2057 Böceksiler#
+2058 Keçi Adamlar#
+2059 Otomatonlar#
+2060 Donmuş Lichler#
+2061 Ateşli Lichler#
+2062 Nöbetçi Robotlar#
+2063 Büyü Robotları#
+2064 Jirokopterler#
+2065 Kukla Robotlar#
+
+# injury types (2100-2149)
+
+2100 vurdu#
+2101 ısırdı#
+2102 yere çaldı#
+2103 tokatladı#
+2104 paraladı#
+2105 vurdu#
+2106 tırmaladı#
+2107 soktu#
+2108 yumrukladı#
+2109 yere çaldı#
+2110 vurdu#
+2111 vurdu#
+2112 vurdu#
+2113 vurdu#
+2114 vurdu#
+2115 vurdu#
+
+# additional obituary messages (2150-2199)
+2150 kobold çetelerinin kurbanı oldu.#
+2151 skarabe çenesinin gücünü hafife aldı.#
+2152 bir kristal golemle duvar arasında sıkışıp kaldı.#
+2153 incubusa "dur" demeyi unuttu.#
+2154 vampire kan bağışladı.#
+2155 eski hâlinin gölgesine döndü.#
+2156 kokatrise karşılık vermekte çok gecikti.#
+2157 kurnaz bir böceksinin suikastına kurban gitti.#
+2158 sarhoş bir keçi adamdan ölümüne dayak yedi.#
+2159 bir otomaton tarafından hizmet dışı bırakıldı.#
+2160 Erudyce'in planlarını bozamadı.#
+2161 Orpheus'un gücüne dayanamadı.#
+2162 bir nöbetçi robotun kurbanı oldu.#
+2163 bir büyü robotunun kurbanı oldu.#
+2164 bir jirokopterin kurbanı oldu.#
+2165 bir kukla robotun kurbanı oldu.#
+2166 bir taklitçiye soyuldu.#
+
+# items, reserve (2200-2349) for new items
+2200 DEPRECATED_ITEM_NAME#
+2201 DEPRECATED_ITEM_NAME#
+2202 DEPRECATED_ITEM_NAME#
+2203 DEPRECATED_ITEM_NAME#
+2204 DEPRECATED_ITEM_NAME#
+2205 DEPRECATED_ITEM_NAME#
+2206 DEPRECATED_ITEM_NAME#
+2207 DEPRECATED_ITEM_NAME#
+2208 DEPRECATED_ITEM_NAME#
+2209 DEPRECATED_ITEM_NAME#
+2210 DEPRECATED_ITEM_NAME#
+2211 DEPRECATED_ITEM_NAME#
+2212 DEPRECATED_ITEM_NAME#
+2213 DEPRECATED_ITEM_NAME#
+2214 DEPRECATED_ITEM_NAME#
+2215 DEPRECATED_ITEM_NAME#
+2216 DEPRECATED_ITEM_NAME#
+2217 DEPRECATED_ITEM_NAME#
+2218 DEPRECATED_ITEM_NAME#
+2219 DEPRECATED_ITEM_NAME#
+2220 DEPRECATED_ITEM_NAME#
+2221 DEPRECATED_ITEM_NAME#
+2222 DEPRECATED_ITEM_NAME#
+2223 DEPRECATED_ITEM_NAME#
+2224 DEPRECATED_ITEM_NAME#
+2225 DEPRECATED_ITEM_NAME#
+2226 DEPRECATED_ITEM_NAME#
+2227 DEPRECATED_ITEM_NAME#
+2228 DEPRECATED_ITEM_NAME#
+2229 DEPRECATED_ITEM_NAME#
+2230 DEPRECATED_ITEM_NAME#
+2231 DEPRECATED_ITEM_NAME#
+2232 DEPRECATED_ITEM_NAME#
+2233 DEPRECATED_ITEM_NAME#
+2234 DEPRECATED_ITEM_NAME#
+2235 DEPRECATED_ITEM_NAME#
+2236 DEPRECATED_ITEM_NAME#
+2237 DEPRECATED_ITEM_NAME#
+2238 DEPRECATED_ITEM_NAME#
+2239 DEPRECATED_ITEM_NAME#
+2240 DEPRECATED_ITEM_NAME#
+2241 DEPRECATED_ITEM_NAME#
+2242 DEPRECATED_ITEM_NAME#
+2243 DEPRECATED_ITEM_NAME#
+2244 DEPRECATED_ITEM_NAME#
+2245 DEPRECATED_ITEM_NAME#
+2246 DEPRECATED_ITEM_NAME#
+2247 DEPRECATED_ITEM_NAME#
+2248 DEPRECATED_ITEM_NAME#
+2249 DEPRECATED_ITEM_NAME#
+2250 DEPRECATED_ITEM_NAME#
+2251 DEPRECATED_ITEM_NAME#
+2252 DEPRECATED_ITEM_NAME#
+2253 DEPRECATED_ITEM_NAME#
+2254 DEPRECATED_ITEM_NAME#
+2255 DEPRECATED_ITEM_NAME#
+2256 DEPRECATED_ITEM_NAME#
+2257 DEPRECATED_ITEM_NAME#
+2258 DEPRECATED_ITEM_NAME#
+2259 DEPRECATED_ITEM_NAME#
+2260 DEPRECATED_ITEM_NAME#
+2261 DEPRECATED_ITEM_NAME#
+2262 DEPRECATED_ITEM_NAME#
+2263 DEPRECATED_ITEM_NAME#
+2264 DEPRECATED_ITEM_NAME#
+2265 DEPRECATED_ITEM_NAME#
+2266 DEPRECATED_ITEM_NAME#
+2267 DEPRECATED_ITEM_NAME#
+2268 DEPRECATED_ITEM_NAME#
+2269 DEPRECATED_ITEM_NAME#
+2270 DEPRECATED_ITEM_NAME#
+2271 DEPRECATED_ITEM_NAME#
+2272 DEPRECATED_ITEM_NAME#
+2273 DEPRECATED_ITEM_NAME#
+2274 DEPRECATED_ITEM_NAME#
+2275 DEPRECATED_ITEM_NAME#
+2276 DEPRECATED_ITEM_NAME#
+2277 DEPRECATED_ITEM_NAME#
+2278 DEPRECATED_ITEM_NAME#
+2279 DEPRECATED_ITEM_NAME#
+2280 DEPRECATED_ITEM_NAME#
+2281 DEPRECATED_ITEM_NAME#
+2282 DEPRECATED_ITEM_NAME#
+2283 DEPRECATED_ITEM_NAME#
+2284 DEPRECATED_ITEM_NAME#
+2285 DEPRECATED_ITEM_NAME#
+2286 DEPRECATED_ITEM_NAME#
+2287 DEPRECATED_ITEM_NAME#
+2288 DEPRECATED_ITEM_NAME#
+2289 DEPRECATED_ITEM_NAME#
+2290 DEPRECATED_ITEM_NAME#
+2291 DEPRECATED_ITEM_NAME#
+2292 DEPRECATED_ITEM_NAME#
+2293 DEPRECATED_ITEM_NAME#
+2294 DEPRECATED_ITEM_NAME#
+2295 DEPRECATED_ITEM_NAME#
+2296 DEPRECATED_ITEM_NAME#
+2297 DEPRECATED_ITEM_NAME#
+2298 DEPRECATED_ITEM_NAME#
+2299 DEPRECATED_ITEM_NAME#
+2300 DEPRECATED_ITEM_NAME#
+2301 DEPRECATED_ITEM_NAME#
+2302 DEPRECATED_ITEM_NAME#
+2303 DEPRECATED_ITEM_NAME#
+2304 DEPRECATED_ITEM_NAME#
+2305 DEPRECATED_ITEM_NAME#
+2306 DEPRECATED_ITEM_NAME#
+2307 DEPRECATED_ITEM_NAME#
+2308 DEPRECATED_ITEM_NAME#
+2309 DEPRECATED_ITEM_NAME#
+2310 DEPRECATED_ITEM_NAME#
+2311 DEPRECATED_ITEM_NAME#
+2312 DEPRECATED_ITEM_NAME#
+2313 DEPRECATED_ITEM_NAME#
+2314 DEPRECATED_ITEM_NAME#
+2315 DEPRECATED_ITEM_NAME#
+2316 DEPRECATED_ITEM_NAME#
+2317 DEPRECATED_ITEM_NAME#
+2318 DEPRECATED_ITEM_NAME#
+2319 DEPRECATED_ITEM_NAME#
+2320 DEPRECATED_ITEM_NAME#
+2321 DEPRECATED_ITEM_NAME#
+2322 DEPRECATED_ITEM_NAME#
+2323 DEPRECATED_ITEM_NAME#
+2324 DEPRECATED_ITEM_NAME#
+2325 DEPRECATED_ITEM_NAME#
+2326 DEPRECATED_ITEM_NAME#
+2327 DEPRECATED_ITEM_NAME#
+2328 DEPRECATED_ITEM_NAME#
+2329 DEPRECATED_ITEM_NAME#
+2330 DEPRECATED_ITEM_NAME#
+2331 DEPRECATED_ITEM_NAME#
+2332 DEPRECATED_ITEM_NAME#
+2333 DEPRECATED_ITEM_NAME#
+2334 DEPRECATED_ITEM_NAME#
+2335 DEPRECATED_ITEM_NAME#
+2336 DEPRECATED_ITEM_NAME#
+2337 DEPRECATED_ITEM_NAME#
+2338 DEPRECATED_ITEM_NAME#
+2339 DEPRECATED_ITEM_NAME#
+2340 DEPRECATED_ITEM_NAME#
+2341 DEPRECATED_ITEM_NAME#
+2342 DEPRECATED_ITEM_NAME#
+2343 DEPRECATED_ITEM_NAME#
+2344 DEPRECATED_ITEM_NAME#
+2345 DEPRECATED_ITEM_NAME#
+2346 DEPRECATED_ITEM_NAME#
+2347 DEPRECATED_ITEM_NAME#
+2348 DEPRECATED_ITEM_NAME#
+2349 DEPRECATED_ITEM_NAME#
+
+#Additional ingame text.
+2350 Bir parçası kopup düştü: %s.#
+2351 %s tuzla buz oldu!#
+2352 %s tuzağını çalıştırdın!#
+2353 Kattaki canavar sayısı: %d#
+2354 UYARI: Deneme aşamasında, çıkışta oyunu çökertebilir! Yalnızca model denemek içindir.#
+2355 Modeller yeniden yükleniyor: %d - %d#
+2356 Havada asılı kristali döndürdün.#
+2357 Kristal yerine kilitlenmiş gibi.#
+2358 Kristal hareket etmeye başladı!#
+2359 Boş şişeden bir şey içemezsin!#
+2360 Kolu çektin ama düzenek hâlâ çalışmıyor gibi.#
+2361 Kol zorlanarak, gıcırdaya gıcırdaya biraz daha ilerledi.#
+2362 Düzenekten bir tık sesi geldi!#
+2363 Kolu geri çekmeye çalıştın
+ama gücün yetmedi, yerine döndü!#
+2364 Sinirden kaideye bir yumruk indirdin.#
+2365 Kaidenin ince işlemelerine hayran kaldın.#
+2366 Kaidede çok eski bir kalıntının yeri var gibi.#
+2367 Küre avucundan kayıyor, geri alamıyorsun!#
+2368 Küreyi yuvaya yerleştirdin...#
+2369 Ama hiçbir şey olmadı.#
+2370 Küre havalanmaya başladı!#
+2371 Bu eşya burada işe yaramaz.#
+2372 %s, bir düzeneğin eksik parçasına benziyor.#
+2373 %s pırıl pırıl, kesin bir işe yarar! #
+2374 Kaideden %s aldın.#
+2375 Esrarengiz bir kristal görüyorsun.#
+2376 Bir kaide görüyorsun.#
+2377 Bir kaidenin üstünde gizemli bir küre görüyorsun.#
+2378 Merdivenden çıktın.#
+2379 Dostun %s seviye atladı!#
+2380 Duvar pek sağlam! Çizik bile atamadın!#
+2381 Görünmez bir güç ayaklarını yere çekti!#
+2382 Buranın havası çevrende usul usul dönüyor sanki.#
+2383 Bedenin karıncalanıyor, her adımında bir ürperti duyuyorsun.#
+
+#Equip Effects
+2384 Kendine güvenin yerine geldi.#
+2385 İçine bir dinginlik çöktü.#
+2386 Bütün bedenin pullanmış gibi.#
+2387 Çevrende olup biteni daha iyi seziyorsun.#
+2388 Kollarına güç doldu.#
+2389 Kendini dayanıklı hissediyorsun!#
+
+#New spells (2390-2399)
+2390 DEPRECATED_SPELL_NAME#
+2391 DEPRECATED_SPELL_NAME#
+2392 DEPRECATED_SPELL_NAME#
+2393 DEPRECATED_SPELL_NAME#
+2394 DEPRECATED_SPELL_NAME#
+2395 DEPRECATED_SPELL_NAME#
+2396 DEPRECATED_SPELL_NAME#
+2397 DEPRECATED_SPELL_NAME#
+2398 DEPRECATED_SPELL_NAME#
+2399 DEPRECATED_SPELL_NAME#
+
+2400 DEPRECATED#
+
+2401 DEPRECATED#
+2402 DEPRECATED#
+2403 DEPRECATED#
+2404 DEPRECATED#
+2405 DEPRECATED#
+2406 DEPRECATED#
+
+2407 DEPRECATED#
+2408 DEPRECATED#
+2409 DEPRECATED#
+2410 DEPRECATED#
+
+2411 DEPRECATED#
+
+#Equip Effects
+
+2412 Bedenin göz göre göre yok oldu!#
+2413 Bütün bedenin tüylenmiş gibi.#
+2414 İçini bir evham kapladı.#
+2415 Havalanmaya başladın.#
+2416 Her yerin kaşınıyor.#
+2417 Yüzük parmağını hafifçe çekiştirdi.#
+2418 Bu çizmeler tüy gibi hafif.#
+2419 Ayağındakiler seni yerden kaldırdı!#
+
+#New spell effects (2420-2440)
+2420 %s felç oldu!#
+2421 %s felç oldu!#
+2422 Kolun bacağın birden tutuldu!#
+2423 %s ağır yaralandı!#
+2424 %s ağır yaralandı!#
+2425 Ağır yaralandın!#
+2426 DEPRECATED#
+2427 %s artık sana boyun eğiyor!#
+2428 %s artık sana boyun eğiyor!#
+2429 Buna boyun eğdiremezsin.#
+2430 %s yakıcı aside bulandı!#
+2431 %s yakıcı aside bulandı!#
+2432 Yakıcı aside bulandın!#
+2433 %s büyünle elindekini sana kaptırdı: %s!#
+2434 %s büyünle elindekini sana kaptırdı: %s!#
+2435 Elindekini bir büyüye kaptırdın: %s!#
+2436 %s silah taşımıyor, çalacak bir şey yok!#
+2437 %s silah taşımıyor, çalacak bir şey yok!#
+2438 Elin boş olduğu için büyü çalacak silah bulamadı!#
+2439 %s canını sana kaptırdı!#
+2440 %s canını sana kaptırdı!#
+2441 Canın emildi!#
+2442 %s direndi, canını ememedin.#
+2443 %s direndi, canını ememedin.#
+2444 Canını emmek isteyen büyüye direndin!#
+2445 Gücün yerine geldi!#
+2446 Büyün (büyü yansıtma) bozuldu!#
+2447 Büyün (vampir aurası) bozuldu!#
+2448 DEPRECATED#
+2449 Kana susamışlığın yatıştı...#
+2450 Buradaki duvarlar kusursuz bir işçilikle örülmüş.#
+
+#New effects (contd.)
+2451 Kanaman çok ağır!#
+2452 %s şiddetle kanıyor!#
+2453 %s şiddetle kanıyor!#
+2454 Yaraların iyice açıldı!#
+2455 %s daha da ağır yaralandı!#
+2456 %s daha da ağır yaralandı!#
+2457 %s vurdu ama darbesi sekti!#
+2458 %s vurdu ama darbesi sekti!#
+2459 DEPRECATED#
+2460 DEPRECATED#
+2461 DEPRECATED#
+2462 DEPRECATED#
+2463 DEPRECATED#
+2464 DEPRECATED#
+2465 DEPRECATED#
+2466 DEPRECATED#
+2467 DEPRECATED#
+2468 DEPRECATED#
+2469 DEPRECATED#
+2470 Büyüler artık sana karşı güçsüz değil.#
+2471 Büyüler artık üstünden sekmiyor.#
+2472 DEPRECATED#
+2473 DEPRECATED#
+2474 Büyü (büyü yansıtma) sürdürülemedi.#
+2475 Ama sekip gitti!#
+2476 Mananın son damlası da tükendi,
+büyü yansıtman bozuldu!#
+2477 İçine vampir gücü doldu!#
+
+# Equip effects
+2478 İçine yüce bir amaç duygusu doldu.#
+2479 Çevrendeki hava mis gibi kokuyor.#
+2480 Bütün bedenin hafifçe karıncalandı.#
+2481 Şapka aklına fikirler getiriyor sanki.#
+2482 İçinden bir şeye yumruk atmak geliyor.#
+2483 Şapka keyfini yerine getirdi sanki.#
+2484 Çizmelerin içi yumuş yumuş.#
+2485 Bu çizmeler de pek rahatmış!#
+2486 Bu bir görünmezlik peleriniymiş!#
+2487 Pelerin kalın ama rahat.#
+2488 Pelerinin bedeninde hafifçe titreşiyor.#
+2489 Parmakların birden iyice çevikleşti.#
+2490 Tenin hafifçe sertleşti.#
+2491 Omuzlarına doğru bir karıncalanma yayıldı.#
+2492 Muska boynunda serin serin duruyor.#
+
+# More misc text.
+2493 Şimdi uyuyacak zaman değil.#
+2494 Üst ranza benim, söyledim.#
+2495 Alt ranza benim, söyledim.#
+2496 Şimdi nutuk çekecek zaman değil.#
+2497 Bir yatak görüyorsun.#
+
+#More character creation screen stuff.
+2498 Rastgele Ad#
+
+2499 Bir ranza görüyorsun.#
+2500 Bir kürsü görüyorsun.#
+2501 Bir piston düzeneği görüyorsun.#
+2502 Bir sütun görüyorsun.#
+2503 Bir dikit görüyorsun.#
+2504 Bir sarkıt görüyorsun.#
+2505 yatak#
+2506 ranza#
+2507 kürsü#
+2508 Büyünle paramparça oldu: %s!#
+2509 Vurdun: %s!#
+2510 %s paramparça oldu!#
+2511 Sana bir arbalet oku saplandı!#
+2512 Sana uçan bir taş çarptı!#
+2513 %s zırhından delindi!#
+2514 %s zırhından delindi!#
+2515 Atış zırhını deldi!#
+
+## 2516 - 2528 More effect messages
+2516 Özünün bir parçası senden koparılmış gibi!#
+2517 Özünden ufacık bir parça alınmış gibi!#
+2518 Bir şey özüne asılıp yaklaşıyor sanki...#
+2519 Bir incubus çağırdın!#
+2520 Büyün sandığı paramparça etti!#
+2521 Uzakta bir ayı kapanı kapandı.#
+2522 Yakında bir ayı kapanı kapandı!#
+2523 Patlamaya yakalandın!#
+2524 %s ile açıktaki dişlilere daldın: %s...#
+2525 İçine buradan ulaşamıyorsun: %s.#
+2526 Kilitli bir dişli yerinden fırladı: %s!#
+2527 %s takıldı; dişlileri gıcırdayıp kıvılcım saçıyor!#
+2528 %s şu anda bir işe yaramıyor.#
+
+# 2529- 2542 atk hover text
+2529 yumruk: #
+2530 menzilli: #
+2531 atılan: #
+2532 yakın: #
+2533 %+10d TOPLAM SALDIRI#
+2534 %+3d nitelikten (STR)#
+2535 %+3d nitelikten (DEX)#
+2536 %+3d ekipmandan#
+2537 %+3d beceriden#
+2538 %+3d silahtan#
+2539 %3d%% oynama (beceriden)#
+2540 alet:  #
+2541 asa: #
+2542 Hasar:%11d ATK#
+
+# 2543 - 2549 attacking text, misc
+2543 %s gafil avlandı!#
+2544 %s gafil avlandı!#
+2545 %s yandan vuruldu!#
+2546 %s yandan vuruldu!#
+2547 %s suikastına kurban gitti!#
+2548 %s suikastına kurban gitti!#
+2549 DEPRECATED#
+
+# 2550 - 2560 new class names
+2550 Zangoç#
+2551 Ninja#
+2552 Keşiş#
+2553 blank#
+2554 blank#
+2555 blank#
+2556 blank#
+2557 blank#
+2558 blank#
+2559 blank#
+# 2560 - 2570 new class descriptions
+2560 DEPRECATED#
+2561 DEPRECATED#
+2562 DEPRECATED#
+2563 DEPRECATED#
+2564 DEPRECATED#
+2565 DEPRECATED#
+2566 DEPRECATED#
+2567 DEPRECATED#
+2568 DEPRECATED#
+2569 DEPRECATED#
+
+# More misc.
+2570 DEPRECATED#
+2571 DEPRECATED#
+2572 DEPRECATED#
+2573 DEPRECATED#
+2574 DEPRECATED#
+2575 DEPRECATED#
+2576 DEPRECATED#
+2577 DEPRECATED#
+2578 DEPRECATED#
+2579 DEPRECATED#
+2580 DEPRECATED#
+2581 DEPRECATED#
+2582 DEPRECATED#
+2583 DEPRECATED#
+2584 DEPRECATED#
+
+2585 DEPRECATED#
+2586 DEPRECATED#
+2587 DEPRECATED#
+2588 DEPRECATED#
+2589 %s müttefikin %s#
+2590 DEPRECATED#
+2591 Bu büyüden öğrenebileceğin başka bir şey kalmadı.#
+
+2592 Çeşme, ekipmanından bir parçayı kutsadı.#
+2593 Hiç altının yok!#
+2594 %d altın bıraktın.#
+2595 Büyü kitabı yıprandı.#
+2596 Büyü kitabı iyice yıprandı ve kül olup dağıldı!#
+2597 Zihninin fani bedeninden ayrıldığını hissediyorsun.#
+2598 DEPRECATED#
+2599 Dinlenmiş hissediyorsun!#
+
+2600 DEPRECATED#
+2601 DEPRECATED#
+2602 DEPRECATED#
+2603 DEPRECATED#
+2604 DEPRECATED#
+2605 DEPRECATED#
+2606 DEPRECATED#
+2607 DEPRECATED#
+2608 DEPRECATED#
+2609 DEPRECATED#
+2611 DEPRECATED#
+2612 DEPRECATED#
+2613 DEPRECATED#
+2614 DEPRECATED#
+
+# Orpheus and Erudyce chatter.
+2615 "Kardeşim, sanırım biri geldi. Karşılayalım mı?"#
+2616 "Hayır, böyle nezaket işlerine ayıracak vaktimiz yok."#
+
+2617 "Kardeşim, misafir mi çağırdın?"#
+2618 "Hayır, onları Lonca gönderdi."#
+2619 "Hm."#
+
+2620 "Kardeşim, Mağara'nın girişi hâlâ mühürlü, değil mi?"#
+2621 "Mühürlü. Neden sordun?"#
+2622 "Boş ver. Önemli değil."#
+
+2623 "Minotor'a gerek var mı, kardeşim?"#
+2624 "Yok, kardeşim, ama izlemesi hoşuma gidiyor."#
+
+2625 "Sence Minotor'u görünce kaçarlar mı, kardeşim?"#
+2626 "Umurumda değil, kardeşim. Sen yine de gönder."#
+
+2627 "Bu Minotor, Herx öldüğünden beri surat asıp duruyor."#
+2628 "Seni bu kadar rahatsız ediyorsa gönder gitsin, kardeşim."#
+
+# Caves chatter.
+2629 "Kardeşim, biri Mağaralar'da ilerliyor."#
+2630 "Seni endişelendiriyor mu?"#
+2631 "Hımm. Hayır."#
+
+2632 "Koboldlar bize Mağaralar'da daha iyi sonuç alacaklarına söz vermişti."#
+2633 "Merak etme, kardeşim. Daha yolları var, sözlerini hâlâ tutabilirler."#
+
+2634 "Kardeşim, itiraf edeyim, keşke biraz acele etseler."#
+2635 "O zaman her şey daha kolay olurdu, değil mi?"#
+
+# Caves transition.
+2636 "Herx, bulduğu gücün altından kalkamadı. Onu uyarmaya çalıştık."#
+2637 "Ölümü kaçınılmazdı."#
+2652 "Davetsiz misafirlerimiz alt tarafı birkaç avam."#
+
+# Citadel chatter.
+2638 "Bu hiç doğru değil. Biz burayı ölümsüzler için kurduk."#
+2639 "Ölümsüzler ve hizmetkârları için, kardeşim."#
+2653 "Bırak gelsinler."#
+
+2640 "Daha ne kadar bekleyeceğim?"#
+2641 "Sen işine dön, kardeşim. Hazırlanacak fazla bir şey yok."#
+
+2642 "Loncanın geri kalanına buradaki planlarımızı söylememekte haklıymışsın, kardeşim."#
+2643 "Küçük akılların hırsı da küçük olur."#
+
+# Endgame.
+2644 "Sen Herx'i ortadan kaldırdığından beri daha da büyük bir güce erişiyoruz."#
+2645 "Baronluğunu bize bıraktığın için sana teşekkür edelim."#
+
+# Orpheus death.
+2646 "İmkânsız!!!"#
+2647 "Haşere, bu saygısızlığının bedelini ruhunla ödeyeceksin!"#
+
+# Erudyce death.
+2648 "Lanet olsun sana!!!"#
+2649 "Büyük hata ettin, ahmak. Şimdi acı çekme vakti."#
+
+# Orpheus giggles.
+2650 "Ah ha ha ha ha ha haah!!"#
+# Erudyce giggles.
+2651 "Ah ha ha ha ha ha ha hah haah!"#
+
+
+# NPC Chatter. Groups of 10 lines for each NPC type
+2700 type:seq#
+2701 %s
+ Sen de tam eğlence adamıymışsın, %s. Sana ayak uyduramadım!#
+2702 %s
+ Yeterince dinlendiğine emin misin, %s?#
+2703 %s
+ Önce Baron'u devirdin, şimdi de eğlencede benim gibi bir soytarıyı geride bıraktın!#
+2704 %s
+ Artık biraz keyfine bakarsın ama, değil mi %s?#
+2705 %s
+ ...#
+
+2710 type:rand#
+2711 %s
+ Herkes hiçbir şey olmamış gibi dükkânının başına döndü.#
+2712 %s
+ Hamlet'in dükkâncıları, Baron'un zindanından sağ çıkınca daha da çetinleşti.#
+
+2720 type:rand#
+2721 %s
+ Sana nasıl teşekkür etsem az, %s. *hık!*#
+2722 %s
+ Seni seviyorum be dostum. Bak ciddiyim, %s, seviyorum seni. *hık!*#
+
+2730 type:seq#
+2731 %s
+ Bu, herkesten gizli bir sır.#
+2732 %s
+ Burası eskiden Baron'un konağının giriş salonuydu.#
+2733 %s
+ Bir sonraki hükümdarımız için içeriyi yeniliyoruz.#
+2734 %s
+ Herx'in adını bile unutmak istiyoruz.#
+2735 %s
+ Bu, herkesten gizli bir sır.#
+2736 %s
+ ...#
+
+2740 type:seq#
+2741 %s
+ Kristal Mağaralar'a girmeyi denedim ama bir engel yolumu kesti.#
+2742 %s
+ O engeli belki de Büyücüler Loncası koymuştur.#
+2743 %s
+ Uzak bir şehirden geliyorum, Avcılar Loncası üyesiyim.#
+2744 %s
+ Hamlet'in Avcılar Loncası bu semtte değil.#
+2745 %s
+ Büyücülerle Avcılar pek geçinemiyor galiba.#
+2746 %s
+ Avcılar kötüleri öldürür. Bazen o kötüler Büyücü çıkar.#
+2747 %s
+ Kimseye kinimiz yok, yeter ki kötülerden olma!#
+2748 %s
+ ...#
+
+2750 type:rand#
+2751 %s
+ İçimden madene geri dönmek geliyor, tuhaf mı bu?#
+2752 %s
+ Burada gökyüzü ne kadar büyük. Korkuyorum.#
+2753 %s
+ Madenler, yani Herx'in zindanı, bu kapının öbür tarafında.#
+2754 %s
+ Belki de azıcık geri dönerim.#
+
+2760 type:seq#
+2761 %s
+ Büyücüler Loncası kesin bir işler çeviriyor.#
+2762 %s
+ Loncaların sırrı hiç bitmez.#
+2763 %s
+ Duyduğuma göre Merlin'le Büyücüler Loncası'nın arası açılmış.#
+2764 %s
+ Bahse girerim Herx, Başbüyücü Orpheus ve Erudyce'yle sıkı fıkıdır.#
+2765 %s
+ Avcılar Loncası konusunu hiç açtırma bana.#
+2766 %s
+ Duyduğuma göre Duvarcılar Loncası, Kilise için çalışıyormuş.#
+2767 %s
+ Kilise'nin sırları var ama yoksullara da yardım ediyorlar.#
+2768 %s
+ Kilise de bir lonca mı? Bir arkadaş merak ediyor da.#
+2769 %s
+ ...#
+
+2770 type:seq#
+2771 %s
+ Yeniden hoş geldin, %s. Umarım dinlenmişsindir.#
+2772 %s
+ İçerideki büyücüler sana her şeyi anlatır.#
+2773 %s
+ Ben mi? Yok, ben yalnızca kapıcıyım.#
+2774 %s
+ Gelen giden çok olur, %s. Üye olmak gerekmez.#
+2775 %s
+ Merlin eskiden sık sık uğrardı, sonra birden gelmez oldu.#
+2776 %s
+ Şimdi düşünüyorum da, eskiden Herx de sürekli uğrardı.#
+2777 %s
+ Herx buradan her seferinde öfkeyle çıkardı.#
+2778 %s
+ Karşısına çıktığında Herx'in yüzünü görmek isterdim...#
+2779 %s
+ ...#
+
+2780 type:seq#
+2781 %s
+ Baron, madeni Kristal Mağaralar'da kurmak istemişti.#
+2782 %s
+ Başbüyücüler, Herx'in orada maden açmasına izin vermedi.#
+2783 %s
+ Herx, Büyücüler Loncası'na bol bol para bağışlamayı önerdi.#
+2784 %s
+ Sanırım Herx, karşılığında Başbüyücülerden ayrıcalık bekliyordu.#
+2785 %s
+ Sonunda Herx, Lonca'dan yardım alma umudunu kesti.#
+2786 %s
+ İşin sonu kötü oldu ama daha beteri de olabilirdi.#
+2787 %s
+ ...#
+
+2790 type:seq#
+2791 %s
+ Herx'in bulduğu tehlikeli büyüyü bize Merlin anlattı.#
+2792 %s
+ Merlin, Herx'i durdurmaya gitti ve ondan bir daha haber alamadık.#
+2793 %s
+ Merlin'den yeni bir mektup geldiği söyleniyor ama ben hiç görmedim.#
+2794 %s
+ Aslında Merlin hiçbir zaman Büyücüler Loncası'nın resmî üyesi olmadı.#
+2795 %s
+ Kimi insan bağımsız olmadan yapamaz. Buna saygı duyarım.#
+2796 %s
+ ...#
+
+2800 type:seq#
+2801 %s
+ Herx hapsedildikten sonra Başbüyücüler Kristal Mağaralar'a gitti.#
+2802 %s
+ Sanırım bunca patırtının neden koptuğunu görmek istediler.#
+2803 %s
+ Başbüyücüler olmasa Herx burada kendine bir ordu kuracaktı.#
+2804 %s
+ Onlar olmasa Herx'i nasıl hapsedeceğimizi asla bulamazdık. #
+2805 %s
+ Bence Erudyce ile Orpheus, Herx'i mühürlemenin yetmeyeceğini biliyordu.#
+2806 %s
+ ...#
+
+2810 type:seq#
+2811 %s
+ Kristal Mağaralar'dan güçlü canavarlar çıkmaya başladı.#
+2812 %s
+ Hamlet yok olmasın diye Lonca, Mağaralar'ı mühürlemek zorunda kaldı.#
+2813 %s
+ İçerideki Başbüyücüler iyidir umarım.#
+2814 %s
+ Umarım o canavarların onların araştırmasıyla bir ilgisi yoktur.#
+2815 %s
+ Orpheus çok hırslıdır. Onu hiçbir şey durduramaz.#
+2816 %s
+ Erudyce ipleri perde arkasından çekmeyi sever.#
+2817 %s
+ ...#
+
+2820 type:seq#
+2821 %s
+ Küreyi şu kaideye koyduğunda içindeki gücü hissettim.#
+2822 %s
+ Herx o gücü zindandan kaçmak için neden kullanmadı acaba?#
+2823 %s
+ Herx'in küresinden yayılan gücün bir kısmını yakalayabildim.#
+2824 %s
+ Bu geçit, kürenin gücüyle Mağaralar'ın mührünü delip geçiyor.#
+2825 %s
+ Başbüyücü Orpheus ile Erudyce, her şeyi eski hâline döndürmene yardım eder.#
+2826 %s
+ Herx'in bulduğu güce dair bir şeyler öğrenmiş olsalar gerek.#
+2827 %s
+ ...#
+
+2830 type:seq#
+2831 %s
+ Merak etme %s, seni tanıyorum.#
+2832 %s
+ Sen şehirden ayrılmadan seninle tanışmak istedim.#
+2833 %s
+ Ben mi? Tüccarlar Loncası'nın saygın üyelerinden biriyim.#
+2834 %s
+ Ben yalnızca bu diyarın en nadir
+ eserleriyle ilgilenirim.            
+ Özellikle de Herx'in çaldığı Büyücü küreleriyle.#
+2835 %s
+ Olur da onlardan birini ele 
+ geçirirsen, karşılığında en değerli parçalarımdan birini vermeye razıyım.#
+2836 %s
+ Benim gibi üst düzey bir lonca
+ üyesi, o büyücülerin değerli 
+ kürelerini geri vermek için 
+ onları son kuruşuna kadar soyabilir!#
+2837 %s
+ Senin buna yüreğin elvermez, biliyorum.#
+2838 %s
+ Yani karar senin.                  
+ Küreleri bana bırak, biz de bu küçük 
+ görüşmemizi unutalım gitsin.#
+2839 %s
+ ...#
+
+2850 type:rand#
+2851 %s Yanıt 1.#
+
+2860 type:rand#
+2861 %s Yanıt 1.#
+
+# 2900 - 2949 More effects text:
+2900 Öğk, bu iksir lanetliymiş!#
+2901 Ağırlaştığını hissediyorsun...#
+2902 Yavaşladığını hissediyorsun...#
+2903 Ağzında zehir tadı kaldı.#
+2904 Sunak sana dayanıklılık ve güç bahşetti!#
+2905 %s büyünden hiç etkilenmedi!#
+2906 %s büyünden hiç etkilenmedi!#
+2907 DEPRECATED#
+2908 Göz bağını takınca düşüncelerin artık yalnız kalmıyor.#
+2909 Sunak sana nişancılık ve hız bahşetti!#
+2910 Sunak sana gizemli bilgi ve direnç bahşetti!#
+2911 DEPRECATED#
+
+# 2912-2916 Autosort text:
+2912 DEPRECATED#
+2913 DEPRECATED#
+2914 DEPRECATED#
+2915 DEPRECATED#
+2916 DEPRECATED#
+
+# New server flags.
+2917 DEPRECATED#
+2918 DEPRECATED#
+2919 DEPRECATED#
+2920 DEPRECATED#
+2921 DEPRECATED#
+2922 DEPRECATED#
+2923 DEPRECATED#
+2924 DEPRECATED#
+
+# 2925 - 2957 New conducts.
+2925 DEPRECATED#
+2926 DEPRECATED#
+2927 DEPRECATED#
+2928 DEPRECATED#
+2929 DEPRECATED#
+2930 DEPRECATED#
+2931 DEPRECATED#
+2932 DEPRECATED#
+2933 DEPRECATED#
+2934 DEPRECATED#
+2935 DEPRECATED#
+2936 DEPRECATED#
+
+2958 DEPRECATED#
+2959 DEPRECATED#
+2960 DEPRECATED#
+2961 DEPRECATED#
+2962 DEPRECATED#
+2963 DEPRECATED#
+2964 DEPRECATED#
+2965 DEPRECATED#
+2966 DEPRECATED#
+2967 DEPRECATED#
+2968 DEPRECATED#
+2969 Sokoban tanrıları hünerini cömertçe ödüllendirdi!#
+2970 Sokoban tanrıları şöyle böyle eğlendi.#
+2971 Sokoban tanrıları hiç mi hiç etkilenmedi.#
+2972 Zırh göğsünü sıcacık sarıyor.#
+2973 Miğfer zihnini gizemli fısıltılarla dolduruyor.#
+2974 Yerden yükselen titreşimler ayaklarına yayılıyor.#
+2975 Pelerinin gücü bütün bedenine yayılıyor.#
+2976 İçin bu dünyaya ait olmayan bir isyanla doluyor.#
+2977 DEPRECATED#
+2978 DEPRECATED#
+2979 DEPRECATED#
+2980 DEPRECATED#
+2981 DEPRECATED#
+2982 DEPRECATED#
+2983 DEPRECATED#
+2984 DEPRECATED#
+2985 DEPRECATED#
+2986 DEPRECATED#
+2987 DEPRECATED#
+2988 DEPRECATED#
+2989 DEPRECATED#
+2990 DEPRECATED#
+2991 DEPRECATED#
+2992 DEPRECATED#
+2993 DEPRECATED#
+2994 DEPRECATED#
+2995 Kavgacı modu açık: Yalnızca yumruk atabilir ve iksir fırlatabilirsin!#
+2996 Kavgacı modu kapalı: Bütün silahlar serbest.#
+2997 Bu alet Kavgacı modunda kullanılamaz!#
+2998 Bu kayıt Kavgacı başarımı için uygun değil. Sıfırlamak için oyunu yeniden başlat.#
+2999 Kavgacı modunda büyü yapılamaz!#
+3000 DEPRECATED#
+3001 DEPRECATED#
+3002 DEPRECATED#
+3003 DEPRECATED#
+3004 DEPRECATED#
+3005 DEPRECATED#
+3006 DEPRECATED#
+3007 DEPRECATED#
+3008 DEPRECATED#
+3009 DEPRECATED#
+3010 düşüp can verdi.#
+3011 DEPRECATED#
+3012 DEPRECATED#
+3013 DEPRECATED#
+3014 DEPRECATED#
+3015 DEPRECATED#
+3016 DEPRECATED#
+3017 DEPRECATED#
+3018 DEPRECATED#
+3019 DEPRECATED#
+3020 DEPRECATED#
+3021 DEPRECATED#
+3022 DEPRECATED#
+3023 DEPRECATED#
+3024 DEPRECATED#
+3025 DEPRECATED#
+3026 DEPRECATED#
+3027 DEPRECATED#
+3028 DEPRECATED#
+3029 DEPRECATED#
+3030 DEPRECATED#
+3031 DEPRECATED#
+3032 DEPRECATED#
+3033 DEPRECATED#
+3034 DEPRECATED#
+3035 Ayağının altında bunu koyacak zemin yok!#
+
+3036 DEPRECATED#
+3037 DEPRECATED#
+3038 DEPRECATED#
+3039 Şuraya git...#
+3040 DEPRECATED#
+3041 DEPRECATED#
+3042 DEPRECATED#
+3043 DEPRECATED#
+3044 DEPRECATED#
+3045 DEPRECATED#
+3046 DEPRECATED#
+3047 DEPRECATED#
+3048 DEPRECATED#
+3049 DEPRECATED#
+3050 DEPRECATED#
+3051 DEPRECATED#
+3052 DEPRECATED#
+3053 DEPRECATED#
+3054 DEPRECATED#
+3055 DEPRECATED#
+3056 DEPRECATED#
+3057 DEPRECATED#
+3058 DEPRECATED#
+3059 DEPRECATED#
+3060 DEPRECATED#
+3061 DEPRECATED#
+3062 DEPRECATED#
+3063 İptal#
+3064 DEPRECATED#
+3065 DEPRECATED#
+3066 DEPRECATED#
+3067 DEPRECATED#
+3068 DEPRECATED#
+
+# Follower responses.
+3069 Ben burada bekliyorum, %s.#
+3070 Yerimden kıpırdamam.#
+3071 Kuşandığım %s lanetli!#
+3072 Bu sana yakışır, %s!#
+3073 Daha iyisini bulmaya çalışayım.#
+3074 Bu benim işime yaramaz.#
+3075 Oh, tam da istediğim buydu!#
+3076 Of. Tıka basa doydum.#
+3077 Oraya yetişemiyorum.#
+3078 Yolumu bir şey kapatıyor.#
+3079 Oraya ilerliyorum!#
+3080 Çekiliyorum, beni koru %s!#
+3081 Bunların tamir vakti gelmiş gibi.#
+3082 Dert değil, hepsinin yenisi bulunur!#
+3083 Aşağısı da amma esiyormuş.#
+3084 Müttefiklerime böyle ihanet edemem.#
+3085 İnsanın burada zaten bir avuç dostu var, onları da kaybetmemeli.#
+3086 Hmm.#
+3087 Mm.#
+3088 O biraz küflenmişti.#
+3089 Bir lokma daha yiyemem.#
+3090 Şu an aç değilim.#
+3091 Öğk! Çürümüş bu!#
+3092 Bu komutu her katta yalnızca bir kez kullanabilirsin.#
+3093 Kurcala: #
+3094 Burada yapılabilecek bir şey yok.#
+# Follower responses end.
+
+# Misc
+3095 DEPRECATED#
+3096 Büyün hedefi vurdu: %s!#
+3097 kapı#
+3098 parmaklıklı kapı#
+3099 sandık#
+3100 Gizemli bir koruma kilidi sımsıkı tutuyor!#
+3101 Gizemli bir koruma kapıyı sımsıkı tutuyor!#
+3102 Gizemli bir koruma parmaklıklı kapıyı sımsıkı tutuyor!#
+
+# Follower responses cont'd.
+3103 DEPRECATED#
+3104 DEPRECATED#
+3105 %s sabırla bekliyor.#
+3106 %s sabırla bekliyor.#
+3107 silah#
+3108 miğfer#
+3109 şapka#
+3110 göğüslük#
+3111 botlar#
+3112 kalkan#
+3113 eldivenler#
+3114 pelerin#
+3115 yüzük#
+3116 muska#
+3117 ekipman#
+3118 kuşandığı %s lanetli!#
+3119 %s: #
+3120 %s: #
+3121 %s #
+3122 %s #
+3123 şuna burun kıvırdı: %s.#
+3124 bir çırpıda yedi: %s.#
+3125 silahını teslim etti.#
+3126 ekipmanının bir kısmını teslim etti.#
+3127 ekipmanını teslim etti.#
+3128 %s peşinden gelmeye karar verdi!#
+3129 %s homurdandı.#
+3130 %s homurdandı.#
+3131 %s buradan oraya yetişemiyor.#
+3132 %s buradan oraya yetişemiyor.#
+3133 %s ilerleyemiyor, yolunda bir şey var.#
+3134 %s ilerleyemiyor, yolunda bir şey var.#
+3135 Kusura bakma %s, hatıralarımdan ayrılamam.#
+
+# Misc
+3136 DEPRECATED#
+3137 %s büyüne kapılıp hizmetine girdi!#
+3138 %s büyüne kapılıp hizmetine girdi!#
+3139 %s cezbedildi, artık savaşmak istemiyor!#
+3140 %s cezbedildi, artık savaşmak istemiyor!#
+3141 Cezbetme büyüsüne direndin!#
+3142 %s cezbetme büyünden etkilenmedi!#
+3143 %s cezbetme büyünden etkilenmedi!#
+3144 Cezbedildin, içinden savaşmak gelmiyor!#
+3145 Balçık şunu sarıp yuttu: %s!#
+
+3146 DEPRECATED#
+3147 DEPRECATED#
+3148 DEPRECATED#
+3149 DEPRECATED#
+3150 DEPRECATED#
+3151 DEPRECATED#
+3152 DEPRECATED#
+3153 DEPRECATED#
+3154 DEPRECATED#
+3155 DEPRECATED#
+3156 DEPRECATED#
+3157 DEPRECATED#
+3158 DEPRECATED#
+3159 DEPRECATED#
+3160 DEPRECATED#
+3161 DEPRECATED#
+3162 DEPRECATED#
+3163 DEPRECATED#
+3164 DEPRECATED#
+3165 DEPRECATED#
+3166 DEPRECATED#
+3167 DEPRECATED#
+3168 DEPRECATED#
+3169 DEPRECATED#
+
+3175 DEPRECATED#
+3176 DEPRECATED#
+3177 DEPRECATED#
+3178 DEPRECATED#
+
+3179 İskeletlerin yemekle işi olmaz!#
+3180 Ama dur! Mananı harcayıp yeniden hayata döndün!#
+3181 Kendini diriltecek kadar manan yoktu...#
+3182 İskelet hâlinle akıntıya karşı koymakta zorlanıyorsun!#
+3183 Suya değer değmez etin acıyla dağlanıyor!#
+3184 Suya değer değmez kemiklerin acıyla dağlanıyor!#
+3185 Dönüşümün etkisi geçti, eski hâline döndün.#
+3186 Bir yaratığa dönüştün: %s!#
+3187 %s başka bir yaratığa dönüştü: %s!#
+3188 %s bir yaratığa dönüştü: %s!#
+3189 Ama kendinde hiçbir değişiklik hissetmiyorsun...#
+3190 Dönüşüm iksirini içtin...#
+3191 Dönüşümün hiçbir etkisi olmadı!#
+3192 Su, dönüşümü silip götürdü!#
+3193 Dönüşümün etkisi geçerken derin çatlıyor...#
+3194 %s yok oldu, ruhu sana döndü.#
+3195 %s yok oldu, ruhu sana döndü.#
+3196 Ruhu
+   bırak#
+3197 Çağırdığın %s bir rütbe atladı!#
+3198 Ama dur! Çağırdığın müttefikler sana yeniden can verdi!#
+
+3199 DEPRECATED#
+3200 DEPRECATED#
+
+3201 Öğk! Bedenin midendeki katı yiyeceği kabul etmiyor!#
+3202 Lanetli olmak için ne berbat bir gece...#
+3203 Öğk! İğrenç bir şey bu!#
+3204 Silahsız#
+3205 %s darbenle sersemledi!#
+3206 %s darbenle sersemledi!#
+3207 %s sana vurup seni sersemletti!#
+3208 %s sana vurup seni sersemletti!#
+3209 DEPRECATED#
+3210 %s kılıcınla derin bir yara aldı!#
+3211 %s kılıcınla derin bir yara aldı!#
+3212 %s kılıcıyla sende derin bir yara açtı!#
+3213 %s kılıcıyla sende derin bir yara açtı!#
+3214 %s sendeleyip geriledi!#
+3215 %s sendeleyip geriledi!#
+3216 Geriye savruldun!#
+3217 Çıkaramıyorsun:
+ %s. Bu eşya kutsanmış!#
+3218 Yapamazsın. Bu eşya kutsanmış!#
+3219 Satamıyorsun:
+ %s. Bu eşya kutsanmış!#
+3220 Bir konserveyi hunharca mideye indirdin:
+ %s.#
+3221 Nerede olduğunu bilmeden uyandın...
+ Üstelik başın çatlıyor.#
+3222 Bir kadeh içsem belki kendime gelirim...#
+
+3223 Çağırıcı#
+3224 Lanetli#
+3225 Cezbedici#
+3226 İksirci#
+3227 Makineci#
+3228 Cezalandırıcı#
+3229 Şaman#
+3230 Avcı#
+
+3231 DEPRECATED#
+3232 DEPRECATED#
+3233 DEPRECATED#
+3234 DEPRECATED#
+3235 DEPRECATED#
+3236 DEPRECATED#
+3237 DEPRECATED#
+3238 DEPRECATED#
+
+3239 Beceri numarası geçersiz!#
+3240 Bilgi becerin şunu tanımlamaya yetmiyor:
+ "%s".#
+3241 Büyünün sözlerini söylerken üstündeki lanetin kalktığını hissediyorsun...#
+3242 Kitaptaki bilgi sana lanete hükmetme gücü verdi!#
+3243 Defol dükkânımdan, seni %s %s!#
+3244 "%s giremez" kuralını acı yoldan öğrendi. Kuralın sahibi: %s.#
+3245 Çeşmeden %d iksir düştü!#
+3246 Çeşmeden bir iksir düştü!#
+3247 Soğuk soğuk terlemeye başladın...#
+3248 Ellerin titremeye başladı...#
+3249 Başına bir ağrı giriyor...#
+3250 Akşamdan kalmalığın geçti.#
+3251 %s içki arkadaşın olmaya karar verdi!#
+3252 %s içki arkadaşın olmaya karar verdi!#
+3253 Lanet canını azaltıyor!#
+3254 yüzmeye gitti, dönmedi.#
+
+# Skill tooltips
+3255 DEPRECATED#
+3256 DEPRECATED#
+3257 DEPRECATED#
+3258 DEPRECATED#
+3259 DEPRECATED#
+3260 DEPRECATED#
+3261 DEPRECATED#
+3262 DEPRECATED#
+3263 DEPRECATED#
+3264 DEPRECATED#
+3265 DEPRECATED#
+3266 DEPRECATED#
+3267 DEPRECATED#
+3268 DEPRECATED#
+3269 DEPRECATED#
+
+# Additional skill tooltip text
+3270 DEPRECATED#
+3271 DEPRECATED#
+3272 DEPRECATED#
+3273 DEPRECATED#
+3274 DEPRECATED#
+3275 DEPRECATED#
+3276 DEPRECATED#
+3277 DEPRECATED#
+3278 DEPRECATED#
+3279 DEPRECATED#
+3280 DEPRECATED#
+3281 DEPRECATED#
+3282 DEPRECATED#
+3283 DEPRECATED#
+3284 DEPRECATED#
+
+3285 ZAP Tugayı geldi!
+ "Minotor geliyor! Hazır gelmişken buradaki öteki iğrenç canavarları da öldürelim!"#
+3286 #
+3287 Şu eşya tamir edilemez:
+ %s.#
+3288 Tamir edilebilecek bir eşyan yok!#
+3289 DEPRECATED#
+3290 DEPRECATED#
+3291 DEPRECATED#
+3292 DEPRECATED#
+3293 DEPRECATED#
+3294 DEPRECATED#
+3295 DEPRECATED#
+3296 DEPRECATED#
+3297 DEPRECATED#
+3298 DEPRECATED#
+3299 DEPRECATED#
+3300 DEPRECATED#
+3301 DEPRECATED#
+3302 DEPRECATED#
+3303 DEPRECATED#
+3304 DEPRECATED#
+3305 DEPRECATED#
+3306 DEPRECATED#
+3307 DEPRECATED#
+3308 DEPRECATED#
+3309 DEPRECATED#
+3310 DEPRECATED#
+3311 DEPRECATED#
+3312 DEPRECATED#
+3313 DEPRECATED#
+3314 DEPRECATED#
+3315 DEPRECATED#
+3316 DEPRECATED#
+3317 DEPRECATED#
+3318 DEPRECATED#
+3319 DEPRECATED#
+3320 DEPRECATED#
+3321 DEPRECATED#
+3322 DEPRECATED#
+3323 DEPRECATED#
+3324 DEPRECATED#
+3325 DEPRECATED#
+3326 DEPRECATED#
+3327 Daha fazla canavarı cezbedip hizmetine alamazsın!#
+3328 DEPRECATED#
+3329 DEPRECATED#
+3330 DEPRECATED#
+3331 DEPRECATED#
+3332 Birleştirdiğin iksirler: %s ve %s...#
+3333 Birleştirdiğin iksirler: tanımlanmamış iksir ve %s...#
+3334 Birleştirdiğin iksirler: %s ve tanımlanmamış iksir...#
+3335 Tanımlanmamış 2 iksiri birleştirdin...#
+3336 Boş şişe, içine sıvı doldurmak için biçilmiş kaftan.#
+3337 Birleştirecek tanıdık iksirin yok!#
+3338 DEPRECATED#
+3339 Kaynat#
+3340 Simya#
+3341 Kaynatmayı Durdur#
+3342 Karıştıracak iksirin kalmadı!#
+3343 DEPRECATED#
+3344 DEPRECATED#
+3345 DEPRECATED#
+3346 Ana simya malzemesi öğrendin:
+ %s.#
+3347 DEPRECATED#
+3348 DEPRECATED#
+3349 İkincil simya malzemesi öğrendin:
+ %s.#
+3350 iksir kaynatırken havaya uçtu.#
+3351 Geri aldın: %s.#
+3352 Kaynattın: %s.#
+3353 Şişeledin: %s.#
+3354 Birden çok daha güçlü hissettin!#
+3355 Gücün eski hâline döndü.#
+3356 Karışım suya dönüştü...#
+
+3357 DEPRECATED#
+3358 Enerji mi doldun ne?#
+3359 DEPRECATED#
+3360 DEPRECATED#
+3361 DEPRECATED#
+3362 DEPRECATED#
+3363 DEPRECATED#
+3364 DEPRECATED#
+3365 DEPRECATED#
+3366 DEPRECATED#
+3367 DEPRECATED#
+3368 DEPRECATED#
+3369 DEPRECATED#
+3370 DEPRECATED#
+
+3371 DEPRECATED#
+3372 DEPRECATED#
+3373 DEPRECATED#
+3374 DEPRECATED#
+3375 DEPRECATED#
+
+3376 DEPRECATED#
+3377 DEPRECATED#
+3378 DEPRECATED#
+3379 DEPRECATED#
+3380 DEPRECATED#
+3381 DEPRECATED#
+3382 DEPRECATED#
+3383 DEPRECATED#
+
+3384 DEPRECATED#
+3385 DEPRECATED#
+3386 DEPRECATED#
+3387 DEPRECATED#
+3388 DEPRECATED#
+3389 DEPRECATED#
+3390 DEPRECATED#
+3391 DEPRECATED#
+3392 DEPRECATED#
+3393 DEPRECATED#
+3394 DEPRECATED#
+3395 DEPRECATED#
+3396 DEPRECATED#
+3397 DEPRECATED#
+3398 DEPRECATED#
+3399 DEPRECATED#
+
+3400 Büyüyü canından harcayarak yaptığın için etkisi zayıfladı!#
+3401 Sokoban tanrılarının sana yol gösterdiğini hissediyorsun...#
+3402 DEPRECATED#
+3403 DEPRECATED#
+3404 DEPRECATED#
+3405 DEPRECATED#
+3406 DEPRECATED#
+
+3407 DEPRECATED_SPELL_NAME#
+3408 DEPRECATED_SPELL_NAME#
+3409 DEPRECATED_SPELL_NAME#
+3410 DEPRECATED_SPELL_NAME#
+3411 DEPRECATED_SPELL_NAME#
+3412 DEPRECATED_SPELL_NAME#
+3413 DEPRECATED_SPELL_NAME#
+3414 DEPRECATED_SPELL_NAME#
+3415 DEPRECATED_SPELL_NAME#
+3416 DEPRECATED_SPELL_NAME#
+
+3417 Şekil değiştirmenin etkisi geçti, eski hâline döndün.#
+3418 DEPRECATED#
+3419 Şekil değiştirip bir yaratığa büründün: %s!#
+3420 Kendinde hiçbir değişiklik hissetmiyorsun...#
+3421 DEPRECATED_SPELL_NAME#
+3422 DEPRECATED_SPELL_NAME#
+3423 Yakınlarda yiyecek yok gibi.#
+3424 Burnun karıncalandı, yiyecek kokusu alıyorsun!#
+3425 Burnun seğirdi ama yeni bir koku yok.#
+3426 %s zehir püskürtüsüne tutuldu!#
+3427 %s zehir püskürtüsüne tutuldu!#
+3428 Üstüne zehir püskürdü!#
+3429 %s ağa dolandı!#
+3430 %s ağa dolandı!#
+3431 Ağa dolandın!#
+3432 Bu biçimdeyken onu kullanamazsın!#
+3433 DEPRECATED#
+3434 %s korkudan sindi!#
+3435 %s korkudan sindi!#
+3436 Korkudan sindin!#
+3437 Çağlar öncesinden gelen bir kükreme kopardın!#
+3438 ...ama kimse duymadı.#
+3439 Kendini toparladın.#
+3440 DEPRECATED_SPELL_NAME#
+3441 Element büyülerinin gücü normale döndü.#
+3442 Element büyülerinin gücü arttı!#
+3443 Büyü sürdürülemedi (element odağı).#
+3444 Goblinler büyü öğrenemez!#
+3445 Bu biçimdeyken büyü öğrenemezsin!#
+3446 Bütün yakın dövüş becerilerin gelişti!#
+3447 DEPRECATED_SPELL_NAME#
+3448 DEPRECATED_SPELL_NAME#
+3449 DEPRECATED_SPELL_NAME#
+3450 %s büyünle sana doğru çekiliyor!#
+3451 %s büyünle sana doğru çekiliyor!#
+3452 Müttefikini burada ışınlayamazsın.#
+3453 Hedefini ışınlayacak yer yok!#
+3454 %s silahına kırbacını yedi!#
+3455 %s silahına kırbacını yedi!#
+3456 %s kalkanına kırbacını yedi!#
+3457 %s kalkanına kırbacını yedi!#
+3458 DEPRECATED#
+3459 Küle döndü: %s!#
+3460 Elindeki büyü kitabını çalışamazsın, önce bırakmalısın!#
+3461 Büyülü bir güç seni başka bir yere taşıdı!#
+3462 Bir an yönünü şaşırdın...#
+3463 %s gizemli bir işaretle izleniyor!#
+3464 %s gizemli bir işaretle izleniyor!#
+3465 Gizemli bir işaretle izleniyorsun!#
+3466 %s üstündeki önceki işaretin silindi.#
+3467 %s üstündeki önceki işaretin silindi.#
+3468 İçindeki iblis karşına dikilip seni kışkırtıyor!#
+3469 %s, içindeki iblisin kışkırtmasına uğradı!#
+3470 %s, içindeki iblisin kışkırtmasına uğradı!#
+3471 İçteki iblisi çağıracak yer yok!#
+3472 %s içindeki iblisi ortaya çıkarmana izin vermiyor!#
+3473 %s içindeki iblisi ortaya çıkarmana izin vermiyor!#
+3474 HT#
+3475 Şekil değiştirmenin etkisi geçerken derin çatlıyor...#
+3476 Can yenilenmen normale döndü.#
+3477 Mana yenilenmen normale döndü.#
+3478 %s senin zehrinle zehirlendi!#
+3479 %s senin zehrinle zehirlendi!#
+3480 Liderlik becerin daha fazla yoldaş toplamaya yetmiyor!#
+3481 Liderlik becerin yetmiyor, yanına alamadın: %s.#
+3482 Daha fazla yoldaş toplayamazsın!#
+3483 Kazanın tamamen dolu!#
+3484 Kazanın harıl harıl yanıyor!#
+3485 Kazanın seni ağır ağır ısıtıyor.#
+3486 Kazanın seni ısıtmaya güç bela yetişiyor.#
+3487 Tüket#
+3488 Seviyen bu büyüyü yapmaya yetmiyor.#
+3489 DEPRECATED_SPELL_NAME#
+3490 Damarlarına bir sıcaklık yayıldı!#
+3491 Kan akışın normale döndü.#
+3492 DEPRECATED#
+3493 DEPRECATED#
+3494 Uzakta bir tuzak tetiklendi.#
+3495 Yakınında bir tuzak tetiklendi!#
+3496 tuzağa basıp öldü.#
+3497 Bir tuzağa bastın: %s!#
+3498 %s tuzağına bastı: %s!#
+3499 %s tuzağına bastı: %s!#
+
+# new new items (3500-3599)
+3500 DEPRECATED_ITEM_NAME#
+3501 DEPRECATED_ITEM_NAME#
+3502 DEPRECATED_ITEM_NAME#
+3503 DEPRECATED_ITEM_NAME#
+3504 DEPRECATED_ITEM_NAME#
+3505 DEPRECATED_ITEM_NAME#
+3506 DEPRECATED_ITEM_NAME#
+3507 DEPRECATED_ITEM_NAME#
+3508 DEPRECATED_ITEM_NAME#
+3509 DEPRECATED_ITEM_NAME#
+3510 DEPRECATED_ITEM_NAME#
+3511 DEPRECATED_ITEM_NAME#
+3512 DEPRECATED_ITEM_NAME#
+3513 DEPRECATED_ITEM_NAME#
+3514 DEPRECATED_ITEM_NAME#
+3515 DEPRECATED_ITEM_NAME#
+3516 DEPRECATED_ITEM_NAME#
+3517 DEPRECATED_ITEM_NAME#
+3518 DEPRECATED_ITEM_NAME#
+3519 DEPRECATED_ITEM_NAME#
+3520 DEPRECATED_ITEM_NAME#
+3521 DEPRECATED_ITEM_NAME#
+3522 DEPRECATED_ITEM_NAME#
+3523 DEPRECATED_ITEM_NAME#
+3524 DEPRECATED_ITEM_NAME#
+3525 DEPRECATED_ITEM_NAME#
+3526 DEPRECATED_ITEM_NAME#
+3527 DEPRECATED_ITEM_NAME#
+3528 DEPRECATED_ITEM_NAME#
+3529 DEPRECATED_ITEM_NAME#
+3530 DEPRECATED_ITEM_NAME#
+3531 DEPRECATED_ITEM_NAME#
+3532 DEPRECATED_ITEM_NAME#
+3533 DEPRECATED_ITEM_NAME#
+3534 DEPRECATED_ITEM_NAME#
+3535 DEPRECATED_ITEM_NAME#
+3536 DEPRECATED_ITEM_NAME#
+3537 DEPRECATED_ITEM_NAME#
+3538 DEPRECATED_ITEM_NAME#
+3539 DEPRECATED_ITEM_NAME#
+3540 DEPRECATED_ITEM_NAME#
+3541 DEPRECATED_ITEM_NAME#
+3542 DEPRECATED_ITEM_NAME#
+3543 DEPRECATED_ITEM_NAME#
+3544 DEPRECATED_ITEM_NAME#
+3545 DEPRECATED_ITEM_NAME#
+3546 DEPRECATED_ITEM_NAME#
+3547 DEPRECATED_ITEM_NAME#
+3548 DEPRECATED_ITEM_NAME#
+3549 DEPRECATED_ITEM_NAME#
+3550 DEPRECATED_ITEM_NAME#
+3551 DEPRECATED_ITEM_NAME#
+3552 DEPRECATED_ITEM_NAME#
+3553 DEPRECATED_ITEM_NAME#
+3554 DEPRECATED_ITEM_NAME#
+3555 DEPRECATED_ITEM_NAME#
+3556 DEPRECATED_ITEM_NAME#
+3557 DEPRECATED_ITEM_NAME#
+3558 DEPRECATED_ITEM_NAME#
+3559 DEPRECATED_ITEM_NAME#
+3560 DEPRECATED_ITEM_NAME#
+3561 DEPRECATED_ITEM_NAME#
+3562 DEPRECATED_ITEM_NAME#
+3563 DEPRECATED_ITEM_NAME#
+3564 DEPRECATED_ITEM_NAME#
+3565 DEPRECATED_ITEM_NAME#
+3566 DEPRECATED_ITEM_NAME#
+3567 DEPRECATED_ITEM_NAME#
+3568 DEPRECATED_ITEM_NAME#
+3569 DEPRECATED_ITEM_NAME#
+3570 DEPRECATED_ITEM_NAME#
+3571 DEPRECATED_ITEM_NAME#
+3572 DEPRECATED_ITEM_NAME#
+3573 DEPRECATED_ITEM_NAME#
+3574 DEPRECATED_ITEM_NAME#
+3575 DEPRECATED_ITEM_NAME#
+3576 DEPRECATED_ITEM_NAME#
+3577 DEPRECATED_ITEM_NAME#
+3578 DEPRECATED_ITEM_NAME#
+3579 DEPRECATED_ITEM_NAME#
+3580 DEPRECATED_ITEM_NAME#
+3581 DEPRECATED_ITEM_NAME#
+3582 DEPRECATED_ITEM_NAME#
+3583 DEPRECATED_ITEM_NAME#
+3584 DEPRECATED_ITEM_NAME#
+3585 DEPRECATED_ITEM_NAME#
+3586 DEPRECATED_ITEM_NAME#
+3587 DEPRECATED_ITEM_NAME#
+3588 DEPRECATED_ITEM_NAME#
+3589 DEPRECATED_ITEM_NAME#
+
+3600 Etkisiz hâle getirdin: %s.#
+3601 %s bir anda başka bir yere ışınlandı!#
+3602 %s bir anda başka bir yere ışınlandı!#
+3603 %s tuzağından etkilenmedi!#
+3604 %s tuzağından etkilenmedi!#
+3605 Tetik yayını gevşettin.#
+3606 Müttefiklerin dikkatli bastıkça tuzağı tetiklemez.#
+3607 Tetik yayını sonuna kadar gerdin.#
+3608 Artık üstüne basan her yaratık tuzağı tetikler!#
+3609 Tetik yayını germeye başladın...#
+3610 Tuzak büyülü enerjiyi kendine çekmeye başladı!#
+3611 Bir anda başka bir yere ışınlandın!#
+3612 Patlayan tuzak sana isabet etti: %s!#
+3613 %s patlayan tuzağa yakalandı: %s!#
+3614 %s patlayan tuzağa yakalandı: %s!#
+3615 Tuzağın hedefi ışınlayamadı: %s!#
+3616 Tuzağın hedefi ışınlayamadı: %s!#
+3617 %s hedefi yok etti: %s!#
+3618 %s hedefi vurdu: %s!#
+3619 DEPRECATED#
+3620 DEPRECATED#
+3621 DEPRECATED#
+3622 DEPRECATED#
+3623 DEPRECATED#
+3624 DEPRECATED#
+3625 DEPRECATED#
+3626 DEPRECATED#
+3627 DEPRECATED#
+3628 DEPRECATED#
+3629 DEPRECATED#
+3630 DEPRECATED#
+3631 yere indi.#
+3632 DEPRECATED#
+3633 DEPRECATED#
+3634 eşya#
+3635 DEPRECATED#
+3636 DEPRECATED#
+3637 Jirokopterin daha fazla eşya taşıyamaz!#
+3638 Liderlik becerin yetmiyor, önceki komutu buna veremezsin: %s.#
+3639 Tamircilik becerin yetmiyor, önceki komutu buna veremezsin: %s.#
+3640 Önceki komut buna verilemez: %s.#
+3641 DEPRECATED#
+3642 DEPRECATED#
+3643 kutusuna döndü.#
+3644 Yap#
+3645 Sök#
+3646 Onar#
+3647 DEPRECATED#
+3648 Bunu yapacak kadar malzemen yok: %s!#
+3649 DEPRECATED#
+3650 Bak...#
+3651 Jirokopterin geride kalan müttefiklerinden bazılarını getirdi!#
+3652 Tamircilik becerin bunu yapmaya yetmiyor: %s!#
+3653 Kırık #
+3654 Basit #
+3655 Karmaşık #
+3656 Girift #
+3657 Usta İşi #
+3658 %d Kırık #
+3659 %d Basit #
+3660 %d Karmaşık #
+3661 %d Girift #
+3662 %d Usta İşi #
+3663 Sök...#
+3664 Bu eşya sökülemez: %s.#
+3665 Sökerek kazandın: %d %s.#
+3666 Eşya sökmekten öğrenebileceğin başka bir şey kalmadı.#
+3667 Bunu yapmaktan öğrenebileceğin başka bir şey kalmadı: %s.#
+3668 Yaptın: %s!#
+3669 Kuşandığın eşyaları sökemezsin!#
+3670 Tamirat#
+3671 Jirokopterin, gürültü yapıcına yaklaşan meraklı adımlar fark etti!#
+3672 DEPRECATED#
+3673 Bu komut için daha kaliteli olması gerekiyor: %s.#
+3674 DEPRECATED#
+3675 DEPRECATED#
+3676 %s pervanesini kilitledi.#
+3677 %s devriyesine döndü.#
+3678 Daha çok nesne türünü algılaması için daha kaliteli olması gerekiyor: %s.#
+3679 Tamircilik becerin jirokopterin öteki 
+bulgularını çözmeye yetmiyor.#
+3680 Tamircilik becerin jirokopterin 
+bulgularını çözmeye yetmiyor.#
+3681 Kuşandığın eşyaları onaramazsın!#
+3682 Onardın: %s.#
+3683 Geliştirdin: %s.#
+3684 Geliştir#
+3685 Tamircilik becerin bunu geliştirmeye yetmiyor: %s!#
+3686 Bunu onaracak kadar malzemen yok: %s!#
+3687 Bunu geliştirecek kadar malzemen yok: %s!#
+3688 Tamircilik becerin bunu onarmaya yetmiyor: %s!#
+3689 Bu kilidi açmaktan öğrenebileceğin başka bir şey kalmadı: %s.#
+3690 DEPRECATED#
+3691 DEPRECATED#
+3692 DEPRECATED#
+3693 DEPRECATED#
+3694 DEPRECATED#
+3695 DEPRECATED#
+3696 Kazanın düzenli yanıyor.#
+3697 Ama daha fazla ısı üretmiyor.#
+3698 Yansımanı görüyorsun.#
+3699 Kazanın aşırı ısındı!#
+3700 Serin su kazanında buhara dönüştü!#
+3701 Kaynayan su seni canlandırdı!#
+3702 Kazanını serin su basıyor!#
+3703 Lav kazanını aşırı ısıttı!#
+3704 Yakıt kazanını ısıttı.#
+3705 Metal işlerinde kullanılabilecek hurda parçaları.#
+3706 Bir icada kıvılcım katabilecek kırıntılar.#
+3707 Hurda artık daha fazla ısı üretmiyor.#
+3708 Kazanının yakıtı bitti...#
+3709 Hızla soğuyorsun!#
+3710 Dişlilerin kilitlenmeye başladı!#
+3711 DEPRECATED_SPELL_NAME#
+3712 Büyün %d eşyayı söktü!#
+3713 Yakında büyünün sökebileceği bir eşya yok.#
+3714 Sistemlerin çöküyor...#
+3715 Büyünün hiçbir etkisi olmadı!#
+3716 DEPRECATED#
+3717 DEPRECATED#
+3718 Yaz#
+3719 Onar#
+3720 Üstüne yazılacak boş bir parşömen seç:#
+3721 DEPRECATED#
+3722 DEPRECATED#
+3723 Yuvayı boşalt#
+3724 Yazdın: %s!#
+3725 Solmuş yazının bir kısmının üstünden geçtin...#
+3726 Onarılacak büyü kitabını seç:#
+3727 Tükendi: %s!#
+3728 %s sen yazıyı 
+ bitiremeden tükendi!#
+3729 %s solmaya başladı.#
+3730 %s şarj oldu!#
+3731 DEPRECATED#
+3732 DEPRECATED#
+3733 %s atışını sektirdi!#
+3734 %s atışını sektirdi!#
+3735 %s zaten iblislerinden arındırılmış!#
+3736 %s zaten iblislerinden arındırılmış!#
+3737 İçin ferahladı!#
+3738 %+2d #
+3739 %s okunla alev aldı!#
+3740 %s okunla alev aldı!#
+3741 Alevli bir ok seni tutuşturdu!#
+3742 Bir ok çarptı, geriye savruldun!#
+3743 %s gümüş okunla kutsal bir darbe aldı!#
+3744 %s gümüş okunla kutsal bir darbe aldı!#
+3745 Gümüş bir okla kutsal bir darbe aldın!#
+3746 %s eline geri döndü!#
+3747 %s okun etkisiyle uyuştu!#
+3748 %s okun etkisiyle uyuştu!#
+3749 Bir av oku seni uyuşturdu!#
+3750 %s av okunla vuruldu!#
+3751 %s av okunla vuruldu!#
+3752 Etine bir av oku saplandı!#
+3753 Dökülen kan sana güç veriyor!#
+3754 %s Dyrnwyn'den kutsal bir darbe aldı!#
+3755 %s Dyrnwyn'den kutsal bir darbe aldı!#
+3756 %s Dyrnwyn'in alevleriyle tutuştu!#
+3757 %s Dyrnwyn'in alevleriyle tutuştu!#
+3758 %s Parashu'dan kritik bir darbe aldı!#
+3759 %s Parashu'dan kritik bir darbe aldı!#
+3760 %s zırhından delindi, Gungnir içinden geçti!#
+3761 %s zırhından delindi, Gungnir içinden geçti!#
+3762 Önünde birden bir sadak belirdi!#
+3763 bir #
+3764 DEPRECATED_SPELL_NAME#
+3765 DEPRECATED_SPELL_NAME#
+3766 DEPRECATED#
+3767 Kanatların ayaklarını yerden kesti!#
+3768 DEPRECATED#
+3769 Gürültü yapıcının yeniden kurulması gerekiyor!#
+3770 Gürültü yapıcın kırıldı!#
+
+3771 DEPRECATED#
+3772 DEPRECATED#
+3773 DEPRECATED#
+3774 DEPRECATED#
+3775 DEPRECATED#
+
+3776 DEPRECATED#
+3777 DEPRECATED#
+3778 DEPRECATED#
+3779 DEPRECATED#
+3780 DEPRECATED#
+3781 DEPRECATED#
+
+3782 DEPRECATED#
+3783 DEPRECATED#
+3784 DEPRECATED#
+3785 DEPRECATED#
+3786 DEPRECATED#
+3787 DEPRECATED#
+
+3788 DEPRECATED#
+
+3789 DEPRECATED#
+
+3790 DEPRECATED#
+
+3791 DEPRECATED#
+
+3792 DEPRECATED#
+3793 DEPRECATED#
+3794 DEPRECATED#
+3795 DEPRECATED#
+3796 DEPRECATED#
+3797 DEPRECATED#
+
+3798 DEPRECATED#
+3799 DEPRECATED#
+3800 DEPRECATED#
+3802 DEPRECATED#
+3803 DEPRECATED#
+3804 DEPRECATED#
+3806 DEPRECATED#
+3807 DEPRECATED#
+3809 DEPRECATED#
+3810 DEPRECATED#
+3811 DEPRECATED#
+
+3812 DEPRECATED#
+3813 DEPRECATED#
+3814 DEPRECATED#
+
+3815 DEPRECATED#
+3816 DEPRECATED#
+3817 DEPRECATED#
+3818 DEPRECATED#
+3819 DEPRECATED#
+3820 DEPRECATED#
+3821 DEPRECATED#
+3822 DEPRECATED#
+3823 DEPRECATED#
+3824 DEPRECATED#
+3825 DEPRECATED#
+3826 DEPRECATED#
+3827 Incubus#
+3828 DEPRECATED#
+3829 DEPRECATED#
+3830 DEPRECATED#
+3831 DEPRECATED#
+3832 DEPRECATED#
+3833 DEPRECATED#
+
+# new spell tooltips
+3834 DEPRECATED#
+3835 DEPRECATED#
+3836 DEPRECATED#
+3837 DEPRECATED#
+3838 DEPRECATED#
+3839 DEPRECATED#
+3840 DEPRECATED#
+3841 DEPRECATED#
+3842 DEPRECATED#
+3843 DEPRECATED#
+3844 DEPRECATED#
+3845 DEPRECATED#
+3846 DEPRECATED#
+3847 DEPRECATED#
+3848 DEPRECATED#
+3849 DEPRECATED#
+3850 DEPRECATED#
+3851 DEPRECATED#
+3852 DEPRECATED#
+3853 DEPRECATED#
+3854 DEPRECATED#
+3855 DEPRECATED#
+3856 DEPRECATED#
+3857 DEPRECATED#
+3858 DEPRECATED#
+3859 DEPRECATED#
+3860 DEPRECATED#
+3861 DEPRECATED#
+
+3862 etiketli #
+3863 Körken büyü kitabını okuyamazsın!#
+3864 kendi fişini çekti.#
+3865 Jirokopter tetik yayını gevşetti.#
+3866 Jirokopter tetik yayını sonuna kadar gerdi.#
+3867 Jirokopter tetik yayını germeye başladı...#
+3868 Jirokopterinin bırakacak bir şeyi yok.#
+3869 Düşmeden son anda kendini tuttun!#
+
+3870 Bu tuzak zaten etkisiz hâle getirilmiş.#
+3871 Maymuncuğun tuzağı etkisiz hâle getiremedi!#
+3872 Tuzağı etkisiz hâle getirdin!#
+3873 Bu tuzak zaten boşaltılmış!#
+3874 Silah gibi salladığın şeyi yiyemezsin!#
+3875 %s turtayı yedi, hem de suratına!
+ *ŞLAP*#
+3876 %s turtayı yedi, hem de suratına!
+ *ŞLAP*#
+3877 Uçan bir turta suratına yapıştı!
+ *ŞLAP*#
+3878 %s kör oldu!#
+3879 %s kör oldu!#
+3880 %s müttefikin zaten dinlenmiş, uykusu yok.#
+3881 %s müttefikin uykusunu almış olarak uyandı.#
+3882 Gürültü yapıcına yaklaşan ayak sesleri duyuyorsun!#
+3883 Şimdiki becerinle daha fazla makine kuramazsın!#
+3884 Daha fazla makine kuramazsın.#
+3885 DEPRECATED_SPELL_NAME#
+3886 DEPRECATED#
+3887 Becerin bu tuzağı boşaltmaya yetmiyor.#
+3888 Aa! Bu mücevherle hemen kuyumcuya uğramalıyım! Gerçi yeşil bana gider mi, pek emin değilim.#
+3889 Hımm. Bunların yüzyılların bilgisiyle yapıldığı söylenir. Büyücülerin çoğu önce küresini, sonra aklını kaybeder, inanır mısın?#
+3890 Aha! Kıpkırmızı, muhteşem bir parça... biraz nemli ama. Bununla koşuya mı çıktın sen?#
+3891 %s bunu ne yapsın?#
+3892 %s bunu ne yapsın?#
+3893 Hım. Benimle iş yapmakla
+doğru seçimi yaptın.#
+3894 En yeni müşterime
+yöremizin malı.#
+3895 Seçkin mallarımın kıymetini
+bileceğine eminim.#
+3896 #
+3897 Sandığın içinde gizli bir bölme fark ettin!#
+3898 üstüne gelen alevli kayadan kaçamadı.#
+3899 üstüne gelen büyülü kayadan kaçamadı.#
+3900 Onu oraya koyamazsın!#
+
+# More keybinds
+3901 DEPRECATED#
+3902 DEPRECATED#
+3903 DEPRECATED#
+3904 DEPRECATED#
+3905 DEPRECATED#
+3906 DEPRECATED#
+3907 DEPRECATED#
+3908 DEPRECATED#
+3909 DEPRECATED#
+
+3910 Evvela giysini çıkar,
+pazarlık sonra!#
+3911 Evvela silahını kınına sok,
+pazarlık sonra!#
+3912 Evvela aletini kaldır,
+pazarlık sonra!#
+3913 Evvela iksirini bırak,
+pazarlık sonra!#
+3914 Evvela mücevherini kaldır,
+pazarlık sonra!#
+3915 Evvela parşömenini bırak,
+pazarlık sonra!#
+3916 Evvela yemeğini bırak,
+pazarlık sonra!#
+3917 DEPRECATED#
+3918 DEPRECATED#
+3919 DEPRECATED#
+3920 DEPRECATED#
+3921 Korucu modu açık: Yakın dövüş silahlarıyla saldıramazsın!#
+3922 Korucu modu kapalı: Bütün silahlar serbest.#
+3923 Bu silah Korucu modunda kullanılamaz!#
+3924 Bu kayıt Korucu başarımı için uygun değil. Sıfırlamak için oyunu yeniden başlat.#
+3925 Korucu modu kapatıldı, oyuncu: %d.#
+3926 Korucu modu açıldı, oyuncu: %d.#
+
+3927 Bu sınıfı bütün ırklarda açmak için "Kemikli Baron" başarımını kazan!#
+3928 Bu sınıfı bütün ırklarda açmak için "Tavşan Dişli Baron" başarımını kazan!#
+3929 Bu sınıfı bütün ırklarda açmak için "Bomba Baron" başarımını kazan!#
+3930 Bu sınıfı bütün ırklarda açmak için "Meleyen Baron" başarımını kazan!#
+3931 Bu sınıfı bütün ırklarda açmak için "Zırhlı Baron" başarımını kazan!#
+3932 Bu sınıfı bütün ırklarda açmak için "Kötü Çocuk Baron" başarımını kazan!#
+3933 Bu sınıfı bütün ırklarda açmak için "Bataklık Baron" başarımını kazan!#
+3934 Bu sınıfı bütün ırklarda açmak için "Böcek Baron" başarımını kazan!#
+3935 DEPRECATED#
+3936 DEPRECATED#
+3937 DEPRECATED#
+3938 DEPRECATED#
+3939 DEPRECATED#
+3940 DEPRECATED#
+3941 DEPRECATED#
+3942 DEPRECATED#
+3943 DEPRECATED#
+3944 DEPRECATED#
+3945 DEPRECATED#
+3946 DEPRECATED#
+3947 DEPRECATED#
+3948 DEPRECATED#
+3950 DEPRECATED#
+3951 DEPRECATED#
+3952 DEPRECATED#
+3953 DEPRECATED#
+3954 DEPRECATED#
+3955 DEPRECATED#
+3956 DEPRECATED#
+3957 DEPRECATED#
+3958 DEPRECATED#
+3959 DEPRECATED#
+3960 DEPRECATED#
+3961 DEPRECATED#
+3962 DEPRECATED#
+3963 DEPRECATED#
+3964 DEPRECATED#
+3965 DEPRECATED#
+3966 DEPRECATED#
+3967 DEPRECATED#
+3968 DEPRECATED#
+3969 DEPRECATED#
+3970 DEPRECATED#
+3971 DEPRECATED#
+3972 DEPRECATED#
+3973 DEPRECATED#
+3974 Kaya o yöne itilemez.#
+3975 DEPRECATED#
+3976 DEPRECATED#
+3977 DEPRECATED#
+3978 DEPRECATED#
+3979 DEPRECATED#
+3980 DEPRECATED#
+3981 DEPRECATED#
+3982 DEPRECATED#
+3983 DEPRECATED#
+3984 DEPRECATED#
+3985 DEPRECATED#
+3986 DEPRECATED#
+3987 DEPRECATED#
+3988 DEPRECATED#
+3989 DEPRECATED#
+3990 DEPRECATED#
+3991 DEPRECATED#
+3992 DEPRECATED#
+3993 DEPRECATED#
+3994 DEPRECATED#
+3995 Laneti kaldırılabilecek bir eşyan yok!#
+3996 Tanımlanabilecek bir eşyan yok!#
+3997 Çantanda yer kalmadı, çıkaramıyorsun:
+ %s!#
+# World UI Tooltips
+3998 (Basılı tut) #
+3999 Eşyayı sök#
+4000 Eşyayı al#
+4001 Altını al#
+4002 Çeşmeden iç#
+4003 Lavabodan iç#
+4004 Sandığı kapat#
+4005 Sandığı aç#
+4006 Meşaleyi sök#
+4007 Meşaleyi al#
+4008 Kristali sök#
+4009 Kristali al#
+4010 Mezar taşını incele#
+4011 yoldaş#
+4012 Emir ver: #
+4013 Alışveriş et: #
+4014 Etkileşime gir: #
+4015 Kapıyı kapat#
+4016 Kapıyı aç#
+4017 Parmaklığı incele#
+4018 Şalteri kapat#
+4019 Şalteri aç#
+4020 Kristali döndür#
+4021 Kayayı it#
+4022 Küreyi al#
+4023 İncele#
+4024 Meşaleyi çek#
+4025 Tabelayı oku#
+4026 Ayı kapanını bozup al#
+4027 Yerdeki kapağı incele#
+4028 Gizli bölümden çık#
+4029 Gizli bölüme gir#
+4030 Zindan katından çık#
+4031 Hamlet'ten ayrıl#
+4032 Geçitten geç#
+4033 Denemeye Gir#
+4034 Denemeden Çık#
+4035 Geçide gir#
+4036 Yerdeki kapaktan in#
+4037 Merdivenden in#
+4038 Merdivenden çık#
+4039 Etkisizleştir: #
+4040 Etkileşim#
+# Follower interact text
+4041 Etkileşime gir...#
+4042 Saldır...#
+4043 Saldır: #
+4044 şalter#
+4045 tuzak#
+4046 eşya#
+4047 Yapılabilecek bir şey yok#
+4048 Kendini kendin gibi hissetmiyorsun.#
+4049 Hızlı büyü#
+4050 Tut#
+4051 Seviye %d#
+4052 Kat %d#
+4053 Kapat#
+4054 Sonraki Sayfa#
+4055 Önceki Sayfa#
+4056 EFSANE ÖDÜLÜ#
+4057 Yok#
+4058 Bütün eşyalar#
+4059 %d Metal#
+4060 %d Büyülü#
+4061 Kademe#
+4062 Kaydır#
+4063 Kaydır#
+4064 Anında#
+4065 Hepsi#
+# Skillsheet - Casting MP Regen for insectoid
+4066 Yok
+(Böceksi)#
+# Skillsheet - Casting MP Regen for automaton
+4067 Yok
+(Otomaton)#
+4068 Kılık Değiştirmiş#
+4069 HARİTAYI AÇ#
+4070 GÜNLÜĞÜ AÇ#
+4071 HARİTA#
+4072 GÜNLÜK#
+4073 Bir tabela görüyorsun.#
+4074 Beceri Listesi#
+# Action Prompts
+4075 Saldır#
+4076 Savun#
+4077 Gizlen#
+4078 Büyü yap#
+4079 Kitaptan
+büyü yap#
+4080 Kilit aç#
+4081 Kurcala#
+4082 Fırlat#
+4083 Asa kullan#
+4084 Kaz#
+4085 Burada altın bırakamazsın.#
+4086 Eşya ayrıntılarını göster#
+4087 Eşya ayrıntılarını gizle#
+4088 Sandıkta %d altın buldun!#
+4089 Yengecin kıskaçları zehirli!#
+4090 bir yengecin kıskaçlarında lime lime oldu.#
+
+# Nav Prompts
+4091 Hepsini al#
+4092 İmleci oynat#
+4093 Büyüleri göster#
+4094 Eşyaları göster#
+4095 Becerileri göster#
+4096 Al#
+4097 Hepsini koy#
+4098 Sandıkta buna yer kalmadı:
+ %s!#
+4099 Sandıktan %d eşya aldın.#
+4100 Çantanda yer kalmadı!#
+4101 Yenisini yaktın: %s.#
+4102 Eşyaya değer biç#
+4103 Büyü ayrıntılarını göster#
+4104 Büyü ayrıntılarını gizle#
+4105 Haritayı aç#
+4106 Günlüğü aç#
+4107 Etkinleştir#
+4108 Altın bırak#
+4109 Zamanlayıcıyı ekrana sabitle#
+4110 Zamanlayıcıyı ekrandan kaldır#
+4111 İpucunu göster (basılı tut)#
+4112 Seviye bilgisini göster (basılı tut)#
+4113 Al#
+4114 Sat#
+4115 Büyüler#
+4116 Eşyalar#
+4117 Beceriler#
+4118 Durum#
+
+# new shop GUI
+
+4119 Altının:#
+4120 Geri Alınabilenler#
+4121 Alışverişi bitir#
+4122 Dükkân kârı:#
+4123 Satış kesintisi:#
+4124 Dükkândaki Eşyalar#
+4125 Depolarım tıka basa dolu,
+verecek altınım kalmadı!#
+4126 Küreyi doğrudan bana ver.
+Altın gibi formalitelere
+hiç gerek yok, haydi!#
+4127 %s#
+4128 Nadir Mallar#
+4129 ???#
+
+# new tinkering
+4130 Yapım Bedeli:#
+4131 Eldeki Hurda:#
+4132 Önce bunu çıkarman gerekiyor#
+4133 Sökünce Çıkan:#
+4134 Onarım Bedeli:#
+4135 Geliştirme Bedeli:#
+4136 Bu zaten tamamen onarılmış#
+4137 Bundan işe yarar bir şey çıkmaz#
+4138 Onarılamaz#
+4139 Bu zaten sonuna kadar geliştirilmiş#
+4140 Yapmaya malzeme yetmiyor#
+4141 Onarmaya malzeme yetmiyor#
+4142 Geliştirmeye malzeme yetmiyor#
+4143 Onarılamaz, en iyisi sökmek#
+4144 Onarmaya beceri yetmiyor (%d/%d)#
+4145 Geliştirmeye beceri yetmiyor (%d/%d)#
+4146 Kullandığın aleti sökemezsin!#
+4147 Yapmaya beceri yetmiyor (%d/%d)#
+4148 Sökülemeyecek kadar kusursuz#
+4149 Yapılacak eşyayı seç:#
+4150 Sökülecek eşyayı seç:#
+4151 Onarılacak eşyayı seç: #
+4152 Tamir takımının onarılması gerekiyor#
+4153 Önce bunu tanımlaman gerekiyor#
+4154 Hepsini Sök#
+4155 [Kullanımı bilinmiyor]#
+4156 [Ana İksir]#
+4157 [İkincil İksir]#
+4158 [Özel bir kullanımı yok]#
+4159 Ne yaptığını göremiyorsun!#
+4160 [Tanımlanması gerek]#
+4161 Bilinmeyen iksir#
+4162 [Yeni karışım]#
+4163 Çoğaltma Şansı:#
+4164 [Rastgele sonuç]#
+4165 [Kullanmak için çıkar]#
+4166 [Soldaki iksirin kopyası]#
+4167 Dikkat!! Karışım
+Patlayabilir!#
+4168 [Malzeme eksik]#
+4169 Tarifi Bırak#
+4170 TARİFLER#
+4171 TARİFLER#
+4172 Seç#
+4173 Kaldır#
+4174 Hazırla#
+4175 Temizle#
+4176 Kaynat#
+4177 Şişele#
+4178 Kaynat#
+4179 Yeni Tarif!#
+4180 Kullanımını Öğrendin!#
+4181 EDİNİLEN: %d/24#
+4182 Yeni bir simya tarifi keşfettin:
+ %s.#
+
+# scribing
+4183 Şarj Bedeli:#
+4184 Yaz#
+4185 Bu parşömene yaz#
+4186 Şarj yetmiyor#
+4187 Yazılacak büyüyü seç#
+4188 Yaz (tüy yok olabilir)#
+4189 Yaz (tüy yok olur)#
+4190 Üstüne yazılacak boş parşömen yok#
+4191 Yazılan parşömen: "%s"#
+4192 Tüyün Şarjı:#
+4193 Sırala:#
+4194 Varsayılan#
+4195 Keşfedilen#
+4196 Bilinmeyen#
+
+4197 Sandığa %d %s koydun.#
+4198 %3.0f%% Değer biçiliyor...#
+
+4199 Taslaklar#
+4200 %s için emir seç...#
+4201 (Hepsi) #
+4202 Onar#
+4203 Seç#
+4204 Lanet Kaldır#
+4205 Laneti kaldırılacak eşyayı seç:#
+4206 Şarj Et#
+4207 Şarj edilecek eşyayı seç:#
+4208 Tanımla#
+4209 Tanımlanacak eşyayı seç:#
+4210 Buna bir etkisi olmaz#
+4211 Bunun şarjı zaten tam#
+4212 Bu zaten tanımlanmış#
+4213 Bu zaten lanetsiz#
+4214 kitap:#
+4215 etiketi:#
+4216 %s:#
+
+# NPC insults
+
+4217 lanet olası#
+4218 korkunç#
+4219 soysuz#
+4220 iğrenç#
+4221 onursuz#
+4222 kötü kalpli#
+4223 leş kokulu#
+4224 berbat#
+4225 yabani#
+4226 pis#
+4227 canavar ruhlu#
+4228 şeytani#
+4229 gaddar#
+4230 aşağılık#
+4231 alçak#
+4232 kanunsuz#
+4233 melun#
+
+4234 Lanet Olası#
+4235 Korkunç#
+4236 Soysuz#
+4237 İğrenç#
+4238 Onursuz#
+4239 Kötü Kalpli#
+4240 Leş Kokulu#
+4241 Berbat#
+4242 Yabani#
+4243 Pis#
+4244 Canavar Ruhlu#
+4245 Şeytani#
+4246 Gaddar#
+4247 Aşağılık#
+4248 Alçak#
+4249 Kanunsuz#
+4250 Melun#
+
+4251 %d Ticaret becerisi + CHR gerekir#
+
+# shop try to buy hidden item
+4252 Kusura bakma, onu öyle 
+herkese satmam.#
+4253 O başka bir alıcıya ayrıldı,
+kusura bakma.#
+4254 O yalnızca en saygın
+müşterilerim için.#
+
+# shop buy added consumables
+4255 Özel stoğumdan, yalnız
+senin için.#
+4256 Onu herkese satmam,
+bilesin.#
+4257 Sınırlı stoğumdan
+ufak bir şey.#
+4258 Bakıyorum özel mallarımı
+beğendin.#
+4259 Onu gözde müşterilerim için
+elimin altında tutarım.#
+
+4260 %d altın#
+4261 ???#
+
+# NPC greetings
+
+4262 Bir daha asla.#
+4263 Merhaba, %s.#
+4264 Cik!#
+4265 Sankoxa.#
+4266 *şlap şlup*#
+4267 *homurtu*#
+4268 *fokur fokur*#
+4269 *gur gur*#
+4270 *inilti*#
+4271 *takır tukur*#
+4272 *tıkır tıkır*#
+4273 Hehehe...#
+4274 *gur gur*#
+4275 Jib jab chip jub.#
+4276 *hırıltı*#
+4277 Dans edelim mi?#
+4278 *gıcırtı*#
+4279 Selam sana, ölümlü.#
+4280 Beni mi çağırdın?#
+4281 Cehenneme hoş geldin, cılız şey.#
+4282 Bir şey almak ister misin?#
+4283 Kleeaku.#
+4284 *cır cır*#
+4285 *gümbürtü*#
+4286 Oynayalım mı?#
+4287 Bööö!#
+4288 ...#
+4289 *çığlık*#
+4290 *vızz*#
+4291 Mee-e-e-e.#
+4292 *çuf çuf*#
+4293 Selam, solucan.#
+4294 Selam, ahmak.#
+4295 *vınn*#
+4296 *vıızt*#
+4297 *çın çın*#
+4298 *boing*#
+
+4299 Sunağa dokun#
+4300 Dokunduğun taşta hiçbir kıpırtı yok.#
+4301 Sunak dokunuşuna karşılık verdi!#
+4302 Şekil değiştirmenin etkisi geçti, o anormal hâline geri döndün.#
+4303 Dönüşümün etkisi geçti.#
+4304 Artık Tüccarlar Loncası'nın düşmanı değilsin.#
+4305 Şiddete başvurduğun için artık
+Tüccarlar Loncası'nın düşmanısın!#
+4306 Şiddete ortak olduğun için artık
+Tüccarlar Loncası'nın düşmanısın!#
+4307 Bir sunak görüyorsun.#
+4308 Bir heykel görüyorsun.#
+4309 sunak#
+4310 merdiven#
+4311 portal#
+4312 İksirin hiçbir etkisi olmadı.#
+4313 Müttefiklerin arındığını hissediyor!#
+4314 Başa/sona atla#
+4315 Önceki/sonraki sayfa#
+4316 Yukarı/aşağı kaydır#
+4317 %s inecek uygun bir yer bulamadı.#
+4318 Kitaptan yap#
+4319 Değer biçilemiyor#
+4320 %s iksirden etkilenmedi!#
+4321 %s iksirden etkilenmedi!#
+4322 %s büyünü sektirdi!#
+4323 %s büyünü sektirdi!#
+4324 Birden alev aldın!#
+4325 Bir büyüyü yansıttın!#
+4326 Sonraki etkileşim...#
+4327 %s arttı!#
+4328 Büyü Öğrenildi!#
+4329 İçinde %d eşya var, sahibi: %s.#
+4330 İçinde %d sahipsiz eşya var.#
+4331 İçinde sana ait %d eşya var.#
+4332 Kutuyu kırıp açtın!#
+4333 Örümcek korkusu filtresi bu lobide açıldı.#
+4334 Örümcek korkusu filtresi bu lobide kapatıldı.#
+4335 nesne#
+4336 duvar#
+4337 Yok ettin: %s!#
+4338 örümcek ağı#
+4339 yapraklar#
+4340 örümcek ağı#
+4341 barikat#
+4342 Renk körlüğü desteği bu lobide açıldı.#
+4343 Renk körlüğü desteği bu lobide kapatıldı.#
+4344 %s elinde paramparça oldu!#
+4345 Durum Etkileri#
+4346 Aktif etki yok#
+4347 Seslen: #
+4348 Seslen...#
+4349 kaya tuzağı#
+4350 kazık tuzağı#
+4351 ok tuzağı#
+4352 büyü tuzağı#
+4353 altın#
+4354 lavabo#
+4355 çeşme#
+4356 kristal#
+4357 mezar#
+4358 kaya#
+4359 gizli giriş#
+4360 gizli çıkış#
+4361 kat çıkışı#
+4362 tuzak#
+4363 tabela#
+4364 kaide#
+4365 kamp ateşi#
+4366 nesne#
+
+# New main menu strings (5000)
+
+5000 Geri#
+5001 Bu DLC'ye Nintendo eShop'ta
+bakmak ister misin?#
+5002 Bu DLC'ye çevrimiçi
+mağazada bakmak ister misin?#
+5003 Evet#
+5004 Hayır#
+5005 DLC anahtarını gir...#
+5006 DLC Seri Anahtarını Gir#
+5007 Onayla#
+5008 İptal#
+5009 Tamam#
+5010 Doğrulanıyor#
+5011 Doğrulanıyor.#
+5012 Doğrulanıyor..#
+5013 Doğrulanıyor...#
+5014 Doğrulanıyor....#
+5015 Myths and Outcasts DLC'si
+açıldı!#
+5016 Legends and Pariahs DLC'si
+açıldı!#
+5017 Geçersiz lisans anahtarı#
+5020 Bağlanıyor
+.#
+5021 Bağlanıyor
+..#
+5022 Bağlanıyor
+...#
+5023 Bağlanıyor
+....#
+5024 Bağlanıyor
+.....#
+5025 Ev sahibi bekleniyor...#
+5026 Hikâyeyi atla#
+5027 Onayla (1)#
+5028 Onayla (2)#
+5029 Değişikliklerden vazgeçmek
+istediğine emin misin?#
+5030 Evet,
+Vazgeç#
+
+5031 OTOMATİK ENVANTER DÜZENİ#
+5032 Otomatik Sıralama Düzeni#
+
+5033 Varsayılanlara
+Dön#
+5034 Vazgeç
+ve Çık#
+5035 Onayla
+ve Çık#
+
+5036 Ekran %d#
+5037 Pencereli#
+5038 Çerçeveli#
+5039 Çerçevesiz#
+5040 Tam Ekran#
+5041 Atama silindi: "%s".#
+5042 Kapalı          Açık#
+5043 Özelleştir#
+
+5044 MİNİ HARİTA#
+5045 Ölçek#
+5046 Harita ölçeği#
+5047 Haritayı büyütür ya da küçültür.#
+5048 Simge ölçeği#
+5049 Haritadaki simgelerin (oyuncular, müttefikler gibi) boyutunu değiştirir#
+5050 Saydamlık#
+5051 Ön planın opaklığı#
+5052 Mini haritanın ön planının ne kadar opak olacağını ayarlar.#
+5053 Arka planın opaklığı#
+5054 Mini haritanın arka planının ne kadar opak olacağını ayarlar.#
+
+5055 MESAJLAR#
+5056 Kategoriler#
+5057 Savaş mesajları#
+5058 Savaşta aldığın ve verdiğin hasarı bildirir.#
+5059 Durum mesajları#
+5060 Karakterinin durumundaki değişiklikleri ve öteki pasif etkileri bildirir.#
+5061 Envanter mesajları#
+5062 Envanterle ve değer biçmeyle ilgili iletileri gösterir.#
+5063 Ekipman mesajları#
+5064 Oyuncuların ekipman değişikliklerini bildirir.#
+5065 Dünya mesajları#
+5066 Oyun dünyasındaki konuşmaları ve yazıları gösterir.#
+5067 Oyuncu sohbeti#
+5068 Çok oyunculu sohbeti açar.#
+5069 İlerleme mesajları#
+5070 Seviye atlama gibi karakter gelişimi iletilerini gösterir.#
+5071 Etkileşim mesajları#
+5072 Oyuncunun dünyayla etkileşimlerini bildirir.#
+5073 İnceleme mesajları#
+5074 Oyuncunun incelediği nesnelerin açıklamasını gösterir.#
+5075 İpucu mesajları#
+5076 Bazı eşyalar, olaylar ve benzeri şeyler için üstü kapalı ipuçları verir.#
+5077 Ölüm mesajları#
+5078 Oyuncular ölünce ölüm iletisi gösterir.#
+
+5079 Klavye ve Fare#
+5080 Oyun Kolu#
+5081 Joystick#
+
+5082 TUŞ ATAMALARI#
+5083 Tuş Atamaları#
+5084 Bir düğme ata: %s.
+Şimdiki atamayı silmek için X'e bas#
+5085 Bir düğme ata: %s.
+Şimdiki atamayı silmek için Y'ye bas#
+5086 Bir tuş ata: %s#
+5087 Atanıyor: "%s".
+Basacağın ilk düğme bu eyleme atanacak.#
+5088 Atanıyor: "%s". İptal için ESC'ye, atamayı silmek için DEL'e bas.
+Basacağın ilk tuş bu eyleme atanacak.#
+5089 Atama iptal edildi: "%s"#
+5090 Atama silindi: "%s".#
+5091 Yeniden atandı: "%s"#
+
+# Crosshair types
+
+5092 Nokta#
+5093 Nokta (Büyük)#
+5094 Artı (Küçük)#
+5095 Artı (Orta)#
+5096 Artı (Büyük)#
+5097 Çarpı#
+5098 Şapka#
+5099 Daire#
+5100 Noktalar (3x)#
+5101 Noktalar (4x)#
+5102 :)#
+5103 @#
+
+# More new menu stuff
+
+5104 Genel Seçenekler#
+5105 Oyun Bitince Baştan Başla#
+5106 Öldükten hemen sonra oyunu kendiliğinden yeniden başlatır.#
+
+5107 Envanter Seçenekleri#
+5108 Eşyaları Kısayola Ekle#
+5109 Yeni toplanan eşyaları kısayol çubuğuna kendiliğinden yerleştirir.#
+5110 Envanter Sıralaması#
+5111 Envanterindeki eşyaların kendiliğinden nasıl sıralanacağını belirler.#
+5112 Bırakınca Kullan#
+5113 Envanterde Kullan tuşunu bıraktığın anda eşyayı kullanır.#
+
+5114 HUD Seçenekleri#
+5115 HUD Ölçeği#
+5116 Arayüzü büyütür ya da küçültür. (Önerilen değerler: %50, %75 ya da %100)#
+5117 Düşman Can Çubuğu Ölçeği#
+5118 Düşmanların üstünde çıkan can çubuklarının boyutunu ayarlar.#
+5119 Baloncuk Ölçeği#
+5120 Eşyaların, mezar taşlarının ve konuşmaların üstünde çıkan baloncukların boyutunu ayarlar.#
+5121 Baloncuk Ölçeği (Bölünmüş Ekran)#
+5122 Bölünmüş ekranda eşyaların, mezar taşlarının ve konuşmaların üstünde çıkan baloncukların boyutunu ayarlar.#
+5123 Eşya İpucunun Yüksekliği#
+5124 Eşyaların üstünde çıkan ipuçlarının ne kadar yukarıda duracağını ayarlar.#
+5125 Nişangâh Opaklığı#
+5126 Nişangâhın ne kadar opak olacağını ayarlar.#
+5127 Nişangâh Türü#
+5128 Nişangâhın görünüşünü değiştirir.#
+5129 Yumuşak Ölçekleme#
+5130 Açıkken ölçeklenen arayüz öğelerinin kenarları yumuşar, buna karşılık görüntü biraz bulanıklaşır.#
+5131 Mini Harita Ayarları#
+5132 Oyundaki mini haritanın görünüşünü ayarlar.#
+5133 Mesajları Göster#
+5134 Oyuncuya hangi iletilerin gösterileceğini belirler.#
+5135 Oyuncu Adlarını Göster#
+5136 Her oyuncunun adını karakterinin üstünde gösterir.#
+
+5137 Erişilebilirlik#
+5138 İçerik Denetimi#
+5139 Oyundaki kanı ve benzeri rahatsız edici içeriği gizler#
+5140 Renk Körlüğü Modu#
+5141 Renk körü oyuncular daha iyi görsün diye bazı arayüz öğelerinin görünüşünü değiştirir.#
+5142 Oyundaki bütün dev örümceklerin yerine saldırgan yengeçler koyar.#
+5143 Oyundaki bütün dev örümceklerin yerine saldırgan yengeçler koyar. (Bulunduğun kat bitince uygulanır)#
+5144 Örümcek Korkusu Filtresi#
+5145 Sarsıntı#
+5146 Oyuncu tökezleyince ya da hasar alınca kameranın sarsılmasını açar ya da kapatır.#
+5147 Yürürken Sallanma#
+5148 Oyuncu yürürken kameranın hafifçe inip kalkmasını açar ya da kapatır.#
+5149 Işık Titremesi#
+5150 Oyundaki meşalelerin ve öteki ışıkların titremesini açar ya da kapatır.#
+5151 Çıkışlar İçin Basılı Tut#
+5152 Açıkken zindan çıkışlarını kullanmak için "Kullan" tuşunu bir süre basılı tutman gerekir.#
+5153 HUD'u Göster#
+5154 Envanter kapalıyken can çubuğunun ve öteki göstergelerin görünmesini açar ya da kapatır.#
+
+5155 Görüntüleme Modu#
+5156 Çözünürlük#
+5157 Oyun penceresinin çözünürlüğünü değiştirir.#
+5158 Cihaz#
+5159 Oyunun açılacağı ekranı değiştirir.#
+5160 Pencere Modu#
+5161 Oyunun pencere türünü değiştirir.#
+5162 Dikey Eşitleme#
+5163 Oyunun kare hızını ekranınkine kilitleyip görüntü yırtılmasını önler.#
+5164 Görüntü Seçenekleri#
+5165 Gama#
+5166 Oyunun parlaklığını ayarlar.#
+5167 Görüş Alanı#
+5168 Oyun kamerasının dikey görüş açısını ayarlar.#
+5169 FPS sınırı#
+5170 Oyunun kare hızını sınırlar. Ekranının yenileme hızından yüksek bir değer seçme. (Önerilen: Otomatik)#
+5171 Yüksek Dinamik Aralık (HDR)#
+5172 Aydınlık yerleri daha aydınlık, karanlık yerleri daha karanlık göstererek renk karşıtlığını artırır.#
+5173 Kamera Yumuşatma#
+5174 Kamera hareketini ek karelere yayarak daha akıcı hâle getirir.#
+5175 Dikey Bölünmüş Ekran#
+5176 İki oyunculu bölünmüş ekranda ekranı yatay değil, dikey bir çizgiyle böler.#
+5177 Kırpılmış Bölünmüş Ekran#
+5178 İki oyunculu bölünmüş ekranda en boy oranını korumak için her görüntüyü %20 küçültür.#
+5179 Çapraz Bölünmüş Ekran#
+5180 İki oyunculu bölünmüş ekranda görüntüleri ekranın karşılıklı köşelerine yerleştirir.#
+5181 Otomatik#
+
+5182 Çıkış#
+5183 Çıkış Cihazı#
+5184 Oyunun bütün seslerinin çalınacağı cihaz.#
+5185 Ses Düzeyi#
+5186 Ana Ses Düzeyi#
+5187 Bütün seslerin düzeyini birlikte ayarlar.#
+5188 Oynanış Ses Düzeyi#
+5189 Oyundaki ses efektlerinin çoğunun düzeyini ayarlar.#
+5190 Ortam Ses Düzeyi#
+5191 Yerin altından gelen tekinsiz seslerin düzeyini ayarlar.#
+5192 Çevre Ses Düzeyi#
+5193 Akan suyun ve lavın ses düzeyini ayarlar.#
+5194 Bildirim Ses Düzeyi#
+5195 Seslenmelerin, sohbet iletilerinin, beceri artışı ve seviye atlama bildirimlerinin ses düzeyini ayarlar.#
+5196 Müzik Ses Düzeyi#
+5197 Oyun müziğinin ses düzeyini ayarlar.#
+5198 Seçenekler#
+5199 Mini Harita İşaretleri#
+5200 Mini haritaya konan işaretlerin sesini açar ya da kapatır.#
+5201 Oyuncunun Canavar Sesleri#
+5202 İnsan olmayan bir karakterle oynarken ara sıra canavar homurtuları çıkarmanı açar ya da kapatır.#
+5203 Arka Planda Ses#
+5204 Oyun penceresi arka plandayken de sesleri çalar.#
+
+5205 Düzen#
+5206 - ATANMAMIŞ -#
+5207 Atamalar#
+5208 Oyuncu #
+5209 Oyuncu#
+5210 Kontrollerini değiştirmek istediğin oyuncuyu seç.#
+5211 Cihaz#
+5212 Bu oyuncu için bir oyun kolu seç.#
+5213 Profil#
+5214 Bu oyuncu için hazır bir tuş düzeni seç.#
+5215 Atamalar#
+5216 Oyun kolunun tuş atamalarını değiştirir.#
+5217 Fare ve Klavye#
+5218 Fare Hassasiyeti#
+5219 Fare hareketinin kamerayı ne hızla çevireceğini ayarlar.#
+5220 Envanterde Kısayol Tuşları#
+5221 Envanterdeki eşyaları klavyenin kısayol tuşlarıyla kısayol çubuğuna atamanı sağlar.#
+5222 Fareyi Ters Çevir#
+5223 Farenin yukarı aşağı hareketini tersine çevirir.#
+5224 Fare Yumuşatma#
+5225 Farenin hareketini birkaç kareye yayarak yumuşatır.#
+5226 Etkileşimde Nişan Yardımı#
+5227 Kapatırsan nesneleri tam imleçle hedeflemen gerekir ve etkileşim baloncukları çıkmaz.#
+5228 Oyun Kolu Ayarları#
+5229 Modern#
+5230 Klasik#
+5231 Kısayol Çubuğu Düzeni#
+5232 Modern: Düğme basılı tutularak kullanılan 3x3 yuva. Klasik: Daha basit kontrollü, yan yana 10 yuva.#
+5233 Dönüş Hassasiyeti X#
+5234 Dönmek için kullanılan çubuğun yatay hassasiyetini ayarlar.#
+5235 Dönüş Hassasiyeti Y#
+5236 Dönmek için kullanılan çubuğun dikey hassasiyetini ayarlar.#
+5237 Kamerayı Ters Çevir X#
+5238 Kameranın sağa sola bakışını tersine çevirir.#
+5239 Kamerayı Ters Çevir Y#
+5240 Kameranın yukarı aşağı bakışını tersine çevirir.#
+
+5241 Genel#
+5242 Yayıncı Modu#
+5243 Yayıncıysan ve kişisel bilgilerin ifşa edilmesi ne demek biliyorsan bunu mutlaka aç.#
+5244 LAN lobisi kurarken kullanılacak port numarası. (Varsayılan: %d)#
+5245 LAN#
+5246 Port#
+5247 Platformlar Arası Oyun#
+5248 Platformlar Arası Oyun Açık#
+5249 Epic Online Services üzerinden öteki platformlarla oynamayı açar.#
+
+5250 Oyun Ayarları#
+5251 Açlık#
+5252 Açlık kapalıyken can kendiliğinden yenilenmez, yemek yemek oyuncuyu doğrudan iyileştirir.#
+5253 Minotor#
+5254 Belli bir süre geçince birçok katta minotor çıkmasını açar ya da kapatır.#
+5255 Rastgele Tuzaklar#
+5256 Katlara rastgele tuzak yerleştirilmesini açar ya da kapatır.#
+5257 Dost Ateşi#
+5258 Oyuncular birbirine ve müttefiklerine hasar verebilir.#
+5259 Zorlu Mod#
+5260 Bütün savaşları çok daha zor hâle getirir.#
+5261 Klasik Mod#
+5262 Açıkken oyun Baron Herx savaşından sonra biter.#
+5263 Ölümden Sonra Envanteri Koru#
+5264 Ölen oyuncu sonraki katta dirilince envanteri yanında kalır.#
+5265 Fazladan Can#
+5266 Oyuna seni bir kez ölümden kurtaran Can Kurtaran Muska ile başlarsın.#
+5267 Hileler#
+5268 Oyun sırasında hile kodlarının kullanılabilmesini açar ya da kapatır.#
+
+5269 YÜKSEK PUANLAR#
+5270 SIRALAMA#
+5271 Burada Yatıyor
+%s
+Toprağı Bol Olsun#
+5272 Yol Açın!
+%s
+Zaferle Geliyor!#
+5273 Eğilin!
+%s
+Artık Ebedî!#
+5274 Yaşasın!
+%s
+Baron Oldu!#
+5275 Selam Durun!
+%s
+Baron Oldu!#
+5276 Titreyin!
+%s
+Baron Oldu!#
+5277 XP:
+Altın:
+Zindan Katı:#
+5278 Öldürdüklerin:#
+5279 Süre:
+Puan:#
+
+5280  Gönüllü Zorluklar:#
+5281  Yok#
+5282 Hile yaptın.#
+5283 Modlarla oynadın.#
+5284 Arkadaşlarınla oynadın.#
+5285 Zorlu modda oynadın.#
+5286 Klasik modda oynadın.#
+5287 Meteliksizdin.#
+5288 Hiçbir şey yemedin.#
+5289 Et yemedin.#
+5290 Hiç okumadın.#
+5291 Hiç silah kullanmadın.#
+5292 Yalnızca menzilli silah kullandın.#
+5293 Aşırı hızlıydın.#
+5294 Çok hızlıydın.#
+5295 Ölünce eşyaların kaldı.#
+5296 Fazladan canın vardı.#
+5297 Lanetliydin.#
+5298 LVL %d %s %s#
+5299 %d/100
+%d
+%d#
+5300 STR#
+5301 DEX#
+5302 CON#
+5303 INT#
+5304 PER#
+5305 CHR#
+5306 Hiç puan yok.#
+5307 Puanlar indiriliyor...#
+5308 Yerel
+Tek Oyunculu#
+5309 Yerel
+Çok Oyunculu#
+5310 Dünya
+Günlük#
+5311 Dünya
+Tüm Zamanlar#
+5312 Kaydı Sil#
+5313 Silmek istediğine emin misin?
+"%s"#
+5314 Evet#
+5315 Hayır#
+5316 Önce silinecek
+puanı seç#
+5317 Tamam#
+
+5318 BAŞARIMLAR#
+5319 Kazanılan başarımlar: %d / %d (%d%%)#
+5320 Eğlenmek ve hava atmak için
+isteğe bağlı zorlukları tamamla#
+5321 Gizli başarımlar#
+5322 Gizli başarım#
+5323 %d başarım daha var...#
+5324 %d başarım daha var...#
+5325 Kazanıldı: %s#
+5326 Kazanıldı#
+5327 Kilitli#
+
+5328 Mesajlar#
+5329 Sohbet#
+5330 İletini buraya yaz...#
+5331 *** %s zaman aşımına uğradı ***#
+5332 *** %s oyundan atıldı ***#
+5333 *** %s oyundan ayrıldı ***#
+5334 *** ping süresi = %4d ms ***#
+5335 Lobi, ev sahibi tarafından
+kapatıldı.#
+5336 *** %s oyundan ayrıldı ***#
+5337 Lobiden
+atıldın.#
+5338 Lobiye katılınıyor...
+
+%ds#
+5339 Lobiye katılınıyor...
+
+%ds.#
+5340 Lobiye katılınıyor...
+
+%ds..#
+5341 Lobiye katılınıyor...
+
+%ds...#
+5342 Lobiye bağlanılamadı.#
+5343 Lobiye katılamadın.
+Platformlar arası oyunu açmalısın.#
+5344 Lobiye katılamadın.
+Oda kodu geçersiz.#
+5345 Şu adres bulunamadı:
+%s#
+5346 UDP soketi açılamadı.#
+5347 Lobiye katılamadın.#
+
+5348 Barbar#
+5349 Savaşçı#
+5350 Şifacı#
+5351 Haydut#
+5352 Gezgin#
+5353 Rahip#
+5354 Tüccar#
+5355 Büyücü#
+5356 Sırbilen#
+5357 Soytarı#
+5358 Zangoç#
+5359 Ninja#
+5360 Keşiş#
+5361 Çağırıcı#
+5362 Lanetli#
+5363 Cezbedici#
+5364 İksirci#
+5365 Makineci#
+5366 Cezalandırıcı#
+5367 Şaman#
+5368 Avcı#
+
+5369 İnsan#
+5370 İskelet#
+5371 Vampir#
+5372 Succubus#
+5373 Keçi Adam#
+5374 Otomaton#
+5375 Incubus#
+5376 Goblin#
+5377 Böceksi#
+
+5378 Açlık Kapalı#
+5379 Rastgele Minotor
+Kapalı#
+5380 Can Kurtaran
+Muska Açık#
+5381 Ölünce Eşya Kalır#
+5382 Rastgele Tuzak Kapalı#
+5383 Dost Ateşi Kapalı#
+5384 Klasik Son
+Açık#
+5385 Zorlu Mod
+Açık#
+5386 Hileler Açık#
+
+5387 BAŞARIMLAR KAPALI
+(MODLU)#
+5388 BAŞARIMLAR KAPALI
+(MODLU LOBİ)#
+5389 BAŞARIMLAR KAPALI#
+5390 BAŞARIMLAR AÇIK#
+
+5391 LOBİ AYARLARI#
+5392 Tercihler#
+5393 Davetliler#
+5394 Arkadaşlar#
+5395 Açık Lobi#
+6018 Oyuncu
+Sayısı#
+5396 %s ve
+%s atılacak!#
+5397 Şu oyuncu atılacak: %s.
+Emin misin?#
+5398 Tamam#
+5399 Geri Dön#
+5400 Evet#
+5401 Hayır#
+5402 Oyuncuyu At#
+5403 Bu oyuncuyu atmak istediğine
+emin misin? %s#
+
+5404 IRK SEÇİMİ#
+5405 Toprakbekçisi#
+5406 Kuzeydoğan#
+5407 Közdağlayan#
+5408 Çetinsoy#
+5409 Yücegözcü#
+5410 Kasvetocağı#
+5411 Alevçiçeği#
+5412 Yılantaşı#
+5413 Yelboyu#
+5414 Cenkkanı#
+5415 Değirmenyolu#
+5416 Güneşsapı#
+5417 Kilhöyük#
+5418 Fırtınabekçi#
+5419 Pazarçukur#
+5420 Gecetepesi#
+5421 Koykulesi#
+5422 Bileytürküsü#
+5423 Canavar ırkı
+yetenekleri yok#
+5424 Irk Bilgisini
+Gizle#
+5425 Irk Bilgisini
+Göster#
+
+5426 SINIF SEÇİMİ#
+5427 HP:
+MP:#
+5428 Dayanıklılık:
+Zorluk:#
+5429 Sınıf Bilgisini Gizle#
+5430 Sınıf Bilgisini Göster#
+5431 *** Başka bir sınıf önermeden önce %d saniye bekle. ***#
+5432 %s: Bize bir %s lazım.#
+
+5433 AD:#
+5434 Oyuncu %d için bir ad gir#
+5435 Oyun Ayarlarını Gör#
+5436 *** Grubuna bir sınıf önermek için [LB]'ye bas ***#
+5437 *** Grubuna bir sınıf önermek için [L]'ye bas ***#
+5438 *** Grubuna bir sınıf önermek için [L1]'e bas ***#
+5439 *** Grubuna bir sınıf önermek için [L1]'e bas ***#
+5440 Hazır#
+5441 KİLİTLİ#
+5442 Yeni oyuncular
+katılamaz#
+5443 OYUNCU %d#
+5444 Başlamak için Bas#
+5445 Oyun Kolunu Bağla#
+5446 Lütfen Bekle#
+5447 DAVET ET#
+5448 Davet Etmek İçin Tıkla#
+5449 MÜSAİT#
+5450 Oyuncunun
+katılması bekleniyor#
+5451 *** %s oyuna katıldı ***#
+5452 Hazır!#
+5453 Hazır Değil#
+5454 Bu lobiden ayrılmak
+istediğine emin misin?#
+5455 Evet#
+5456 Hayır#
+5457 Lobinin herkese açık adı.#
+5458 Yerel Lobi#
+5459 Kablosuz Lobi#
+5460 LAN Lobisi#
+5461 Çevrimiçi Lobi (Epic)#
+5462 Çevrimiçi Lobi (Steam)#
+5463 Çevrimiçi Lobi#
+5464 LAN adresi#
+5465 Oda kodu#
+5466 Kablosuz lobi açıldı.#
+5467 LAN sunucusu kuruldu.#
+5468 Lobi Steam üzerinden kuruldu.#
+5469 Lobi Epic Online üzerinden kuruldu.#
+5470 Kablosuz lobiye katıldın.#
+5471 LAN sunucusuna katıldın.#
+5472 Steam üzerinden lobiye katıldın.#
+5473 Epic Online üzerinden lobiye katıldın.#
+5474 Oyun kolunu Oyuncu %d için kullanmak istiyorsan kolda A'ya bas,
+yalnızca fare ve klavye kullanacaksan buraya tıkla
+
+
+
+#
+5475 Oyun kolunu kullanmak istiyorsan kolda A'ya bas,
+yalnızca fare ve klavye kullanacaksan buraya tıkla
+
+
+
+#
+5476 OYUN KOLU ATA#
+5477 O%d#
+
+5478 Özel lobi#
+5479 [MODLU]#
+5480 Lobiye katılamadın.
+Lobide mod kullanılıyor.#
+5481 Lobiye katılamadın.
+Lobi kilitli.#
+5482 Tamam#
+5483 Lobi listesi alınıyor...#
+5484 İptal#
+5485 ÇEVRİMİÇİ LOBİLER#
+5486 Süzgeçler#
+5487 Katılınamayanlar#
+5488 Yalnızca arkadaşlar#
+5489 Başarımlar açık#
+5490 Hileler açık#
+5491 Dost ateşi açık#
+5492 Minotorlar açık#
+5493 Açlık açık#
+5494 Rastgele tuzak açık#
+5495 Zorlu mod#
+5496 Klasik mod#
+5497 Ölünce eşyalar kalır#
+5498 +1 Can#
+
+5500 Hileler#
+5501 Dost ateşi#
+5502 Minotorlar#
+5503 Açlık#
+5504 Tuzaklar#
+5505 Zorlu#
+5506 Klasik#
+5507 Eşyalar kalır#
+5508 +1 Can#
+5509 Yok#
+5510 Ad:#
+5511 Ayarlar:#
+5512 Lobi Bilgisi#
+5513 ÇEVRİMİÇİ#
+5514 Epic Online'a bağlanılamadı
+Çevrimiçi oynayamazsın.#
+5515 Tamam#
+5516 KABLOSUZ#
+5517 LAN#
+5518 Bağlanılacak IP adresini gir.#
+5519 Bağlanmak istediğin lobinin kodunu gir.#
+5520 IP adresini gir...#
+5521 Oda kodunu gir...#
+5522 Bağlan#
+5523 İptal#
+5524 Lobi
+Kodunu Gir#
+5525 IP
+Adresini Gir#
+5526 Önce katılacağın lobiyi seç.#
+5527 Lobiye Katıl#
+5528  Lobi Adı#
+5529  Lobi Adı (%d gizli)#
+5530  Oyuncu#
+5531  Sürüm#
+5532  Ping#
+5533 Süzgeç Ayarları#
+5534 Platform
+Arası#
+
+5535 ÖĞRETİCİLER#
+5536 Maceracılık becerilerini öğreten ve sınayan 10 zorluğun üstesinden gel,
+zindana hazırlan.#
+5537 Deneme#
+5538 En İyi Süre#
+5539 Merkez#
+5540  Denemeler Salonu#
+5541  Deneme 1: Zindanın Temelleri ve Yakın Dövüş#
+5542  Deneme 2: Yaylar, Oklar ve Fırlatılan Silahlar#
+5543  Deneme 3: Zindan Tuzakları, Kazıklar ve Kayalar#
+5544  Deneme 4: Yiyecekler, Değer Biçme ve Lanetler#
+5545  Deneme 5: Büyü, Büyü Kitapları ve Büyü Yapma#
+5546  Deneme 6: Gizlenme ve Gizli Saldırılar#
+5547  Deneme 7: Yoldaş Toplama ve Emirler#
+5548  Deneme 8: İksirler ve Simya#
+5549  Deneme 9: Tamircilik#
+5550  Deneme 10: Tüccarlar ve Dükkânlar#
+5551  Toplam Bitirme Süresi#
+5552 Deneme
+İlerlemesini Sıfırla#
+5553 En iyi sürelerini sıfırlamak
+istediğine emin misin?#
+5554 Evet#
+5555 Hayır#
+5556 Bölüme Gir#
+5557 Önce başlayacağın bölümü seç.#
+5558 Tamam#
+5559 OYNA#
+5560 ÖĞRETİCİLER#
+5561  
+DEVAM#
+5562  
+YENİ#
+5563 Epic lobisi kuruluyor...#
+5564 Epic lobisi kurulamadı.#
+5565 Epic lobisi kurulamadı.
+
+Daha sonra yeniden dene.#
+5566 Steam lobisi kuruluyor...#
+5567 Steam lobisi kurulamadı.#
+5568 Lobi kurulamadı:
+Çevrimiçi oynayamazsın.#
+5569 Öteki platformlardakiler de katılsın diye
+Epic Online üzerinden mi kurulsun?#
+5570 %hu portunda UDP soketi
+açılamadı.#
+
+5571 Tek başına ya da bölünmüş ekranda
+2-%d kişiyle oyna#
+5572 Kablosuz bağlantıyla
+2-%d kişilik oyun kur#
+5573 Yerel ağda (LAN)
+2-%d kişilik oyun kur#
+5574 İnternet üzerinden
+2-%d kişilik oyun kur#
+5575 İnternet üzerinden
+2-%d kişilik oyun kur (kapalı)#
+5576 Çok oyunculu bir oyuna katıl#
+5577 YENİ MACERACI#
+5578 Yerel Macera#
+5579 Kablosuz
+Oyun Kur#
+5580 LAN Oyunu Kur#
+5581 Çevrimiçi Oyun Kur#
+5582 Lobi Listesi#
+
+5583 Barony zorlu bir oyundur.
+Önce öğreticiyi oynamak ister misin?#
+5584 Evet#
+5585 Hayır#
+5586 Öğreticileri Oyna
+menüsünde bulabilirsin.#
+5587 Tamam#
+5588 Bu kaydı silmek istediğine
+emin misin? "%s""#
+5589 Uyarı: Bu kayıt modlu!
+Şu anda yüklü mod yok.
+
+Devam edersen kaydın bozulabilir.
+
+Bu kaydı yüklemek istediğine
+emin misin? "%s"#
+5590 Uyarı: Bu kayıt modsuz!
+Şu anda %d mod yüklü.
+
+Devam edersen bu kayıtta başarım kazanamayabilirsin.
+
+Bu kaydı yüklemek istediğine
+emin misin? "%s"#
+5591 İptal#
+5592 Bu kaydı yüklemek istediğine
+emin misin? "%s"#
+5593 O%d
+Sv%d#
+5594 Sv%d#
+5595 Uyumlu bir kayıt bulunamadı.#
+5596 Tek Oyunculu#
+5597 Çevrimiçi %do (o1)#
+5598 Çevrimiçi %do (o%d)#
+5599 Yerel Ağ %do (o1)#
+5600 Yerel Ağ %do (o%d)#
+5601 Bölünmüş Ekran %do#
+5602 MACERAYA DEVAM ET#
+5603 Yerel Oyunlar#
+5604 Ağ Oyunları#
+5605 Kaydı Sil#
+5606 Önce silinecek kaydı seç.#
+5607 Tamam#
+5608 Zindana Gir#
+5609 Önce yüklenecek kaydı seç.#
+
+5610 MACERA ARŞİVİ#
+5611 BAŞARIMLAR#
+5612 ANSİKLOPEDİ#
+5613 YÜKSEK PUANLAR#
+5614 SIRALAMA#
+5615 HİKÂYENİN BAŞI#
+5616 EMEĞİ GEÇENLER#
+5617 ANA MENÜYE DÖN#
+
+5618 Genel#
+5619 Görüntü#
+5620 Ses#
+5621 Kontroller#
+5622 Çevrimiçi#
+5623 Oyun#
+5624 AYARLAR#
+5625 Varsayılanlara
+Dön#
+5626 Vazgeç
+ve Çık#
+5627 Değişikliklerden vazgeçmek
+istediğine emin misin?#
+5628 Evet,
+Vazgeç#
+5629 İptal#
+5630 Onayla
+ve Çık#
+5631 Bazı ayarlar Barony'yi yeniden
+başlatınca geçerli olur.#
+5632 Tamam#
+
+5633 Ölmek istediğine emin misin?
+Bunun dönüşü yok.#
+5634 Canına Kıy#
+5635 İptal#
+5636 Oyundan çekiliyor musun?
+Bu karakter temelli kaybolacak.#
+5637 Tamam#
+5638 İptal#
+5639 Yeniden başlamak istediğine emin misin?
+Bu macera sonsuza dek kaybolacak.#
+5640 Bu denemeye baştan başlamak
+istediğine emin misin?#
+5641 Baştan Başla#
+5642 İptal#
+5643 Denemeler Salonu'na dönmek
+istediğine emin misin?#
+5644 Denemeler Salonu'nu sıfırlamak
+istediğine emin misin?#
+5645 Tamam#
+5646 İptal#
+5647 Bu zindan katından önceki
+bütün ilerlemen kaydedilecek.#
+5648 Ana menüye dönmek
+istediğine emin misin?#
+5649 Menüye Çık#
+5650 İptal#
+
+# quit messages
+
+5700 Gidiyorsun, öyle mi?
+Defol o zaman, bir daha da gelme!#
+5701 İyi be, tamam#
+5702 Asla!#
+5703 Yaramaz goblincikler
+minik kalbini mi kırdı?#
+5704 Evet#
+5705 Hayır#
+5706 İptal et bütün planlarını.
+Beklerim.#
+5707 Çok beklersin#
+5708 Peki#
+5709 Zaten o lich'i öldüremezdin.#
+5710 Haklısın#
+5711 Öyle mi?#
+5712 Kaybettin diye mi kızdın?
+Biraz pratik yap!#
+5713 Köpürdüm#
+5714 Tamam#
+5715 Gnomlar sana gülüyor!
+Bunu yanlarına mı bırakacaksın?#
+5716 Evet :(#
+5717 Yok artık!#
+5718 Şimdi gitme! Köşeyi dönünce
+kaya tuzağı var!#
+5719 Ezsin beni#
+5720 Sağ ol ya#
+5721 Ayıp laf ettiğini
+annene söylerim.#
+5722 Kaka#
+5723 Dur, yapma#
+5724 Lütfen gitme!
+Daha yağmalanacak hazineler var!#
+5725 Bana ne#
+5726 Ganimet!#
+5727 Dua et de minotoru
+gerçek hayatta çağıramıyorum.#
+5728 Yazık olmuş#
+5729 Haklısın#
+5730 Zehir gibi bir inceleme yazmaya mı?#
+5731 ... evet#
+5732 Ne alaka!#
+5733 Ben de olsam giderdim.
+Bu oyun Minecraft'ın aynısı.#
+5734 sjsjsj#
+5735 Ayıp oluyor#
+5736 Peki, anlaşıldı.
+Yarın beni burada bulursan ne âlâ.#
+5737 Aman be#
+5738 Canımsın!#
+5739 Şimdi bırakma, bir sonrakinde
+kesin kazanıyordun.#
+5740 Yalan atma#
+5741 Sahi mi?#
+5742 Ödlek bir maceracı
+tam şu anda bırakırdı.#
+5743 Ödlek vakti#
+5744 Değilim!#
+5745 Bir maceracı mahsur kaldı,
+yardımını bekliyor!#
+5746 Kime ne#
+5747 Varım!#
+5748 "Efendim?" diyen oyunu bırakır.#
+5749 Efendim?#
+5750 Yemezler#
+5751 Bırakamazsın.
+Blöf yapıyorsun.#
+5752 Görürsün#
+5753 Yakaladın#
+5754 Bir şey daha de,
+seni bu oyundan atarım.#
+5755 Bir şey#
+5756 ...#
+
+5757 Görüntü düzgün mü?
+%llu...#
+5758 Evet#
+5759 Hayır#
+
+5760 Başlamak için Bas#
+5761 OYUNA DÖN#
+5762 OYUN KOLU ATA#
+5763 ANSİKLOPEDİ#
+5764 BAŞARIMLAR#
+5765 AYARLAR#
+5766 CANINA KIY#
+5767 OYUNDAN ÇEKİL#
+5768 OYUNU YENİDEN BAŞLAT#
+5769 DENEMEYİ TEKRARLA#
+5770 DENEMELERE DÖN#
+5771 ANA MENÜYE ÇIK#
+5772 MASAÜSTÜNE ÇIK#
+5773 OYNA#
+5774 OYNA#
+5775 MODLU OYNA#
+5776 MODLARI KALDIR#
+5777 MACERA ARŞİVİ#
+5778 AYARLAR#
+5779 EDİTÖR#
+5780 ÇIK#
+
+5781 BAŞARIMLAR KAPALI (MODLU LOBİ)#
+5782 BAŞARIMLAR KAPALI (MODLU)#
+5783 BAŞARIMLAR KAPALI (ESKİDEN MODLU LOBİ)#
+5784 BAŞARIMLAR KAPALI#
+5785 BAŞARIMLAR AÇIK#
+
+5786 Çevrimiçi: ... #
+5787 Çevrimiçi: %d #
+
+5788 Oyunun ağ bağlantısı koptu.#
+5789 Oyunun ağ bağlantısı koptu.
+
+Bağlantını yeniden kurup daha sonra tekrar dene.#
+5790 Oyunun ağ bağlantısı koptu.
+
+Bu zindan katına kadarki bütün ilerlemen kaydedildi.
+
+Bağlantını yeniden kurup daha sonra tekrar dene.#
+5791 Ağ bağlantısı
+koptu.#
+
+5792 Öldün.#
+5793 Grubunuzdan sağ kalan yok.#
+5794 Bilinmeyen#
+5795 Canavar#
+5796 Eşya#
+5797 İhanet#
+5798 Soygun Girişimi#
+5799 İzinsiz Giriş#
+5800 Ok Tuzağı#
+5801 Ayı Kapanı#
+5802 Kazık Tuzağı#
+5803 Büyü Tuzağı#
+5804 Bombalı Tuzak#
+5805 Kaya#
+5806 Lav#
+5807 Sıcak Su#
+5808 Çağrı#
+5809 Açlık#
+5810 Zehir#
+5811 Kanama#
+5812 Yanma#
+5813 Boğulma#
+5814 Tuhaf İksir#
+5815 Dipsiz Çukur#
+5816 Yakıtsızlık#
+5817 Çeşme#
+5818 Lavabo#
+5819 Simya#
+
+5820 Tanışmaya fırsat olmadı.#
+5821 Huzur içinde yat.#
+5822 Seni özleyeceğiz.#
+5823 Yeniden görüşene dek.#
+5824 Artık huzur içinde.#
+5825 Ölümüme yas tutmayın.#
+5826 Anılara karıştı.#
+5827 Sevgiyle anıyoruz.#
+5828 Anılarımızda uyuyor.#
+5829 Gitti ama unutulmadı.#
+5830 Ölüm nedeni: #
+
+5831 Hatandan ders al,
+sınavı tamamla!#
+5832 Grubun sonraki kata ulaşırsa
+yeniden dirilirsin.#
+5833 Yerel yüksek puanlardaki
+sıran: (%d)!#
+5834 Yerel yüksek puanlara
+giremedin.#
+
+5835 Kapat#
+5836 Salona Dön#
+5837 Ana Menü#
+5838 Baştan Başla#
+5839 Tamam#
+
+5840 Tebrikler, ilk öğreticiyi tamamladın!
+
+Şimdi Denemeler Salonu'ndasın,
+sana öğretecek ve seni sınayacak 9 deneme daha var.
+
+İstersen salonu gezip daha fazlasını öğren,
+istersen ana menüye dönüp macerana başla.#
+5841 Denemeler
+Salonu#
+5842 Ana Menüye
+Dön#
+5843 Oyun kolunu yeniden bağla, oyuncu: #
+5844 Lütfen oyun kolunu yeniden bağla.#
+5845 OYUN KOLUNU YENİDEN BAĞLA#
+
+5846 Platformlar arası oyunu açarsan Epic Games, Inc.
+üzerinden lobi kurabilir ve lobilere katılabilirsin.
+
+Kabul Et'e basarsan bu amaçla Steam profilindeki
+herkese açık bilgilerin Epic Games, Inc. ile
+paylaşılmasını kabul etmiş olursun.#
+
+5847 Çevrimiçi oynamak için cihazını Epic Games, Inc.'in
+sağladığı bir hesaba bağlamak ister misin?
+
+Kabul Et'i seçersen bu amaçla Nintendo konsolunla
+ilgili bazı bilgilerin Epic Games, Inc. ile
+paylaşılmasını kabul etmiş olursun.#
+
+5848 Çevrimiçi oyunu açarsan Epic Games, Inc. üzerinden
+çevrimiçi lobi kurabilir ve lobilere katılabilirsin.
+
+Kabul Et'e basarsan bu amaçla cihazınla ilgili
+bazı bilgilerin Epic Games, Inc. ile paylaşılmasını
+kabul etmiş olursun.#
+
+5849 Kabul Et#
+5850 Gizlilik
+İlkelerini Gör#
+5851 Reddet#
+
+5852 Yüklemek için en az 1 mod seç.#
+5853 Tamam#
+5854 Modu Kaldır#
+5855 Modu Yükle#
+5856 Yükleme Sırası: #
+5857 Modu Güncelle#
+5858 Steam Atölyesi#
+5859 Abonelikler alınıyor...#
+5860 İptal#
+5861 Ürünlerin alınıyor...#
+5862 Atölye ürünü bulunamadı.#
+5863 Yerel mod klasörleri yükleniyor...#
+5864 /mods/ klasöründe hiç klasör yok.#
+5865 MODLAR#
+5866 Yerel
+Modlar#
+5867 Steam
+Workshop#
+5868 Atölye
+Ürünlerim#
+5869 Bu menüden çıkmak istiyor musun?
+Yüklü modlar kaldırılacak.#
+5870 Evet#
+5871 Hayır#
+5872 
+Yüklü Modlar:
+#
+5873 Yerel Modlar:
+Atölye:
+Toplam:#
+5874 BAŞARIMLAR
+KAPALI#
+5875 BAŞARIMLAR
+AÇIK#
+5876 Not: Modlu dosyaların hepsi oyun
+başlamadan denetlenemez,
+başarımlar kapalı kalabilir.#
+5877 Kapat#
+5878 Modlu Oyunu
+Başlat#
+5879 Yeni Atölye
+Modu#
+5880 Atölyeye
+Göz At#
+5881 Atölyeyi
+Aç#
+5882 Topluluğun yaptığı modlara göz at, 'abone ol' ve
+indirip kullan.
+
+Barony açıkken abone olursan Steam'in indirmeye
+başlaması için oyunu kapatman gerekebilir.
+
+Oyunun sürümü: #
+5883 Atölye ürünlerin
+şimdi yeniden yüklenecek.#
+5884 Tamam#
+5885 İptal#
+5886 Boş Mod
+Klasörü Oluştur#
+5887 Barony'nin /mods/ klasöründe içi boş, düzeni hazır
+ve varsayılan preview.png dosyası olan yeni bir
+mod klasörü oluşturur.#
+5888 Yeni klasör için bir ad gir#
+5889 Onayla#
+5890 İptal#
+5891 Hata: Klasör adı
+ boş olamaz.#
+5892 Yeni klasör oluşturuldu:
+'%s'#
+5893 Hata: Bu adda bir klasör
+zaten var: '%s'#
+5894 Hata: Klasör yazılamadı:
+'%s'#
+5895 Başlık#
+5896 Açıklama#
+5897 ATÖLYE MODUNU GÜNCELLE#
+5898 YENİ ATÖLYE MODU#
+5899 Modun için /mods/ klasöründeki bir klasörü yükle.
+Dosyaları ve etiketleri sonra bu menüden değiştirebilirsin.#
+5900 Güncelleme gönderince ürünün oyun sürümü de değişir.
+Yeni klasör seçmek ya da etiketleri değiştirmek şart değil.#
+5901 Yüklenecek Klasör:#
+5902 Klasör seçilmedi#
+5903 Seç...#
+5904 Hata: Üst klasör
+"mods" olmalı.#
+5905 Hata: Klasör açılamadı:#
+5906 Başlık:#
+5907 Düzenle...#
+5908 Oluşturduktan sonra Steam Atölyesi sayfasından
+değiştirebilir, daha uzun yazabilirsin.#
+5909 Bu ürün için bir başlık gir#
+5910 Onayla#
+5911 İptal#
+5912 Var olan ürünleri Atölye
+sayfasından düzenleyebilirsin.#
+5913 Açıklama:#
+5914 Bu ürün için bir açıklama gir#
+5915 Var olan ürünleri Atölye
+sayfasından düzenleyebilirsin.#
+5916 Etiketler:#
+5917 Atölyede
+Yönet#
+5918 Modunun çoğu özelliğini doğrudan Atölye sayfasında
+görüp düzenleyebilirsin: HTML destekli daha uzun
+açıklama yazabilir, modu herkese açabilir ya da
+ekran görüntüleri ekleyebilirsin.
+
+Önizleme görselini ya da mod dosyalarını değiştirmek
+için oyundaki bu yükleme penceresini kullan.#
+5919 Atölyeyi
+Aç#
+5920 Atölye ürünlerin
+şimdi yeniden yüklenecek.#
+5921 Güncellemeyi
+Gönder#
+5922 Yeni Atölye
+Modunu Gönder#
+5923 Yeni dosya seçilmedi:
+Yalnızca etiketler ve sürüm değişecek.#
+5924 Yeni dosyalar yüklenecek,
+etiketler ve sürüm değişecek.#
+5925 Devam Et#
+5926 İptal#
+5927 Yükleme başlıyor#
+5928 Var olan ürün değiştiriliyor#
+5929 Ürün oluşturuluyor#
+5930 Güncelleme izni bekleniyor#
+5931 Başlık yazılıyor#
+5932 Açıklama yazılıyor#
+5933 Etiketler yazılıyor#
+5934 İçerik hazırlanıyor#
+5935 Not: preview.png görseli bulunamadı#
+5936 İlk yükleme.#
+5937 Ürün güncellendi.#
+5938 İçerik yükleniyor, biraz
+zaman alabilir.#
+5939 Yükleme zaman aşımına uğradı,
+yeniden deneniyor 1/3...#
+5940 Yükleme zaman aşımına uğradı,
+yeniden deneniyor 2/3...#
+5941 Yükleme zaman aşımına uğradı,
+yeniden deneniyor 3/3...#
+5942 Yükleme zaman aşımına uğradı,
+daha sonra tekrar dene.#
+5943 İçerik yüklendi!#
+5944 Bilinmeyen hata#
+5945 Bekleniyor#
+5946 Hata: Giriş yapılmamış.#
+5947 Hata: Yüklenecek içerik
+klasörü seçilmedi.#
+5948 Hata: İçerik klasörü
+okunamadı.#
+5949 Yükleme başlıyor#
+5950 Lütfen
+bekle#
+5951 Ürünü Gör#
+5952 Yeniden
+Yükle#
+5953 Hata kodu: #
+5954 ÖZEL ZORLUK#
+5955 Abone olduğun Atölye ürünü yok.#
+
+5956 Kuşan#
+5957 Bırak#
+5958 BÜYÜLER#
+5959 Sandık#
+5960 Hepsini Al#
+5961 Beceri Seviyesi:#
+5962 Bağlı Nitelik:#
+5963 Saldır#
+5964 Gizlen#
+5965 Büyü Yap#
+5966 Harita#
+5967 Günlük#
+5968 KARAKTER SAYFASI#
+5969 ALTIN#
+
+5970 Saldır#
+5971 Kullan#
+5972 Büyü Yap#
+5973 Savun#
+5974 Gizlen#
+5975 Karakter Durumu#
+5976 Oyunu Duraklat#
+5977 Büyü Listesi#
+5978 Beceri Sayfası#
+5979 Envanteri Kendiliğinden Sırala#
+5980 Yoldaşa Emir Ver#
+5981 Yoldaş Emirlerini Göster#
+5982 Sonraki Yoldaşa Geç#
+5983 Haritayı Aç#
+5984 Günlüğü Aç#
+5985 Mini Haritayı Aç/Kapat#
+5986 Kısayol Sola#
+5987 Kısayol Sağa#
+5988 Kısayol Yukarı / Seç#
+5989 Kısayol Aşağı / İptal#
+5990 Sonraki Etkileşim#
+5991 Önceki Etkileşim#
+5992 Eşya İpucunu Genişlet#
+5993 Hızlı Dön#
+5994 Sohbet#
+5995 İleri Git#
+5996 Sola Git#
+5997 Geri Git#
+5998 Sağa Git#
+5999 Sola Dön#
+6000 Sağa Dön#
+6001 Yukarı Bak#
+6002 Aşağı Bak#
+6003 Ekran Görüntüsü#
+6004 Kısayol Yuvası 1#
+6005 Kısayol Yuvası 2#
+6006 Kısayol Yuvası 3#
+6007 Kısayol Yuvası 4#
+6008 Kısayol Yuvası 5#
+6009 Kısayol Yuvası 6#
+6010 Kısayol Yuvası 7#
+6011 Kısayol Yuvası 8#
+6012 Kısayol Yuvası 9#
+6013 Kısayol Yuvası 10#
+
+6014 Standart#
+6015 Uzman#
+6016 Klasik#
+6017 Minimal#
+#6018 was missed earlier, so it is used.
+
+6019 Kısayol Çubuğunu Doldur#
+6020 Müzikleri Önceden Yükle#
+6021 Müziklerin takılmadan çalmasını sağlar ama daha çok bellek kullanır. (Oyun yeniden açılınca uygulanır)#
+6022 Özel Gün Temaları#
+6023 Bayram Havası#
+6024 Özel gün temalarını istediğin gibi aç ya da kapat. Peh, palavra!#
+6025 Emeği Geçenler#
+6026 Göster#
+6027 Özel gün içeriğinde emeği geçenleri gösterir.#
+6028 Sonraki
+Sayfa#
+6029 Kapat#
+
+# Scarony Barony Credits:
+
+6030 caves00 - Among Us by Myuu
+caves01 - Fatal Shrine by Myuu
+caves02 - Tormented Souls by Myuu
+citadel00 - Evil Returns by Myuu
+citadel01 - Friday the 13th by Myuu
+citadel02 - October 31st by Myuu#
+
+6031 endgame - The Order's Theme by Myuu
+herxboss - Soul Rail by Myuu
+intermission - Echo by Myuu
+intro - Ghost Town by Myuu
+intro01 - Countdown by Myuu
+intro02 - Untold Secrets by Myuu#
+
+6032 labyrinth00 - Final Showdown by Myuu
+labyrinth01 - Living in the Dark by Myuu
+labyrinth02 - Silent Turmoil by Myuu
+library - Countdown by Myuu
+mines00 - Look Out by Myuu
+mines01 - Haunted House by Myuu#
+
+6033 mines02 - Nebula by Myuu
+mines03 - Strange Vision by Myuu
+mines04 - The Crypt by Myuu
+minetown - Haunted By Screams by Myuu
+minotaur00 - Run! by Myuu
+minotaur01 - Cornered by Myuu#
+
+6034 ruins00 - You're Next by Myuu
+ruins01 - Into the Depths by Myuu
+ruins02 - The Backrooms by Myuu
+sanctum - Metamorphosis by Myuu
+shop - Carnival Freaks by Myuu
+swamp00 - Poltergeist by Myuu#
+
+6035 swamp01 - Abyss by Myuu
+swamp02 - Danger by Myuu
+swamp03 - Growing Shadows
+temple - Extinction by Myuu#
+
+# Merry Barony credits:
+
+6036 caves00 - Sleigh Bells by Myuu
+caves01 - Deck the Halls by Myuu
+caves02 - Snow Wonders by Myuu
+citadel00 - Jingle Bells by Myuu
+citadel01 - Underneath the Christmas Tree by Myuu
+citadel02 - God Rest Ye Merry Gentlemen by Myuu#
+
+6037 endgame - Disintegrating by Myuu
+escape - Deck the Halls by Myuu
+hell00 - Deck the Halls by Myuu
+hell01 - Santa's Tricks by Myuu
+hell02 - Winter Trouble by Myuu
+herxboss - Krampus is Here by Myuu#
+
+6038 intermission - Disintegrating by Myuu
+introduction - Disintegrating by Myuu
+labyrinth00 - Ice Land (Part 1) by Myuu
+labyrinth01 - Holiday Macabre by Myuu
+labyrinth02 - Disintegrating by Myuu
+library - Santa's Tricks by Myuu#
+
+6039 mines00 - Sleigh Bells by Myuu
+mines01 - God Rest Ye Merry Gentlemen by Myuu
+mines02 - Silent Night by Myuu
+mines03 - Carol of the Bells by Myuu
+mines04 - Angels We Have Heard on High by Myuu
+minetown - Underneath the Christmas Tree by Myuu#
+
+6040 minotaur00 - Krampus is Here by Myuu
+minotaur01 - Deck the Halls by Myuu
+ruins00 - Ice Land (Part 2) by Myuu
+ruins01 - Winter Trouble by Myuu
+ruins02 - Snow Wonders by Myuu
+sanctum - Krampus is Here by Myuu#
+
+6041 shop - Sleigh Bells by Myuu
+swamp00 - Jingle Bells by Myuu
+swamp01 - Rudolph the Red Nosed Reindeer by Myuu
+swamp02 - Dance of the Sugar Plum Fairy by Myuu
+swamp03 - What Child is This by Myuu
+temple - Santa's Tricks by Myuu#
+
+6042 underworld00 - Ice Land (Part 1) by Myuu
+underworld01 - Deck the Halls by Myuu
+underworld02 - Winter Trouble by Myuu
+intro - God Rest Ye Merry Gentlemen by NaturesEye#
+
+6043 Şu anda özel gün teması yok.#
+
+6044 Seslen#
+6045 Eşya İt#
+6046 Ürpert#
+6047 Musallat Ol#
+6048 İt#
+6049 Çarkı Göster#
+6050 İZLE#
+6051 HAYALET OLARAK DOĞ#
+6052 Grubunuzdan sağ kalan yok...#
+6053 KURALLARI ÖZELLEŞTİR#
+6054 ÖZEL SEED#
+6055 Seed adını gir...#
+6056 Yok#
+6057 Burada Yatıyor
+%s
+Ölüm nedeni: %s#
+6058 Meteliksiz modu açık: Altın toplayamazsın!#
+6059 Meteliksiz modu kapalı: Altın toplayabilirsin.#
+6060 Bu kayıt Meteliksiz başarımı için uygun değil. Sıfırlamak için oyunu yeniden başlat.#
+6061 Dünya sıralamasına bağlanılamadı.
+Daha sonra tekrar dene.#
+6062 İlk 100#
+6063 Yakınımda#
+6064 Kazanan#
+6065 Kaybeden#
+6066 En İyi Puan#
+6067 En İyi Süre#
+6068 Tek Kişi#
+6069 Birlikte#
+6070 İnsan#
+6071 Canavar#
+6072 Normal#
+6073 Zorlu#
+6074 Süzgeci
+Uygula#
+6075 Hisar#
+6076 Klasik#
+6077 Cehennem#
+6078 Sıralama Süzgeçleri#
+6079 Sıralama
+Süzgeçleri#
+6080 Derinlik#
+6081 Taklitçinin kapağı açıldı!#
+6082 Dur! O sandık değil, taklitçi!#
+6083 Taklitçiyi kilitledin!#
+6084 Taklitçi ana anahtarından kaçtı!#
+6085 Taklitçi eşyanı yedi: %s!#
+6086 %s seni zehirliyor!#
+6087 Hey! %s eşyanı çaldı: %s!#
+6088 Neyse ki gözlük seni korudu!#
+6089 Gözlüğün seni patlamadan korudu!#
+6090 Gözlük hiçbir işe yaramıyor!#
+6091 *öhö öhö*#
+6092 Şapkanın altında piştin!#
+6093 ATK#
+6094 AC#
+6095 PWR#
+6096 RES#
+6097 RGN#
+6098 WGT#
+6099 Hata: Kayıt yüklenemedi: "%s".
+Hata kodu: %d
+
+Bu kayıt için gereken DLC'nin
+yüklü olduğu doğrulanamadı.
+
+DLC'nin düzgün yüklendiğine bak,
+sonra oyunu yeniden açıp tekrar dene.#
+6100 Sendeki kaydın gerektirdiği DLC'nin
+yüklü olduğu doğrulanamadı.#
+6101 Ödül avını tamamladın, kazancın %d altın!#
+6102 Ödül avını tamamlayamadın.#
+6103 Etki Çarpanı:#
+6104 %s okunla gafil avlandı!#
+6105 %s okunla gafil avlandı!#
+6106 / 100 XP#
+6107 XP#
+6108 Bu sıralamada henüz puanın 
+yok, bu yüzden yakınındakiler 
+gösterilemiyor.#
+6109 Not: Bu yarış yakında bitiyor!
+Sıralamaya girmek için
+süre dolmadan tamamla!#
+6110 Tek Haklı
+Yarış#
+6111 Sınırsız
+Yarış#
+6112 Etkinlik
+Yarışı#
+6113 Bağlantı denetleniyor#
+6114 Yarışlar yüklenemedi.
+Daha sonra tekrar dene.#
+6115 Yarış yüklenemedi.
+Daha sonra tekrar dene.#
+6116 Etkinlik güncelleniyor.
+Birkaç dakika sonra tekrar dene.#
+6117 Yarışlar şu anda
+açık değil.#
+6118 Sonraki
+Etkinlik:#
+6119 SEED ETKİNLİKLERİ#
+6120 Sıralamaya girmek için tek
+şansın var! Yalnızca yerel oyun.#
+6121 Her hafta belirlenen zindanlar!
+Tek ya da çok oyunculu.#
+6122 Her hafta sonu değişik kurallar!
+Tek ya da çok oyunculu.#
+6123 Kayıtlar birbirini tutmuyor.
+LID farklı.#
+6124 Katıldığın lobide seçtiğin
+yarış oynanmıyor.#
+6125 Bu yarıştaki hakkını kullandın!
+
+Yarışı yeniden oynayabilirsin ama
+sıralamadaki yerin değişmez.
+
+Yine de yeniden oynamak ister misin?#
+6126 Bu yarışı yeniden oynamak için 
+Myths & Outcasts DLC'si gerekiyor!
+
+
+#
+6127 Bu yarışı yeniden oynamak için
+Legends & Pariahs DLC'si gerekiyor!
+
+
+#
+6128 Sıralama Güncellendi!#
+6129 Lobiye katılamadın.
+Seçtiğin yarış ev sahibininkiyle
+aynı değil.#
+6130 Lobiye katılamadın.
+Yarışlara sonradan
+katılınamıyor.#
+6131 Seed etkinliklerine başlamadan
+önce modları kaldırman gerekiyor.#
+6132 Bu lobiye katılmadan önce
+modları kaldırman gerekiyor.#
+6133 Bu kaydı yüklemeden önce
+modları kaldırman gerekiyor.#
+6134 
+Sıralamada yeni bir yere çıktın:
+%s
+Tebrikler!#
+6135 Bu yarışta sınıf
+değiştirilemez!#
+6136 Bu yarışta ırk
+değiştirilemez!#
+6137 BAŞARIMLAR KAPALI
+(YARIŞ ETKİNLİĞİ)#
+6138 BAŞARIMLAR KAPALI (YARIŞ ETKİNLİĞİ)#
+6139 Yarış Etkinliği!#
+# Audio speaker mode settings
+6140 Hoparlör Düzeni#
+6141 Varsayılan#
+6142 Ham#
+6143 Mono#
+6144 Stereo#
+6145 Quad#
+6146 Surround Ses#
+6147 5.1 Surround Ses#
+6148 7.1 Surround Ses#
+6149 7.1.4 Surround Ses#
+6150 Kullandığın hoparlör düzenini seç.#
+6151 Bu süzgeçle puan bulunamadı.
+Daha çok sonuç görmek için
+başka süzgeçler dene.#
+6152 yarışı kaybetti.#
+6153 Yarış#
+6154 Yarışın Gidişatı#
+6155 Grubun Öldürdükleri#
+6156 Yarış Tamamlandı!#
+6157 Kırılan Mobilya#
+6158 Ayrıntılar:#
+6159 Irk:#
+6160 Sınıf:#
+6161 Hepsi#
+6162 Oyun Modu:#
+6163 Süren Etkinlik:#
+6164 Beceriler:#
+6165 Yol Açın!
+%s
+Kırıp Geçiyor!#
+6166 Titreyin!
+%s
+Can Alıyor!#
+6167 Burada çıkarsan tek hakkın
+kullanılmış sayılmaz.#
+6168 Şimdi çıkarsan oyun biter ve
+tek hakkının puanı bu olur.#
+6169 Yeni Seed Etkinlikleri Var!#
+6170 Katılmak için Seed Etkinlikleri
+menüsüne gir.#
+6171 Bu ırk ve sınıfla oynamak için
+"%s"
+başarımını kazan.#
+6172 
+Gereken Büyü: %d (%s)#
+6173 Zindan Katı:#
+6174 Sakinler#
+6175 Eşyalar#
+6176 Büyü#
+6177 Dünya#
+6178 Kodeks#
+6179 ÖNCEKİ MADDE: #
+6180 SONRAKİ MADDE: #
+6181 %d / %d#
+6182 İÇİNDEKİLER#
+6183 Yeni Madde!#
+6184 Başarımlar#
+6185 KAYITLAR#
+6186 TARİF TABLOSU#
+6187 KULLANIM İPUÇLARI#
+6188 AYRINTILAR#
+6189 İSTATİSTİKLER#
+6190 LVL #
+6191 HASAR TÜRLERİNİN ETKİSİ:#
+6192 YETENEKLER:#
+6193 ENVANTER:#
+6194 BİLGİ PUANIN#
+6195 ALFABEYE GÖRE SIRALA#
+6196 BİLİNMEYENLERİ GİZLE#
+6197 ATK:#
+6198 PWR:#
+6199 HP:#
+6200 AC:#
+6201 SPD:#
+6202 İNSANSI#
+6203 HAYVANSI HALK#
+6204 HAYVAN#
+6205 YAŞAYAN ÖLÜ#
+6206 İBLİS#
+6207 YAPAY VARLIK#
+6208 ELEMENT#
+6209 PUAN#
+6210 TAMAMLANAN#
+6211 ARAŞTIR#
+6212 DÜKKÂN TABELALARI#
+# breakables
+6213 kavanoz#
+6214 sepet#
+6215 tabut#
+6216 kafes#
+6217 vazo#
+6218 çuval#
+6219 lahit#
+6220 çömlek#
+6221 yük arabası#
+6222 palet#
+6223 kasa#
+6224 çadır#
+6225 kutsal emanet sandığı#
+6226 soğanlı bitki#
+6227 demir bakire#
+6228 el arabası#
+6229 kristal#
+6230 dolap#
+6231 kapsül#
+6232 fıçı#
+6233 kütük#
+6234 Bir %s fırladı, saklandığı yer: %s!#
+6235 Sel gibi bir su seni geriye savurdu!#
+6236 Üstüne yağ püskürdü!#
+6237 Üstüne magma püskürdü!#
+6238 %s kızgın magma püskürtüsüne tutuldu!#
+6239 %s kızgın magma püskürtüsüne tutuldu!#
+6240 %s aşındırıcı çamur püskürtüsüne tutuldu!#
+6241 %s aşındırıcı çamur püskürtüsüne tutuldu!#
+6242 Üstüne aşındırıcı çamur püskürdü!#
+6243 %s yağ püskürtüsüne tutuldu!#
+6244 %s yağ püskürtüsüne tutuldu!#
+6245 Ellerin kayganlaştı!#
+6246 Kalkanın parmaklarının arasından kaydı!#
+6247 KİLİTLİLER ÖNCE#
+6248 Bir %s fırladı!#
+6249 Iska!#
+6250 İSTATİSTİKLER (ZORLU)#
+6251 Ansiklopediyi Aç#
+6252 Yakındaki bir yarasa uyandı!#
+6253 %s fırladı, saklandıkları yer: %s!#
+6254 bir yarasanın dişlerinde kuruyana dek emildi.#
+6255 bir umacıdan ölesiye dayak yedi.#
+6256 Umacı#
+6257 Umacılar#
+6258 vurdu#
+6259 *homurtu*#
+6260 Bir Daedalus sunağı görüyorsun.#
+6261 Daedalus sunağı#
+6262 Daedalus sunağına dokun#
+6263 %s saldırırken canını yaktı!#
+6264 %s saldırırken canını yaktı!#
+6265 Gnomların müttefikleri korkudan sindi!#
+6266 Yeterli Bilgi Puanın yok.
+Başarım kazandıkça puan alırsın!#
+6267 Çıkış ortaya çıktı!#
+6268 İpi çekiyorsun...#
+6269 çan#
+6270 çan#
+6271 Çanı çal#
+6272 Çanın içine bir şey sıkışmış!#
+6273 Bu çan kırık!#
+6274 Ama hiçbir şey olmadı.#
+6275 Çan gümbürtüyle yere indi!#
+6276 Tepene çan düştü!#
+6277 çanına ot tıkandı.#
+6278 Çan#
+6279 Çanın tokmağı koptu!#
+6280 Çanın sesi sana can kattı, artan: %s!#
+6281 güç#
+6282 dayanıklılık#
+6283 çeviklik#
+6284 zihin gücü#
+6285 Minotor yaklaşıyor, acele et!#
+6286 Bir saldırıdan sıyrıldın!#
+6287 Saldırıdan sıyrıldın: %s!#
+6288 Dayanıklılığın eski hâline döndü.#
+6289 Çevikliğin eski hâline döndü.#
+6290 Zihin gücün eski hâline döndü.#
+6291 uçan ok#
+6292 uçan arbalet oku#
+6293 uçan taş#
+6294 Üstüne uçan şeyden sıyrıldın: %s!#
+6295 büyü#
+6296 mermi#
+6297 İp alev aldı!#
+6298 Çanın sesi seni canlandırdı!#
+6299 Lobi: Herkese Açık#
+6300 Lobi: Yalnız Arkadaşlar#
+6301 Lobi: Yalnız Davetliler#
+6302 gnom hırsız#
+6303 hırsızbaşı#
+6304 Silahı Efsunla#
+6305 Zırhı Efsunla#
+6306 Efsunlanacak eşyayı seç:#
+6307 Şu eşya efsunlanamaz:
+ %s.#
+6308 %s kutsamasının bir kısmını yitirdi.#
+6309 Sel gibi bir su seni önüne kattı!#
+6310 Hızlı Dönüş Hızı#
+6311 Hızlı Dön eyleminin seni ne hızla çevireceğini ayarlar.#
+6312 SIRT#
+6313 YÜZ#
+6314 BOYUN#
+6315 YÜZÜK#
+6316 Al#
+6317 Zaten Aldın#
+6318 Alınacak Eşya Yok#
+6319 YENİSİ:
+#
+6320 ŞİMDİKİ: #
+6321 EŞYALAR#
+6322 IRK#
+6323 SINIF#
+6324 YARDIM EŞYASI SEÇİMİ#
+6325 IRK SEÇİMİ#
+6326 SINIF SEÇİMİ#
+6327 YENİSİ: #
+6328 Yardım:#
+6329 Puan Kesintisi:#
+6330 Başarımlar:#
+6331 AÇIK#
+6332 KAPALI#
+6333 Irkı değiştirdiğin için
+sınıf seçimin sıfırlandı.#
+6334 Karakter Değiştirildi#
+6335 Değişiklikler oyuna yeniden
+başlanınca uygulanacak.#
+6336 %s oyuna yeniden başlanınca karakterini değiştirecek.
+(%s %s)#
+6337 Sunucuya gönderiliyor...#
+6338 Geçersiz Sınıf!#
+6339 Seni bekleyen macerayı kolaylaştırmak
+için en fazla dört hediye alabilirsin.
+
+Aldığın her Yardım puanı,
+grubun son puanını düşürür.#
+6340 YARDIM EŞYALARI#
+6341 Yardım aldın. (%d Puan)#
+6342 Yardım Eşyaları#
+6343 İlk kattaki Yardım Sunağı'ndan eşya alıp zorluğu ayarlayabilirsin.#
+6344 Yardım Eşyaları Açık#
+6345 Yardım Eşyaları açık#
+6346 Yardım Eşyaları kapalı#
+6347 Seni bekleyen macerayı kolaylaştırmak
+için en fazla dört hediye alabilirsin.
+
+Yardım Eşyaları oyun ayarlarında
+kapalı. Kullanmak için bu
+ayarı aç.
+
+#
+6348 Seni bekleyen macerayı kolaylaştırmak
+için en fazla dört hediye alabilirsin.
+
+Yardım Eşyaları oyun ayarlarında
+kapalı. Ev sahibinden bu
+ayarı açmasını iste.
+
+#
+6349 Yardım Eşyaları İste#
+6350 Oyun Ayarlarını Gör#
+6351 Sunağı şu anda başkası kullanıyor.#
+6352 Bir Yardım sunağı görüyorsun.#
+6353 Yardım sunağı#
+6354 Yardım sunağını kullan#
+6355 Karakterin oyuna yeniden başlanınca değişecek.
+(%s %s)#
+6356 Sunaktan %d Yardım puanı aldın.#
+6357 %s Yardım sunağından %d Yardım puanı aldı.#
+6358 Dryad#
+6359 Mantarımsı#
+6360 Semender#
+6361 Gremlin#
+6362 Dryadlar#
+6363 Mantarımsılar#
+6364 Semenderler#
+6365 Gremlinler#
+6366 vurdu#
+6367 vurdu#
+6368 vurdu#
+6369 vurdu#
+6370 *of...*#
+6371 *vırak*#
+6372 Selam sana, yiğit.#
+6373 Parrat soo skeba da.#
+6374 %s kilidini sıfırladın.#
+6375 %s kilidini etkinleştirdin.#
+6376 %s anahtarı sımsıkı sıkışmış!#
+6377 %s kilidini şu anda başkası kullanıyor.#
+6378 Kilidi etkinleştirdin, kullandığın: %s.#
+6379 %s kilidine uyan bir anahtarın yok.#
+6380 O düğmeye zaten basılmış.#
+6381 Düğmeye bastın.#
+6382 Düğmeye vurdun!#
+# lock types
+6383 taş#
+6384 ruh#
+6385 bronz#
+6386 demir#
+6387 gümüş#
+6388 altın#
+6389 kristal#
+6390 makine#
+6391 anahtar#
+6392 kilit#
+6393 düğme#
+6394 Bir %s kilidi görüyorsun.#
+6395 İçinde anahtar duran bir %s kilidi görüyorsun.#
+6396 Bir düğme görüyorsun.#
+6397 %s anahtarını kullan #
+6398 #
+6399 %s kilidini sıfırla#
+6400 %s kilidini etkinleştir#
+6401 Düğmeye bas#
+6402 (elinde %d tane)#
+6403 Demir kapının kilidi başka bir yerden açılıyor!#
+6404 Demir kapıyı açtın.#
+6405 Demir kapıyı kapattın.#
+6406 Demir kapıyı kapatınca kilitlendi!#
+6407 Demir kapı kilitli!#
+6408 Demir kapıyı kilitledin!#
+6409 Demir bir kapı görüyorsun.#
+6410 Büyün demir kapıyı yok etti!#
+6411 Demir kapıyı açtın!#
+6412 Demir kapıya vurdun!#
+6413 Demir kapı büyük bir gürültüyle açıldı!#
+6414 demir kapı#
+6415 Demir kapının kilidini açtın.#
+6416 Demir kapıyı kilitledin.#
+6417 Demir kapının kilidini açamadın.#
+6418 Bu demir kapı zaten kilitli değil.#
+6419 Gizemli bir koruma demir kapıyı sımsıkı tutuyor!#
+6420 Demir kapıyı kapat#
+6421 Demir kapıyı aç#
+6422 Becerin bu %s kilidini açmaya yetmiyor!#
+6423 Bu kilidin içinde zaten bir %s anahtarı var.#
+6424 Bu %s kilidi maymuncukla açılamaz!#
+6425 Ana anahtar bu kilide uymuyor!#
+6426 %s işe yaradı, %s kilidi etkinleşti!#
+6427 %s işe yaradı, %s kilidi sıfırlandı.#
+6428 %s kilidini maymuncukla açamadın.#
+6429 %s kilidi maymuncukla sıfırlanamıyor gibi.#
+6430 Bu %s kilidi zaten maymuncukla açılmış.#
+6431 Şarkının etkisi daha fazla uzatılamaz!#
+6432 %s zırhından delindi!#
+6433 %s zırhından delindi!#
+6434 %s darbeni savuşturdu!#
+6435 %s darbeni savuşturdu!#
+6436 %s sana vurdu ama darbeyi savuşturdun!#
+6437 %s sana vurdu ama darbeyi savuşturdun!#
+6438 Mikrofon#
+6439 Sesli sohbette kullanılacak mikrofon.#
+6440 Ses#
+6441 Mikrofon Kazancı#
+6442 Ses dengelendikten sonraki düzeyi ayarlar.#
+6443 Mikrofonu Dinle#
+6444 Bu ayarlarla kendi sesini dinlersin. Mikrofonun ses düzeyi sağda görünür.#
+6445 Ses Düzeyi#
+6446 Öteki oyuncuların sesinin düzeyini ayarlar.#
+6447 Bas Konuş#
+6448 Konuşmak için Sesli Sohbet tuşunu basılı tutarsın. Kapalıyken aynı tuş mikrofonunu açıp kapatır.#
+6449 Mikrofon açıldı.#
+6450 Mikrofon kapatıldı.#
+6451 Sesli Sohbet#
+6452 Sesimi Gönder#
+6453 Sesinin öteki oyunculara gitmesini açar ya da kapatır. Bunun için "Sesleri Duy" açık olmalı.#
+6454 Sesleri Duy#
+6455 Öteki oyuncuların sesini duymanı açar ya da kapatır.#
+6456 Susturuldu#
+6457 Ses Seviyeleri#
+6458 Uzaktan Duyma#
+6459 Oyuncuların sesi daha uzaktan duyulur. Kapatırsan uzaklık sesi daha çok kısar.#
+6460 Mikrofon Sesini Dengele#
+6461 Kısık sesleri yükseltir. Yüksek değerler arka plan gürültüsünü de artırır. %0 etkiyi kapatır.#
+6462 Ham Ses#
+6463 İşlenmiş#
+
+6464 Korundu!#
+6465 Koruman bir saldırıyı durdurdu!#
+6466 %s büyüne karşı korundu!#
+6467 %s büyüne karşı korundu!#
+6468 %s saldırına karşı korundu!#
+6469 %s saldırına karşı korundu!#
+6470 Koruman bir büyüyü durdurdu!#
+6471 Koruman üstüne uçan şeyi durdurdu: %s!#
+6472 Koruman şunu durdurdu: %s!#
+6473 Bedenini fiziksel hasara karşı korumaya aldın!#
+6474 Ruhunu zararlı büyülere karşı korumaya aldın!#
+6475 Kendini hem silahlara hem büyülere karşı korumaya aldın!#
+6476 Eklemlerine bir çeviklik geldi.#
+6477 Kasların güçle kabardı.#
+6478 Zihnin bilgece düşüncelerle doldu.#
+6479 Bedenin sertleşip dayanıklılık kazandı.#
+6480 Büyün, kutsal gazabını indirecek bir hedef arıyor!#
+6481 Bir müttefikin yerini öğrendin!#
+6482 Yakındaki bir sunağın yeri sana malum oldu.#
+6483 Yakındaki tehlikeler gözüne göründü!#
+6484 Yakındaki tehlikeler gözüne göründü!#
+6485 Yakındaki hazinelerin yeri zihninde beliriyor...#
+6486 Seni ayakta tutan yemek için şükrettin.#
+6487 Kefaret arayan başıboş bir ruhun peşine düştün.#
+6488 Umulmadık yerlerden bir nimet dilendin.#
+6489 Sana katılmaya gönüllü ruhları çağırdın!#
+6490 Koruman seni kayadan kurtardı!#
+6491 Koruman seni düşen çandan kurtardı!#
+6492 Koruman seni kazıklardan kurtardı!#
+6493 Bedenini sinsi tuzaklara karşı korumaya aldın.#
+6494 İlahi güçler seni hazineye götürüyor!#
+6495 Bir düşman gözüne göründü!#
+6496 Hedef bulamayınca büyünü geri çağırdın.#
+6497 İblisleri kovan kutsal sözleri söyledin!#
+6498 Büyünün hedefi yoktu!#
+6499 Büyü yap...#
+6500 Büyü yap, hedef: #
+6501 İptal#
+6502 Kanın her türlü kirliliğe karşı korunuyor!#
+6503 Büyün yarıda kesildi: %s!#
+6504 Büyü sürdürülemedi: %s.#
+6505 Kanındaki koruma sönüyor...#
+6506 Kanın soylu bir amaçla kaynıyor!#
+6507 Kanın normale döndü...#
+6508 Saldırıların kutsal ışıkla efsunlandı!#
+6509 Kutsal ışık saldırılarından silindi...#
+6510 %s kutsal bir darbe aldı!#
+6511 %s kutsal bir darbe aldı!#
+6512 Çalgıyı Değiştir#
+6513 Dönüştürülecek çalgıyı seç:#
+6514 Şu eşya değiştirilemez:
+ %s.#
+6515 %s dönüştü, yenisi:
+ %s!#
+6516 %s güçlendi!#
+6517 %s büzüşüp yok oldu!#
+6518 %s lanetinle iyice zayıfladı!#
+6519 %s büyünün etkisiyle afalladı!#
+6520 Büyü odağın güçlendi!#
+6521 Silahların zehirle kaplandı!#
+6522 %s lanetinle dize geldi!#
+6523 %s iradenin altında ezildi.#
+6524 Ortalığa kaygan bir yağ seli saldın!#
+6525 Ham büyü enerjisinden bir dalga saldın!#
+6526 %s zayıfladı!#
+6527 %s zayıfladı!#
+6528 Zayıf düştün!#
+6529 Silahlarındaki büyülü zehir uçup gitti.#
+6530 Büyü odağın normale döndü.#
+6531 %s seni zehirledi!#
+6532 %s seni zehirledi!#
+6533 %s zehirlendi!#
+6534 %s zehirlendi!#
+6535 Muska boynunda ılık ılık duruyor.#
+6536 Üstün başın yağ içinde!#
+6537 %s emrine boyun eğdi!#
+6538 Altın Bedeli:#
+6539 Altın yetmiyor#
+6540 Altının yetmiyor!#
+6541 Dönüştürülecek silahı seç:#
+6542 Dönüştürülecek eşyayı seç:#
+6543 Dönüştürülecek mücevheri seç:#
+6544 Dönüşeceği Şey:#
+6545 Metalurji#
+6546 Toprak Simyası#
+6547 Anahtar Döv#
+6548 Mücevher Döv#
+6549 Silahı Güçlendir#
+6550 Silahı Biçimlendir#
+6551 Oku Değiştir#
+6552 Mana yetmiyor#
+6553 Dönüştürdün: %s, kullandığın:
+ %s.#
+6554 %dG dönüştürdün,
+ kullandığın: %s.#
+6555 Mana Bedeli:#
+6556 Odağı Değiştir#
+6557 Bir boşluk sandığını uyandırdın!#
+6558 Sandık açıkken büyün işe yaramaz.#
+6559 Dur! O bir boşluk taklitçisi!#
+6560 Boşluğa gönderilecek eşyayı seç:#
+6561 Boşluğa Gönder#
+6562 Boşluğa gönderdin:
+ %s.#
+6563 Bu, boşluğa gönderilemez#
+6564 Boşluğa gönderilemez:
+ %s.#
+6565 Boşluğu şu anda başkası kullanıyor.#
+6566 Boşluk daha fazla eşya almıyor.#
+6567 Taklitçi boşluğa gönderdi: %s!#
+6568 Hortlak Kafatası#
+6569 Mini Taklitçi#
+6570 Hortlak Kafatasları#
+6571 Mini Taklitçiler#
+6572 vurdu#
+6573 ısırdı#
+6574 *takır tukur*#
+6575 *gıcırtı*#
+6576 %s et lanetine uğradı!#
+6577 Ruh taşıyan bir %s çağırdın!#
+6578 Burada çağırmaya yer yok!#
+6579 Ruh Silahı#
+6580 Ruhlandırılmış Eşya#
+6581 Alev Elementali#
+6582 Hologram#
+6583 Güve#
+6584 Toprak Perisi#
+6585 Ördek#
+6586 monster_unused_6#
+6587 monster_unused_7#
+6588 monster_unused_8#
+6589 Ruhlandırılmış Eşyalar#
+6590 Alev Elementalleri#
+6591 Hologramlar#
+6592 Güveler#
+6593 Toprak Perileri#
+6594 Ördekler#
+6595 monster_unused_6s#
+6596 monster_unused_7s#
+6597 monster_unused_8s#
+6598 vurdu#
+6599 vurdu#
+6600 vurdu#
+6601 vurdu#
+6602 vurdu#
+6603 vurdu#
+6604 vurdu#
+6605 vurdu#
+6606 vurdu#
+6607 ...#
+6608 ...#
+6609 ...#
+6610 ...#
+6611 ...#
+6612 *vak!*#
+6613 ...#
+6614 ...#
+6615 ...#
+6616 Ruhlandır#
+6617 Çağrılacak silahı seç:#
+6618 Ruhlandırılamaz:
+ %s.#
+6619 yere geri düştü.#
+6620 kayboldu!#
+6621 %s
+ yere geri düştü.#
+6622 Altının yetmiyor!#
+6623 %s uyuştu!#
+6624 %s uyuştu!#
+6625 Her yanın uyuştu!#
+6626 ertelediği acıya yenik düştü.#
+6627 Seni hiçbir şey durduramaz!#
+6628 Acı bedenine geri döndü!#
+6629 Yaralarının ağırlığı kendini gösterdi!#
+6630 %s hiçbir müttefike ulaşamadı!#
+6631 %s hiçbir müttefike ulaşamadı!#
+6632 %s cesaretini yitirdi!#
+6633 %s kendine bir müttefik aramaya çıktı!#
+6634 %s kendine bir müttefik aramaya çıktı!#
+6635 %s hiçbir düşmana ulaşamadı!#
+6636 %s hiçbir düşmana ulaşamadı!#
+6637 %s cesaret buldu!#
+6638 %s kendine bir düşman aramaya çıktı!#
+6639 %s kendine bir düşman aramaya çıktı!#
+6640 %s günah keçisi oldu!#
+6641 Günah keçisi oldun!#
+6642 Spor keselerin büzüşüp döküldü...#
+6643 Her yanın şişkin spor keseleriyle kaplandı!#
+6644 %s silahını düşürdü!#
+6645 %s silahını düşürdü!#
+6646 %s ekipmanını düşürdü!#
+6647 %s ekipmanını düşürdü!#
+6648 Yiyeceklerin normale döndü.#
+6649 Erzakın normale döndü.#
+6650 Yiyeceklerin çoğalsın diye yakardın...#
+6651 Erzakın çoğalsın diye yakardın...#
+6652 Büyük Bolluk sayesinde eksilmedi: %s!#
+6653 Bolluk sayesinde eksilmedi: %s!#
+6654 Büyün hasardan korudu: %s!#
+6655 Ekipmanını büyülü bir kalkanla kapladın!#
+6656 Ekipmanını saran koruyucu kalkan silindi.#
+6657 Büyün koruyamadı: %s!#
+6658 Bu tuzağa zaten sabotaj yapılmış.#
+6659 Tuzağa sabotaj yaptın!#
+6660 %s büyünle havaya uçtu!#
+6661 %s büyünle havaya uçtu!#
+6662 Tuzaktan biraz hurda döküldü!#
+6663 Bedenin sise dönüştü!#
+6664 Bedenin yeniden ete kemiğe büründü.#
+6665 Manan sis formunu sürdürmeye yetmedi!#
+6666 Sis formun seni korudu!#
+6667 Kendi suretinde bir hologram yarattın!#
+6668 hiçliğe karıştı.#
+6669 hortlak kafatası görünce ödü koptu.#
+6670 mini taklitçiye soyuldu.#
+6671 bir alev elementalinin elinde küle döndü.#
+6672 ruhlandırılmış bir silahın görünmez eliyle can verdi.#
+6673 patladı!#
+6674 Bir %s yarattın!#
+6675 Yaratamadın: %s!#
+6676 Elinde zaten bir %s var!#
+6677 %s zırhından darbe aldı, çatlayan: %s!#
+6678 %s zırhından darbe aldı, çatlayan: %s!#
+6679 %s zırhından oldu, kırılan: %s!#
+6680 %s zırhından oldu, kırılan: %s!#
+6681 Ekipmanın hafifledi!#
+6682 Ekipmanının ağırlığını yeniden hissediyorsun.#
+6683 Görünmez bir güçle eşyalara uzandın...#
+6684 Yakındaki eşyaları çeken gücün dağıldı.#
+6685 Fırlatma silahlarını görünmez bir büyüyle kendine bağladın!#
+6686 Fırlatma silahların normale döndü.#
+6687 %s sana geri döndü!#
+6688 Tahrip ettin: %s!#
+6689 Rahatsız ettin: %s!#
+6690 Konak kapın kapandı.#
+6691 Konak kapın silinip gitti.#
+6692 Konak kapısı açacak yer yok!#
+6693 kapı ağzı#
+6694 Kapı ağzını efsunladın!#
+6695 Bir geçit açtın!#
+6696 Geçitten geçtin.#
+6697 Döverek yaptın: %d %s!#
+6698 güvelere yem oldu.#
+6699 Yan elindeki eşyalara savunma gücü doldu!#
+6700 Yan elindeki eşyalara büyü yansıtma gücü doldu!#
+6701 YARDIM EŞYASI SEÇİMİ#
+6702 SINIF SEÇİMİ#
+6703 IRK SEÇİMİ#
+6704 %s kendi etrafında döndü!#
+6705 %s kendi etrafında döndü!#
+6706 %s sersemledi!#
+6707 %s sersemledi!#
+6708 Tahrip Et#
+6709 Kutsallığını Boz#
+6710 Kutsa#
+6711 Kutsa#
+6712 Arındır#
+6713 Çağrılacak çalgıyı seç:#
+6714 Tahrip edilecek eşyayı seç:#
+6715 Kutsallığı bozulacak eşyayı seç:#
+6716 Kutsanacak su şişesini seç:#
+6717 Kutsanacak eşyayı seç:#
+6718 Arındırılacak yiyeceği seç:#
+6719 Tahrip edilemez:
+ %s.#
+6720 Kutsallığı bozulamaz:
+ %s.#
+6721 Kutsanamaz:
+ %s.#
+6722 Kutsanamaz:
+ %s.#
+6723 Arındırılamaz:
+ %s.#
+6724 %dG elde ettin,
+ tahrip ettiğin: %s.#
+6725 Artık daha yenilir duruyor: %s.#
+6726 Daha fazla kutsanamaz#
+6727 Zaten bunun etkisindesin: %s.#
+6728 Bir büyü kuyusundan güç çekmeye başladın...#
+6729 Bir sonraki büyünü ayin hazırlığıyla güçlendirdin...#
+6730 Alevden bir pelerine büründün!#
+6731 Çevreni koruyucu alevler sardı!#
+6732 %s alev pelerininden tutuştu!#
+6733 %s alev pelerininden tutuştu!#
+6734 Bir alev pelerini seni tutuşturdu!#
+6735 Düşman büyülerinin gücünü emmeye hazırlandın!#
+6736 Büyüyü tamamlayacak sağlam bir tavan yok!#
+6737 toprak perisinden taşı yedi.#
+6738 bir dryadın yeşilliğine gömüldü.#
+6739 bir gremlinin elinde tahrip oldu.#
+6740 bir mantarımsının şapkası altında kaldı.#
+6741 bir semenderin ne kadar soğukkanlı olabildiğini öğrendi.#
+6742 %s köklendiren bir tohumla vuruldu!#
+6743 %s köklendiren bir tohumla vuruldu!#
+6744 Köklendiren bir tohumla vuruldun!#
+6745 %s zehirli bir tohumla vuruldu!#
+6746 %s zehirli bir tohumla vuruldu!#
+6747 Zehirli bir tohumla vuruldun!#
+6748 Büyüyü tamamlayacak zemin yok!#
+6749 mantar#
+6750 Büyüyü tamamlayacak yer yok!#
+6751 Artık parıldamıyorsun.#
+6752 Üstün parıldayan tozla kaplandı!#
+6753 bir mantarın şapkası altında kaldı.#
+6754 Mantar#
+6755 Hava yoğun bir sisle doldu.#
+6756 Telekinetik bir güç seni çekti!#
+6757 Bir girdaba kapıldın!#
+6758 Sertçe yere çakıldın!#
+6759 Yapraklar#
+6760 toz olup rüzgâra karıştı.#
+6761 %s parıldayan tozla kaplandı!#
+6762 %s parıldayan tozla kaplandı!#
+6763 Kıskıvrak bağlandın!#
+6764 %s kıskıvrak bağlandı!#
+6765 %s kıskıvrak bağlandı!#
+6766 %s bolastan etkilenmedi!#
+6767 %s bolastan etkilenmedi!#
+6768 [4 erzak gerekli]#
+6769 Birleştirdin: %s ve biraz %s...#
+6770 Erittin: %s, toplamak için kullandığın: %s...#
+6771 Hazırladın: %s.#
+6772 [Konserve açacağı yok]#
+6773 Pişir#
+6774 [Yakıt yetersiz]#
+6775 çalı#
+6776 asker sandığı#
+6777 silah rafı#
+6778 Bu yarışı yeniden oynamak için
+Deserters & Disciples DLC'si gerekiyor!
+
+
+#
+6779 Gnom#
+6780 Gremlin#
+6781 Dryad#
+6782 Mantarımsı#
+6783 Semender#
+6784 Ozan#
+6785 Tahripçi#
+6786 Vâris#
+6787 Münzevi#
+6788 Paladin#
+# main menu capitalized
+6789 Ozan#
+6790 Tahripçi#
+6791 Vâris#
+6792 Münzevi#
+6793 Paladin#
+6794 Bu büyüye yetecek yaprağın yok!#
+6795 Her yanını dikenler kapladı!#
+6796 Her yanını kılıç sarmaşıkları kapladı!#
+6797 Dikenlerin geri çekildi.#
+6798 Kılıç sarmaşıkların ufalanıp döküldü.#
+6799 Miselinle yere sımsıkı tutundun!#
+6800 Güçlü köklerinle yere sımsıkı tutundun!#
+6801 Seni yere bağlayan miselden ayrıldın.#
+6802 Seni yere bağlayan köklerden ayrıldın.#
+6803 toza döndü.#
+6804 %s becerin yetmiyor#
+6805 Becerin yetmiyor#
+6806 ebedi uykusuna kavuştu.#
+6807 hortlak iskelet#
+6808 Ölülerin arasından emrine girdi: %s!#
+6809 %s gövdesinden çatladı!#
+6810 %s gövdesinden çatladı!#
+6811 Çatlayan zırhın seni yaraladı!#
+6812 Paramparça olan zırhın seni ağır yaraladı!#
+6813 Manan yetmedi, geri dönmeyen: %s!#
+6814 Bu duvarda geçit açamazsın.#
+6815 %s canlandı!#
+6816 şifonyer#
+6817 çekmece#
+6818 şamdan#
+
+6826 Barışla kutsandın!#
+6827 Adaletle kutsandın!#
+6828 İnayetle kutsandın!#
+6829 Saflıkla kutsandın!#
+6830 Sığınakla kutsandın!#
+6831 Unut#
+6832 Şarj için feda edilecek büyüyü seç:#
+6833 Şarj Et#
+6834 Şarj Et#
+6835 Unutmayı Onayla (%d)#
+6836 Artık bilmediğin büyü: %s.#
+6837 Şarj için kullanılamaz:
+ %s.#
+6838 Şarjı zaten tam:
+ %s!#
+6839 Tükendi: %s!#
+6840 İkon düşmanlarını hareketsiz bıraktı!#
+6841 İkon düşmanlarını oldukları yere çiviledi!#
+6842 Süzülen Büyüler:
+%s#
+6843 Kullan#
+6844 Çal#
+6845 Önceki ışığını geri çağırdın.#
+6846 Hareket Ölü Bölgesi#
+6847 Yürümek için kullanılan çubuğun ölü bölgesini ayarlar.#
+6848 Kamera Ölü Bölgesi#
+6849 Kamerayı döndürmek için kullanılan çubuğun ölü bölgesini ayarlar.#
+6850 %s tableti#
+6851 %s tabletleri#
+6852 %s yıprandı, ufalanıp kül oldu!#
+6853 çarpmadan sağ çıkamadı.#
+6854 Hız#
+6855 Kaynak yetmiyor#
+6856 Büyün daha fazla büyü ememiyor!#
+6857 Büyün gelen darbeyi emdi!#
+6858 Emdiğin büyü hasarını artırdı!#
+6859 Alev pelerinin kül olup döküldü.#
+6860 Alev pelerinin gürül gürül yanıyor!#
+6861 Parşömen alevden bir pelerine dönüştü!#
+6862 Büyülü bir baloncuk seni koruyor!#
+6863 Büyülü baloncuğun söndü.#
+6864 Bedenini koruyan büyü söndü.#
+6865 Ruhunu koruyan büyü söndü.#
+6866 İlahi koruman söndü.#
+6867 Muskan hafif kırmızı bir ışıkla parladı.#
+6868 Bu dükkâncıyla alışverişten öğreneceğin bir şey kalmadı.#
+6869 Ördek çantandan kayıp kaçtı!#
+6870 Çalgı Müziği Sürsün#
+6871 Çalgının etkisi sürdükçe, sen çalmayı bıraksan da müziği devam eder.#
+6872 Çalgı Müziği Önde#
+6873 Çalgı müziğinin önde duyulması#
+6874 Ruhunu bedeninden dışarı saldın!#
+6875 Ruhun bedenine geri döndü.#
+6876 Bedeninden ayrılan ruhun silinmeye başladı...#
+6877 Profil#
+6878 Vakla#
+6879 Geri Dön#
+6880 Kısayol Tuşu Seçimi Değiştirsin#
+6881 Bir kısayol yuvasını kendi tuşuyla kullanınca seçim de o yuvaya geçer.#
+6882 Çürük sana güç verdi!#
+6883 Yanan yapraklarını döktün!#
+6884 Bir çalı filizlendirdin!#
+6885 Sporlarından bir mantar büyüttün!#
+6886 Tahribat sana enerji verdi!#
+6887 Neye dönüşeceğini seç:#
+6888 Onayla#
+6889 Seçimi Kaldır#
+6890 %s güçlendi!#
+6891 %s daha fazla güçlenemez!#
+6892 %s daha fazla güçlenemez!#
+6893 %s büzüşüp yok oldu!#
+6894 %s daha fazla küçülemez!#
+6895 %s daha fazla küçülemez!#
+6896 Büyüdüğünü hissettin!#
+6897 Küçüldüğünü hissettin!#
+6898 Boyun eski hâline döndü.#
+6899 Görülecek başka müttefik yok.#
+6900 %s cesaretini yitirdi!#
+6901 %s cesaret buldu!#
+6902 %s emrine boyun eğdi!#
+6903 %s günah keçisi oldu!#
+6904 %s et lanetine uğradı!#
+6905 %s yaşam gücünden darbe aldı!#
+6906 %s yaşam gücünden darbe aldı!#
+6907 Yaşam gücünden darbe aldın!#
+6908 Büyün şu anda işe yaramıyor!#
+6909 %s büyü gücünden kaybetti!#
+6910 %s büyü gücünden kaybetti!#
+6911 Büyü gücünden kaybettin!#
+6912 Birden boyun epey uzamış gibi geldi!#
+6913 Birden boyun epey kısalmış gibi geldi!#
+6914 Birden görünüşünde bir değişiklik fark ettin!#
+6915 Kazan#
+6916 Sönen alevler coşkunu artırdı!#
+6917 Aşılmaz zırhın silindi.#
+6918 Işıl ışıl parlıyorsun!#
+6919 Pulların sıkışıp aşılmaz bir taşa dönüştü!#
+6920 Dinginliğin normale döndü.#
+6921 Işıltın yatışıp dengelendi.#
+6922 Sembolün daha fazla şarj olmuyor!#
+6923 İkonun daha fazla şarj olmuyor!#
+6924 Yaprakların beslenip gürleşti!#
+6925 Yaprakların büyüdü!#
+6926 %s için ettiğin duanın etkisi geçti.#
+6927 %s için ettiğin duanın etkisi geçti.#
+6928 %s için şifa duası edildi!#
+6929 %s için şifa duası edildi!#
+6930 Şifa için dua ettin!#
+6931 Duanın etkisi geçti.#
+6932 Senin için şifa duası edildi!#
+6933 Duan yarıda kesildi!#
+6934 Kan koruması zehri kanından temizledi!#
+6935 Kan koruması kanamanı durdurdu!#
+6936 Görülecek müttefik yok.#
+6937 Yakında görülecek tuzak yok.#
+6938 Yakında görülecek başka tuzak yok.#
+6939 Yakında görülecek hazine yok.#
+6940 Yakında görülecek başka hazine yok.#
+6941 Yeni bir bağışa layık görülmedin.#
+6942 İlahi inayet çağrın cevapsız kaldı.#
+6943 İlahi inayetin bir armağanını buldun!#
+6944 Müttefikin %s ilahi inayetin bir armağanını buldu!#
+6945 %s ekibinden %s ilahi inayetin bir armağanını buldu!#
+6946 Yakında sezilecek başka canavar yok.#
+6947 Yakında sezilecek canavar yok.#
+6948 Yakında yeri saptanacak başka canavar yok.#
+6949 Yakında yeri saptanacak canavar yok.#
+6950 %s tam isabetle kutsal bir darbe aldı!#
+6951 %s tam isabetle kutsal bir darbe aldı!#
+6952 Alanı ilahi bir mühürle kapladın!#
+6953 Alanı ilahi bir sığınağa çevirdin!#
+6954 %s altın karşılığı hizmetine girdi!#
+6955 %s altın karşılığı hizmetine girdi!#
+6956 (%02d:%02d%) Değer biçiliyor...#
+6957 (%02d:%02d%) %3.0f%% Değer biçiliyor...#
+6958 %s sabotajınla gövdesinden hasar gördü!#
+6959 %s sabotajınla gövdesinden hasar gördü!#
+6960 Ana anahtarın hasar gördü.#
+6961 Ana anahtarın kırıldı.#
+6962 Gücün daha fazla yaratığa boyun eğdirmeye yetmiyor.#
+6963 Skarabe seni zayıflık lanetine uğrattı!#
+6964 Skarabe seni daha ağır bir zayıflık lanetine uğrattı!#
+6965 Yok#
+6966 %s boyun eğmedi, nüfuzun yetmiyor!#
+6967 %s boyun eğmedi, nüfuzun yetmiyor!#
+6968 %s artık boyun eğmiyor!#
+6969 %s artık boyun eğmiyor!#
+6970 ekipmanının bir kısmını bırakamadı.#
+6971 Büyülü baloncuğun güçlendi!#
+6972 Büyülü baloncuğun gücünün sınırına ulaştı.#
+6973 Altınının bir kısmı yok oldu!#
+6974 kazan#
+6975 Kazanı şu anda başkası kullanıyor.#
+6976 Bir kazan görüyorsun.#
+6977 Kazanı kullan#
+6978 Çalışma Tezgâhı#
+6979 Çalışma tezgâhını kullan#
+6980 Bir çalışma tezgâhı görüyorsun.#
+6981 çalışma tezgâhı#
+6982 Çalışma tezgâhını şu anda başkası kullanıyor.#
+6983 Posta Kutusu#
+6984 Posta kutusunu kullan#
+6985 Bir posta kutusu görüyorsun.#
+6986 posta kutusu#
+6987 Posta kutusunu şu anda başkası kullanıyor.#
+6988 Al#
+6989 Deserters and Disciples DLC'si
+açıldı!#
+6990 Uçan bir bulamaç topu gözüne geldi, göremiyorsun!
+ *ŞLAP*#
+6991 Mmm! Çürük yemek!#
+6992 Tanımlanmamış eşyaların biraz daha incelendi!#
+6993 Eşyanın Öteki Kullanımı#
+6994 Kısayoldan Hızlı Büyü#
+6995 Açıkken, kısayol çubuğundan seçtiğin büyü hemen yapılır.#
+6996 Fare Olayı Sınırı#
+6997 Kamera birden savrulmasın diye her karede işlenen fare hareketi sayısını sınırlar.#
+6998 Sınırsız#
+
+7999 SON#

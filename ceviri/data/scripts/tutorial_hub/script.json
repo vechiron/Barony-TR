@@ -1,0 +1,980 @@
+{
+	"version": 1,
+	"default_attributes": {
+		"font_color": {
+			"r": 239,
+			"g": 237,
+			"b": 235,
+			"a": 255
+		},
+		"font_outline_color": {
+			"r": 50,
+			"g": 29,
+			"b": 25,
+			"a": 255
+		},
+		"font_highlight_color": {
+			"r": 18,
+			"g": 196,
+			"b": 131,
+			"a": 255
+		},
+		"font_highlight2_color": {
+			"r": 64,
+			"g": 192,
+			"b": 255,
+			"a": 255
+		}
+	},
+	"script_entries": {
+		"tutorial_huba": {
+			"sign": [
+				"Büyü Kitapları"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubb": {
+			"sign": [
+				"Büyülü",
+				"Eşyalar"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubc": {
+			"sign": [
+				"Menzilli",
+				"Silahlar"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubd": {
+			"sign": [
+				"Zırhlar"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hube": {
+			"sign": [
+				"Yakın Dövüş",
+				"Silahları"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubf": {
+			"sign": [
+				"Ustalar Kanadı'na",
+				"hoş geldin"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubg": {
+			"sign": [
+				"Deneme 2:",
+				"",
+				"Yaylar, Oklar ve",
+				"Atılan Silahlar"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubh": {
+			"sign": [
+				"Deneme 3:",
+				"",
+				"Tuzaklar, Kazıklar",
+				"ve Kayalar"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubi": {
+			"sign": [
+				"Deneme 4:",
+				"",
+				"Yemek, Lanetler",
+				"ve Değer Biçme"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubj": {
+			"sign": [
+				"Deneme 1:",
+				"",
+				"Zindan Temelleri",
+				"ve Yakın Dövüş",
+				"",
+				"BAŞLANGIÇ DERSİ"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_hubk": {
+			"sign": [
+				"Batı Salonu'ndasın,",
+				"avluya bakıyorsun.",
+				"",
+				"5 - 8. Denemeler",
+				"avludadır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubl": {
+			"sign": [
+				"Batı Salonu'na giriyorsun.",
+				"",
+				"1 - 4. Denemeler",
+				"bu salondadır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubm": {
+			"sign": [
+				"Denemeleri dilediğin gibi",
+				"atla ya da tamamla.",
+				"",
+				"Bazı kahramanlar",
+				"hepsinde ustalaşır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubn": {
+			"sign": [
+				"Denemeler Salonu'na",
+				"hoş geldin",
+				"",
+				"Burada hem öğrenecek",
+				"hem sınanacaksın"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubo": {
+			"sign": [
+				"Deneme 5:",
+				"",
+				"Büyü Kitapları ve",
+				"Büyü Yapma"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubp": {
+			"sign": [
+				"Deneme 6:",
+				"",
+				"Gizlenme ve",
+				"Gizli Saldırılar"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubq": {
+			"sign": [
+				"Deneme 7:",
+				"",
+				"Yoldaş Toplama",
+				"ve Emirler",
+				"",
+				"İLERİ DERS"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_hubr": {
+			"sign": [
+				"Deneme 8:",
+				"",
+				"İksirler ve Simya",
+				"",
+				"İLERİ DERS"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_hubs": {
+			"sign": [
+				"Doğu Salonu'na yaklaşıyorsun.",
+				"",
+				"9 ve 10. Denemeler",
+				"bu salondadır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubt": {
+			"sign": [
+				"Deneme 9:",
+				"Tamircilik",
+				"",
+				"İLERİ DERS"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_hubu": {
+			"sign": [
+				"Deneme 10:",
+				"",
+				"Tüccarlar ve",
+				"Dükkânlar",
+				"İLERİ DERS"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_hubv": {
+			"sign": [
+				"Şalteri çekersen rastgele",
+				"bir canavar çıkar.",
+				"",
+				"UYARI:",
+				"Sonucuna sen katlanırsın."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_hubw": {
+			"sign": [
+				"Tamircilik",
+				"Malzemesi"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubx": {
+			"sign": [
+				"Simya",
+				"Malzemesi"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_huby": {
+			"sign": [
+				"Kostümler"
+			],
+			"attributes": {
+				"font": "fonts/kongtext.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial_hubz": {
+			"sign": [
+				"Zindanlara meydan okuyan",
+				"maceracılar bir sınıf seçer;",
+				"başlangıç yetenekleri ve",
+				"ekipmanı buna bağlıdır.",
+				"",
+				"$ $ $",
+				"Denemelerde öğretilenler",
+				"her sınıfın işine yarar."
+			],
+			"attributes": {
+				"font": "fonts/pixel_maz_multiline.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						2
+					],
+					[
+						1
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/Main Menus/Play/PlayerCreation/ClassSelection/ClassSelect_Icon_Warrior_00.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/Main Menus/Play/PlayerCreation/ClassSelection/ClassSelect_Icon_Rogue_00.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/Main Menus/Play/PlayerCreation/ClassSelection/ClassSelect_Icon_Wizard_00.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial_hubab": {
+			"sign": [
+				"Niteliklerin, birçok eyleminin",
+				"ve yeteneğinin temelidir.",
+				"",
+				"$$$$$$",
+				"",
+				"Her sınıf farklı nitelik",
+				"değerleriyle başlar, bunlar da",
+				"farklı hızlarda artar."
+			],
+			"attributes": {
+				"font": "fonts/pixel_maz_multiline.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0,
+						2
+					],
+					[
+						1
+					],
+					[],
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[
+						0
+					],
+					[
+						0,
+						1,
+						2
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/CharSheet/HUD_CharSheet_STR_00.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/CharSheet/HUD_CharSheet_DEX_00.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/CharSheet/HUD_CharSheet_CON_00.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/CharSheet/HUD_CharSheet_INT_00.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/CharSheet/HUD_CharSheet_PER_00.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/CharSheet/HUD_CharSheet_CHA_00.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial_hubac": {
+			"sign": [
+				"Maceracılar zindanlarda",
+				"yaptıkları işlerden deneyim",
+				"puanı (XP) kazanır.",
+				"",
+				"100 XP toplayan kahraman",
+				"seviye atlar; nitelikleri,",
+				"can puanı (HP) ve",
+				"manası (MP) yükselir."
+			],
+			"attributes": {
+				"font": "fonts/pixel_maz_multiline.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						2
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_hubad": {
+			"sign": [
+				"Zindanda seviye atlayan",
+				"maceracının 3 ayrı niteliği",
+				"+1 artar.",
+				"",
+				"Bir becerisine ağırlık verdiyse",
+				"4. bir nitelik daha",
+				"+1 artar."
+			],
+			"attributes": {
+				"font": "fonts/pixel_maz_multiline.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						1
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_class": {
+			"sign": [
+				"Başarılı öğrenciler çoğu zaman",
+				"öteki mezunlarla grup kurar,",
+				"yetenekleri birbirini",
+				"tamamlayan sınıflar seçer.",
+				"",
+				"Böylece cesaretlerini toplayıp",
+				"zindanlarda maceraya",
+				"atıldıklarında başarma",
+				"ihtimalleri artar."
+			],
+			"attributes": {
+				"font": "fonts/pixel_maz_multiline.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						2,
+						3
+					],
+					[
+						1
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_garden": {
+			"sign": [
+				"Maceracılar Bahçesi",
+				"",
+				"Buradan ötede",
+				"deneme yoktur."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_cy": {
+			"sign": [
+				"Sınıflar Avlusu",
+				"",
+				"İçerideki kahramanların",
+				"bilgeliğine kulak ver."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_pupil": {
+			"sign": [
+				"Denemeler Salonu'nun öğrencileri",
+				"ders alırken maceracı sınıfı",
+				"seçemez. Burada yaptıkları",
+				"unutulup gider.",
+				"",
+				"Maceraya atılan mezunlar ise",
+				"bir sınıfın adını taşıyabilir ve",
+				"Macera Arşivi'ne kendi",
+				"adlarını yazdırabilir."
+			],
+			"attributes": {
+				"font": "fonts/pixel_maz_multiline.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						0
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial_quit": {
+			"sign": [
+				"Derslere devam etmek için",
+				"Denemeler Salonu'na",
+				"her zaman dönebilirsin.",
+				"",
+				"Maceraya çıkmak istersen",
+				"$ tuşuna bas ve",
+				"[ Ana Menüye Çık ]",
+				"seçeneğini seç."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[
+						2
+					],
+					[],
+					[
+						0
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Pause Game"
+				}
+			]
+		}
+	}
+}

@@ -1,0 +1,30 @@
+
+	Karakter Nitelikleri
+
+	Yazan: Lonca Başkanı Slovinick
+
+
+
+	Geçen mevsim hepimizin bayram kutlamasını mahveden Summerset Felaketi'nin ardından, yeni başvuranların sağlık ve karakter sınavları öncelik kazandı. Ben de herhangi bir kişinin niteliklerini ölçmek üzere altı ayrı ölçekten oluşan yeni bir değerlendirme düzeni kurma işini üstlendim.
+
+	Bilinsin ki bu ölçeklerin her birinde bütün dereceler 0'a göre belirlenir; 0, loncadaki herkesin tam ortalamasıdır. Artı bir sayı kişinin akranlarının ortalamasından yüksek, eksi bir sayı ise düşük olduğunu gösterir.
+
+	Gelelim niteliklerin kendisine:
+
+	Güç (STR): Kişinin kuvvetini gösteren ölçek. Gücü yüksek olanlar daha sert vurur, yorulmadan daha çok ekipman taşıyabilir.
+
+	Çeviklik (DEX): Kişinin hızını ve kıvraklığını gösteren ölçek. Çevikliği yüksek olanlar hem daha hızlı hareket eder hem de vuruşlarında daha isabetli olur, menzilli silahları da daha ustaca kullanır.
+
+	Bünye (CON): Kişinin dayanıklılığını gösteren ölçek. Bünyesi güçlü olanlar acıya ve zorluğa, zayıf olanlardan daha iyi katlanır, hastalıkları da daha çabuk atlatabilir. (Yayına hazırlayanın notu: Yeni araştırmalar bu son savı çürütebilir; dev örümcek zehrinin neredeyse her durumda 10 saniye içinde geçtiğini gördük.)
+
+	Zekâ (INT): Kişinin aklını gösteren ölçek. Zekâsı yüksek olanlar gizemli ve büyülü yöntemlerimizi, düşük olanlardan daha iyi kavrar ve uygular. Güçlü bir zihin büyülü enerjilere de daha sıkı bağlıdır; böylece büyü daha güçlü olur, mana daha çabuk yenilenir.
+
+	Algı (PER): Kişinin duyularının gücünü gösteren ölçek. Algısı yüksek olanlar gecenin gölgelerini, düşük olanlardan daha iyi deler; keskin duyuları nişancılık ve tamircilik gibi çok ince işlerde daha büyük bir kesinlik sağlar.
+
+	Karizma (CHR): Kişinin çekiciliğini gösteren ölçek. Karizması yüksek olanlar başkalarını kendi istediklerine daha kolay razı eder, en çok da ticarette ve savaş alanında. Yoldaşlar, karizmatik bir önderin çağrısına daha çabuk karşılık verir.
+
+	Büyücüler Loncası bu kılavuzu, gelecekteki lonca başkanları gereksiz görene dek kullansın.
+
+	~ Lonca Başkanı Slovinick
+
+	16/6/158

@@ -1,0 +1,1653 @@
+{
+ "version": 1,
+ "colors": {
+  "notification_text": {
+   "r": 255,
+   "g": 255,
+   "b": 255,
+   "a": 255
+  },
+  "tooltip_heading_text": {
+   "r": 67,
+   "g": 195,
+   "b": 157,
+   "a": 255
+  },
+  "tooltip_desc_text": {
+   "r": 188,
+   "g": 154,
+   "b": 114,
+   "a": 255
+  }
+ },
+ "notification_font": "fonts/pixelmix.ttf#16#2",
+ "default_tooltip_width": 200,
+ "sustained_effects": {
+  "SUSTAIN_LIGHT": {
+   "id": -1,
+   "spell_id": 7,
+   "internal_name": "SUSTAIN_LIGHT",
+   "name": "IŞIK",
+   "desc": "Büyüyle yaktığın bir ışığı sürdürüyorsun",
+   "img_path": "",
+   "img_from_spell_id": 7
+  },
+  "SUSTAIN_SHADE": {
+   "id": -1,
+   "spell_id": 127,
+   "internal_name": "SUSTAIN_SHADE",
+   "name": "DERİN GÖLGE",
+   "desc": "Büyüyle yarattığın bir gölgeyi sürdürüyorsun",
+   "img_path": "",
+   "img_from_spell_id": 127
+  },
+  "EFF_SHADOW_TAGGED": {
+   "id": 34,
+   "spell_id": 45,
+   "internal_name": "EFF_SHADOW_TAGGED",
+   "name": [
+    "GİZEMLİ İŞARET\n(%s)",
+    "GİZEMLİ İŞARET (%s)",
+    "GİZEMLİ İŞARET (HEDEF BİLİNMİYOR)"
+   ],
+   "desc": "Hedefin ırkından gelen hasar dirençleri ve zayıflıkları geçersiz olur\nIşınlanma büyüleri hedefe yönelir",
+   "img_path": "",
+   "img_from_spell_id": 45
+  }
+ },
+ "effects": {
+  "EFF_HUNGER": {
+   "id": -2,
+   "internal_name": "EFF_HUNGER",
+   "name": [
+    "AŞIRI TOK!",
+    "AÇ",
+    "ÇOK AÇ",
+    "AÇLIKTAN ÖLÜYORSUN!"
+   ],
+   "desc": [
+    "Fazla yemek dokundu:\n- Güç\n- Çeviklik",
+    "Yemek yemezsen zayıf düşeceksin",
+    "Açlık seni zayıf düşürdü:\n- Güç\n- Çeviklik",
+    "Açlık seni bitiriyor:\n- Can yenilenmez\n- Zamanla azami canının bir yüzdesi kadar hasar alırsın\n- Güç\n- Çeviklik\n- Zekâ\n- Algı"
+   ],
+   "img_path": [
+    "*images/ui/HUD/HUD_Hunger_01A.png",
+    "*images/ui/HUD/HUD_Hunger_01B.png",
+    "*images/ui/HUD/HUD_Hunger_01C.png",
+    "*images/ui/HUD/HUD_Hunger_01D.png"
+   ],
+   "img_from_spell_id": -1,
+   "tooltip_width": 250
+  },
+  "EFF_BLOOD_HUNGER": {
+   "id": -3,
+   "internal_name": "EFF_HUNGER",
+   "name": [
+    "AŞIRI TOK!",
+    "AÇ",
+    "ÇOK AÇ",
+    "AÇLIKTAN ÖLÜYORSUN!"
+   ],
+   "desc": [
+    "Fazla yemek dokundu:\n- Güç\n- Çeviklik",
+    "Yemek yemezsen zayıf düşeceksin",
+    "Açlık seni zayıf düşürdü:\n- Güç\n- Çeviklik",
+    "Açlık seni bitiriyor, zamanla hasar alıyorsun:\n- Güç\n- Çeviklik\n- Zekâ\n- Algı"
+   ],
+   "img_path": [
+    "*images/ui/HUD/HUD_Hunger_Blood_00A.png",
+    "*images/ui/HUD/HUD_Hunger_Blood_00B.png",
+    "*images/ui/HUD/HUD_Hunger_Blood_00C.png",
+    "*images/ui/HUD/HUD_Hunger_Blood_00D.png"
+   ],
+   "img_from_spell_id": -1
+  },
+  "EFF_AUTOMATON_HUNGER": {
+   "id": -4,
+   "internal_name": "EFF_AUTOMATON_HUNGER",
+   "name": [
+    "KAZAN DURUMU:\nAŞIRI ISINMIŞ",
+    "KAZAN DURUMU:\nNORMAL",
+    "KAZAN DURUMU:\nÇOK DÜŞÜK",
+    "KAZAN DURUMU: AŞIRI ISINMIŞ",
+    "KAZAN DURUMU: NORMAL",
+    "KAZAN DURUMU: ÇOK DÜŞÜK"
+   ],
+   "desc": [
+    "Normalin iki katı hızla HT üretir; HT kapasitenin %50'sinden azsa dört katına çıkar\nHT kapasitenin %25'inden azsa Çeviklik düşer",
+    "Düzenli olarak HT üretir\nHT kapasitenin %25'inden azsa Çeviklik düşer",
+    "Kazan boş olduğu için HT hızla azalıyor, 0 HT'de arıza çıkabilir\nHT kapasitenin %25'inden azsa Çeviklik düşer\n- Güç\n- Algı",
+    "Kazan boş olduğu için HT hızla azalıyor, 0 HT'de arıza çıkabilir\nHT kapasitenin %25'inden azsa Çeviklik düşer"
+   ],
+   "img_path": [
+    "*images/system/Hunger_boiler.png",
+    "*images/system/Hunger_boiler.png",
+    "*images/system/Hunger_boiler.png"
+   ],
+   "img_from_spell_id": -1
+  },
+  "EFF_WANTED": {
+   "id": -5,
+   "internal_name": "EFF_WANTED",
+   "name": "ARANIYORSUN!",
+   "desc": [
+    "Tüccarlar Loncası seni düşman ilan etti. %s kimliğinle işlediğin suçlar:",
+    "Cinayet",
+    "Kavga çıkarmak",
+    "Kavgaya ortak olmak",
+    "Yasak maske takmak"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/redhanded.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 270
+  },
+  "EFF_WANTED_IN_SHOP": {
+   "id": -6,
+   "internal_name": "EFF_WANTED",
+   "name": "ARANIYORSUN!\n(İZİNSİZ GİRİŞ)",
+   "desc": [
+    "Tüccarlar Loncası seni düşman ilan etti. %s kimliğinle işlediğin suçlar:",
+    "Cinayet",
+    "Kavga çıkarmak",
+    "Kavgaya ortak olmak",
+    "Yasak maske takmak"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/redhanded.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 270
+  },
+  "EFF_BURNING": {
+   "id": -7,
+   "internal_name": "EFF_BURNING",
+   "name": "YANMA",
+   "desc": "Zamanla hasar alıyorsun",
+   "img_path": "*images/ui/HUD/statusfx/burning.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_FREEACTION": {
+   "id": -8,
+   "internal_name": "EFF_FREEACTION",
+   "name": "SERBEST HAREKET",
+   "desc": "[Uyku], [Yavaşlatma] ve [Felç] etkilerini giderir",
+   "img_path": "*images/ui/HUD/statusfx/freeaction.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 200
+  },
+  "EFF_LESSERWARNING": {
+   "id": -9,
+   "internal_name": "EFF_LESSERWARNING",
+   "name": "KÜÇÜK UYARI",
+   "desc": "Hareket eden canavarların yerini haritada gösterir",
+   "img_path": "*images/ui/HUD/statusfx/lesserwarning.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 240
+  },
+  "EFF_HPOFF": {
+   "id": -10,
+   "internal_name": "EFF_HPOFF",
+   "name": "CAN YENİLENMİYOR",
+   "desc": [
+    "Canın kendiliğinden yenilenmez",
+    "Oyun Ayarları'nda Açlık kapalı olduğu için canın kendiliğinden yenilenmez\nCanını yiyecek, iksir ve büyülerle doldurabilirsin"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/regen_hpoff.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 260
+  },
+  "EFF_RESISTFIRE": {
+   "id": -11,
+   "internal_name": "EFF_RESISTFIRE",
+   "name": "YANMA DİRENCİ",
+   "desc": "[Yanma] etkisine bağışıksın",
+   "img_path": "*images/ui/HUD/statusfx/resist_fire.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 200
+  },
+  "EFF_RESISTPOISON": {
+   "id": -12,
+   "internal_name": "EFF_RESISTPOISON",
+   "name": "ZEHİR DİRENCİ",
+   "desc": "[Zehir] etkisini giderir\nZehir ve asit büyülerine direnç verir",
+   "img_path": "*images/ui/HUD/statusfx/resist_poison.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 220
+  },
+  "EFF_SLOWDIGESTION": {
+   "id": -13,
+   "internal_name": "EFF_SLOWDIGESTION",
+   "name": "YAVAŞ SİNDİRİM",
+   "desc": "Yiyecekler daha çok doyurur, daha geç acıkırsın",
+   "img_path": "*images/ui/HUD/statusfx/slowdigestion.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 230
+  },
+  "EFF_STRANGULATION": {
+   "id": -14,
+   "internal_name": "EFF_STRANGULATION",
+   "name": "BOĞULUYORSUN!",
+   "desc": "Zamanla hasar alıyorsun\nBir şey yiyip içemezsin",
+   "img_path": "*images/ui/HUD/statusfx/strangulation.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 220
+  },
+  "EFF_WARNING": {
+   "id": -15,
+   "internal_name": "EFF_WARNING",
+   "name": "UYARI",
+   "desc": "Canavarların yerini haritada gösterir",
+   "img_path": "*images/ui/HUD/statusfx/warning.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 200
+  },
+  "EFF_WATERBREATHING": {
+   "id": -16,
+   "internal_name": "EFF_WATERBREATHING",
+   "name": "SU ALTINDA NEFES",
+   "desc": "Yüzerken yavaşlamazsın",
+   "img_path": "*images/ui/HUD/statusfx/waterbreathing.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 200
+  },
+  "EFF_CONFLICT": {
+   "id": -17,
+   "internal_name": "EFF_CONFLICT",
+   "name": "ÇATIŞMA",
+   "desc": "Yakındaki canavarları gördükleri her şeye saldırtır",
+   "img_path": "*images/ui/HUD/statusfx/conflict.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 240
+  },
+  "EFF_WATERWALKING": {
+   "id": -18,
+   "internal_name": "EFF_WATERWALKING",
+   "name": "SUDA YÜRÜME",
+   "desc": "Suyun ve lavın üzerinde süzülürsün",
+   "img_path": "*images/ui/HUD/statusfx/waterwalking.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 200
+  },
+  "EFF_LIFESAVING": {
+   "id": -19,
+   "internal_name": "EFF_LIFESAVING",
+   "name": "CAN KURTARMA",
+   "desc": "Ölünce dirilirsin",
+   "img_path": "*images/ui/HUD/statusfx/lifesaving.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 160
+  },
+  "EFF_PUSH": {
+   "id": -20,
+   "internal_name": "EFF_PUSH",
+   "name": "İTME",
+   "desc": "Kayaları itebilirsin",
+   "img_path": "*images/ui/HUD/statusfx/push.png",
+   "tooltip_width": 232,
+   "img_from_spell_id": -1
+  },
+  "EFF_SNEAK": {
+   "id": -21,
+   "internal_name": "EFF_SNEAK",
+   "name": "GİZLENME",
+   "desc": "Düşmanlar seni ancak daha yakından fark eder",
+   "img_path": "*images/ui/HUD/statusfx/sneak.png",
+   "tooltip_width": 200,
+   "img_from_spell_id": -1
+  },
+  "EFF_DRUNK_GOATMAN": {
+   "id": -22,
+   "internal_name": "EFF_DRUNK_GOATMAN",
+   "name": "SARHOŞ (KEÇİ ADAM)",
+   "desc": "+ Güç\n+ Bünye\n+ %20 Hasar Direnci\n- Çeviklik\n- Zekâ",
+   "img_path": "*images/ui/HUD/statusfx/drunk.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 212
+  },
+  "EFF_BOUNTY_TARGET": {
+   "id": -23,
+   "internal_name": "EFF_BOUNTY_TARGET",
+   "name": [
+    "ÖDÜLLÜ HEDEF\n(ETKİN)",
+    "ÖDÜLLÜ HEDEF (ETKİN)"
+   ],
+   "desc": "İşaretli ödüllü hedefi öldürürsen fazladan altın kazanırsın",
+   "img_path": "*images/ui/HUD/statusfx/targeting.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 212
+  },
+  "EFF_INSPIRATION": {
+   "id": -24,
+   "internal_name": "EFF_INSPIRATION",
+   "name": "İLHAM",
+   "desc": "Seviyesi seninkinden düşük müttefik oyuncular ve yoldaşlar daha çok XP kazanır",
+   "img_path": "*images/ui/HUD/statusfx/inspiration.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 250
+  },
+  "EFF_RELATIATION": {
+   "id": -25,
+   "internal_name": "EFF_RELATIATION",
+   "name": "KARŞILIK",
+   "desc": "Hasar alınca, sana yakından saldırana hasar verirsin",
+   "img_path": "*images/ui/HUD/statusfx/thorns.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 260
+  },
+  "EFF_ASSISTANCE": {
+   "id": -26,
+   "internal_name": "EFF_ASSISTANCE",
+   "name": "YARDIM",
+   "desc": [
+    "Bir ya da daha çok Yardım Eşyası alındı",
+    "%d Yardım Puanı (Sen)",
+    "%d Yardım Puanı (Grup Toplamı)",
+    "Son puana etkisi: %d%%"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/assistance.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 300
+  },
+  "EFF_STABILITY": {
+   "id": -27,
+   "internal_name": "EFF_STABILITY",
+   "name": "DENGE",
+   "desc": "Geri itme ve kaygan zemin seni daha az etkiler",
+   "img_path": "*images/ui/HUD/statusfx/stability.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 260
+  },
+  "EFF_VANDALISE": {
+   "id": -28,
+   "internal_name": "EFF_VANDALISE",
+   "name": [
+    "VANDAL",
+    "VANDAL (KADEME I)",
+    "VANDAL (KADEME II)",
+    "VANDAL (KADEME III)",
+    "VANDAL (KADEME IV)"
+   ],
+   "desc": [
+    "Nesne kırdıkça etkiler güçlenir\nEtkiler her katta sıfırlanır\nKademe atlayınca mana kazanırsın",
+    "%+d Nesnelere Yakın Dövüş Hasarı",
+    "%+d%% Hareket Hızı",
+    "%+d%% Büyü Yapma Hızı"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/vandal.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 320
+  },
+  "EFF_OVERCHARGE_COUNT": {
+   "id": -29,
+   "internal_name": "EFF_OVERCHARGE_COUNT",
+   "name": "AŞIRI YÜKLEME",
+   "desc": "Ezberinden yapacağın bir sonraki büyü, art arda birkaç kez yapılmaya hazır kalır\nManan biterse bu büyüler canını harcar\nHazır büyüyü iptal edersen etki biter",
+   "img_path": "",
+   "img_from_spell_id": 100,
+   "tooltip_width": 260
+  },
+  "EFF_WEALTH": {
+   "id": -30,
+   "internal_name": "EFF_WEALTH",
+   "name": [
+    "ZENGİNLİK",
+    "ZENGİNLİK (KADEME I)",
+    "ZENGİNLİK (KADEME II)",
+    "ZENGİNLİK (KADEME III)",
+    "ZENGİNLİK (KADEME IV)"
+   ],
+   "desc": [
+    "Mana yenilenirken fazladan +1 mana kazanma ihtimali: %d%%",
+    "Üzerinde ne kadar çok altın varsa etki o kadar artar"
+   ],
+   "img_path": [
+    "*images/ui/HUD/statusfx/wealth.png",
+    "*images/ui/HUD/statusfx/wealth2.png",
+    "*images/ui/HUD/statusfx/wealth3.png",
+    "*images/ui/HUD/statusfx/wealth4.png"
+   ],
+   "img_from_spell_id": -1,
+   "tooltip_width": 240
+  },
+  "EFF_ASLEEP": {
+   "id": 0,
+   "internal_name": "EFF_ASLEEP",
+   "name": "UYKU",
+   "desc": "Hareket edemez ve göremezsin",
+   "img_path": "",
+   "img_from_spell_id": 10
+  },
+  "EFF_POISONED": {
+   "id": 1,
+   "internal_name": "EFF_POISONED",
+   "name": "ZEHİR",
+   "desc": "Zamanla hasar alıyorsun",
+   "img_path": "*images/ui/HUD/statusfx/poisoned.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_STUNNED": {
+   "id": 2,
+   "internal_name": "EFF_STUNNED",
+   "name": "",
+   "desc": "",
+   "img_path": "",
+   "img_from_spell_id": -1,
+   "never_display": true
+  },
+  "EFF_CONFUSED": {
+   "id": 3,
+   "internal_name": "EFF_CONFUSED",
+   "name": "ŞAŞKINLIK",
+   "desc": "Hareketlerin tersine döner",
+   "img_path": "",
+   "img_from_spell_id": 11
+  },
+  "EFF_DRUNK": {
+   "id": 4,
+   "internal_name": "EFF_DRUNK",
+   "name": "SARHOŞLUK",
+   "desc": "+ Güç\n- Çeviklik",
+   "img_path": "*images/ui/HUD/statusfx/drunk.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_INVISIBLE": {
+   "id": 5,
+   "internal_name": "EFF_INVISIBLE",
+   "name": "GÖRÜNMEZLİK",
+   "desc": "Düşmanlar dibine girmedikçe seni fark etmez",
+   "img_path": "",
+   "img_from_spell_id": 16,
+   "use_entry_for_sustained_spell": 16
+  },
+  "EFF_BLIND": {
+   "id": 6,
+   "internal_name": "EFF_BLIND",
+   "name": "KÖRLÜK",
+   "desc": "Göremezsin",
+   "img_path": "*images/ui/HUD/statusfx/blind.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_GREASY": {
+   "id": 7,
+   "internal_name": "EFF_GREASY",
+   "name": "YAĞLANMA",
+   "desc": "Elindeki silahlar kayıp düşebilir",
+   "img_path": "*images/ui/HUD/statusfx/grease.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_MESSY": {
+   "id": 8,
+   "internal_name": "EFF_MESSY",
+   "name": "KİRLENME",
+   "desc": "Göremezsin",
+   "img_path": "*images/ui/HUD/statusfx/messypie.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_FAST": {
+   "id": 9,
+   "internal_name": "EFF_FAST",
+   "name": "HIZ",
+   "desc": "Çevikliğin ve hareket hızın artar",
+   "img_path": "",
+   "img_from_spell_id": 39
+  },
+  "EFF_PARALYZED": {
+   "id": 10,
+   "internal_name": "EFF_PARALYZED",
+   "name": "FELÇ",
+   "desc": "Hareket edemez, hiçbir şey yapamazsın",
+   "img_path": "*images/ui/HUD/statusfx/paralyze.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_LEVITATING": {
+   "id": 11,
+   "internal_name": "EFF_LEVITATING",
+   "name": "HAVADA SÜZÜLME",
+   "desc": "Uçurumun, suyun ve lavın üzerinde süzülürsün",
+   "img_path": "",
+   "img_from_spell_id": 15,
+   "use_entry_for_sustained_spell": 15
+  },
+  "EFF_TELEPATH": {
+   "id": 12,
+   "internal_name": "EFF_TELEPATH",
+   "name": "TELEPATİ",
+   "desc": "Canavarları duvarların ardından görürsün",
+   "img_path": "*images/ui/HUD/statusfx/telepathy.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_VOMITING": {
+   "id": 13,
+   "internal_name": "EFF_VOMITING",
+   "name": "KUSUYORSUN!",
+   "desc": "Miden bozuldu",
+   "img_path": "",
+   "img_from_spell_id": -1,
+   "never_display": true
+  },
+  "EFF_BLEEDING": {
+   "id": 14,
+   "internal_name": "EFF_BLEEDING",
+   "name": "KANAMA",
+   "desc": "Zamanla hasar alıyorsun",
+   "img_path": "*images/ui/HUD/statusfx/bleed.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_SLOW": {
+   "id": 15,
+   "internal_name": "EFF_SLOW",
+   "name": "YAVAŞLATMA",
+   "desc": "Daha yavaş hareket edersin",
+   "img_path": "",
+   "img_from_spell_id": 12
+  },
+  "EFF_MAGICRESIST": {
+   "id": 16,
+   "internal_name": "EFF_MAGICRESIST",
+   "name": "BÜYÜ DİRENCİ",
+   "desc": "+1 Büyü Direnci",
+   "img_path": "*images/ui/HUD/statusfx/resist_magic.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_MAGICREFLECT": {
+   "id": 17,
+   "internal_name": "EFF_MAGICREFLECT",
+   "name": "BÜYÜ YANSITMA",
+   "desc": "Düşman büyülerini geri yansıtırsın",
+   "img_path": "",
+   "img_from_spell_id": 26,
+   "use_entry_for_sustained_spell": 26,
+   "tooltip_width": 220
+  },
+  "EFF_VAMPIRICAURA": {
+   "id": 18,
+   "internal_name": "EFF_VAMPIRICAURA",
+   "name": [
+    "VAMPİR LANETİ",
+    "VAMPİR AURASI"
+   ],
+   "desc": [
+    "+ Güç ve Çeviklik\nDaha çabuk acıkırsın\nSilahsızken [Kanama] uygulama ihtimalin artar\nGizlice yaklaşıp silahsız öldürünce belli bir ihtimalle can emersin",
+    "+ Güç ve Çeviklik\nDaha çabuk acıkırsın\nSilahsızken [Kanama] uygulama ihtimalin artar\nHer silahsız saldırıda belli bir ihtimalle can emersin\nCanın kendiliğinden yenilenmez"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/bloodlust.png",
+   "img_from_spell_id": 30,
+   "use_entry_for_sustained_spell": 30,
+   "tooltip_width": 270
+  },
+  "EFF_SHRINE_RED_BUFF": {
+   "id": 19,
+   "internal_name": "EFF_SHRINE_RED_BUFF",
+   "name": "KIRMIZI SUNAĞIN GÜCÜ",
+   "desc": "+ Güç\n+ Bünye",
+   "img_path": "*images/ui/HUD/statusfx/orb_red.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_SHRINE_GREEN_BUFF": {
+   "id": 20,
+   "internal_name": "EFF_SHRINE_GREEN_BUFF",
+   "name": "YEŞİL SUNAĞIN GÜCÜ",
+   "desc": "+ Çeviklik\n+ Algı",
+   "img_path": "*images/ui/HUD/statusfx/orb_green.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_SHRINE_BLUE_BUFF": {
+   "id": 21,
+   "internal_name": "EFF_SHRINE_BLUE_BUFF",
+   "name": "MAVİ SUNAĞIN GÜCÜ",
+   "desc": "+ Zekâ\n+1 Büyü Direnci",
+   "img_path": "*images/ui/HUD/statusfx/orb_blue.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_HP_REGEN": {
+   "id": 22,
+   "internal_name": "EFF_HP_REGEN",
+   "name": "CAN YENİLENMESİ",
+   "desc": "+2 [Can Yenilenmesi]",
+   "img_path": "*images/ui/HUD/statusfx/regen_hp.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_MP_REGEN": {
+   "id": 23,
+   "internal_name": "EFF_MP_REGEN",
+   "name": "MANA YENİLENMESİ",
+   "desc": "+2 [Mana Yenilenmesi]",
+   "img_path": "*images/ui/HUD/statusfx/regen_mp.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_PACIFY": {
+   "id": 24,
+   "internal_name": "EFF_PACIFY",
+   "name": "YATIŞTIRMA",
+   "desc": "Saldıramaz, kendi isteğinle hareket edemezsin",
+   "img_path": "",
+   "img_from_spell_id": 31
+  },
+  "EFF_POLYMORPH": {
+   "id": 25,
+   "internal_name": "EFF_POLYMORPH",
+   "name": "DÖNÜŞÜM",
+   "desc": "Başka bir canavarın kılığındasın",
+   "img_path": "",
+   "img_from_spell_id": 52
+  },
+  "EFF_KNOCKBACK": {
+   "id": 26,
+   "internal_name": "EFF_KNOCKBACK",
+   "name": "",
+   "desc": "",
+   "img_path": "",
+   "img_from_spell_id": -1,
+   "never_display": true
+  },
+  "EFF_WITHDRAWAL": {
+   "id": 27,
+   "internal_name": "EFF_WITHDRAWAL",
+   "name": "AKŞAMDAN KALMA",
+   "desc": "- Çeviklik\nYeniden içince geçer",
+   "img_path": "*images/ui/HUD/statusfx/hungover.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_POTION_STR": {
+   "id": 28,
+   "internal_name": "EFF_POTION_STR",
+   "name": "GÜÇ",
+   "desc": "+ Güç\n- Algı",
+   "img_path": "*images/ui/HUD/statusfx/strengthbuff.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_SHAPESHIFT": {
+   "id": 29,
+   "internal_name": "EFF_SHAPESHIFT",
+   "name": [
+    "SIÇAN FORMU",
+    "EKLEMBACAKLI FORMU",
+    "TROL FORMU",
+    "CİN FORMU"
+   ],
+   "desc": [
+    "+ DEX/INT/PER\nDaha hızlı yüzersin\nSeviye atlayınca DEX/INT kazanma ihtimalin artar\n(Yalnızca Şaman) [Yiyecek Sezme] ve [Hız] büyülerini yapabilirsin",
+    "+ PER/STR/CON\nSeviye atlayınca PER/CON kazanma ihtimalin artar\n(Yalnızca Şaman) [Ağ Püskürtme] ve [Zehir] büyülerini yapabilirsin",
+    "+ STR/CON\n- DEX\nSeviye atlayınca STR/CON kazanma ihtimalin artar\n(Yalnızca Şaman) [Güçlü Vuruş], [Korku] ve [Trol Kanı] büyülerini yapabilirsin",
+    "Havada süzülürsün\n+ INT/PER\nSeviye atlayınca CHR/INT kazanma ihtimalin artar\n(Yalnızca Şaman) [Yıldırım], [Şaşkına Çevirme] ve [Element Odağı] büyülerini yapabilirsin"
+   ],
+   "img_path": "",
+   "img_from_spell_id": [
+    33,
+    34,
+    35,
+    36
+   ]
+  },
+  "EFF_WEBBED": {
+   "id": 30,
+   "internal_name": "EFF_WEBBED",
+   "name": "AĞA TAKILMA",
+   "desc": "Daha yavaş hareket edersin\nYakın dövüş darbeleri seni geri iter",
+   "img_path": "",
+   "img_from_spell_id": 37
+  },
+  "EFF_FEAR": {
+   "id": 31,
+   "internal_name": "EFF_FEAR",
+   "name": "KORKU",
+   "desc": "Saldıramaz, kendi isteğinle hareket edemezsin",
+   "img_path": "",
+   "img_from_spell_id": 40
+  },
+  "EFF_MAGICAMPLIFY": {
+   "id": 32,
+   "internal_name": "EFF_MAGICAMPLIFY",
+   "name": "ELEMENT ODAĞI",
+   "desc": "[Ateş], [Soğuk], [Yıldırım] ve [Büyü Mermisi] büyülerin daha çok hasar verir ama menzilleri kısalır",
+   "img_path": "",
+   "img_from_spell_id": 44,
+   "tooltip_width": 300,
+   "use_entry_for_sustained_spell": 44
+  },
+  "EFF_DISORIENTED": {
+   "id": 33,
+   "internal_name": "EFF_DISORIENTED",
+   "name": "",
+   "desc": "",
+   "img_path": "",
+   "img_from_spell_id": -1,
+   "never_display": true
+  },
+  "EFF_SHADOW_TAGGED": {
+   "id": 34,
+   "internal_name": "EFF_SHADOW_TAGGED",
+   "name": "GİZEMLİ İŞARET",
+   "desc": "Irkından gelen hasar dirençlerin ve zayıflıkların geçersiz",
+   "img_path": "",
+   "img_from_spell_id": 45,
+   "tooltip_width": 210
+  },
+  "EFF_TROLLS_BLOOD": {
+   "id": 35,
+   "internal_name": "EFF_TROLLS_BLOOD",
+   "name": "TROL KANI",
+   "desc": "+1 [Can Yenilenmesi]",
+   "img_path": "",
+   "img_from_spell_id": 48
+  },
+  "EFF_FLUTTER": {
+   "id": 36,
+   "internal_name": "EFF_FLUTTER",
+   "name": "KANAT ÇIRPMA",
+   "desc": "Kısa bir süre havada süzülürsün",
+   "img_path": "",
+   "img_from_spell_id": 50
+  },
+  "EFF_DASH": {
+   "id": 37,
+   "internal_name": "EFF_DASH",
+   "name": "",
+   "desc": "",
+   "img_path": "",
+   "img_from_spell_id": -1,
+   "never_display": true
+  },
+  "EFF_DISTRACTED_COOLDOWN": {
+   "id": 38,
+   "internal_name": "EFF_DISTRACTED_COOLDOWN",
+   "name": "",
+   "desc": "",
+   "img_path": "",
+   "img_from_spell_id": -1,
+   "never_display": true
+  },
+  "EFF_MIMIC_LOCKED": {
+   "id": 39,
+   "internal_name": "EFF_MIMIC_LOCKED",
+   "name": "",
+   "desc": "",
+   "img_path": "",
+   "img_from_spell_id": -1,
+   "never_display": true
+  },
+  "EFF_ROOTED": {
+   "id": 40,
+   "internal_name": "EFF_ROOTED",
+   "name": "KÖKLENME",
+   "desc": "Hareket edemezsin",
+   "img_path": "*images/ui/HUD/statusfx/rooted.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_NAUSEA_PROTECTION": {
+   "id": 41,
+   "internal_name": "EFF_NAUSEA_PROTECTION",
+   "name": "MİDE BULANTISI DİRENCİ",
+   "desc": "Mide bozulması, av okları ve sarhoşluk seni kusturamaz",
+   "img_path": "*images/ui/HUD/statusfx/resist_nausea.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 280
+  },
+  "EFF_CON_BONUS": {
+   "id": 42,
+   "internal_name": "EFF_CON_BONUS",
+   "name": "ZİNDELİK",
+   "desc": "+ Bünye\nCanın azaldıkça etki artar",
+   "img_path": "*images/ui/HUD/statusfx/defensebuff.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_PWR": {
+   "id": 43,
+   "internal_name": "EFF_PWR",
+   "name": "ZİHİN GÜCÜ",
+   "desc": "+ Büyü Gücü\nManan azaldıkça etki artar",
+   "img_path": "*images/ui/HUD/statusfx/powerbuff.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_AGILITY": {
+   "id": 44,
+   "internal_name": "EFF_AGILITY",
+   "name": "KIVRAKLIK",
+   "desc": "+ Çeviklik\n+%30 ihtimalle fiziksel saldırılardan ve büyülerden sıyrılırsın",
+   "img_path": "*images/ui/HUD/statusfx/dexbuff.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_RALLY": {
+   "id": 45,
+   "internal_name": "EFF_RALLY",
+   "name": "TOPARLANMA",
+   "desc": "+ Toparlandın",
+   "img_path": "*images/ui/HUD/statusfx/rooted.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_MARIGOLD": {
+   "id": 46,
+   "internal_name": "EFF_MARIGOLD",
+   "name": "KADİFE ÇİÇEĞİ İYİLEŞTİRMESİ",
+   "desc": "+ Canın zamanla dolar",
+   "img_path": "*images/ui/HUD/statusfx/growth.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 240
+  },
+  "EFF_ENSEMBLE_FLUTE": {
+   "id": 47,
+   "internal_name": "EFF_ENSEMBLE_FLUTE",
+   "name": [
+    "FLÜT (KADEME I)",
+    "FLÜT (KADEME II)",
+    "FLÜT (KADEME III)",
+    "FLÜT (KADEME IV)"
+   ],
+   "desc": [
+    "%+d DEX",
+    "%+d%% Kritik Hazırlanma Hızı"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/ensemble_flute.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 260
+  },
+  "EFF_ENSEMBLE_LYRE": {
+   "id": 48,
+   "internal_name": "EFF_ENSEMBLE_LYRE",
+   "name": [
+    "LİR (KADEME I)",
+    "LİR (KADEME II)",
+    "LİR (KADEME III)",
+    "LİR (KADEME IV)"
+   ],
+   "desc": [
+    "%+d PER",
+    "%+d%% Hasar Direnci"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/ensemble_lyre.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 240
+  },
+  "EFF_ENSEMBLE_DRUM": {
+   "id": 49,
+   "internal_name": "EFF_ENSEMBLE_DRUM",
+   "name": [
+    "DAVUL (KADEME I)",
+    "DAVUL (KADEME II)",
+    "DAVUL (KADEME III)",
+    "DAVUL (KADEME IV)"
+   ],
+   "desc": [
+    "%+d STR",
+    "%+d%% ihtimalle yakın dövüş saldırıların zırh deler"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/ensemble_drum.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 240
+  },
+  "EFF_ENSEMBLE_LUTE": {
+   "id": 50,
+   "internal_name": "EFF_ENSEMBLE_LUTE",
+   "name": [
+    "UT (KADEME I)",
+    "UT (KADEME II)",
+    "UT (KADEME III)",
+    "UT (KADEME IV)"
+   ],
+   "desc": [
+    "%+d%% PWR",
+    "%+d%% Sıyrılma"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/ensemble_lute.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 240
+  },
+  "EFF_ENSEMBLE_HORN": {
+   "id": 51,
+   "internal_name": "EFF_ENSEMBLE_HORN",
+   "name": [
+    "BORU (KADEME I)",
+    "BORU (KADEME II)",
+    "BORU (KADEME III)",
+    "BORU (KADEME IV)"
+   ],
+   "desc": [
+    "%+d CON",
+    "%+d Karşılık Hasarı (yakından saldırana)"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/ensemble_horn.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 240
+  },
+  "EFF_LIFT": {
+   "id": 52,
+   "internal_name": "EFF_LIFT",
+   "name": "HAVAYA KALDIRMA",
+   "desc": "Hareket edemezsin\nEtki bitince CON değerine bağlı hasar alırsın",
+   "img_path": "",
+   "img_from_spell_id": 185
+  },
+  "EFF_GUARD_SPIRIT": {
+   "id": 53,
+   "internal_name": "EFF_GUARD_SPIRIT",
+   "name": "RUH KORUMASI",
+   "desc": "+RES\nSürdükçe şarj biriktirir\nSaldırılar şarjı tüketir",
+   "img_path": "",
+   "img_from_spell_id": 71,
+   "use_entry_for_sustained_spell": 71
+  },
+  "EFF_GUARD_BODY": {
+   "id": 54,
+   "internal_name": "EFF_GUARD_BODY",
+   "name": "BEDEN KORUMASI",
+   "desc": "+AC\nSürdükçe şarj biriktirir\nSaldırılar şarjı tüketir",
+   "img_path": "",
+   "img_from_spell_id": 70,
+   "use_entry_for_sustained_spell": 70
+  },
+  "EFF_DIVINE_GUARD": {
+   "id": 55,
+   "internal_name": "EFF_DIVINE_GUARD",
+   "name": "İLAHİ KORUMA",
+   "desc": "+AC\n+RES\nSürdükçe şarj biriktirir\nSaldırılar şarjı tüketir",
+   "img_path": "",
+   "img_from_spell_id": 72,
+   "use_entry_for_sustained_spell": 72
+  },
+  "EFF_NIMBLENESS": {
+   "id": 56,
+   "internal_name": "EFF_NIMBLENESS",
+   "name": "ATİKLİK",
+   "desc": "+DEX",
+   "img_path": "",
+   "img_from_spell_id": 73
+  },
+  "EFF_GREATER_MIGHT": {
+   "id": 57,
+   "internal_name": "EFF_GREATER_MIGHT",
+   "name": "ULU GÜÇ",
+   "desc": "+STR\n+İtme",
+   "img_path": "",
+   "img_from_spell_id": 74
+  },
+  "EFF_COUNSEL": {
+   "id": 58,
+   "internal_name": "EFF_COUNSEL",
+   "name": "ÖĞÜT",
+   "desc": "+INT",
+   "img_path": "",
+   "img_from_spell_id": 75
+  },
+  "EFF_STURDINESS": {
+   "id": 59,
+   "internal_name": "EFF_STURDINESS",
+   "name": "DAYANIKLILIK",
+   "desc": "+CON",
+   "img_path": "",
+   "img_from_spell_id": 76
+  },
+  "EFF_BLESS_FOOD": {
+   "id": 60,
+   "internal_name": "EFF_BLESS_FOOD",
+   "name": "KUTSANMIŞ YEMEK",
+   "desc": "Bozulmamış bir şey yiyince [Beslenme] etkisi kazanırsın",
+   "img_path": "",
+   "img_from_spell_id": 77
+  },
+  "EFF_PINPOINT": {
+   "id": 61,
+   "internal_name": "EFF_PINPOINT",
+   "name": "YER SAPTAMA",
+   "desc": "Büyüyü yapan sana saldırınca ek hasar alırsın",
+   "img_path": "",
+   "img_from_spell_id": 78
+  },
+  "EFF_PENANCE": {
+   "id": 62,
+   "internal_name": "EFF_PENANCE",
+   "name": "KEFARET",
+   "desc": "Büyüyü yapana dostsun",
+   "img_path": "",
+   "img_from_spell_id": 84
+  },
+  "EFF_SACRED_PATH": {
+   "id": 63,
+   "internal_name": "EFF_SACRED_PATH",
+   "name": "TUZAK KORUMASI",
+   "desc": "Tuzaklardan daha az hasar alırsın",
+   "img_path": "",
+   "img_from_spell_id": 86
+  },
+  "EFF_DETECT_ENEMY": {
+   "id": 64,
+   "internal_name": "EFF_DETECT_ENEMY",
+   "name": "DÜŞMAN SEZME",
+   "desc": "Büyüyü yapan düşman yerini görür",
+   "img_path": "",
+   "img_from_spell_id": 88,
+   "never_display": true
+  },
+  "EFF_BLOOD_WARD": {
+   "id": 65,
+   "internal_name": "EFF_BLOOD_WARD",
+   "name": "KAN KORUMASI",
+   "desc": "Zehirli yaratıklardan ve element büyülerinden daha az hasar alırsın\n[Zehir / Kanama] etkilerine bağışıksın",
+   "img_path": "",
+   "img_from_spell_id": 92,
+   "use_entry_for_sustained_spell": 92
+  },
+  "EFF_TRUE_BLOOD": {
+   "id": 66,
+   "internal_name": "EFF_TRUE_BLOOD",
+   "name": "HAS KAN",
+   "desc": "Sokmalardan daha az hasar alırsın\nBağışık olduğun etkiler:\n-Yavaşlatma\n-Felç\n-Zehir\n-Kanama",
+   "img_path": "",
+   "img_from_spell_id": 93
+  },
+  "EFF_DIVINE_ZEAL": {
+   "id": 67,
+   "internal_name": "EFF_DIVINE_ZEAL",
+   "name": "İLAHİ GAYRET",
+   "desc": "Fiziksel saldırıların, kutsal darbeden etkilenen düşmanlara ek Kutsal Darbe hasarı verir",
+   "img_path": "",
+   "img_from_spell_id": 94,
+   "use_entry_for_sustained_spell": 94
+  },
+  "EFF_MAXIMISE": {
+   "id": 68,
+   "internal_name": "EFF_MAXIMISE",
+   "name": "BÜYÜTME",
+   "desc": "+STR\n+CON\n-DEX\nÖldürülünce daha çok XP verir",
+   "img_path": "",
+   "img_from_spell_id": 96
+  },
+  "EFF_MINIMISE": {
+   "id": 69,
+   "internal_name": "EFF_MINIMISE",
+   "name": "KÜÇÜLTME",
+   "desc": "+DEX\n-STR\n-CON\nÖldürülünce daha az XP verir",
+   "img_path": "",
+   "img_from_spell_id": 97
+  },
+  "EFF_WEAKNESS": {
+   "id": 70,
+   "internal_name": "EFF_WEAKNESS",
+   "name": "ZAYIFLIK",
+   "desc": "Yakın dövüş ATK değerin düşer",
+   "img_path": "",
+   "img_from_spell_id": 43
+  },
+  "EFF_INCOHERENCE": {
+   "id": 71,
+   "internal_name": "EFF_INCOHERENCE",
+   "name": "AFALLAMA",
+   "desc": "PWR değerin düşer",
+   "img_path": "",
+   "img_from_spell_id": 99
+  },
+  "EFF_OVERCHARGE": {
+   "id": 72,
+   "internal_name": "EFF_OVERCHARGE",
+   "name": "AŞIRI YÜKLEME",
+   "desc": "Şunlara +PWR verir:\n-Büyülü asalar\n-Yan El büyü kitapları\n-Büyü odakları",
+   "img_path": "",
+   "img_from_spell_id": 100,
+   "use_entry_for_sustained_spell": 100
+  },
+  "EFF_ENVENOM_WEAPON": {
+   "id": 73,
+   "internal_name": "EFF_ENVENOM_WEAPON",
+   "name": "SİLAH ZEHİRLEME",
+   "desc": "Silah saldırıların belli bir ihtimalle ek zehir hasarı verir",
+   "img_path": "",
+   "img_from_spell_id": 101,
+   "use_entry_for_sustained_spell": 101
+  },
+  "EFF_MAGIC_GREASE": {
+   "id": 74,
+   "internal_name": "EFF_MAGIC_GREASE",
+   "name": "KAYGAN",
+   "desc": "Hareketlerini kontrol etmekte zorlanırsın",
+   "img_path": "",
+   "img_from_spell_id": 104
+  },
+  "EFF_COMMAND": {
+   "id": 75,
+   "internal_name": "EFF_COMMAND",
+   "name": "ZORLAMA",
+   "desc": "Verilen tek bir komuta uymak zorundasın",
+   "img_path": "",
+   "img_from_spell_id": 107
+  },
+  "EFF_MIMIC_VOID": {
+   "id": 76,
+   "internal_name": "EFF_MIMIC_VOID",
+   "name": "EFF_MIMIC_VOID",
+   "desc": "EFF_MIMIC_VOID",
+   "img_path": "",
+   "img_from_spell_id": 115
+  },
+  "EFF_CURSE_FLESH": {
+   "id": 77,
+   "internal_name": "EFF_CURSE_FLESH",
+   "name": "ET LANETİ",
+   "desc": "Öldürülünce bedeninden Hortlak Kafatası çıkar",
+   "img_path": "",
+   "img_from_spell_id": 121
+  },
+  "EFF_NUMBING_BOLT": {
+   "id": 78,
+   "internal_name": "EFF_NUMBING_BOLT",
+   "name": "UYUŞMA",
+   "desc": "Alacağın bir sonraki darbeyi hissetmezsin",
+   "img_path": "",
+   "img_from_spell_id": 119
+  },
+  "EFF_DELAY_PAIN": {
+   "id": 79,
+   "internal_name": "EFF_DELAY_PAIN",
+   "name": "ÖLMEZLİK",
+   "desc": "Aldığın hasar erteleniyor",
+   "img_path": "",
+   "img_from_spell_id": 120
+  },
+  "EFF_SEEK_CREATURE": {
+   "id": 80,
+   "internal_name": "EFF_SEEK_CREATURE",
+   "name": "BAŞKASINI ARAMA",
+   "desc": "Başka bir yaratığı arayıp bulmak zorundasın",
+   "img_path": "",
+   "img_from_spell_id": 126
+  },
+  "EFF_TABOO": {
+   "id": 81,
+   "internal_name": "EFF_TABOO",
+   "name": "GÜNAH KEÇİSİ",
+   "desc": "Bütün yaratıklar sana düşman olur",
+   "img_path": "",
+   "img_from_spell_id": 131
+  },
+  "EFF_COURAGE": {
+   "id": 82,
+   "internal_name": "EFF_COURAGE",
+   "name": "CESARET",
+   "desc": "+STR\n+CON",
+   "img_path": "",
+   "img_from_spell_id": 124
+  },
+  "EFF_COWARDICE": {
+   "id": 83,
+   "internal_name": "EFF_COWARDICE",
+   "name": "KORKAKLIK",
+   "desc": "-CON\n-STR",
+   "img_path": "",
+   "img_from_spell_id": 123
+  },
+  "EFF_SPORES": {
+   "id": 84,
+   "internal_name": "EFF_SPORES",
+   "name": "SPORLAR",
+   "desc": "Darbe alınca çevrene spor bulutu saçarsın\n-[Zehir / Yavaşlatma] uygular",
+   "img_path": "",
+   "img_from_spell_id": 133,
+   "use_entry_for_sustained_spell": 133
+  },
+  "EFF_ABUNDANCE": {
+   "id": 85,
+   "internal_name": "EFF_ABUNDANCE",
+   "name": "BOLLUK",
+   "desc": "Yediğin yiyecek belli bir ihtimalle eksilmez",
+   "img_path": "",
+   "img_from_spell_id": 141,
+   "use_entry_for_sustained_spell": 141
+  },
+  "EFF_GREATER_ABUNDANCE": {
+   "id": 86,
+   "internal_name": "EFF_GREATER_ABUNDANCE",
+   "name": "BÜYÜK BOLLUK",
+   "desc": "Yediğin yiyecek ve içtiğin iksir belli bir ihtimalle eksilmez",
+   "img_path": "",
+   "img_from_spell_id": 142,
+   "use_entry_for_sustained_spell": 142
+  },
+  "EFF_PRESERVE": {
+   "id": 87,
+   "internal_name": "EFF_PRESERVE",
+   "name": "KORUMA",
+   "desc": "Kuşandığın eşyalar yıpranmaz, bunun için mana harcarsın",
+   "img_path": "",
+   "img_from_spell_id": 143,
+   "use_entry_for_sustained_spell": 143
+  },
+  "EFF_MIST_FORM": {
+   "id": 88,
+   "internal_name": "EFF_MIST_FORM",
+   "name": "SİS FORMU",
+   "desc": "Saldırılardan sıyrılırsın, bunun için mana harcarsın",
+   "img_path": "",
+   "img_from_spell_id": 147,
+   "use_entry_for_sustained_spell": 147
+  },
+  "EFF_FORCE_SHIELD": {
+   "id": 89,
+   "internal_name": "EFF_FORCE_SHIELD",
+   "name": "KİNETİK KALKAN",
+   "desc": "Yan El eşyalarına AC ekler",
+   "img_path": "",
+   "img_from_spell_id": 149,
+   "use_entry_for_sustained_spell": 149
+  },
+  "EFF_LIGHTEN_LOAD": {
+   "id": 90,
+   "internal_name": "EFF_LIGHTEN_LOAD",
+   "name": "YÜK HAFİFLETME",
+   "desc": "Envanter ağırlığı (WGT) seni daha az yavaşlatır (SPD)",
+   "img_path": "",
+   "img_from_spell_id": 152,
+   "use_entry_for_sustained_spell": 152
+  },
+  "EFF_ATTRACT_ITEMS": {
+   "id": 91,
+   "internal_name": "EFF_ATTRACT_ITEMS",
+   "name": "EŞYA ÇEKME",
+   "desc": "Havada süzülürsün, yakındaki eşyalar sana çekilir",
+   "img_path": "",
+   "img_from_spell_id": 153,
+   "use_entry_for_sustained_spell": 153
+  },
+  "EFF_RETURN_ITEM": {
+   "id": 92,
+   "internal_name": "EFF_RETURN_ITEM",
+   "name": "EŞYA GERİ GETİRME",
+   "desc": "Fırlattığın silahlar mana karşılığında yerden sana döner",
+   "img_path": "",
+   "img_from_spell_id": 154,
+   "use_entry_for_sustained_spell": 154
+  },
+  "EFF_DEMESNE_DOOR": {
+   "id": 93,
+   "internal_name": "EFF_DEMESNE_DOOR",
+   "name": "KONAK KAPISI",
+   "desc": "+AC\n+ATK\n+PWR",
+   "img_path": "",
+   "img_from_spell_id": 159,
+   "use_entry_for_sustained_spell": 159
+  },
+  "EFF_REFLECTOR_SHIELD": {
+   "id": 94,
+   "internal_name": "EFF_REFLECTOR_SHIELD",
+   "name": "YANSITICI",
+   "desc": "Savunurken Yan El eşyan büyü mermilerini geri yansıtır",
+   "img_path": "",
+   "img_from_spell_id": 150,
+   "use_entry_for_sustained_spell": 150
+  },
+  "EFF_DIZZY": {
+   "id": 95,
+   "internal_name": "EFF_DIZZY",
+   "name": "SERSEMLETME",
+   "desc": "Kendini durduramadan dönüyorsun",
+   "img_path": "",
+   "img_from_spell_id": 150,
+   "use_entry_for_sustained_spell": 150
+  },
+  "EFF_SPIN": {
+   "id": 96,
+   "internal_name": "EFF_SPIN",
+   "name": "DÖNDÜRME",
+   "desc": "Seni ters yöne döndürür",
+   "img_path": "",
+   "img_from_spell_id": 150,
+   "use_entry_for_sustained_spell": 150
+  },
+  "EFF_CRITICAL_SPELL": {
+   "id": 97,
+   "internal_name": "EFF_CRITICAL_SPELL",
+   "name": "KRİTİK BÜYÜ",
+   "desc": "Yapacağın bir sonraki büyü, daha düşük mana bedeliyle hazır kalır",
+   "img_path": "",
+   "img_from_spell_id": 176,
+   "use_entry_for_sustained_spell": 176
+  },
+  "EFF_MAGIC_WELL": {
+   "id": 98,
+   "internal_name": "EFF_MAGIC_WELL",
+   "name": "BÜYÜ KUYUSU",
+   "desc": "Etki sürerken harcadığın her mana PWR değerini artırır",
+   "img_path": "",
+   "img_from_spell_id": 177,
+   "use_entry_for_sustained_spell": 177
+  },
+  "EFF_STATIC": {
+   "id": 99,
+   "internal_name": "EFF_STATIC",
+   "name": "STATİK",
+   "desc": "Yıldırım büyülerinden daha çok hasar alırsın",
+   "img_path": "*images/ui/HUD/statusfx/static.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_ABSORB_MAGIC": {
+   "id": 100,
+   "internal_name": "EFF_ABSORB_MAGIC",
+   "name": "BÜYÜ EMME",
+   "desc": "Üzerine gelen büyü mermilerini yok eder\nYok edilen her büyü, yapacağın bir sonraki büyünün PWR değerini artırır",
+   "img_path": "",
+   "img_from_spell_id": 155,
+   "use_entry_for_sustained_spell": 155
+  },
+  "EFF_FLAME_CLOAK": {
+   "id": 101,
+   "internal_name": "EFF_FLAME_CLOAK",
+   "name": "ALEV PELERİNİ",
+   "desc": "[Yanma] hasarı almazsın\nAteşe yaklaşınca tutuşursun\nDeğdiğin düşmanları tutuşturursun",
+   "img_path": "",
+   "img_from_spell_id": 175,
+   "use_entry_for_sustained_spell": 175
+  },
+  "EFF_DUSTED": {
+   "id": 102,
+   "internal_name": "EFF_DUSTED",
+   "name": "TOZLANMA",
+   "desc": "Düşmanlar seni daha kolay fark eder\n- Algı",
+   "img_path": "",
+   "img_from_spell_id": 198
+  },
+  "EFF_NOISE_VISIBILITY": {
+   "id": 103,
+   "internal_name": "EFF_NOISE_VISIBILITY",
+   "name": "",
+   "desc": "",
+   "img_path": "",
+   "img_from_spell_id": -1,
+   "never_display": true
+  },
+  "EFF_RATION_SPICY": {
+   "id": 104,
+   "internal_name": "EFF_RATION_SPICY",
+   "name": "ERZAK (BAHARATLI)",
+   "desc": "+4 Güç\n+4 Çeviklik",
+   "img_path": "*images/ui/HUD/statusfx/Ration_spicy.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_RATION_SOUR": {
+   "id": 105,
+   "internal_name": "EFF_RATION_SOUR",
+   "name": "ERZAK (EKŞİ)",
+   "desc": "+4 Zekâ\n+%25 Büyü Gücü",
+   "img_path": "*images/ui/HUD/statusfx/Ration_sour.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_RATION_BITTER": {
+   "id": 106,
+   "internal_name": "EFF_RATION_BITTER",
+   "name": "ERZAK (ACI)",
+   "desc": "+4 Bünye\n+4 Algı",
+   "img_path": "*images/ui/HUD/statusfx/Ration_bitter.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_RATION_HEARTY": {
+   "id": 107,
+   "internal_name": "EFF_RATION_HEARTY",
+   "name": "ERZAK (DOYURUCU)",
+   "desc": "+4 Güç\n+4 Bünye",
+   "img_path": "*images/ui/HUD/statusfx/Ration_hearty.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_RATION_HERBAL": {
+   "id": 108,
+   "internal_name": "EFF_RATION_HERBAL",
+   "name": "ERZAK (BİTKİSEL)",
+   "desc": "+4 Karizma\n+%20 Büyü Direnci",
+   "img_path": "*images/ui/HUD/statusfx/Ration_herbal.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_RATION_SWEET": {
+   "id": 109,
+   "internal_name": "EFF_RATION_SWEET",
+   "name": "ERZAK (TATLI)",
+   "desc": "+1 [Can Yenilenmesi]\n+1 [Mana Yenilenmesi]",
+   "img_path": "*images/ui/HUD/statusfx/Ration_sweet.png",
+   "img_from_spell_id": -1
+  },
+  "EFF_GROWTH": {
+   "id": 110,
+   "internal_name": "EFF_GROWTH",
+   "name": [
+    "BÜYÜME (KADEME I)",
+    "BÜYÜME (KADEME II)",
+    "BÜYÜME (KADEME III)"
+   ],
+   "desc": [
+    "Büyüme, seviye atlayınca ve belli bir ihtimalle çürük yiyecek yiyince ilerler",
+    "Büyüme, seviye atlayınca ve belli bir ihtimalle su içince ilerler",
+    "Sporların etkisi daha hızlı işler",
+    "Büyü hasarı ve menzilli saldırı alınca da spor saçarsın",
+    "%+d AC / Zehir Hasarı",
+    "%+d%% Fiziksel Direnç",
+    "%+d%% PWR",
+    "%+d%% MP RGN",
+    "%+d%% Hareket Hızı",
+    "%+d%% Uyguladığın Zehrin Hızı",
+    "%+d%% Filizlendirme Hasarı",
+    "%+d%% Aldığın Ateş Hasarı"
+   ],
+   "img_path": "*images/ui/HUD/statusfx/growth_dryad_green.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 320
+  },
+  "EFF_THORNS": {
+   "id": 111,
+   "internal_name": "EFF_THORNS",
+   "name": "DİKENLER",
+   "desc": "Sana yakından saldırana karşılık hasarı verir",
+   "img_path": "",
+   "img_from_spell_id": 201,
+   "use_entry_for_sustained_spell": 201
+  },
+  "EFF_BLADEVINES": {
+   "id": 112,
+   "internal_name": "EFF_BLADEVINES",
+   "name": "KILIÇ SARMAŞIKLARI",
+   "desc": "EFF_BLADEVINES",
+   "img_path": "",
+   "img_from_spell_id": 202,
+   "use_entry_for_sustained_spell": 202
+  },
+  "EFF_BASTION_MUSHROOM": {
+   "id": 113,
+   "internal_name": "EFF_BASTION_MUSHROOM",
+   "name": "SİPER MİSELİ",
+   "desc": "EFF_BASTION_MUSHROOM",
+   "img_path": "",
+   "img_from_spell_id": 203,
+   "use_entry_for_sustained_spell": 203
+  },
+  "EFF_BASTION_ROOTS": {
+   "id": 114,
+   "internal_name": "EFF_BASTION_ROOTS",
+   "name": "SİPER KÖKLERİ",
+   "desc": [
+    "Yavaşlarsın",
+    "Dikenler ve Kılıç Sarmaşıkları köklerine de geçer",
+    "Her büyüme kademesi için +10 PWR"
+   ],
+   "img_path": "",
+   "img_from_spell_id": 204,
+   "use_entry_for_sustained_spell": 204
+  },
+  "EFF_FOCI_LIGHT_PEACE": {
+   "id": 115,
+   "internal_name": "EFF_FOCI_LIGHT_PEACE",
+   "name": "BARIŞ",
+   "desc": "Canın zamanla dolar",
+   "img_path": "",
+   "img_from_spell_id": 210
+  },
+  "EFF_FOCI_LIGHT_JUSTICE": {
+   "id": 116,
+   "internal_name": "EFF_FOCI_LIGHT_JUSTICE",
+   "name": "ADALET",
+   "desc": "Fiziksel saldırıların ek Kutsal Darbe hasarı verir",
+   "img_path": "",
+   "img_from_spell_id": 211
+  },
+  "EFF_FOCI_LIGHT_PROVIDENCE": {
+   "id": 117,
+   "internal_name": "EFF_FOCI_LIGHT_PROVIDENCE",
+   "name": "İNAYET",
+   "desc": "Daha geç acıkırsın",
+   "img_path": "",
+   "img_from_spell_id": 212
+  },
+  "EFF_FOCI_LIGHT_PURITY": {
+   "id": 118,
+   "internal_name": "EFF_FOCI_LIGHT_PURITY",
+   "name": "SAFLIK",
+   "desc": "Zararlı etkilerden korur",
+   "img_path": "",
+   "img_from_spell_id": 213
+  },
+  "EFF_FOCI_LIGHT_SANCTUARY": {
+   "id": 119,
+   "internal_name": "EFF_FOCI_LIGHT_SANCTUARY",
+   "name": "SIĞINAK",
+   "desc": "AC değerini artırır",
+   "img_path": "",
+   "img_from_spell_id": 214
+  },
+  "EFF_STASIS": {
+   "id": 120,
+   "internal_name": "EFF_STASIS",
+   "name": "BOŞLUKTA ASILI",
+   "desc": "Hareket edemez, hiçbir şey yapamazsın\nHasar almazsın",
+   "img_path": "",
+   "img_from_spell_id": 206
+  },
+  "EFF_HP_MP_REGEN": {
+   "id": 121,
+   "internal_name": "EFF_HP_MP_REGEN",
+   "name": "BESLENME",
+   "desc": "Kutsanmış yiyecek yediğin için her 5 saniyede can ve mana kazanırsın\nMiden bozulursa etki biter",
+   "img_path": "*images/ui/HUD/statusfx/nourished.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 260
+  },
+  "EFF_DISRUPTED": {
+   "id": 122,
+   "internal_name": "EFF_DISRUPTED",
+   "name": "SARSILMA",
+   "desc": "Yavaşlarsın, AC değerin düşer",
+   "img_path": "",
+   "img_from_spell_id": 180
+  },
+  "EFF_FROST": {
+   "id": 123,
+   "internal_name": "EFF_FROST",
+   "name": "SOĞUK ISIRIĞI",
+   "desc": "Yavaşlarsın",
+   "img_path": "",
+   "img_from_spell_id": 68
+  },
+  "EFF_MAGICIANS_ARMOR": {
+   "id": 124,
+   "internal_name": "EFF_MAGICIANS_ARMOR",
+   "name": "BÜYÜCÜ BALONCUĞU",
+   "desc": "Şarjı bitene kadar düşmanlardan gelen bütün hasarı durdurur",
+   "img_path": "",
+   "img_from_spell_id": 216
+  },
+  "EFF_PROJECT_SPIRIT": {
+   "id": 125,
+   "internal_name": "EFF_PROJECT_SPIRIT",
+   "name": "KUŞ RUHU",
+   "desc": "Hayalet bir ördeğin bedenindesin",
+   "img_path": "",
+   "img_from_spell_id": 217
+  },
+  "EFF_DEFY_FLESH": {
+   "id": 126,
+   "internal_name": "EFF_DEFY_FLESH",
+   "name": "BEDENE MEYDAN OKUMA",
+   "desc": "Darbe alınca ek büyü hasarı da alırsın",
+   "img_path": "",
+   "img_from_spell_id": 103
+  },
+  "EFF_PINPOINT_DAMAGE": {
+   "id": 127,
+   "internal_name": "EFF_PINPOINT_DAMAGE",
+   "name": "YER SAPTAMA",
+   "desc": "Büyüyü yapan sana saldırınca ek Kutsal Darbe hasarı alırsın",
+   "img_path": "",
+   "img_from_spell_id": 78,
+   "never_display": true
+  },
+  "EFF_RADIANT_HEART": {
+   "id": 128,
+   "internal_name": "EFF_RADIANT_HEART",
+   "name": [
+    "IŞILTILI YÜREK",
+    "IŞILTILI YÜREK",
+    "TAŞ YÜREK",
+    "TAŞ YÜREK"
+   ],
+   "desc": [
+    "Coşku (FR) %60'ın altına düşünce biter\nHavada süzülürsün\n+PWR/-CON (CHR değerine göre)\n+%25 Ateş Direnci\nFR zamanla azalır",
+    "Coşku (FR) %60'ın altına düşünce biter\nBüyüler mana harcamaz\nAteş Püskürtme daha güçlüdür\nHavada süzülürsün\n+PWR/-CON (CHR değerine göre)\n+%25 Ateş Direnci\nFR zamanla azalır",
+    "Coşku (FR) %40'ın üstüne çıkınca biter\n+STR/CON (CHR değerine göre)\n-DEX (CHR değerine göre)",
+    "Coşku (FR) %40'ın üstüne çıkınca biter\nYakın dövüş hasarı almazsın\n+STR/CON (CHR değerine göre)\n-DEX (CHR değerine göre)"
+   ],
+   "img_path": [
+    "*images/ui/HUD/statusfx/heart_radiant.png",
+    "*images/ui/HUD/statusfx/heart_radiant_bonus.png",
+    "*images/ui/HUD/statusfx/heart_stone.png",
+    "*images/ui/HUD/statusfx/heart_stone_bonus.png"
+   ],
+   "img_from_spell_id": -1,
+   "tooltip_width": 300
+  },
+  "EFF_DIVINE_FIRE": {
+   "id": 129,
+   "internal_name": "EFF_DIVINE_FIRE",
+   "name": "KUTSAL ATEŞ",
+   "desc": "Aldığın hasar artar",
+   "img_path": "",
+   "img_from_spell_id": 219,
+   "tooltip_width": 260
+  },
+  "EFF_HEALING_WORD": {
+   "id": 130,
+   "internal_name": "EFF_HEALING_WORD",
+   "name": "İYİLEŞTİRME SÖZÜ",
+   "desc": "İyileşmek için dua ediyorsun\nHasar alırsan etki biter",
+   "img_path": "",
+   "img_from_spell_id": 220,
+   "tooltip_width": 260
+  },
+  "EFF_HOLY_FIRE": {
+   "id": 131,
+   "internal_name": "EFF_HOLY_FIRE",
+   "name": "KUTSAL ATEŞ",
+   "desc": "Doğaüstü bir ateşle yanıyorsun",
+   "img_path": "",
+   "img_from_spell_id": -1,
+   "tooltip_width": 260,
+   "never_display": true
+  },
+  "EFF_SIGIL": {
+   "id": 132,
+   "internal_name": "EFF_SIGIL",
+   "name": "MÜHÜR",
+   "desc": "Daha çok iyileşirsin\nDüşmanlar ek Kutsal Darbe hasarı alır",
+   "img_path": "",
+   "img_from_spell_id": 222,
+   "tooltip_width": 260
+  },
+  "EFF_SANCTUARY": {
+   "id": 133,
+   "internal_name": "EFF_SANCTUARY",
+   "name": "SIĞINAK",
+   "desc": "Her kademede Hasar Direnci artar",
+   "img_path": "",
+   "img_from_spell_id": 223,
+   "tooltip_width": 260
+  },
+  "EFF_DUCKED": {
+   "id": 134,
+   "internal_name": "EFF_DUCKED",
+   "name": "EFF_DUCKED",
+   "desc": "EFF_DUCKED",
+   "img_path": "*images/ui/HUD/statusfx/ducked.png",
+   "img_from_spell_id": -1,
+   "tooltip_width": 260
+  }
+ }
+}

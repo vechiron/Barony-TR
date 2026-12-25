@@ -1,0 +1,25 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+        "*3Zafer kazanmış olarak geçide adım atıyorsun. Seni neyin beklediğini\n",
+        "bilmiyorsun ama için sevinçle doluyor. Baron'un gücünün kaynağına\n",
+        "artık uzanabileceğini düşünüyorsun.\n^",
+        "*3Düşünmeye vakit bulamadan kendini yeniden madenlerin önünde buluyorsun.\n",
+        "Ama bir şey değişmiş: Burada sezdiğin o baştan çıkarıcı güç artık\n",
+        "daha uzakta. Kara gökyüzü açılıyor, gün ışığı görünüyor.\n^",
+        "*3Birden madenin kapıları ardına kadar açılıyor. İçerideki kötülük çıkmasın diye\n",
+        "yüzyıllarca mühürlü kalan kapılardan yüz kadar minnettar insan\n",
+        "fırlıyor. Anlaşılan Baron'un gücü elinden kaçtı.\n^",
+        "*4O karanlık gücün cehennemden gelen kaynağı senin için hâlâ bir sır. Gölgelerden\n",
+        "kulak kabartınca, Büyücüler Loncası'nın bir kara büyünün izini bulmuş\n",
+        "olabileceğini öğreniyorsun. Şimdilik bu topraklardan ayrılıp, Hamlet'in\n",
+        "sırlarından yararlanmak için başka zaman dönmeye karar veriyorsun..."
+    ],
+    "images": [
+        "*images/ui/Main Menus/Story/black.png",
+        "*images/ui/Main Menus/Story/intro4.png",
+        "*images/ui/Main Menus/Story/Hamlet_Rescue.png",
+        "*images/ui/Main Menus/Story/MagiciansGuild.png"
+    ]
+}

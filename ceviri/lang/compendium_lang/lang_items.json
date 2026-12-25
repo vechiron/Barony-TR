@@ -1,0 +1,760 @@
+{
+    "alembic": {
+        "blurb": [
+            "İMBİK, simyacının iki sıvıyı damıtıp",
+            "birleştirmesini sağlar; sonuç",
+            "çoğu zaman ikisinden de farklıdır.",
+            "",
+            "Usta iksirciler onunla daha",
+            "güçlü karışımlar hazırlar."
+        ]
+    },
+    "arbalest": {
+        "blurb": [
+            "Ağır arbalet, özel bir arbalettir.",
+            "Küçüğüne benzer ama geç kurulur,",
+            "menzili kısadır ve çok sert teper.",
+            "",
+            "Bu büyük güç için ödenmeye değer bir bedel."
+        ]
+    },
+    "axes": {
+        "blurb": [
+            "BALTALAR zarafetten yoksundur ama",
+            "düşmanın nefesini kesen darbeleriyle",
+            "bunu unutturur. En çok hafif",
+            "zırhlılara karşı işe yarar; yine de o",
+            "ağır ağız, en kalın zırhı bile ısırır."
+        ]
+    },
+    "backpacks": {
+        "blurb": [
+            "Yaşlı maceracılar eşya biriktirmemeyi",
+            "öğütler: Ölüm, ağır yürüyene çabuk yetişir.",
+            "",
+            "Bazı meslekler ise fazladan",
+            "yer için SIRT ÇANTASI taşımanın",
+            "şart olduğunda ısrar eder."
+        ]
+    },
+    "beartrap": {
+        "blurb": [
+            "Acımasız ve biraz kaba bir alet olan ayı",
+            "kapanı, düşmanın bacağına kapanıp",
+            "onu fena ısırır. Yakalananların çoğu",
+            "yerinden kıpırdayamaz ve çeneler",
+            "açılana kadar saldırıya açık kalır."
+        ]
+    },
+    "blood vials": {
+        "blurb": [
+            "Yöntemini bilen, kurbanın KANINI zindanın",
+            "pis zeminine karışmadan toplayabilir.",
+            "",
+            "Bu, yalnızca lanetlilerin işine yarar."
+        ]
+    },
+    "boomerang": {
+        "blurb": [
+            "Atıldığında hep sahibine dönen bir",
+            "silah yapan kabileden söz edilir.",
+            "Silah eskiyip yıpranınca ilk doğan",
+            "çocuğa verilir. BUMERANGI onaran",
+            "kişinin ona layık olduğu söylenir."
+        ]
+    },
+    "booze": {
+        "blurb": [
+            "Sert içki insanın keyfini biraz yerine",
+            "getirir, ona güven verir. Ama ardından",
+            "şaşan nişan, ağırlaşan kafa ve bozulan",
+            "mide gelebilir. İçki dert midir, keyif mi?",
+            "Buna herkes kendi karar verir."
+        ]
+    },
+    "bows": {
+        "blurb": [
+            "Akıncıların da düzenbazların da",
+            "gözdesi olan yaylar, düşmanı",
+            "uzaktan ok yağmuruna tutar.",
+            "",
+            "Usta avcılar ve haydutlar özel",
+            "oklarını hep yanlarında taşır."
+        ]
+    },
+    "chakrams and shurikens": {
+        "blurb": [
+            "İyi malzeme bu silahların ağzını daha",
+            "keskin yapar, dönüşleri de duvardan",
+            "sekmelerini sağlar. Kurnaz maceracı,",
+            "köşenin ardındaki düşmanı bile",
+            "vurabilir! Fırlatmayı sevenin rüyası."
+        ]
+    },
+    "cheese and apples": {
+        "blurb": [
+            "LOKMALAR basit yiyeceklerdir; aç bir",
+            "maceracı ancak birkaçını yiyince doyar.",
+            "Bozulmuş yiyeceğe yalnızca açlıktan",
+            "ölmek üzere olanlar ya da damak",
+            "tadı pek gelişmemiş olanlar el sürer."
+        ]
+    },
+    "cloaks & clothing": {
+        "blurb": [
+            "Sıradan GİYSİLER dövüşte",
+            "zırhın yerini tutmaz.",
+            "",
+            "Ama efsunlu bir giysi, başka",
+            "faydaları uğruna maceracıyı",
+            "daha hafif giyinmeye ikna edebilir."
+        ]
+    },
+    "cream pie": {
+        "blurb": [
+            "Zindanın lezzetlerinden biri. Kimi zaman",
+            "aç maceracının yüzüne patlayıp onu",
+            "bir süre kör edecek biçimde kurulur.",
+            "",
+            "Karnı tok olan, TURTAYI düşmanın",
+            "yüzüne atıp onu şaşkına çevirebilir."
+        ]
+    },
+    "crossbow": {
+        "blurb": [
+            "Arbalet mekanik bir silahtır: Çabuk",
+            "kurulur, tetiği çekilince ateşlenir.",
+            "Menzili öteki yaylardan kısadır",
+            "ama o da özel ok atabilir."
+        ]
+    },
+    "crowns & headdresses": {
+        "blurb": [
+            "Siyasette ya da büyüde sözü",
+            "geçenlere ayrılmış, nadir süslerdir.",
+            "",
+            "Yalnızca birer simge gibi görünürler ama",
+            "güçlü bir simgenin etkisi de güçlü olur."
+        ]
+    },
+    "crystal ammo": {
+        "blurb": [
+            "Her düşmanın canını yakacak en iyi, en",
+            "keskin, en ölümcül çentikli ucu arıyorsan",
+            "KRİSTAL OKLARDAN iyisini bulamazsın.",
+            "",
+            "Yalın ve üstün bir ok."
+        ]
+    },
+    "crystal armor": {
+        "blurb": [
+            "Bu kadar nadir bir KRİSTALDEN normalde",
+            "kimse zırh yapmaz; üstelik kırılgandır.",
+            "",
+            "Onu böyle kullanmak için insanın elinde",
+            "akıl almaz bollukta büyülü kristal olmalı."
+        ]
+    },
+    "crystal shard": {
+        "blurb": [
+            "KRİSTAL PARÇALAR meşaleden daha",
+            "sönüktür ama ışıklarını yalnızca",
+            "taşıyan görür ve hiç sönmezler.",
+            "",
+            "Yine de kırılgandırlar; saldırı engellemekte",
+            "kullanılırsa çabucak parçalanırlar."
+        ]
+    },
+    "death box": {
+        "blurb": [
+            "Ölen bir maceracının bütün",
+            "varlığını saklayan bir sandık.",
+            "",
+            "Taşıyanı %25 yavaşlatır. Kırılıp açıldığı",
+            "anda içindeki her şey yere saçılır."
+        ]
+    },
+    "defensive potions": {
+        "blurb": [
+            "SAVUNMA İKSİRLERİ içene",
+            "çoğunlukla iyi gelir.",
+            "",
+            "Yoldaşlarının başı dertteyse",
+            "suratlarına şifalı bir şişe fırlat!"
+        ]
+    },
+    "djinnis brace": {
+        "blurb": [
+            "Bir gün bir gezgin, içinde öfkeli bir cinin",
+            "yaşadığı bir dilek lambası bulmuş.",
+            "",
+            "Cini kurtarmaya çalışmış ama zincirleri",
+            "kırılmıyormuş. Ona özgürlüğünü ancak",
+            "bir dilek verebilirmiş."
+        ]
+    },
+    "dragons mail": {
+        "blurb": [
+            "Bir ejderha ile efsanelerdeki",
+            "gezginin rekabetinden söz edilir.",
+            "Ün için yarışırken dost olmuşlar.",
+            "",
+            "Yıllar sonra ejderha ölürken",
+            "pullarını gezgine bırakmış."
+        ]
+    },
+    "dummybot": {
+        "blurb": [
+            "KUKLA ROBOTLAR ilk başta taşınabilir,",
+            "dayanıklı birer talim arkadaşıydı;",
+            "büyüyle düşmanı kızdırıp",
+            "oyalayacak hâle getirildiler. Onlar",
+            "düşmanı oyalarken maceracı daha",
+            "az tehlikeyle yandan vurabilir."
+        ]
+    },
+    "dyrnwyn": {
+        "blurb": [
+            "Soylu görevlere çıkan asilzadelere",
+            "hizmet etmiş, ateş ve ilahi adalet",
+            "dağıtan bir kılıçtan söz edilir.",
+            "",
+            "Yıllar ve karışık niyetler ağzını",
+            "köreltmiş olabilir ama kılıç onarılabilir."
+        ]
+    },
+    "empty bottle": {
+        "blurb": [
+            "Bu kırılgan şişeler en çok, çeşmelerden ve",
+            "su tulumbalarından sıvı toplamaya yarar.",
+            "",
+            "Yeni yetişen bir iksirciye, denemeleri",
+            "için içilebilir ne varsa gerekir."
+        ]
+    },
+    "face accessories": {
+        "blurb": [
+            "Maceracı, doğru gözlükle ya da ağzında",
+            "tuttuğu bir şeyle rolünü tamamlayabilir.",
+            "",
+            "Bunların türlü faydası vardır ama",
+            "kimileri için asıl önemlisi şıklıktır."
+        ]
+    },
+    "fire and hunting ammo": {
+        "blurb": [
+            "Bazı okların etkisi kolay geçmez.",
+            "",
+            "ATEŞLİ OKLAR ortalığı aydınlatıp düşmanı",
+            "tutuşturur. AV OKLARI ise yaratıkları",
+            "yavaşlatıp zehirler, onları bitkin düşürür."
+        ]
+    },
+    "fist weapons": {
+        "blurb": [
+            "Silahının en olmadık anda kırılmasından",
+            "korkanlar için birebir: Bunlar her",
+            "yumruğu biraz daha acıtan eldivenlerdir.",
+            "İyi eğitilmiş biri, beklenmedik bir",
+            "vuruşla düşmanı sersemletebilir."
+        ]
+    },
+    "gungnir": {
+        "blurb": [
+            "Bu mızrak, vuruşları hiç şaşmasın",
+            "diye tanrılar için dövülmüş derler.",
+            "",
+            "GUNGNIR acemilerin elinde bile",
+            "ölümcüldür. Çoğu zaman sıkı korunur."
+        ]
+    },
+    "gyrobot": {
+        "blurb": [
+            "Tamircilerin basit bir oyuncak",
+            "olarak tasarladığı JİROKOPTER,",
+            "zamanla birçok yararlı iş öğrendi.",
+            "Usta bir tamirci ona komut verip",
+            "türlü işlerde yardım alabilir."
+        ]
+    },
+    "hats & hoods": {
+        "blurb": [
+            "Birçok mesleğin, topluluğun hem işe",
+            "yarayan hem şık duran bir başlığı vardır.",
+            "",
+            "Yakışan ŞAPKAYI ya da KUKULETAYI",
+            "tak, rolünü herkese göster."
+        ]
+    },
+    "iron armor": {
+        "blurb": [
+            "Deriden ağırdır ama giyeni iki kat iyi korur.",
+            "DEMİR içinde hızlı yürümek güç ister.",
+            "",
+            "Hamlet eskiden zengin demir",
+            "madenleriyle tanınırdı."
+        ]
+    },
+    "khryselakatos": {
+        "blurb": [
+            "Efsanevi bir avcının gözdesi olan",
+            "KHRYSELAKATOS, hiç kopmayan",
+            "kirişiyle efsunlu oklar atar.",
+            "",
+            "Efsaneye göre sahibinin tanrılığı elinden",
+            "alınmış ve kendisi sürgün edilmiştir."
+        ]
+    },
+    "leather armor": {
+        "blurb": [
+            "Hafif, ucuz ve kolay bulunur. Çoğu",
+            "maceracı, zırhsız kalmaktansa DERİ giyer.",
+            "",
+            "Tam bir deri takım, zayıf düşmanların",
+            "vereceği hasarın çoğunu önler."
+        ]
+    },
+    "lockpick": {
+        "blurb": [
+            "Tamircilikten anlayanlar bu basit aletle",
+            "kapı ve sandık açar, ok tuzaklarını bozar",
+            "ya da tamirci tuzaklarının yayını ayarlar.",
+            "",
+            "Tehlikeli düzeneklerle",
+            "uğraşırken çok işe yarar."
+        ]
+    },
+    "maces": {
+        "blurb": [
+            "Başı, sert hedefleri kırıp ezmek için",
+            "yapılmış TOPUZLAR güvenilir silahlardır:",
+            "Zırhı parçalar, en sıkı zırhlı düşmanı bile",
+            "sersemletir. İşi bilenin elinde, düşman",
+            "karşılık vermeye fırsat bulamayabilir."
+        ]
+    },
+    "mail & lore books": {
+        "blurb": [
+            "Bu sıradan sayfalarda güç",
+            "arayan büyücü hayal kırıklığına",
+            "uğrar; meraklı maceracı ise",
+            "satırlarda ipucu aramayı sever.",
+            "",
+            "Kâğıt, kazana atılınca da güzel yanar."
+        ]
+    },
+    "masks & visors": {
+        "blurb": [
+            "Bazı maceracılar kimliğini gizlemek",
+            "ya da göstermek için MASKE takar.",
+            "",
+            "Kimileri içinse yüze takılan bu eşyalar,",
+            "işlerini kolaylaştıran faydalar sağlar."
+        ]
+    },
+    "meat, fish, and bread": {
+        "blurb": [
+            "Aç zindan sakinlerinin baş tacı ettiği",
+            "doyurucu yemekler. Çok acıkan biri",
+            "en fazla iki porsiyonla doyar;",
+            "fazlasını yememeye dikkat etmeli."
+        ]
+    },
+    "mining pick": {
+        "blurb": [
+            "Bu kullanışlı alet toprağı",
+            "kolayca oyar, kestirme yollar",
+            "ve gizli hazinelere geçit açar.",
+            "",
+            "KAZMALAR çabuk kırılır ama yolunu yitirene",
+            "ya da kapana kısılana can kurtarandır."
+        ]
+    },
+    "mirrors": {
+        "blurb": [
+            "Aynaların ruh çaldığını kanıtlayan",
+            "çıkmadı ama hem sıradan hem büyülü",
+            "gerçekleri gösterdikleri anlaşılıyor.",
+            "",
+            "Aynaya bakan bazıları, kendisi hakkında",
+            "umduğundan fazlasını öğrenir."
+        ]
+    },
+    "mystic orb": {
+        "blurb": [
+            "İçi büyü gücüyle kaynayan gizemli bir küre.",
+            "Uygun bir kaideye konursa bu",
+            "büyük güç kullanılabilir. Ama böyle",
+            "paha biçilmez bir eserin bedelini",
+            "büyük olasılıkla biri ağır öder."
+        ]
+    },
+    "noisemaker": {
+        "blurb": [
+            "Yayla çalışan bu düzenek, kaba ama",
+            "akıllıca tasarımıyla yakındaki düşmanların",
+            "dikkatini çeken tuhaf bir gürültü çıkarır.",
+            "Düşmanı oyalamak ya da",
+            "pusuya çekmek için birebirdir."
+        ]
+    },
+    "offensive potions": {
+        "blurb": [
+            "Birçok iksir düşmana zarar",
+            "vermeye yarar; etkisi çoğu zaman",
+            "yıkıcıdır, fırlatılınca da hasar verir.",
+            "",
+            "SALDIRI İKSİRLERİ içilebilir ama bunu",
+            "yapan genellikle ne içtiğini bilmez."
+        ]
+    },
+    "oracles treads": {
+        "blurb": [
+            "Efsanelerdeki gezginin, bütün kötülükleri",
+            "gizleyen karanlık bir diyara girdiği",
+            "söylenir. Görenler, gezginin yerdeki",
+            "titreşimleri duyarak tehlikeyi bulduğunu",
+            "ve diyarı çabucak ele geçirdiğini yazmıştır."
+        ]
+    },
+    "parashu": {
+        "blurb": [
+            "Birçoğu kendi silahına PARASHU der",
+            "ama efsanedeki ölümcül gücüne",
+            "kavuşabilecek o ölümsüz balta tektir.",
+            "",
+            "Bir zamanlar tanrıların silahıydı,",
+            "şimdi en izbe yerlerden çıkıyor."
+        ]
+    },
+    "polearms": {
+        "blurb": [
+            "Kargıların kaldıraç gücü ve",
+            "dengesi iyidir; en çok iri ve ağır",
+            "yaratıklara karşı işe yararlar.",
+            "",
+            "Usta ellerde, vuruşları",
+            "düşmanı uzakta tutabilir."
+        ]
+    },
+    "rocks & gems": {
+        "blurb": [
+            "Tuzağa ya da düşmana atacak bir",
+            "şey gerektiğinde her taş iş görür.",
+            "",
+            "Değerli taşlara ise dükkâncılar,",
+            "otomatonlar ve açgözlülüğe",
+            "kapılan herkes bayılır."
+        ]
+    },
+    "sentrybot and magic sentry": {
+        "blurb": [
+            "Tamirciler, gizemli bir kristalle azıcık",
+            "akıl verdikleri mermi atan başlıkları",
+            "üç ayaklı sehpalara taktılar.",
+            "Kendi hâline bırakılıp düşmana ateş",
+            "eden bir nöbetçi, yıkıcı hasar verebilir."
+        ]
+    },
+    "sharur": {
+        "blurb": [
+            "Krallık krallık gezip öğüt",
+            "veren bir bilgeden söz edilir.",
+            "",
+            "Gittiği krallık bir süre mutlaka gelişir ama",
+            "bilge her seferinde sürgüne gönderilirmiş."
+        ]
+    },
+    "shields": {
+        "blurb": [
+            "Kalkan, elde tutulurken de zırh",
+            "sağlar ama asıl korumayı saldırıyı",
+            "onunla engelleyince verir.",
+            "",
+            "Bazı kalkanların, engellerken",
+            "işleyen başka faydaları da vardır."
+        ]
+    },
+    "silver and piercing ammo": {
+        "blurb": [
+            "Doğru ok, düşmana göre seçilir.",
+            "",
+            "DELİCİ OKLAR en sağlam zırhı bile",
+            "deler. Yaşayan ölüler ve iblisler",
+            "ise en çok GÜMÜŞ OKLARDAN korkar."
+        ]
+    },
+    "skeleton key": {
+        "blurb": [
+            "Bir çilingir, sıradan kapı ve sandıkları",
+            "açan bu anahtarı yapmayı başarmış.",
+            "",
+            "Maymuncuğun yaptığı her işi yapamaz",
+            "ama kullanmak için eğitim gerekmez."
+        ]
+    },
+    "slingshot": {
+        "blurb": [
+            "Uzaktan vuran silahların en basiti olan",
+            "sapan, göze pek bir şey gibi görünmez.",
+            "",
+            "Ama uzaktan dövüşmek gerekiyorsa taş",
+            "atıp kaçmak hiç de fena bir yol değildir."
+        ]
+    },
+    "sphinxs casque": {
+        "blurb": [
+            "Bir gezginin, çözülemez bir bilmece",
+            "soran Sfenks ile karşılaştığı anlatılır.",
+            "",
+            "Gezgin biraz düşünmüş, sonra Sfenks'in",
+            "cevaplayamadığı bir soruyla karşılık vermiş."
+        ]
+    },
+    "steel armor": {
+        "blurb": [
+            "Demirden sağlam, ondan ancak biraz",
+            "ağırdır. Üstün ÇELİK zırhı bulup",
+            "giymek için ya şans ya servet gerekir.",
+            "",
+            "ÇELİK işlemeyi bilen demirci azdır."
+        ]
+    },
+    "swift and springshot ammo": {
+        "blurb": [
+            "Çoğu okçu, düşman yaklaşmadan",
+            "onu iğne yastığına çevirmek ister.",
+            "Hafif HIZLI OKLAR daha çabuk",
+            "yerleştirilir. YAYLI OKLAR ise makinecilerin",
+            "elinden çıkar ve düşmanı sertçe geri iter."
+        ]
+    },
+    "swords": {
+        "blurb": [
+            "KILIÇLAR yumuşak hedefe karşı ölümcüldür;",
+            "tek bir kanlı işleri vardır: et kesmek.",
+            "Kalın deri bir savuruşu tutabilir ama",
+            "ustaca bir kesik yine de kan akıtır."
+        ]
+    },
+    "teleportation trap": {
+        "blurb": [
+            "Öteki tamirci tuzakları gibi bu da",
+            "maymuncukla ayarlanır: Dostları",
+            "görmezden gelir ya da onlarda da patlar.",
+            "Ayrıca IŞINLANMA hedefi yapılabilir;",
+            "böylece istediğin yere anında geçersin."
+        ]
+    },
+    "tin and tin opener": {
+        "blurb": [
+            "Konservelerde doğranıp pişirilmiş türlü",
+            "sebze ve et saklanır; canlandırıcı, çok",
+            "doyurucu bir öğün olurlar.",
+            "",
+            "Ama açmak için konserve açacağı gerekir,",
+            "içindeki yağ da insanın başına dert olabilir."
+        ]
+    },
+    "tinkered traps": {
+        "blurb": [
+            "TAMİRCİ TUZAKLARI yere, duvara, kapıya",
+            "ve sandığa kurulabilir. Dokunulunca",
+            "patlar, içindeki etkiyi salarlar.",
+            "Birçok tamirci, hurdadan kazanmak",
+            "için patlamış fünyeyi yeniden kurar."
+        ]
+    },
+    "tinkering kit": {
+        "blurb": [
+            "TAMİR TAKIMI, eşyaların çoğunu",
+            "yeniden kullanılacak parçalara ayırır.",
+            "",
+            "Usta bir tamirci bunlardan yararlı",
+            "makineler yapar; ustalığı arttıkça",
+            "makineleri de daha iyi çalışır."
+        ]
+    },
+    "tomahawks & daggers": {
+        "blurb": [
+            "Fırlatılmak için yapılmış bu silahlar,",
+            "atışa biraz daha güç verilince daha",
+            "uzağa gider ve daha sert vurur.",
+            "",
+            "Oktan ağır oldukları için",
+            "zırh delmekte de iyidirler."
+        ]
+    },
+    "tomalley": {
+        "blurb": [
+            "ISTAKOZ CİĞERİ gerçek bir ciğer değildir;",
+            "kabuklularda karaciğerin işini gören",
+            "bir ezmedir. Zindan böceklerinden çoğu",
+            "zaman, bu yenebilir ezmeyle kaplı bir",
+            "parça et çıkar."
+        ]
+    },
+    "torch and lantern": {
+        "blurb": [
+            "Elde tutulunca ışık verirler.",
+            "Biraz daha uzağı görmek ya da saldırı",
+            "engellemek için MEŞALENİ, FENERİNİ kaldır!",
+            "",
+            "MEŞALE VE FENER yandıkça yavaş yavaş eskir."
+        ]
+    },
+    "towel": {
+        "blurb": [
+            "Tek başına pek bir şeye benzemez ama",
+            "yeri gelince bir HAVLU hayat kurtarır.",
+            "Yaraya güzel sargı olur, bir",
+            "sonraki dövüşünü berbat",
+            "edebilecek kiri pası da temizler."
+        ]
+    },
+    "water": {
+        "blurb": [
+            "Taze, temiz SU zindanda bir",
+            "lükstür. Boş mideyi bir süre idare",
+            "eder, iksirci de onsuz iş göremez.",
+            "Bazı büyülerin etkisini",
+            "yıkayıp çıkarmaya da yarar."
+        ]
+    },
+    "whip": {
+        "blurb": [
+            "Cezalandırıcı'nın kendine özgü silahıdır.",
+            "Kullanmayı iyi bilen, dikkatsiz düşmanın",
+            "elindeki silahı kırbaçla kapabilir.",
+            "",
+            "Ağır vurur ama başka silahların",
+            "yetişemediği yere uzanır."
+        ]
+    },
+    "wraiths gown": {
+        "blurb": [
+            "Ölümü yenmek isteyen efsanelerdeki",
+            "gezgin, Yeraltı Dünyası'na inmiş. Orada,",
+            "yaşamayı özleyen bir ruh varmış.",
+            "",
+            "Gezgin ruhu dışarı taşımış ama bu",
+            "yana yalnızca giysileri geçebilmiş."
+        ]
+    },
+    "quilted armor": {
+        "blurb": [
+            "Çoğu zaman metal zırhın altına",
+            "giyilir ama sıkı dikilmiş kat kat iyi",
+            "kumaş tek başına da güzel korur.",
+            "Üst üste binen katlar, okların ve",
+            "mızrak uçlarının işlemesini zorlaştırır."
+        ]
+    },
+    "chain armor": {
+        "blurb": [
+            "En iyi demircilerin elinden çıkan",
+            "zincir zırh kolay bulunmaz.",
+            "Esnek olduğu için öteki metal zırhlar",
+            "kadar korumaz ama kılıç ve balta",
+            "ağzını savuşturmakta üstüne yoktur."
+        ]
+    },
+    "frypan": {
+        "blurb": [
+            "Sınır boyundaki aşçılar, bakımı",
+            "iyi yapılırsa bu demir tavanın",
+            "asla eskimediğine yemin eder!",
+            "Bu taşınabilir mutfağa bir kamp",
+            "ateşi yeter. Biraz hantaldır",
+            "ama kalkan yerine de geçer!"
+        ]
+    },
+    "rations": {
+        "blurb": [
+            "Alçakgönüllü erzakın müdavimleri,",
+            "bu hazır yemeğin içinde ne",
+            "olduğunu bilmemekten memnundur.",
+            "",
+            "Usta bir aşçı onu en müşkülpesent",
+            "damaklara bile sevdirebilir."
+        ]
+    },
+    "sludge balls": {
+        "blurb": [
+            "BULAMAÇ TOPLARI yemekten",
+            "artakalır ama hiç besleyici değildir.",
+            "",
+            "Becerikli maceracılar onları",
+            "fırlatıp düşmanı hem rezil",
+            "eder hem de güçten düşürür."
+        ]
+    },
+    "keys": {
+        "blurb": [
+            "ANAHTARLAR çoğu zaman kilitlerinin",
+            "yakınında bulunur ama nadir",
+            "olanları çok daha özenle saklanır.",
+            "",
+            "Daha değerli metalden yapılan",
+            "anahtar, daha değerli hazineler açar."
+        ]
+    },
+    "flails": {
+        "blurb": [
+            "Uzun zincirli TOPUZLAR nadirdir",
+            "ama uzağa yetişmeleri, bir",
+            "topuz için büyük üstünlüktür.",
+            "Kritik vuruş için baş üstünde çevrilip",
+            "hız alırken, yaklaşan düşmanlara",
+            "art arda hafif darbeler indirir."
+        ]
+    },
+    "greatswords": {
+        "blurb": [
+            "Claymore gibi büyük kılıçlar iyi ve",
+            "sağlam çelikten yapılır; ağırlıkları",
+            "gelen saldırıyı savuşturmaya yeter.",
+            "Geniş ve ağır ağızları, kritik bir vuruşla",
+            "yakındaki birkaç düşmanı birden biçer."
+        ]
+    },
+    "rapier": {
+        "blurb": [
+            "Usta bir eskrimcinin elindeki kıvrak MEÇ,",
+            "savuşturduğu saldırıya hemen karşılık",
+            "verir. Yetenekli bir kılıç ustası, sabırlı",
+            "ve sağlam bir savunmayla düşmanını",
+            "böyle yener. İnce işçiliği yüzünden çok",
+            "nadirdir; Ozanların gözdesidir."
+        ]
+    },
+    "duck": {
+        "blurb": [
+            "Birçok kuş gibi ÖRDEKLER de bölgesini",
+            "korur, eşine ömür boyu sadık kalır.",
+            "Ölümcül düşmana bile cesaretle",
+            "sataşır, zarar görmemeyi şaşılacak",
+            "kadar iyi becerirler. Ama balık",
+            "görünce akılları başka yere gidebilir."
+        ]
+    },
+    "bolas": {
+        "blurb": [
+            "Akıncıların pek sevdiği basit BOLAS,",
+            "ipin ucundaki ağırlıklarla tek bir iş",
+            "görür: hedefin ayağına dolanmak.",
+            "Az hasar verir ama dolanıp kalan",
+            "kurban saldırıya iyice açık olur."
+        ]
+    },
+    "shillelagh": {
+        "blurb": [
+            "Boğumlu bir sopa, halk geleneğine göre",
+            "terbiye edilince neredeyse kırılmaz bir",
+            "SHILLELAGH olur. Münzeviler topuz",
+            "ucunu oyup büyüye duyarlı ağır bir",
+            "metalle doldurur; böylece kötü etki",
+            "altındaki düşmana daha sert vurur."
+        ]
+    }
+}

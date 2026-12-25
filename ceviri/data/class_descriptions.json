@@ -1,0 +1,1191 @@
+{
+ "version": 1,
+ "descriptions": {
+  "barbarian": {
+   "id": 0,
+   "stats": [
+    "good",
+    "decent",
+    "decent",
+    "bad",
+    "average",
+    "bad"
+   ],
+   "survival_complexity": [
+    3,
+    2
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Barbar",
+    "Usta bir dövüşçü. Zırhı",
+    "zayıftır ama açığını gücü ve",
+    "savaş becerisiyle kapatır.",
+    "Doğru silahı seçerse zayıf",
+    "düşmanları darbe yemeden",
+    "yere serer.",
+    "Hızlı zaferin anahtarı ani",
+    "baskındır. Ayağına çabuk",
+    "Barbar hasardan kaçınır."
+   ]
+  },
+  "warrior": {
+   "id": 1,
+   "stats": [
+    "good",
+    "bad",
+    "good",
+    "bad",
+    "bad",
+    "good"
+   ],
+   "survival_complexity": [
+    4,
+    1
+   ],
+   "line_spacing": [
+    0,
+    0,
+    4,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Savaşçı",
+    "Eğitimli asker. Ağır zırh",
+    "kuşanır, iyi de önderlik eder.",
+    "Saldırıları doğru anda",
+    "engellemeyi bilirse",
+    "dövüşlerin çoğuna hazırdır.",
+    "Ama pek çok Savaşçının",
+    "sonunu kibri getirir: Kimi",
+    "tuzakların yanında",
+    "ağır aksak yürür, kimi",
+    "zırhını delip geçen",
+    "büyüyü hafife alır."
+   ]
+  },
+  "healer": {
+   "id": 2,
+   "stats": [
+    "average",
+    "average",
+    "decent",
+    "good",
+    "decent",
+    "average"
+   ],
+   "survival_complexity": [
+    4,
+    2
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0
+   ],
+   "desc": [
+    "Şifacı",
+    "Yetenekli bir hekim. Kötü",
+    "dövüşür ama yanında bolca",
+    "ilaç ve sargı taşır, başka şifa",
+    "yöntemleri de bilir.",
+    "Büyü kullanan öteki",
+    "sınıflardan daha",
+    "dayanıklıdır; deneyim",
+    "kazandıkça her işin altından",
+    "kalkan bir kahraman olur.",
+    "Özenle yetiştirilirse çetin bir",
+    "keramet ustasına dönüşür."
+   ]
+  },
+  "rogue": {
+   "id": 3,
+   "stats": [
+    "bad",
+    "good",
+    "bad",
+    "bad",
+    "good",
+    "decent"
+   ],
+   "survival_complexity": [
+    2,
+    3
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    4,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Haydut",
+    "Mesleği serserilik. Eli çabuk,",
+    "usta bir hırsızdır; güç açığını",
+    "çok yönlülüğüyle kapatır.",
+    "Ustası bile yalnızca kılıcına",
+    "güvenirse sağ kalamaz.",
+    "Hünerli eli tuzaklardan",
+    "mühimmat toplar. Sabırlı",
+    "Haydut gizlenir, çetin",
+    "düşmanları uzaktan indirir,",
+    "zayıflara pusu kurar."
+   ]
+  },
+  "wanderer": {
+   "id": 4,
+   "stats": [
+    "decent",
+    "average",
+    "decent",
+    "average",
+    "decent",
+    "bad"
+   ],
+   "survival_complexity": [
+    4,
+    1
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Gezgin",
+    "Yolların pişirdiği bir yolcu.",
+    "Zırhı ve dövüşü zayıftır ama",
+    "zindanı keşfetmeye iyi",
+    "hazırlanmıştır.",
+    "Bol yiyeceği sayesinde",
+    "maceraya acele etmeden,",
+    "tedbirli başlar.",
+    "Dayanıklı yapısı, yolculuğu",
+    "uzadıkça onu devrilmesi zor",
+    "bir dövüşçüye çevirir."
+   ]
+  },
+  "cleric": {
+   "id": 5,
+   "stats": [
+    "average",
+    "bad",
+    "decent",
+    "decent",
+    "average",
+    "average"
+   ],
+   "survival_complexity": [
+    3,
+    2
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Rahip",
+    "Kilisenin öğrencisi.",
+    "Donanımı iyi, savunması",
+    "güçlüdür; yaşayan",
+    "ölüleri ezmeye hazırdır.",
+    "Güçlü bir kutsama öğrenmek",
+    "için yetişir. Kerametiyle",
+    "grubun daha çabuk",
+    "toparlanmasını sağlar.",
+    "Akıllı Rahip fırsat buldukça",
+    "büyü yapar ama dövüş",
+    "talimini de bırakmaz."
+   ]
+  },
+  "merchant": {
+   "id": 6,
+   "stats": [
+    "average",
+    "bad",
+    "decent",
+    "average",
+    "decent",
+    "good"
+   ],
+   "survival_complexity": [
+    3,
+    2
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Tüccar",
+    "Deneyimli bir tacir.",
+    "Alışverişten anlar,",
+    "değerli taşları ve",
+    "yabancı diyarların",
+    "kadim eşyalarını tanır.",
+    "Donanımı fena değildir ama",
+    "düşmanı uzakta tutan",
+    "beceriler geliştirirse daha",
+    "uzun yaşar. Bunların",
+    "başında yoldaş edinmek ve",
+    "doğuştan yatkın olduğu",
+    "zanaat işleri gelir."
+   ]
+  },
+  "wizard": {
+   "id": 7,
+   "stats": [
+    "bad",
+    "average",
+    "bad",
+    "good",
+    "good",
+    "decent"
+   ],
+   "survival_complexity": [
+    2,
+    2
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Büyücü",
+    "Bilge büyücü. Çelimsizdir",
+    "ama büyü ilmine son",
+    "derece hâkimdir.",
+    "Genç maceracıların çoğu",
+    "güçlü büyülerle erken",
+    "başarı yakalar. Oysa en",
+    "kudretli büyücü bile",
+    "durmadan büyü yapamaz.",
+    "Başarılı Büyücü, işi ne",
+    "zaman kargısının sert bir",
+    "darbesiyle bitireceğini bilir."
+   ]
+  },
+  "arcanist": {
+   "id": 8,
+   "stats": [
+    "bad",
+    "decent",
+    "bad",
+    "decent",
+    "decent",
+    "bad"
+   ],
+   "survival_complexity": [
+    3,
+    3
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0
+   ],
+   "desc": [
+    "Sırbilen",
+    "Kurnaz bir büyü kullanıcısı.",
+    "Büyüde Büyücü kadar iyi",
+    "değildir ama yetenekleri ve",
+    "donanımı daha çeşitlidir.",
+    "Hem sıradan hem büyülü",
+    "menzilli saldırıları vardır.",
+    "Başarılı Sırbilen hareketli",
+    "kalır, tehlikeyi uzak tutar.",
+    "Özel mühimmat ve yeni",
+    "büyüler buldukça güçlenir."
+   ]
+  },
+  "joker": {
+   "id": 9,
+   "stats": [
+    "average",
+    "average",
+    "average",
+    "average",
+    "average",
+    "average"
+   ],
+   "survival_complexity": [
+    1,
+    3
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0
+   ],
+   "desc": [
+    "Soytarı",
+    "Ne yapacağı hiç belli olmaz.",
+    "Pek az eşyayla gelir ama",
+    "kolunun altında birkaç",
+    "numara saklar.",
+    "Büyülü oyunlara ve",
+    "yoldaşlara komuta etmeye",
+    "yatkındır. Yine de",
+    "karmakarışık mizacı",
+    "yüzünden tek bir işe",
+    "odaklanamaz.",
+    "En iyisi doğaçlama yapmak,",
+    "duruma göre davranmaktır."
+   ]
+  },
+  "sexton": {
+   "id": 10,
+   "stats": [
+    "average",
+    "good",
+    "bad",
+    "good",
+    "bad",
+    "average"
+   ],
+   "survival_complexity": [
+    3,
+    4
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0
+   ],
+   "desc": [
+    "Zangoç",
+    "Gözden uzakta hizmet",
+    "eden bir tapınak",
+    "görevlisi. Gizlilik, mistisizm",
+    "ve birkaç nadir aletle",
+    "zindanda sessizce ilerler.",
+    "Titiz bir plancıdır. Her",
+    "sorunu ölçüp biçecek vakti",
+    "bulursa, türlü yetenekleri",
+    "onu başarıya götürür.",
+    "Paniğe kapılan Zangoç",
+    "elindeki aletleri kullanamaz."
+   ]
+  },
+  "ninja": {
+   "stats": [
+    "decent",
+    "good",
+    "average",
+    "poor",
+    "decent",
+    "bad"
+   ],
+   "survival_complexity": [
+    2,
+    2
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "id": 11,
+   "desc": [
+    "Ninja",
+    "İşinin uzmanı bir suikastçı.",
+    "Kılıçla ya da menzilli",
+    "silahla pusu kurar, başı",
+    "derde girince birkaç",
+    "numarayla sıyrılır.",
+    "Yedek kılıç bulması iyi",
+    "olur: Narin kılıcı keskindir",
+    "ama yanlış anda",
+    "kırılması ölüm demektir.",
+    "Dövüşün nasıl",
+    "başlayacağına kendi karar",
+    "verirse şansı artar."
+   ]
+  },
+  "monk": {
+   "id": 12,
+   "stats": [
+    "decent",
+    "bad",
+    "good",
+    "average",
+    "bad",
+    "bad"
+   ],
+   "survival_complexity": [
+    5,
+    1
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Keşiş",
+    "Disiplinli ve dayanıklı. Saldırı",
+    "eğitimi de malı mülkü de",
+    "azdır; sağlam bünyesine ve",
+    "uyum yeteneğine güvenir.",
+    "Saldırıları engellemekte",
+    "eşsizdir, çok da geç acıkır.",
+    "Zorluklara sabırla",
+    "yaklaşmak güçlü yanını",
+    "ortaya çıkarır. Savunma için",
+    "elinin altında bir meşale ya",
+    "da kalkan bulundur."
+   ]
+  },
+  "conjurer": {
+   "id": 13,
+   "stats": [
+    "bad",
+    "bad",
+    "decent",
+    "good",
+    "decent",
+    "decent"
+   ],
+   "survival_complexity": [
+    3,
+    3
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Çağırıcı",
+    "Çelimsiz ama hünerli bir",
+    "büyücü; güvenilir bir",
+    "büyüyle müttefik çağırır.",
+    "Başka hiçbir sınıfta",
+    "olmayan İskelet Çağırma",
+    "büyüsü, öldürülse bile",
+    "kaybetmeyeceğin bir",
+    "yoldaş verir.",
+    "Çağrılan müttefikler düşman",
+    "öldürüp deneyim kazandıkça",
+    "güçlenir. Başarmak için",
+    "onları yetiştir."
+   ]
+  },
+  "accursed": {
+   "id": 14,
+   "stats": [
+    "average",
+    "average",
+    "bad",
+    "good",
+    "good",
+    "average"
+   ],
+   "survival_complexity": [
+    1,
+    3
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Lanetli",
+    "Canavarca bir açlık",
+    "çeker ama karşılığında",
+    "doğaüstü bir büyü",
+    "gücü ve hız kazanır.",
+    "Zindanın derinlerindeki bir",
+    "sırlar kitaplığında bunun",
+    "çaresi bulunabilir.",
+    "Laneti sürdükçe aç",
+    "kalmamak için hızla ilerleyip",
+    "kan dökmelidir. Ne kadar",
+    "güçlü olursa olsun, acemi",
+    "eller başaramaz."
+   ]
+  },
+  "mesmer": {
+   "id": 15,
+   "stats": [
+    "average",
+    "average",
+    "bad",
+    "good",
+    "decent",
+    "good"
+   ],
+   "survival_complexity": [
+    3,
+    3
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Cezbedici",
+    "Psianimus büyüleri ve",
+    "liderliğiyle başkalarını kendi",
+    "safında savaşa zorlar.",
+    "Aynı anda yalnızca bir",
+    "canavarı cezbedebilir, kimi",
+    "seçeceğini iyi düşünmelidir.",
+    "Yoldaşları deneyimle",
+    "güçlenir, yetiştirmek akıllıca",
+    "olur. Cezbetme büyüsü zor",
+    "öğrenilir. Başarı için türlü",
+    "büyülerden",
+    "yararlanmalıdır."
+   ]
+  },
+  "brewer": {
+   "id": 16,
+   "stats": [
+    "average",
+    "decent",
+    "decent",
+    "bad",
+    "poor",
+    "decent"
+   ],
+   "survival_complexity": [
+    2,
+    5
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "İksirci",
+    "Yetenekli bir simyacı. İyi",
+    "bir içkinin getirdiği",
+    "dostluklara da meyhane",
+    "kavgalarına da alışkındır.",
+    "Başarılı İksirci hiç darda",
+    "kalmamak için iksir",
+    "toplamaya, kaynatmaya ve",
+    "çoğaltmaya öncelik verir.",
+    "Şişe dolu sırt çantası her",
+    "duruma anında ayak",
+    "uydurmasını sağlar."
+   ]
+  },
+  "mechanist": {
+   "id": 17,
+   "stats": [
+    "bad",
+    "decent",
+    "bad",
+    "average",
+    "good",
+    "average"
+   ],
+   "survival_complexity": [
+    2,
+    5
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Makineci",
+    "Usta bir zanaatkâr. Tamir",
+    "takımıyla mekanik silahlar",
+    "yapar, bakımlarını",
+    "üstlenir ve kirli işi",
+    "düzeneklerine bırakır.",
+    "Başarılı Makineci ileriyi",
+    "görüp plan yapar, her",
+    "sorun için doğru aleti hazır",
+    "tutar. Güce ve hıza bel",
+    "bağlayan zorlanır."
+   ]
+  },
+  "punisher": {
+   "id": 18,
+   "stats": [
+    "decent",
+    "average",
+    "bad",
+    "average",
+    "decent",
+    "decent"
+   ],
+   "survival_complexity": [
+    2,
+    4
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Cezalandırıcı",
+    "Adil dövüşmez. Kara büyü ve",
+    "kırbaçla düşmanının canına",
+    "okur, sonra ya kendisi infaz",
+    "eder ya da işi içindeki",
+    "iblislere bırakır.",
+    "Dayanıklı değildir, dövüşte",
+    "ipleri elden bırakmamalıdır.",
+    "Eşsiz kırbacının uzun",
+    "menzilinden yararlanmak",
+    "için hareketli kalmalıdır."
+   ]
+  },
+  "shaman": {
+   "id": 19,
+   "stats": [
+    "average",
+    "average",
+    "average",
+    "average",
+    "average",
+    "average"
+   ],
+   "survival_complexity": [
+    2,
+    4
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Şaman",
+    "Doğa ruhlarıyla bağı",
+    "sayesinde hayvan biçimine",
+    "girebilen bir mistik.",
+    "Her formun yetenekleri",
+    "zindanda ayrı bir",
+    "üstünlük sağlar.",
+    "Şekil değiştirmişken başka",
+    "dostlar edinir, midesi başka",
+    "yiyecekleri kaldırır. Hayvan",
+    "formunda olmak Şamanın",
+    "nasıl gelişeceğini etkiler."
+   ]
+  },
+  "hunter": {
+   "id": 20,
+   "stats": [
+    "bad",
+    "good",
+    "bad",
+    "average",
+    "good",
+    "average"
+   ],
+   "survival_complexity": [
+    2,
+    2
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Avcı",
+    "Düşmanın izini sürüp",
+    "uzaktan indirmek için",
+    "donanmıştır. Özel okları ve",
+    "büyülü bumerangı",
+    "sayesinde göğüs göğüse",
+    "dövüşmesi gerekmez.",
+    "Çelimsizdir, köşeye",
+    "sıkışmamalıdır.",
+    "Gizlenmek ve mühimmatını",
+    "akıllıca kullanmak hayatta",
+    "kalmasının anahtarıdır."
+   ]
+  },
+  "class_bard": {
+   "id": 21,
+   "stats": [
+    "bad",
+    "decent",
+    "poor",
+    "average",
+    "poor",
+    "good"
+   ],
+   "survival_complexity": [
+    3,
+    3
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Ozan",
+    "Bu şamatacı maceracı ne",
+    "dövüşçüye benzer ne",
+    "büyücüye ne de",
+    "hayduta. Ama çevik kılıcı",
+    "ve keskin zekâsı onu",
+    "yaman bir savaşçı yapar.",
+    "Yakın dövüşte sağ kalmak",
+    "için kılıcıyla savuşturmayı",
+    "öğrenmelidir.",
+    "Doğru anda çalınan doğru",
+    "şarkı, grubunu çabucak",
+    "zafere taşır."
+   ]
+  },
+  "class_sapper": {
+   "id": 22,
+   "stats": [
+    "decent",
+    "decent",
+    "decent",
+    "average",
+    "poor",
+    "bad"
+   ],
+   "survival_complexity": [
+    4,
+    4
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Tahripçi",
+    "Becerikli bir asker. Ön",
+    "safların ötesindeki",
+    "düşmanları da yok",
+    "etmeye yarayan",
+    "türlü aletleri vardır.",
+    "Ama öteki dövüşçüler kadar",
+    "iyi savunamaz; yakın dövüşte",
+    "ezilmemeye dikkat etmelidir.",
+    "Başarılı Tahripçi aletlerini",
+    "bir arada kullanıp kesin",
+    "zafere ulaşır."
+   ]
+  },
+  "class_scion": {
+   "id": 23,
+   "stats": [
+    "bad",
+    "poor",
+    "bad",
+    "good",
+    "average",
+    "decent"
+   ],
+   "survival_complexity": [
+    2,
+    4
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Vâris",
+    "Bilinen bütün büyü",
+    "dallarında çok iyi yetişmiştir",
+    "ama bedeniyle dövüşmeye",
+    "pek uygun değildir.",
+    "Yine de büyüsü işini",
+    "görürken düşmanı uzakta",
+    "tutmanın yollarını bilir.",
+    "Başarılı Vâris yolculuğu",
+    "boyunca yeni büyüleri",
+    "kolayca öğrenir. Bu",
+    "üstünlüğünü kullanıp",
+    "koşullara uymalıdır."
+   ]
+  },
+  "class_hermit": {
+   "id": 24,
+   "stats": [
+    "average",
+    "bad",
+    "poor",
+    "good",
+    "poor",
+    "decent"
+   ],
+   "survival_complexity": [
+    3,
+    3
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Münzevi",
+    "Alışılmış savaş donanımı",
+    "yoktur; büyüsünü beden",
+    "gücüyle birleştirerek",
+    "hayatta kalır.",
+    "Herkesten uzaktır ama",
+    "yalnız değildir. Sadık",
+    "hayvanı düşmanı",
+    "oyalamakta eşsizdir.",
+    "Kırılmaz sopası Shillelagh ise",
+    "olumsuz etki altındaki",
+    "düşmanlar için yıkıcıdır."
+   ]
+  },
+  "class_paladin": {
+   "id": 25,
+   "stats": [
+    "good",
+    "poor",
+    "decent",
+    "poor",
+    "bad",
+    "decent"
+   ],
+   "survival_complexity": [
+    4,
+    2
+   ],
+   "line_spacing": [
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0
+   ],
+   "desc": [
+    "Paladin",
+    "Büyük bir kılıç ve ilahi",
+    "büyü kuşanır; çözümleri",
+    "basit ve etkilidir.",
+    "Dövüşçü rakiplerle iyi başa",
+    "çıkar ama onurlu bir dövüş",
+    "bulamadığında da duruma",
+    "ayak uydurmalıdır.",
+    "Mucizevi büyülerde disiplinle",
+    "çalışmak uyum yeteneğini",
+    "geliştirebilir."
+   ]
+  },
+  "shapeshift_rat": {
+   "id": 100,
+   "stats": [
+    "bad",
+    "good",
+    "bad",
+    "decent",
+    "bad",
+    "bad"
+   ],
+   "survival_complexity": [
+    1,
+    1
+   ],
+   "line_spacing": [],
+   "desc": []
+  },
+  "shapeshift_spider": {
+   "id": 101,
+   "stats": [
+    "bad",
+    "bad",
+    "decent",
+    "bad",
+    "good",
+    "bad"
+   ],
+   "survival_complexity": [
+    1,
+    1
+   ],
+   "line_spacing": [],
+   "desc": []
+  },
+  "shapeshift_troll": {
+   "id": 102,
+   "stats": [
+    "good",
+    "bad",
+    "decent",
+    "bad",
+    "bad",
+    "bad"
+   ],
+   "survival_complexity": [
+    1,
+    1
+   ],
+   "line_spacing": [],
+   "desc": []
+  },
+  "shapeshift_imp": {
+   "id": 103,
+   "stats": [
+    "bad",
+    "bad",
+    "bad",
+    "decent",
+    "bad",
+    "good"
+   ],
+   "survival_complexity": [
+    1,
+    1
+   ],
+   "line_spacing": [],
+   "desc": []
+  }
+ }
+}

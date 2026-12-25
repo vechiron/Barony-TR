@@ -1,0 +1,231 @@
+{
+    "blessings": {
+        "blurb": [
+            "Savaşta da maceracı gruplarında da",
+            "KUTSAMA yapabilenler hep aranır.",
+            "Kutsama hem yapana hem de yakındaki",
+            "yoldaş ve müttefiklere yarar.",
+            "",
+            "Bazılarının etkisi uzun sürer."
+        ]
+    },
+    "contravention": {
+        "blurb": [
+            "Büyünün çoğu gerçekliğin kurallarını",
+            "çiğner. İHLAL ise büyücünün, bu",
+            "kuralların kendisine nasıl işlediğini",
+            "değiştirmesini sağlar.",
+            "Sürdükçe büyü enerjisi harcar ama",
+            "istenince bırakılabilir."
+        ]
+    },
+    "daimonia": {
+        "blurb": [
+            "DAİMONYA, büyüyle ruhların iradesine",
+            "uzanma ve onların gücüyle dönüşüm",
+            "yaratma sanatıdır.",
+            "Uygar toplum ondan uzak durur; bazı",
+            "mistikler ise bu bağ olmadan kendi",
+            "ruhlarının eksik kaldığını söyler."
+        ]
+    },
+    "divinations": {
+        "blurb": [
+            "KEHANETLER, başka hiçbir yoldan",
+            "öğrenilemeyecek gizli bilgilerin",
+            "kapısını açar.",
+            "",
+            "Keramet ehline göre",
+            "bilgi güçtür."
+        ]
+    },
+    "enchanted amulets": {
+        "blurb": [
+            "MUSKALAR takanı tehlike anında korur;",
+            "çoğu, büyüsü bitene kadar birkaç kez",
+            "zararın önüne geçer.",
+            "",
+            "Bazıları ise tam tersini yapar.",
+            "Takmadan önce değer biçmek akıllıcadır."
+        ]
+    },
+    "enchanted feather": {
+        "blurb": [
+            "EFSUNLU TÜY, şarjı harcanarak büyü",
+            "kitaplarını yeniler ya da boş parşömene",
+            "büyülü sözler yazar.",
+            "Bu sözleri bilmeyen, ne yazacağını",
+            "seçemez.",
+            "Biten tüy yeniden şarj edilebilir."
+        ]
+    },
+    "enchanted rings": {
+        "blurb": [
+            "Maceracılar büyülü YÜZÜKLERİN peşindedir;",
+            "takılı durdukça işe yararlar.",
+            "Etkileri kimi zaman hafiftir, kimi",
+            "zaman yalnızca yerinde işe yarar,",
+            "kimi zaman da olağanüstü güçlüdür.",
+            "Büyülü bir yüzük dünyayı değiştirebilir."
+        ]
+    },
+    "evocation": {
+        "blurb": [
+            "Büyücüler ÇAĞRI ile zihinlerinden",
+            "enerji ve madde var eder.",
+            "Maceracılar bunu çoğunlukla düşmana",
+            "zararlı mermiler atmak için kullanır.",
+            "Birçoğunun etkisi hemen geçmez,",
+            "hedefe zarar vermeyi sürdürebilir."
+        ]
+    },
+    "impeturia": {
+        "blurb": [
+            "İMPETURYA ile uğraşan mistikler,",
+            "yönlendirmek istedikleri nesnenin",
+            "ruhuna seslenir ve onu hâlini",
+            "değiştirmeye zorlar.",
+            "Aynısını kinezisle deneyen büyücüler",
+            "şimdiye dek başaramadı."
+        ]
+    },
+    "kinesis": {
+        "blurb": [
+            "Büyücüler KİNEZİS ile nesneleri",
+            "zihinleriyle hareket ettirir.",
+            "Daha iyi denetim ve isabet ararken",
+            "başka buluşlara da rastladılar ama",
+            "ince işler hâlâ zor."
+        ]
+    },
+    "magicstaffs": {
+        "blurb": [
+            "Bu silahlarla en sıradan maceracı bile",
+            "büyü atabilir.",
+            "",
+            "Asanın rengi, içinde ne tür bir büyü",
+            "olabileceğini gösterir.",
+            "Büyüsü biten asa her zaman kırılır."
+        ]
+    },
+    "meditations": {
+        "blurb": [
+            "Çoğu büyücü keramete basit bir",
+            "MEDİTASYON ile adım atar.",
+            "",
+            "Bu büyüler sürdükçe odaklanmak ister",
+            "ve yalnızca yapanı etkiler",
+            "ama istenince bırakılabilir."
+        ]
+    },
+    "miraculous feats": {
+        "blurb": [
+            "Eski çağlarda MUCİZELER gösterenler,",
+            "bilinen ilk keramet ehlidir.",
+            "Bu büyüler yapıldığı anda tek bir",
+            "harikayı gerçekleştirir.",
+            "Kendini yüce bir amaca adayanın",
+            "bu güçlere kavuşacağı öğretilir."
+        ]
+    },
+    "psianimus": {
+        "blurb": [
+            "Mistik sanatların en yaygını olan",
+            "PSİANİMUS, yaşayan (ya da yaşamayan)",
+            "bir hedefin zihnini büyüyle değiştirme",
+            "sanatıdır.",
+            "Etkisi çoğu zaman geçicidir; öyle",
+            "olmasa adı başka türlü anılırdı."
+        ]
+    },
+    "sarkomancy": {
+        "blurb": [
+            "Kilisenin yasak ve karanlık saydığı",
+            "SARKOMANSİ, çoğu zaman gönülsüz",
+            "hedeflerin bedenine büyüyle hükmetme",
+            "sanatıdır.",
+            "Bunu kendi bedeninin yararına",
+            "kullananlar olduğu yalnızca söylentidir."
+        ]
+    },
+    "scrolls": {
+        "blurb": [
+            "Parşömendeki büyüyü her maceracı",
+            "yapabilir ama parşömen kullanılınca",
+            "hemen yok olur.",
+            "Bazı büyüler yalnızca parşömende olur.",
+            "Boş parşömenlere, doğru alet ve bilgiyle",
+            "sonradan büyü yazılabilir."
+        ]
+    },
+    "temulturgy": {
+        "blurb": [
+            "Bazen bir gücü ötekine savurmaktan",
+            "fazlasını yapan bir büyü gerekir.",
+            "TEMULTURJİ, nesnelerin yapısını bozmak",
+            "üzerine uzmanlaşmıştır.",
+            "Büyücüler bunu canlılara nasıl",
+            "uygulayacaklarını henüz bulamadı."
+        ]
+    },
+    "scepter": {
+        "blurb": [
+            "Akıl almaz bir yıkım gücü taşıyan",
+            "ARKON ASASI, onu tutanın feda ettiği",
+            "anılarla beslenir.",
+            "Elinde bulunduranların çoğu, asanın",
+            "doğuştan hakkı olduğunu söyler. Ötekiler",
+            "onu nereden aldığını hatırlamaz."
+        ]
+    },
+    "source_foci": {
+        "blurb": [
+            "Büyücüler çoğu zaman yanlarında saf",
+            "elementten KAYNAK ODAKLARI taşır; bunlar",
+            "büyü enerjisiyle bağlarını güçlendirir.",
+            "Her biri ışık saçar ve tehlike anında",
+            "büyüyü art arda yapabilmek için hazır",
+            "bir kanal açar."
+        ]
+    },
+    "holy_symbols": {
+        "blurb": [
+            "Gittikleri yerden karanlığı kovan dindar",
+            "keramet ehli, KUTSAL SEMBOLLER taşır.",
+            "Eldeki sembolle okunan dua bitince",
+            "kutsaması, onu isteyen herkese ulaşır.",
+            "",
+            "Dua uzadıkça etkisi artar."
+        ]
+    },
+    "dark_icons": {
+        "blurb": [
+            "Mistikler, büyülerini KARANLIK",
+            "İKONLARDAN geçirerek düşmanlarına",
+            "lanet okur.",
+            "Her ikonun laneti başkadır; fısıltıyla",
+            "çağrılır ve düşmanı uzaktan zayıf",
+            "düşürür."
+        ]
+    },
+    "instruments": {
+        "blurb": [
+            "ÇALGILAR kendi başına sıradandır ama",
+            "çalanın ruhundaki büyüyü aktarır ve",
+            "onu duyan dostlara güç verir.",
+            "",
+            "Gönülden ve özenle çalınan şarkı",
+            "bir süre havada asılı kalır."
+        ]
+    },
+    "jewels": {
+        "blurb": [
+            "MÜCEVHERLER değerlidir, akıllı",
+            "yaratıkların çoğunu cezbeder ve sadık",
+            "yoldaşlar için güzel bir ücrettir.",
+            "Birçok kuyumcu taşlarını altına oturtur;",
+            "böylece hem güzellikleri hem de",
+            "değerleri artar."
+        ]
+    }
+}

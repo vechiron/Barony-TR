@@ -1,0 +1,160 @@
+{
+ "version": 1,
+ "contents": [
+  {
+   "    BÜYÜLÜ EŞYALAR": "-"
+  },
+  {
+   "ASALAR": "magicstaffs"
+  },
+  {
+   "ARKON ASASI": "scepter"
+  },
+  {
+   "KAYNAK ODAKLARI": "source_foci"
+  },
+  {
+   "KUTSAL SEMBOLLER": "holy_symbols"
+  },
+  {
+   "KARANLIK İKONLAR": "dark_icons"
+  },
+  {
+   "ÇALGILAR": "instruments"
+  },
+  {
+   "EFSUNLU YÜZÜKLER": "enchanted rings"
+  },
+  {
+   "EFSUNLU MUSKALAR": "enchanted amulets"
+  },
+  {
+   "MÜCEVHERLER": "jewels"
+  },
+  {
+   "    GİZLİ İLİMLER": "-"
+  },
+  {
+   "PARŞÖMENLER": "scrolls"
+  },
+  {
+   "EFSUNLU TÜY": "enchanted feather"
+  },
+  {
+   "    BÜYÜCÜLÜK": "-"
+  },
+  {
+   "ÇAĞRI": "evocation"
+  },
+  {
+   "İHLAL": "contravention"
+  },
+  {
+   "KİNEZİS": "kinesis"
+  },
+  {
+   "TEMULTURJİ": "temulturgy"
+  },
+  {
+   "    KERAMET": "-"
+  },
+  {
+   "KUTSAMALAR": "blessings"
+  },
+  {
+   "KEHANETLER": "divinations"
+  },
+  {
+   "MUCİZELER": "miraculous feats"
+  },
+  {
+   "MEDİTASYONLAR": "meditations"
+  },
+  {
+   "    MİSTİSİZM": "-"
+  },
+  {
+   "SARKOMANSİ": "sarkomancy"
+  },
+  {
+   "PSİANİMUS": "psianimus"
+  },
+  {
+   "DAİMONYA": "daimonia"
+  },
+  {
+   "İMPETURYA": "impeturia"
+  }
+ ],
+ "contents_alphabetical": [
+  {
+   "ARKON ASASI": "scepter"
+  },
+  {
+   "ASALAR": "magicstaffs"
+  },
+  {
+   "ÇAĞRI": "evocation"
+  },
+  {
+   "ÇALGILAR": "instruments"
+  },
+  {
+   "DAİMONYA": "daimonia"
+  },
+  {
+   "EFSUNLU MUSKALAR": "enchanted amulets"
+  },
+  {
+   "EFSUNLU TÜY": "enchanted feather"
+  },
+  {
+   "EFSUNLU YÜZÜKLER": "enchanted rings"
+  },
+  {
+   "İHLAL": "contravention"
+  },
+  {
+   "İMPETURYA": "impeturia"
+  },
+  {
+   "KARANLIK İKONLAR": "dark_icons"
+  },
+  {
+   "KAYNAK ODAKLARI": "source_foci"
+  },
+  {
+   "KEHANETLER": "divinations"
+  },
+  {
+   "KİNEZİS": "kinesis"
+  },
+  {
+   "KUTSAL SEMBOLLER": "holy_symbols"
+  },
+  {
+   "KUTSAMALAR": "blessings"
+  },
+  {
+   "MEDİTASYONLAR": "meditations"
+  },
+  {
+   "MUCİZELER": "miraculous feats"
+  },
+  {
+   "MÜCEVHERLER": "jewels"
+  },
+  {
+   "PARŞÖMENLER": "scrolls"
+  },
+  {
+   "PSİANİMUS": "psianimus"
+  },
+  {
+   "SARKOMANSİ": "sarkomancy"
+  },
+  {
+   "TEMULTURJİ": "temulturgy"
+  }
+ ]
+}

@@ -1,0 +1,2848 @@
+{
+	"version": 1,
+	"default_attributes": {
+		"font_color": {
+			"r": 239,
+			"g": 237,
+			"b": 235,
+			"a": 255
+		},
+		"font_outline_color": {
+			"r": 50,
+			"g": 29,
+			"b": 25,
+			"a": 255
+		},
+		"font_highlight_color": {
+			"r": 18,
+			"g": 196,
+			"b": 131,
+			"a": 255
+		},
+		"font_highlight2_color": {
+			"r": 64,
+			"g": 192,
+			"b": 255,
+			"a": 255
+		}
+	},
+	"script_entries": {
+		"tutorial8a": {
+			"sign": [
+				"$ ",
+				"",
+				"Zehirlendiğin için",
+				"canın azaldı.",
+				"Güçlü İyileştirme İksiri",
+				"işine yarar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						0
+					],
+					[
+						1
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/extrahealing_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/extrahealing.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8a_gamepad": {
+			"sign": [
+				"$ ",
+				"",
+				"Zehirlendiğin için",
+				"canın azaldı.",
+				"Güçlü İyileştirme İksiri",
+				"işine yarar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						0
+					],
+					[
+						1
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/extrahealing_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/extrahealing.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8b": {
+			"sign": [
+				"İksir karıştırmak için",
+				"İmbiği$ ile kullan, sonra$",
+				"ile iki ayrı iksir seç.",
+				"",
+				"Ardından en alt gözdeki",
+				"sonuca gelip$ ile kaynat."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0
+					],
+					[],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3
+					]
+				],
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				}
+			]
+		},
+		"tutorial8b_gamepad": {
+			"sign": [
+				"İksir karıştırmak için",
+				"İmbiği$ ile kullan, sonra$",
+				"ile iki ayrı iksir seç.",
+				"",
+				"Ardından$ ile kaynat ya da",
+				"sonucu en alt gözden al."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0
+					],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						1,
+						2,
+						3
+					]
+				],
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuAlt2"
+				}
+			]
+		},
+		"tutorial8c": {
+			"sign": [
+				"İksirler maceracılara",
+				"büyük yardım, düşmanlarına",
+				"karşı güçlü silah olabilir.",
+				"",
+				"Onları ustaca kullanan",
+				"zindanı fetheder."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial8d": {
+			"sign": [
+				"Kutsanmış imbikten",
+				"kutsanmış iksir çıkabilir.",
+				"$",
+				"Kutsanmış su ve meyve suyu",
+				"çok iyi iyileştirir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[
+						2
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial8/sign_blessedalembic.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial8e": {
+			"sign": [
+				"Lanetli imbikten",
+				"lanetli iksir çıkabilir.",
+				"$",
+				"Bozulmuş olur ama",
+				"daha çok hasar verebilir.",
+				"Lanetli su bir eşyayı",
+				"lanetleyebilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial8/sign_cursedalembic.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial8f": {
+			"sign": [
+				"Başarmak için öğrendiklerini",
+				"ve elindeki iksirleri",
+				"kullanmalısın. Hazır",
+				"olduğundan emin ol.",
+				"",
+				"Şimdi sınanacaksın.",
+				"Burayı yaşayan ölülerden",
+				"temizle."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial8g": {
+			"sign": [
+				"Usta simyacıların iksiri",
+				"suyla çoğaltma",
+				"ihtimali daha yüksektir.",
+				"",
+				"Başaramazsan",
+				"iksiri yitirirsin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"word_highlights2": [
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial8h": {
+			"sign": [
+				"İksir ile su kaynatılmaya",
+				"hazır olunca, çoğaltma",
+				"ihtimalini görmek için",
+				"İmbiğin en alt gözünün",
+				"üstüne gel."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						3
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[
+						1
+					],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial8i": {
+			"sign": [
+				"Bir iksiri ilk kez",
+				"içmek, Simya becerini",
+				"geliştirebilir.",
+				"",
+				"$"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Alchemy02_32.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8j": {
+			"sign": [
+				"Önünde, iksir kaynatmaya",
+				"yarayan İmbik duruyor.",
+				"$",
+				"İki farklı şişeyi karıştırıp",
+				"yeni iksirler elde et."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						1
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial8/sign_alembic.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial8k": {
+			"sign": [
+				"Bu kapının ardındaki",
+				"ölümcül düşmandan sakın.",
+				"",
+				"Parmaklığı kapalı tutmak",
+				"akıllıca olur."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						1
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial8l": {
+			"sign": [
+				"Bu parmaklığın şalteri",
+				"öteki odada, örümceğin",
+				"arkasındadır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						2
+					],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/spiderlever.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial8m": {
+			"sign": [
+				"Felç İksiri",
+				"",
+				"$ ",
+				"",
+				"Felç eder: hareket ve",
+				"saldırı durur. Felçliyken",
+				"iksir içilebilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						2
+					],
+					[
+						1
+					],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/HUD/statusfx/paralyze.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8n": {
+			"sign": [
+				"Bazen yoldaşına",
+				"yardım etmenin en iyi",
+				"yolu ona yararlı bir",
+				"iksir fırlatmaktır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						1
+					],
+					[
+						0,
+						1
+					],
+					[
+						2
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial8o": {
+			"sign": [
+				"Hastalık Giderme İksiri",
+				"$",
+				"İçince durum etkilerinin",
+				"çoğu geçer,",
+				"yararlı olanlar da."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0
+					],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial8/sign_cure.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial8p": {
+			"sign": [
+				"Kullandığın iksir yararlıysa",
+				"kendiliğinden içilir.",
+				"",
+				"Zararlıysa, fırlatasın diye",
+				"kuşanılır;$ ile fırlat."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0
+					],
+					[],
+					[],
+					[
+						1,
+						2
+					]
+				],
+				"word_highlights2": [
+					[],
+					[
+						1
+					],
+					[],
+					[],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/potionoffense_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				}
+			]
+		},
+		"tutorial8p_gamepad": {
+			"sign": [
+				"Kullandığın iksir yararlıysa",
+				"kendiliğinden içilir.",
+				"",
+				"Zararlıysa, fırlatasın diye",
+				"kuşanılır;$ ile fırlat."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0
+					],
+					[],
+					[],
+					[
+						1,
+						2
+					]
+				],
+				"word_highlights2": [
+					[],
+					[
+						1
+					],
+					[],
+					[],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/potionoffense_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				}
+			]
+		},
+		"tutorial8q": {
+			"sign": [
+				"İksir fırlatılabilir",
+				"ya da içilebilir.",
+				"",
+				"Tanımlanmış bir iksir",
+				"$ ile ya da kısayoldan",
+				"kullanılınca etkisine uygun",
+				"olanı yapılır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						4
+					],
+					[
+						0
+					],
+					[]
+				],
+				"word_highlights2": [
+					[
+						1
+					],
+					[
+						2
+					],
+					[],
+					[
+						0
+					],
+					[],
+					[
+						1
+					],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				}
+			]
+		},
+		"tutorial8q_gamepad": {
+			"sign": [
+				"İksir fırlatılabilir",
+				"ya da içilebilir.",
+				"",
+				"Tanımlanmış bir iksir",
+				"$ ile ya da kısayoldan",
+				"kullanılınca etkisine uygun",
+				"olanı yapılır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						4
+					],
+					[
+						0
+					],
+					[]
+				],
+				"word_highlights2": [
+					[
+						1
+					],
+					[
+						2
+					],
+					[],
+					[
+						0
+					],
+					[],
+					[
+						1
+					],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				}
+			]
+		},
+		"tutorial8r": {
+			"sign": [
+				"Zehirlendin.",
+				"",
+				"$ ",
+				"",
+				"Bunu çantandan",
+				"$ ile iç."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1
+					]
+				],
+				"word_highlights2": [
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/cureailment.png",
+					"sizex": 32,
+					"sizey": 32
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				}
+			]
+		},
+		"tutorial8r_gamepad": {
+			"sign": [
+				"Zehirlendin.",
+				"",
+				"$ ",
+				"",
+				"Bunu çantandan",
+				"$ ile iç."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1
+					]
+				],
+				"word_highlights2": [
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/cureailment.png",
+					"sizex": 32,
+					"sizey": 32
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				}
+			]
+		},
+		"tutorial8s": {
+			"sign": [
+				"Her iksir türünün belirli",
+				"bir renk aralığı vardır;",
+				"yararlı da olabilir,",
+				"zararlı da."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial8t": {
+			"sign": [
+				"Tanımlanmamış ya da yararlı",
+				"bir iksiri kısayol",
+				"çubuğundan kuşanmak için",
+				"$ basılıyken atadığın",
+				"kısayol tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						1
+					],
+					[
+						1
+					],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						2
+					],
+					[
+						0
+					],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/Glyphs/KeyboardGlyphs/Rendered/NamedKeys/Unpressed_Text_Alt_00.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial8t_gamepad": {
+			"sign": [
+				"Tanımlanmamış ya da yararlı",
+				"bir iksiri kuşanmak için",
+				"çantandaki iksirde$",
+				"tuşuna bas ve açılan",
+				"listeden [Kuşan] seçeneğini",
+				"seç."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						2
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						1
+					],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				}
+			]
+		},
+		"tutorial8u": {
+			"sign": [
+				"Hastalık İksiri",
+				"",
+				"$ ",
+				"",
+				"Düşmanı zehirlemek için",
+				"ona fırlat. Kuklayı yok",
+				"et ve ilerle."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1
+					],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/potionthrow.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/HUD/statusfx/poisoned.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8v": {
+			"sign": [
+				"İksir kullanarak nöbetçinin",
+				"iskeleti yenmesini sağla.",
+				"Nöbetçi hasarlı, yardım",
+				"almazsa kesin yenilir.",
+				"",
+				"Başlatmak için",
+				"şalteri çek."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/healsentry.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial8w": {
+			"sign": [
+				"Her iyi tarifin bir ana",
+				"malzemesi vardır. Kötü",
+				"karışımdan Hastalık",
+				"İksiri çıkar.",
+				"",
+				"Tutmayan bir tarif için",
+				"imbikte meyve suyuyla",
+				"içkiyi karıştır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						1
+					],
+					[
+						0
+					],
+					[],
+					[
+						0
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						4
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/sickbrew_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial8w_gamepad": {
+			"sign": [
+				"Her iyi tarifin bir ana",
+				"malzemesi vardır. Kötü",
+				"karışımdan Hastalık",
+				"İksiri çıkar.",
+				"",
+				"Tutmayan bir tarif için",
+				"imbikte meyve suyuyla",
+				"içkiyi karıştır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						1
+					],
+					[
+						0
+					],
+					[],
+					[
+						0
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						4
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/sickbrew_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial8x": {
+			"sign": [
+				"Asit",
+				"$",
+				"Ölümcül Kararsız İksirler",
+				"yapmakta kullanılır.",
+				"Bunların gücü kaynatanın",
+				"becerisiyle artar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[
+						1
+					],
+					[
+						1
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial8/sign_acid.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial8y": {
+			"sign": [
+				"Sonraki salonda denemen",
+				"için çeşitli iksirler var.",
+				"",
+				"Karışımın tutunca",
+				"tarifi, İmbiğin Tarifler",
+				"sekmesine eklenir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						2
+					],
+					[
+						0
+					]
+				],
+				"word_highlights2": [
+					[
+						2
+					],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial8z": {
+			"sign": [
+				"Çeşmelerin sunduğu",
+				"belalara ve nimetlere",
+				"çoğu maceracı dayanamaz.",
+				"İksir arayanlar ise",
+				"hiç dayanamaz."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						2
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/fountains.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial8ab": {
+			"sign": [
+				"Mana Yenileme İksiri",
+				"$",
+				"Büyü yapanlara yarar.",
+				"Meyve Suyuyla karıştırırsan",
+				"İyileştirme İksiri olur."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_restoremp.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial8ac": {
+			"sign": [
+				"Körlük İksiri",
+				"",
+				"$",
+				"",
+				"Etkilenen zor görür.",
+				"Meyve Suyuyla karıştırırsan",
+				"Hastalık Giderme İksiri",
+				"tarifini tamamlarsın."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/HUD/statusfx/blind.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8ad": {
+			"sign": [
+				"Şaşkınlık İksiri",
+				"$ ",
+				"İçkiyi Şaşkınlık İksiriyle",
+				"karıştırırsan yine Asit olur.",
+				"",
+				"Bu iksir Meyve Suyunu",
+				"İçkiye, Asidi de",
+				"Meyve Suyuna çevirir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/confuse.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8ae": {
+			"sign": [
+				"Görünmezlik İksiri",
+				"",
+				"$",
+				"",
+				"Görünmez yapar. Mana",
+				"Yenileme İksiriyle",
+				"karıştırırsan Güçlü",
+				"İyileştirme İksiri olur."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1
+					],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/invisible.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8af": {
+			"sign": [
+				"Simya çantanda",
+				"çok yer tutar.",
+				"",
+				"Eşyaları çabucak bırakmak",
+				"için$ basılıyken eşyanın",
+				"üstünde$ tuşuna bas.",
+				"$ ile kendiliğinden sırala."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0,
+						1
+					],
+					[
+						1,
+						2
+					],
+					[
+						1,
+						2,
+						3
+					]
+				],
+				"word_highlights2": [
+					[
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/Glyphs/KeyboardGlyphs/Rendered/NamedKeys/Unpressed_Text_Shift_00.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Autosort Inventory"
+				}
+			]
+		},
+		"tutorial8af_gamepad": {
+			"sign": [
+				"Simya çantanda",
+				"çok yer tutar.",
+				"",
+				"İşine yaramayan eşyaları",
+				"$ ile sık sık bırak,",
+				"$ ile kendiliğinden sırala."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						4
+					],
+					[
+						1,
+						2,
+						3
+					]
+				],
+				"word_highlights2": [
+					[
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuAlt2"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Autosort Inventory"
+				}
+			]
+		},
+		"tutorial8ag": {
+			"sign": [
+				"$",
+				"İksir içince ya da",
+				"karıştırınca bazen",
+				"boş şişe kalır,",
+				"simyacılar onu",
+				"yeniden kullanabilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial8/sign_bottle.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial8ah": {
+			"sign": [
+				"İçki içersen ya da sana",
+				"içki şişesi fırlatılırsa",
+				"sarhoş olursun.",
+				"",
+				"$",
+				"",
+				"Sarhoşluk niteliklerini",
+				"değiştirir ve bir süre",
+				"nişanını şaşırtır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[
+						1
+					],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/system/drunk.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial8ai": {
+			"sign": [
+				"İçki ve Meyve Suyu",
+				"genellikle İyileştirme",
+				"İksiri kadar",
+				"iyileştirmez ama",
+				"daha çok bulunur."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0,
+						2,
+						3
+					],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial8aj": {
+			"sign": [
+				"Su Şişesi",
+				"$",
+				"Suyla karıştırdığın iksiri",
+				"çoğaltabilirsin.",
+				"Açlığı biraz bastırabilir.",
+				"Kutsanmış su bazı",
+				"canavarlar için ölümcüldür."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[],
+					[
+						2
+					],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/duplicate_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial8/sign_water.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial8aj_gamepad": {
+			"sign": [
+				"Su Şişesi",
+				"$",
+				"Suyla karıştırdığın iksiri",
+				"çoğaltabilirsin.",
+				"Açlığı biraz bastırabilir.",
+				"Kutsanmış su bazı",
+				"canavarlar için ölümcüldür."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[],
+					[
+						2
+					],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/duplicate_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial8/sign_water.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial8ak": {
+			"sign": [
+				"$",
+				"İçkiyi Hastalık Giderme",
+				"İksiriyle karıştırıp",
+				"Hız İksiri kaynat."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/speed.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8al": {
+			"sign": [
+				"$ ",
+				"Hastalık Giderme İksirini",
+				"Görünmezlik İksiriyle",
+				"karıştırıp Havada",
+				"Süzülme İksiri kaynat."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						1
+					],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/levitation.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8am": {
+			"sign": [
+				"$ ",
+				"",
+				"Asit ile Hız İksirini",
+				"karıştırırsan her zaman",
+				"Gök Gürültüsü İksiri",
+				"kaynatırsın."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						2,
+						3
+					],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/thunderstorm_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/stoneblood.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8am_gamepad": {
+			"sign": [
+				"$ ",
+				"",
+				"Asit ile Hız İksirini",
+				"karıştırırsan her zaman",
+				"Gök Gürültüsü İksiri",
+				"kaynatırsın."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						2,
+						3
+					],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/thunderstorm_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/stoneblood.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8pm": {
+			"sign": [
+				"DİKKAT:",
+				"Asitle yapılan yanlış tarif",
+				"ölümcül bir patlamayla",
+				"biter.",
+				"$ ",
+				"Asitle daha güçlü tarifler",
+				"öğrenmek istersen hastalık",
+				"giderme ve iyileştirme",
+				"iksirlerini hazır tut."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0
+					],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						2,
+						3
+					],
+					[],
+					[],
+					[],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						2
+					],
+					[
+						0,
+						2
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/splode_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/HUD/statusfx/burning.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8pm_gamepad": {
+			"sign": [
+				"DİKKAT:",
+				"Asitle yapılan yanlış tarif",
+				"ölümcül bir patlamayla",
+				"biter.",
+				"$ ",
+				"Asitle daha güçlü tarifler",
+				"öğrenmek istersen hastalık",
+				"giderme ve iyileştirme",
+				"iksirlerini hazır tut."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0
+					],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						2,
+						3
+					],
+					[],
+					[],
+					[],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						2
+					],
+					[
+						0,
+						2
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/splode_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/HUD/statusfx/burning.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial8an": {
+			"sign": [
+				"DİKKAT:",
+				"Su borularında canavar",
+				"yaşadığı bilinir.",
+				"",
+				"Su içmeden ya da",
+				"doldurmadan önce kendini",
+				"savunmaya hazır ol."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0
+					],
+					[
+						0,
+						1
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						1
+					],
+					[
+						0
+					],
+					[
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/watermonsters.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial8ao": {
+			"sign": [
+				"Lavabodan ya da çeşmeden",
+				"doldurmak için boş şişeyi",
+				"kuşan,$ ile kullan.",
+				"",
+				"Şişen suyla ya da başka",
+				"bir iksirle dolar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0
+					],
+					[],
+					[],
+					[
+						0
+					],
+					[
+						2
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/tap_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				}
+			]
+		},
+		"tutorial8ao_gamepad": {
+			"sign": [
+				"Lavabodan ya da çeşmeden",
+				"doldurmak için boş şişeyi",
+				"kuşan,$ ile kullan.",
+				"",
+				"Şişen suyla ya da başka",
+				"bir iksirle dolar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0
+					],
+					[],
+					[],
+					[
+						0
+					],
+					[
+						2
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/tap_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				}
+			]
+		},
+		"tutorial8aw": {
+			"sign": [
+				"Zindanın suyu iksir",
+				"kaynatmak için çok kirlidir.",
+				"Simyacılar temiz su",
+				"tulumbalarından, dükkânlardan",
+				"ya da çeşmelerden yararlanır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0,
+						1
+					],
+					[
+						2
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial8az": {
+			"sign": [
+				"Şişeleme:",
+				"",
+				"Etkisi aynı olan iki iksiri",
+				"karıştırıp tek tür",
+				"şişeye koymaktır.",
+				"Böylece çantanda",
+				"bir arada dururlar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/decanting_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial8az_gamepad": {
+			"sign": [
+				"Şişeleme:",
+				"",
+				"Etkisi aynı olan iki iksiri",
+				"karıştırıp tek tür",
+				"şişeye koymaktır.",
+				"Böylece çantanda",
+				"bir arada dururlar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial8/decanting_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		}
+	}
+}

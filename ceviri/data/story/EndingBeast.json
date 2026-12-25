@@ -1,0 +1,27 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+        "*3Geçidin içinden zayıf bir büyü seni Hisar'dan çekip alıyor.\n",
+        "Yer şiddetle sarsılırken ayakların havada süzülüyor.\n",
+        "Borular ve pistonlar boğuk bir gürültüyle yıkılıyor...\n^",
+        "*1Korkunu üstünden atmaya çalışıp gözlerini kapatıyorsun.\n^",
+        "*3Birden Büyücüler Loncası'nda beliriyorsun. Karşında bir büyücü ve bir piskopos var.\n",
+        "Yüzleri şaşkın ama ne yapacağını sabırla, merakla bekliyorlar.\n",
+        "Daha dün senin soyunu öldürenler bunlar mı?\n^",
+        "*3Başta sarsak da olsa halklarınız barış için ittifak kuruyor. Seni örnek alan\n",
+        "böceksiler, insanlar, keçi adamlar ve goblinler korkuya değil cesarete sarılıyor.\n",
+        "Halk güç hırsını dizginledikçe Hamlet'te ticaret gelişiyor.\n^",
+        "*2Yönetime geçiyor, çok geçmeden yeni Baron olarak taç giyiyorsun. Lichlerin gücünü\n",
+        "sır tutmaya ve kimseyi o gücün peşine düşürmemeye yemin ediyorsun.\n^",
+        "*1Hep orada bekleyeceğini bildiğin bir güç."
+    ],
+    "images": [
+        "*images/ui/Main Menus/Story/black.png",
+        "*images/ui/Main Menus/Story/white.png",
+        "*images/ui/Main Menus/Story/HeroRescued.png",
+        "*images/ui/Main Menus/Story/intro1.png",
+        "*images/ui/Main Menus/Story/throne.png",
+        "*images/ui/Main Menus/Story/PowerWaiting.png"
+    ]
+}

@@ -1,0 +1,51 @@
+{
+    "version": 1,
+    "window_title": "Maceracılık becerilerini öğreten, sınayan ve seni zindana hazırlayan\n 10 denemeye giriş!",
+    "default_hover_text": "Ayrıntı için bir denemenin üzerine gel.",
+    "levels": {
+        "tutorial_hub": {
+            "title": "Denemeler Salonu",
+            "desc": "Açıklama: Bütün denemelere buradan girilir."
+        },
+        "tutorial1": {
+            "title": "Deneme 1: Zindanın Temelleri ve Yakın Dövüş",
+            "desc": "Açıklama: Zindandaki nesneleri kullanmayı, yakın dövüş silahlarıyla\n saldırmayı ve kalkanla korunmayı öğren."
+        },
+        "tutorial2": {
+            "title": "Deneme 2: Yaylar, Oklar ve Fırlatılan Silahlar",
+            "desc": "Açıklama: Yay ve ok türlerini tanı, silah fırlatmayı öğren."
+        },
+        "tutorial3": {
+            "title": "Deneme 3: Tuzaklar, Kazıklar ve Kayalar",
+            "desc": "Açıklama: Karşına çıkacak tuzakları, ne kadar tehlikeli olduklarını\n ve onlardan nasıl kaçınacağını öğren."
+        },
+        "tutorial4": {
+            "title": "Deneme 4: Yiyecek, Değer Biçme ve Lanetler",
+            "desc": "Açıklama: Açlığı ve yiyecekleri tanı; değer biçerek tanımlanmamış\n eşyaların tehlikesini nasıl azaltacağını öğren."
+        },
+        "tutorial5": {
+            "title": "Deneme 5: Büyü, Büyü Kitapları ve Büyü Yapma",
+            "desc": "Açıklama: Büyü ezberlemeyi; parşömen, kitap ve asayla büyü yapmayı öğren."
+        },
+        "tutorial6": {
+            "title": "Deneme 6: Gizlilik ve Sinsi Saldırılar",
+            "desc": "Açıklama: Karanlıktan yararlanarak, arkadan dolaşarak ve suikastla\n dövüşe üstün başlamayı öğren."
+        },
+        "tutorial7": {
+            "title": "Deneme 7: Yoldaş Edinme ve Komutlar",
+            "desc": "Açıklama: Yoldaşlarına önderlik etmeyi ve türlü becerilerinden\n en iyi şekilde yararlanmayı öğren."
+        },
+        "tutorial8": {
+            "title": "Deneme 8: İksirler ve Simya",
+            "desc": "Açıklama: İksir içmenin ve fırlatmanın temellerini, imbikle kendi\n iksirini karıştırmayı öğren."
+        },
+        "tutorial9": {
+            "title": "Deneme 9: Tamircilik",
+            "desc": "Açıklama: Kilit açmaktan gelişmiş savunmalar kurmaya kadar Tamircilik\n becerisiyle kullanılan aletleri öğren."
+        },
+        "tutorial10": {
+            "title": "Deneme 10: Tüccarlar ve Dükkânlar",
+            "desc": "Açıklama: Güçlü oldukları kadar seçici de olan esrarengiz tüccarları\n ve sana nasıl yardım edebileceklerini öğren."
+        }
+    }
+}

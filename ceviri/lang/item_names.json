@@ -1,0 +1,2739 @@
+{
+    "version": 1,
+    "items": {
+        "wooden_shield": {
+            "name_identified": "Tahta Kalkan",
+            "name_unidentified": "Tahta Kalkan"
+        },
+        "quarterstaff": {
+            "name_identified": "Uzun Sopa",
+            "name_unidentified": "Uzun Sopa"
+        },
+        "bronze_sword": {
+            "name_identified": "Bronz Kılıç",
+            "name_unidentified": "Bronz Kılıç"
+        },
+        "bronze_mace": {
+            "name_identified": "Bronz Topuz",
+            "name_unidentified": "Bronz Topuz"
+        },
+        "bronze_axe": {
+            "name_identified": "Bronz Balta",
+            "name_unidentified": "Bronz Balta"
+        },
+        "bronze_shield": {
+            "name_identified": "Bronz Kalkan",
+            "name_unidentified": "Bronz Kalkan"
+        },
+        "sling": {
+            "name_identified": "Sapan",
+            "name_unidentified": "Sapan"
+        },
+        "iron_spear": {
+            "name_identified": "Demir Mızrak",
+            "name_unidentified": "Demir Mızrak"
+        },
+        "iron_sword": {
+            "name_identified": "Demir Kılıç",
+            "name_unidentified": "Demir Kılıç"
+        },
+        "iron_mace": {
+            "name_identified": "Demir Topuz",
+            "name_unidentified": "Demir Topuz"
+        },
+        "iron_axe": {
+            "name_identified": "Demir Balta",
+            "name_unidentified": "Demir Balta"
+        },
+        "iron_shield": {
+            "name_identified": "Demir Kalkan",
+            "name_unidentified": "Demir Kalkan"
+        },
+        "shortbow": {
+            "name_identified": "Kısa Yay",
+            "name_unidentified": "Kısa Yay"
+        },
+        "steel_halberd": {
+            "name_identified": "Çelik Teber",
+            "name_unidentified": "Çelik Teber"
+        },
+        "steel_sword": {
+            "name_identified": "Çelik Kılıç",
+            "name_unidentified": "Çelik Kılıç"
+        },
+        "steel_mace": {
+            "name_identified": "Çelik Topuz",
+            "name_unidentified": "Çelik Topuz"
+        },
+        "steel_axe": {
+            "name_identified": "Çelik Balta",
+            "name_unidentified": "Çelik Balta"
+        },
+        "steel_shield": {
+            "name_identified": "Çelik Kalkan",
+            "name_unidentified": "Çelik Kalkan"
+        },
+        "steel_shield_resistance": {
+            "name_identified": "Büyüye Dirençli Çelik Kalkan",
+            "name_unidentified": "Çelik Kalkan"
+        },
+        "crossbow": {
+            "name_identified": "Arbalet",
+            "name_unidentified": "Arbalet"
+        },
+        "gloves": {
+            "name_identified": "Deri Eldiven",
+            "name_unidentified": "Eldiven"
+        },
+        "gloves_dexterity": {
+            "name_identified": "Deri Çeviklik Eldiveni",
+            "name_unidentified": "Eldiven"
+        },
+        "bracers": {
+            "name_identified": "Demir Kolçak",
+            "name_unidentified": "Kolçak"
+        },
+        "bracers_constitution": {
+            "name_identified": "Demir Bünye Kolçağı",
+            "name_unidentified": "Kolçak"
+        },
+        "gauntlets": {
+            "name_identified": "Çelik Zırh Eldiveni",
+            "name_unidentified": "Zırh Eldiveni"
+        },
+        "gauntlets_strength": {
+            "name_identified": "Çelik Güç Eldiveni",
+            "name_unidentified": "Zırh Eldiveni"
+        },
+        "cloak": {
+            "name_identified": "Pelerin",
+            "name_unidentified": "Pelerin"
+        },
+        "cloak_magicreflection": {
+            "name_identified": "Büyü Yansıtma Pelerini",
+            "name_unidentified": "Pelerin"
+        },
+        "cloak_invisibility": {
+            "name_identified": "Görünmezlik Pelerini",
+            "name_unidentified": "Pelerin"
+        },
+        "cloak_protection": {
+            "name_identified": "Koruma Pelerini",
+            "name_unidentified": "Pelerin"
+        },
+        "leather_boots": {
+            "name_identified": "Deri Bot",
+            "name_unidentified": "Deri Bot"
+        },
+        "leather_boots_speed": {
+            "name_identified": "Deri Hız Botu",
+            "name_unidentified": "Deri Bot"
+        },
+        "iron_boots": {
+            "name_identified": "Demir Bot",
+            "name_unidentified": "Demir Bot"
+        },
+        "iron_boots_waterwalking": {
+            "name_identified": "Demir Suda Yürüme Botu",
+            "name_unidentified": "Demir Bot"
+        },
+        "steel_boots": {
+            "name_identified": "Çelik Bot",
+            "name_unidentified": "Çelik Bot"
+        },
+        "steel_boots_levitation": {
+            "name_identified": "Çelik Süzülme Botu",
+            "name_unidentified": "Çelik Bot"
+        },
+        "steel_boots_feather": {
+            "name_identified": "Çelik Hafiflik Botu",
+            "name_unidentified": "Çelik Bot"
+        },
+        "leather_breastpiece": {
+            "name_identified": "Deri Göğüslük",
+            "name_unidentified": "Deri Göğüslük"
+        },
+        "iron_breastpiece": {
+            "name_identified": "Demir Göğüslük",
+            "name_unidentified": "Demir Göğüslük"
+        },
+        "steel_breastpiece": {
+            "name_identified": "Çelik Göğüslük",
+            "name_unidentified": "Çelik Göğüslük"
+        },
+        "hat_phrygian": {
+            "name_identified": "Frig Şapkası",
+            "name_unidentified": "Frig Şapkası"
+        },
+        "hat_hood": {
+            "name_identified": "Kukuleta",
+            "name_unidentified": "Kukuleta"
+        },
+        "hat_wizard": {
+            "name_identified": "Büyücü Şapkası",
+            "name_unidentified": "Büyücü Şapkası"
+        },
+        "hat_jester": {
+            "name_identified": "Soytarı Şapkası",
+            "name_unidentified": "Soytarı Şapkası"
+        },
+        "leather_helm": {
+            "name_identified": "Deri Miğfer",
+            "name_unidentified": "Deri Miğfer"
+        },
+        "iron_helm": {
+            "name_identified": "Demir Miğfer",
+            "name_unidentified": "Demir Miğfer"
+        },
+        "steel_helm": {
+            "name_identified": "Çelik Miğfer",
+            "name_unidentified": "Çelik Miğfer"
+        },
+        "amulet_sexchange": {
+            "name_identified": "Cinsiyet Değiştirme Muskası",
+            "name_unidentified": "Muska"
+        },
+        "amulet_lifesaving": {
+            "name_identified": "Can Kurtarma Muskası",
+            "name_unidentified": "Muska"
+        },
+        "amulet_waterbreathing": {
+            "name_identified": "Olimpik Yüzme Muskası",
+            "name_unidentified": "Muska"
+        },
+        "amulet_magicreflection": {
+            "name_identified": "Büyü Yansıtma Muskası",
+            "name_unidentified": "Muska"
+        },
+        "amulet_strangulation": {
+            "name_identified": "Boğma Muskası",
+            "name_unidentified": "Muska"
+        },
+        "amulet_poisonresistance": {
+            "name_identified": "Zehir Direnci Muskası",
+            "name_unidentified": "Muska"
+        },
+        "potion_water": {
+            "name_identified": "Su Şişesi",
+            "name_unidentified": "İksir"
+        },
+        "potion_booze": {
+            "name_identified": "İçki Şişesi",
+            "name_unidentified": "İksir"
+        },
+        "potion_juice": {
+            "name_identified": "Meyve Suyu Şişesi",
+            "name_unidentified": "İksir"
+        },
+        "potion_sickness": {
+            "name_identified": "Hastalık İksiri",
+            "name_unidentified": "İksir"
+        },
+        "potion_confusion": {
+            "name_identified": "Şaşkınlık İksiri",
+            "name_unidentified": "İksir"
+        },
+        "potion_extrahealing": {
+            "name_identified": "Güçlü İyileştirme İksiri",
+            "name_unidentified": "İksir"
+        },
+        "potion_healing": {
+            "name_identified": "İyileştirme İksiri",
+            "name_unidentified": "İksir"
+        },
+        "potion_cureailment": {
+            "name_identified": "Hastalık Giderme İksiri",
+            "name_unidentified": "İksir"
+        },
+        "potion_blindness": {
+            "name_identified": "Körlük İksiri",
+            "name_unidentified": "İksir"
+        },
+        "potion_restoremagic": {
+            "name_identified": "Mana Yenileme İksiri",
+            "name_unidentified": "İksir"
+        },
+        "potion_invisibility": {
+            "name_identified": "Görünmezlik İksiri",
+            "name_unidentified": "İksir"
+        },
+        "potion_levitation": {
+            "name_identified": "Havada Süzülme İksiri",
+            "name_unidentified": "İksir"
+        },
+        "potion_speed": {
+            "name_identified": "Hız İksiri",
+            "name_unidentified": "İksir"
+        },
+        "potion_acid": {
+            "name_identified": "Asit İksiri",
+            "name_unidentified": "İksir"
+        },
+        "potion_paralysis": {
+            "name_identified": "Felç İksiri",
+            "name_unidentified": "İksir"
+        },
+        "scroll_mail": {
+            "name_identified": "Mektup",
+            "name_unidentified": "Damgalı Parşömen"
+        },
+        "scroll_identify": {
+            "name_identified": "Tanımlama Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_light": {
+            "name_identified": "Işık Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_blank": {
+            "name_identified": "Boş Parşömen",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_enchantweapon": {
+            "name_identified": "Silah Efsunlama Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_enchantarmor": {
+            "name_identified": "Zırh Efsunlama Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_removecurse": {
+            "name_identified": "Lanet Kaldırma Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_fire": {
+            "name_identified": "Ateş Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_food": {
+            "name_identified": "Yiyecek Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_magicmapping": {
+            "name_identified": "Harita Çıkarma Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_repair": {
+            "name_identified": "Onarım Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_destroyarmor": {
+            "name_identified": "Zırh Yok Etme Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_teleportation": {
+            "name_identified": "Işınlanma Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "scroll_summon": {
+            "name_identified": "Çağırma Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "magicstaff_light": {
+            "name_identified": "Işık Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "magicstaff_digging": {
+            "name_identified": "Kazma Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "magicstaff_locking": {
+            "name_identified": "Kilitleme Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "magicstaff_magicmissile": {
+            "name_identified": "Büyü Mermisi Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "magicstaff_opening": {
+            "name_identified": "Kilit Açma Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "magicstaff_slow": {
+            "name_identified": "Yavaşlatma Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "magicstaff_cold": {
+            "name_identified": "Soğuk Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "magicstaff_fire": {
+            "name_identified": "Ateş Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "magicstaff_lightning": {
+            "name_identified": "Yıldırım Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "magicstaff_sleep": {
+            "name_identified": "Uyku Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "ring_adornment": {
+            "name_identified": "Ziynet Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "ring_slowdigestion": {
+            "name_identified": "Yavaş Sindirim Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "ring_protection": {
+            "name_identified": "Koruma Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "ring_warning": {
+            "name_identified": "Uyarı Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "ring_strength": {
+            "name_identified": "Güç Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "ring_constitution": {
+            "name_identified": "Bünye Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "ring_invisibility": {
+            "name_identified": "Görünmezlik Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "ring_magicresistance": {
+            "name_identified": "Büyü Direnci Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "ring_conflict": {
+            "name_identified": "Çatışma Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "ring_levitation": {
+            "name_identified": "Havada Süzülme Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "ring_regeneration": {
+            "name_identified": "Yenilenme Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "ring_teleportation": {
+            "name_identified": "Işınlanma Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "spellbook_forcebolt": {
+            "name_identified": "Kuvvet Oku Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_magicmissile": {
+            "name_identified": "Büyü Mermisi Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_cold": {
+            "name_identified": "Soğuk Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_fireball": {
+            "name_identified": "Ateş Topu Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_light": {
+            "name_identified": "Işık Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_removecurse": {
+            "name_identified": "Lanet Kaldırma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_lightning": {
+            "name_identified": "Yıldırım Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_identify": {
+            "name_identified": "Tanımlama Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_magicmapping": {
+            "name_identified": "Harita Çıkarma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_sleep": {
+            "name_identified": "Uyku Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_confuse": {
+            "name_identified": "Şaşkına Çevirme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_slow": {
+            "name_identified": "Yavaşlatma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_opening": {
+            "name_identified": "Kilit Açma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_locking": {
+            "name_identified": "Kilitleme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_levitation": {
+            "name_identified": "Havada Süzülme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_invisibility": {
+            "name_identified": "Görünmezlik Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_teleportation": {
+            "name_identified": "Işınlanma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_healing": {
+            "name_identified": "İyileştirme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_extrahealing": {
+            "name_identified": "Güçlü İyileştirme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_cureailment": {
+            "name_identified": "Hastalık Giderme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_dig": {
+            "name_identified": "Kazma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "gem_rock": {
+            "name_identified": "Taş",
+            "name_unidentified": "Taş"
+        },
+        "gem_luck": {
+            "name_identified": "Şans Taşı",
+            "name_unidentified": "Taş"
+        },
+        "gem_garnet": {
+            "name_identified": "Lal Taşı",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_ruby": {
+            "name_identified": "Yakut",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_jacinth": {
+            "name_identified": "Jasint",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_amber": {
+            "name_identified": "Kehribar",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_citrine": {
+            "name_identified": "Sitrin",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_jade": {
+            "name_identified": "Yeşim",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_emerald": {
+            "name_identified": "Zümrüt",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_sapphire": {
+            "name_identified": "Safir",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_aquamarine": {
+            "name_identified": "Akuamarin",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_amethyst": {
+            "name_identified": "Ametist",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_fluorite": {
+            "name_identified": "Florit",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_opal": {
+            "name_identified": "Opal",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_diamond": {
+            "name_identified": "Elmas",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_jetstone": {
+            "name_identified": "Oltu Taşı",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_obsidian": {
+            "name_identified": "Obsidyen",
+            "name_unidentified": "Değerli Taş"
+        },
+        "gem_glass": {
+            "name_identified": "Değersiz Cam Parçası",
+            "name_unidentified": "Değerli Taş"
+        },
+        "tool_pickaxe": {
+            "name_identified": "Kazma",
+            "name_unidentified": "Kazma"
+        },
+        "tool_tinopener": {
+            "name_identified": "Konserve Açacağı",
+            "name_unidentified": "Konserve Açacağı"
+        },
+        "tool_mirror": {
+            "name_identified": "Ayna",
+            "name_unidentified": "Ayna"
+        },
+        "tool_lockpick": {
+            "name_identified": "Maymuncuk",
+            "name_unidentified": "Maymuncuk"
+        },
+        "tool_skeletonkey": {
+            "name_identified": "Ana Anahtar",
+            "name_unidentified": "Anahtar"
+        },
+        "tool_torch": {
+            "name_identified": "Meşale",
+            "name_unidentified": "Meşale"
+        },
+        "tool_lantern": {
+            "name_identified": "Fener",
+            "name_unidentified": "Fener"
+        },
+        "tool_blindfold": {
+            "name_identified": "Göz Bağı",
+            "name_unidentified": "Göz Bağı"
+        },
+        "tool_towel": {
+            "name_identified": "Havlu",
+            "name_unidentified": "Havlu"
+        },
+        "tool_glasses": {
+            "name_identified": "Gözlük",
+            "name_unidentified": "Gözlük"
+        },
+        "tool_beartrap": {
+            "name_identified": "Ayı Kapanı",
+            "name_unidentified": "Ayı Kapanı"
+        },
+        "food_bread": {
+            "name_identified": "Ekmek",
+            "name_unidentified": "Ekmek"
+        },
+        "food_creampie": {
+            "name_identified": "Kremalı Turta",
+            "name_unidentified": "Kremalı Turta"
+        },
+        "food_cheese": {
+            "name_identified": "Peynir",
+            "name_unidentified": "Peynir"
+        },
+        "food_apple": {
+            "name_identified": "Elma",
+            "name_unidentified": "Elma"
+        },
+        "food_meat": {
+            "name_identified": "Et",
+            "name_unidentified": "Et"
+        },
+        "food_fish": {
+            "name_identified": "Balık",
+            "name_unidentified": "Balık"
+        },
+        "food_tin": {
+            "name_identified": "Konserve",
+            "name_unidentified": "Konserve"
+        },
+        "readable_book": {
+            "name_identified": "Kitap",
+            "name_unidentified": "Okunabilir Kitap"
+        },
+        "spell_item": {
+            "name_identified": "Büyü",
+            "name_unidentified": "Büyü"
+        },
+        "artifact_sword": {
+            "name_identified": "Dyrnwyn",
+            "name_unidentified": "Büyülü Kılıç"
+        },
+        "artifact_mace": {
+            "name_identified": "Sharur",
+            "name_unidentified": "Büyülü Topuz"
+        },
+        "artifact_spear": {
+            "name_identified": "Gungnir",
+            "name_unidentified": "Büyülü Mızrak"
+        },
+        "artifact_axe": {
+            "name_identified": "Parashu",
+            "name_unidentified": "Büyülü Balta"
+        },
+        "artifact_bow": {
+            "name_identified": "Khryselakatos",
+            "name_unidentified": "Büyülü Yay"
+        },
+        "artifact_breastpiece": {
+            "name_identified": "Ejderha Zırhı",
+            "name_unidentified": "Kadim Göğüslük"
+        },
+        "artifact_helm": {
+            "name_identified": "Sfenks Miğferi",
+            "name_unidentified": "Kadim Miğfer"
+        },
+        "artifact_boots": {
+            "name_identified": "Kâhin Adımları",
+            "name_unidentified": "Kadim Bot"
+        },
+        "artifact_cloak": {
+            "name_identified": "Tayf Cübbesi",
+            "name_unidentified": "Kadim Pelerin"
+        },
+        "artifact_gloves": {
+            "name_identified": "Cin Kolçağı",
+            "name_unidentified": "Kadim Eldiven"
+        },
+        "crystal_breastpiece": {
+            "name_identified": "Kristal Göğüslük",
+            "name_unidentified": "Kristal Göğüslük"
+        },
+        "crystal_helm": {
+            "name_identified": "Kristal Miğfer",
+            "name_unidentified": "Kristal Miğfer"
+        },
+        "crystal_boots": {
+            "name_identified": "Kristal Bot",
+            "name_unidentified": "Kristal Bot"
+        },
+        "crystal_shield": {
+            "name_identified": "Kristal Kalkan",
+            "name_unidentified": "Kristal Kalkan"
+        },
+        "crystal_gloves": {
+            "name_identified": "Kristal Zırh Eldiveni",
+            "name_unidentified": "Kristal Zırh Eldiveni"
+        },
+        "vampire_doublet": {
+            "name_identified": "Vampir Cepkeni",
+            "name_unidentified": "Cepken"
+        },
+        "wizard_doublet": {
+            "name_identified": "Büyücü Cepkeni",
+            "name_unidentified": "Cepken"
+        },
+        "healer_doublet": {
+            "name_identified": "Şifacı Cepkeni",
+            "name_unidentified": "Cepken"
+        },
+        "mirror_shield": {
+            "name_identified": "Ayna Kalkan",
+            "name_unidentified": "Ayna Kalkan"
+        },
+        "brass_knuckles": {
+            "name_identified": "Pirinç Muşta",
+            "name_unidentified": "Muşta"
+        },
+        "iron_knuckles": {
+            "name_identified": "Demir Muşta",
+            "name_unidentified": "Muşta"
+        },
+        "spiked_gauntlets": {
+            "name_identified": "Dikenli Zırh Eldiveni",
+            "name_unidentified": "Muşta"
+        },
+        "food_tomalley": {
+            "name_identified": "Istakoz Ciğeri",
+            "name_unidentified": "Istakoz Ciğeri"
+        },
+        "tool_crystalshard": {
+            "name_identified": "Kristal Parça",
+            "name_unidentified": "Kristal Parça"
+        },
+        "crystal_sword": {
+            "name_identified": "Kristal Kılıç",
+            "name_unidentified": "Kristal Kılıç"
+        },
+        "crystal_spear": {
+            "name_identified": "Kristal Mızrak",
+            "name_unidentified": "Kristal Mızrak"
+        },
+        "crystal_battleaxe": {
+            "name_identified": "Kristal Balta",
+            "name_unidentified": "Kristal Balta"
+        },
+        "crystal_mace": {
+            "name_identified": "Kristal Topuz",
+            "name_unidentified": "Kristal Topuz"
+        },
+        "bronze_tomahawk": {
+            "name_identified": "Bronz Tomahavk",
+            "name_unidentified": "Bronz Tomahavk"
+        },
+        "iron_dagger": {
+            "name_identified": "Demir Hançer",
+            "name_unidentified": "Demir Hançer"
+        },
+        "steel_chakram": {
+            "name_identified": "Çelik Çakram",
+            "name_unidentified": "Çelik Çakram"
+        },
+        "crystal_shuriken": {
+            "name_identified": "Kristal Şuriken",
+            "name_unidentified": "Kristal Şuriken"
+        },
+        "cloak_black": {
+            "name_identified": "Siyah Pelerin",
+            "name_unidentified": "Siyah Pelerin"
+        },
+        "magicstaff_stoneblood": {
+            "name_identified": "Taş Kan Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "magicstaff_bleed": {
+            "name_identified": "Kan Akıtma Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "magicstaff_summon": {
+            "name_identified": "İskelet Çağırma Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "tool_blindfold_focus": {
+            "name_identified": "Serbest Hareket Göz Bağı",
+            "name_unidentified": "Göz Bağı"
+        },
+        "tool_blindfold_telepathy": {
+            "name_identified": "Telepati Göz Bağı",
+            "name_unidentified": "Göz Bağı"
+        },
+        "spellbook_summon": {
+            "name_identified": "İskelet Çağırma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_stoneblood": {
+            "name_identified": "Taş Kan Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_bleed": {
+            "name_identified": "Kan Akıtma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_reflect_magic": {
+            "name_identified": "Büyü Yansıtma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_acid_spray": {
+            "name_identified": "Asit Püskürtme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_steal_weapon": {
+            "name_identified": "Silah Çalma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_drain_soul": {
+            "name_identified": "Ruh Emme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_vampiric_aura": {
+            "name_identified": "Vampir Aurası Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_charm": {
+            "name_identified": "Canavar Cezbetme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "potion_empty": {
+            "name_identified": "Boş Şişe",
+            "name_unidentified": "Boş Şişe"
+        },
+        "artifact_orb_blue": {
+            "name_identified": "Mavi Mistik Küre",
+            "name_unidentified": "Mavi Mistik Küre"
+        },
+        "artifact_orb_red": {
+            "name_identified": "Kırmızı Mistik Küre",
+            "name_unidentified": "Kırmızı Mistik Küre"
+        },
+        "artifact_orb_purple": {
+            "name_identified": "Mor Mistik Küre",
+            "name_unidentified": "Mor Mistik Küre"
+        },
+        "artifact_orb_green": {
+            "name_identified": "Yeşil Mistik Küre",
+            "name_unidentified": "Yeşil Mistik Küre"
+        },
+        "tunic": {
+            "name_identified": "Tunik",
+            "name_unidentified": "Tunik"
+        },
+        "hat_fez": {
+            "name_identified": "Fes",
+            "name_unidentified": "Fes"
+        },
+        "magicstaff_charm": {
+            "name_identified": "Canavar Cezbetme Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "potion_polymorph": {
+            "name_identified": "Dönüşüm İksiri",
+            "name_unidentified": "İksir"
+        },
+        "food_blood": {
+            "name_identified": "Kan Şişesi",
+            "name_unidentified": "İksir"
+        },
+        "cloak_backpack": {
+            "name_identified": "Sırt Çantası",
+            "name_unidentified": "Sırt Çantası"
+        },
+        "tool_alembic": {
+            "name_identified": "İmbik",
+            "name_unidentified": "İmbik"
+        },
+        "potion_firestorm": {
+            "name_identified": "Ateş Fırtınası İksiri",
+            "name_unidentified": "Kararsız İksir"
+        },
+        "potion_icestorm": {
+            "name_identified": "Buz Fırtınası İksiri",
+            "name_unidentified": "Kararsız İksir"
+        },
+        "potion_thunderstorm": {
+            "name_identified": "Gök Gürültüsü İksiri",
+            "name_unidentified": "Kararsız İksir"
+        },
+        "potion_strength": {
+            "name_identified": "Güç İksiri",
+            "name_unidentified": "İksir"
+        },
+        "suede_boots": {
+            "name_identified": "Süet Bot",
+            "name_unidentified": "Süet Bot"
+        },
+        "suede_gloves": {
+            "name_identified": "Süet Eldiven",
+            "name_unidentified": "Süet Eldiven"
+        },
+        "cloak_silver": {
+            "name_identified": "Gümüş Pelerin",
+            "name_unidentified": "Gümüş Pelerin"
+        },
+        "hat_hood_silver": {
+            "name_identified": "Gümüş Kukuleta",
+            "name_unidentified": "Gümüş Kukuleta"
+        },
+        "hat_hood_red": {
+            "name_identified": "Kırmızı Kukuleta",
+            "name_unidentified": "Kırmızı Kukuleta"
+        },
+        "silver_doublet": {
+            "name_identified": "Gümüş Cepken",
+            "name_unidentified": "Gümüş Cepken"
+        },
+        "spellbook_revert_form": {
+            "name_identified": "Asıl Forma Dönme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_rat_form": {
+            "name_identified": "Sıçan Formu Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_spider_form": {
+            "name_identified": "Eklembacaklı Formu Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_troll_form": {
+            "name_identified": "Trol Formu Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_imp_form": {
+            "name_identified": "Cin Formu Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_spray_web": {
+            "name_identified": "Ağ Püskürtme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_poison": {
+            "name_identified": "Zehir Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_speed": {
+            "name_identified": "Hız Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_fear": {
+            "name_identified": "Korku Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_strike": {
+            "name_identified": "Güçlü Vuruş Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_detect_food": {
+            "name_identified": "Yiyecek Sezme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_weakness": {
+            "name_identified": "Zayıflık Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "mask_shaman": {
+            "name_identified": "Şaman Maskesi",
+            "name_unidentified": "Şaman Maskesi"
+        },
+        "spellbook_amplify_magic": {
+            "name_identified": "Element Odağı Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_shadow_tag": {
+            "name_identified": "Gizemli İşaret Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_telepull": {
+            "name_identified": "Başkasını Işınlama Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_demon_illu": {
+            "name_identified": "İçindeki İblis Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_trolls_blood": {
+            "name_identified": "Trol Kanı Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_salvage": {
+            "name_identified": "Sökme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "tool_whip": {
+            "name_identified": "Kırbaç",
+            "name_unidentified": "Kırbaç"
+        },
+        "spellbook_flutter": {
+            "name_identified": "Kanat Çırpma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_dash": {
+            "name_identified": "Atılma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_self_polymorph": {
+            "name_identified": "Dönüşüm Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_9": {
+            "name_identified": "Büyü Kitabı 9",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_10": {
+            "name_identified": "Büyü Kitabı 10",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "magicstaff_poison": {
+            "name_identified": "Zehir Asası",
+            "name_unidentified": "Büyülü Asa"
+        },
+        "tool_metal_scrap": {
+            "name_identified": "Metal Hurdası",
+            "name_unidentified": "Hurda"
+        },
+        "tool_magic_scrap": {
+            "name_identified": "Büyülü Hurda",
+            "name_unidentified": "Hurda"
+        },
+        "tool_tinkering_kit": {
+            "name_identified": "Tamir Takımı",
+            "name_unidentified": "Tamir Takımı"
+        },
+        "tool_sentrybot": {
+            "name_identified": "Nöbetçi Robot",
+            "name_unidentified": "Nöbetçi Robot"
+        },
+        "tool_detonated_charge": {
+            "name_identified": "Fünye",
+            "name_unidentified": "Fünye"
+        },
+        "tool_fire_bomb": {
+            "name_identified": "Alev Tuzağı",
+            "name_unidentified": "Tuzak"
+        },
+        "tool_sleep_bomb": {
+            "name_identified": "Uyku Tuzağı",
+            "name_unidentified": "Tuzak"
+        },
+        "tool_freeze_bomb": {
+            "name_identified": "Donma Tuzağı",
+            "name_unidentified": "Tuzak"
+        },
+        "tool_teleport_bomb": {
+            "name_identified": "Işınlanma Tuzağı",
+            "name_unidentified": "Tuzak"
+        },
+        "tool_gyrobot": {
+            "name_identified": "Jirokopter",
+            "name_unidentified": "Jirokopter"
+        },
+        "tool_spellbot": {
+            "name_identified": "Büyü Robotu",
+            "name_unidentified": "Büyü Robotu"
+        },
+        "tool_decoy": {
+            "name_identified": "Gürültü Yapıcı",
+            "name_unidentified": "Gürültü Yapıcı"
+        },
+        "tool_dummybot": {
+            "name_identified": "Kukla Robot",
+            "name_unidentified": "Kukla Robot"
+        },
+        "machinist_apron": {
+            "name_identified": "Deri Önlük",
+            "name_unidentified": "Önlük"
+        },
+        "enchanted_feather": {
+            "name_identified": "Efsunlu Tüy",
+            "name_unidentified": "Tüy"
+        },
+        "punisher_hood": {
+            "name_identified": "Cellat Kukuletası",
+            "name_unidentified": "Kukuleta"
+        },
+        "scroll_charging": {
+            "name_identified": "Şarj Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "quiver_silver": {
+            "name_identified": "Gümüş Ok Sadağı",
+            "name_unidentified": "Sadak"
+        },
+        "quiver_pierce": {
+            "name_identified": "Delici Ok Sadağı",
+            "name_unidentified": "Sadak"
+        },
+        "quiver_lightweight": {
+            "name_identified": "Hızlı Ok Sadağı",
+            "name_unidentified": "Sadak"
+        },
+        "quiver_fire": {
+            "name_identified": "Ateşli Ok Sadağı",
+            "name_unidentified": "Sadak"
+        },
+        "quiver_heavy": {
+            "name_identified": "Yaylı Ok Sadağı",
+            "name_unidentified": "Sadak"
+        },
+        "quiver_crystal": {
+            "name_identified": "Kristal Ok Sadağı",
+            "name_unidentified": "Sadak"
+        },
+        "quiver_hunting": {
+            "name_identified": "Av Oku Sadağı",
+            "name_unidentified": "Sadak"
+        },
+        "longbow": {
+            "name_identified": "Uzun Yay",
+            "name_unidentified": "Uzun Yay"
+        },
+        "compound_bow": {
+            "name_identified": "Makaralı Yay",
+            "name_unidentified": "Makaralı Yay"
+        },
+        "heavy_crossbow": {
+            "name_identified": "Ağır Arbalet",
+            "name_unidentified": "Ağır Arbalet"
+        },
+        "boomerang": {
+            "name_identified": "Bumerang",
+            "name_unidentified": "Bumerang"
+        },
+        "scroll_conjurearrow": {
+            "name_identified": "Ok Yaratma Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "monocle": {
+            "name_identified": "Monokl",
+            "name_unidentified": "Monokl"
+        },
+        "tool_player_loot_bag": {
+            "name_identified": "Ölüm Kutusu",
+            "name_unidentified": "Ölüm Kutusu"
+        },
+        "mask_bandit": {
+            "name_identified": "Haydut Maskesi",
+            "name_unidentified": "Haydut Maskesi"
+        },
+        "mask_eyepatch": {
+            "name_identified": "Göz Bandı",
+            "name_unidentified": "Göz Bandı"
+        },
+        "mask_masquerade": {
+            "name_identified": "Balo Maskesi",
+            "name_unidentified": "Balo Maskesi"
+        },
+        "mask_mouth_rose": {
+            "name_identified": "Gül",
+            "name_unidentified": "Gül"
+        },
+        "mask_golden": {
+            "name_identified": "Altın Maske",
+            "name_unidentified": "Altın Maske"
+        },
+        "mask_spooky": {
+            "name_identified": "Ürkütücü Maske",
+            "name_unidentified": "Ürkütücü Maske"
+        },
+        "mask_tech_goggles": {
+            "name_identified": "Teknik Gözlük",
+            "name_unidentified": "Teknik Gözlük"
+        },
+        "mask_hazard_goggles": {
+            "name_identified": "Tehlike Gözlüğü",
+            "name_unidentified": "Tehlike Gözlüğü"
+        },
+        "mask_phantom": {
+            "name_identified": "Hayalet Maskesi",
+            "name_unidentified": "Hayalet Maskesi"
+        },
+        "mask_pipe": {
+            "name_identified": "Pipo",
+            "name_unidentified": "Pipo"
+        },
+        "mask_grass_sprig": {
+            "name_identified": "Tatlı Ot Dalı",
+            "name_unidentified": "Tatlı Ot Dalı"
+        },
+        "mask_plague": {
+            "name_identified": "Veba Maskesi",
+            "name_unidentified": "Veba Maskesi"
+        },
+        "mask_mouthknife": {
+            "name_identified": "Ağız Bıçağı",
+            "name_unidentified": "Ağız Bıçağı"
+        },
+        "hat_silken_bow": {
+            "name_identified": "İpek Fiyonk",
+            "name_unidentified": "İpek Fiyonk"
+        },
+        "hat_plumed_cap": {
+            "name_identified": "Sorgunlu Başlık",
+            "name_unidentified": "Sorgunlu Başlık"
+        },
+        "hat_bycocket": {
+            "name_identified": "Okçu Şapkası",
+            "name_unidentified": "Okçu Şapkası"
+        },
+        "hat_tophat": {
+            "name_identified": "Silindir Şapka",
+            "name_unidentified": "Silindir Şapka"
+        },
+        "hat_bandana": {
+            "name_identified": "Bandana",
+            "name_unidentified": "Bandana"
+        },
+        "hat_circlet": {
+            "name_identified": "Mistisizm Tacı",
+            "name_unidentified": "İnce Taç"
+        },
+        "hat_crown": {
+            "name_identified": "Taç",
+            "name_unidentified": "Taç"
+        },
+        "hat_laurels": {
+            "name_identified": "Defne Çelengi",
+            "name_unidentified": "Defne Çelengi"
+        },
+        "hat_turban": {
+            "name_identified": "Sarık",
+            "name_unidentified": "Sarık"
+        },
+        "hat_crowned_helm": {
+            "name_identified": "Taçlı Miğfer",
+            "name_unidentified": "Taçlı Miğfer"
+        },
+        "hat_warm": {
+            "name_identified": "Sıcak Şapka",
+            "name_unidentified": "Sıcak Şapka"
+        },
+        "hat_wolf_hood": {
+            "name_identified": "Kurt Kukuletası",
+            "name_unidentified": "Kurt Kukuletası"
+        },
+        "hat_bear_hood": {
+            "name_identified": "Ayı Kukuletası",
+            "name_unidentified": "Ayı Kukuletası"
+        },
+        "hat_stag_hood": {
+            "name_identified": "Geyik Kukuletası",
+            "name_unidentified": "Geyik Kukuletası"
+        },
+        "hat_bunny_hood": {
+            "name_identified": "Tavşan Kukuletası",
+            "name_unidentified": "Tavşan Kukuletası"
+        },
+        "hat_bountyhunter": {
+            "name_identified": "Ödül Avcısı Şapkası",
+            "name_unidentified": "Ödül Avcısı Şapkası"
+        },
+        "hat_miter": {
+            "name_identified": "Rahip Mitresi",
+            "name_unidentified": "Rahip Mitresi"
+        },
+        "hat_headdress": {
+            "name_identified": "Büyücü Başlığı",
+            "name_unidentified": "Büyücü Başlığı"
+        },
+        "hat_chef": {
+            "name_identified": "Aşçı Şapkası",
+            "name_unidentified": "Aşçı Şapkası"
+        },
+        "helm_mining": {
+            "name_identified": "Madenci Miğferi",
+            "name_unidentified": "Madenci Miğferi"
+        },
+        "mask_steel_visor": {
+            "name_identified": "Çelik Siperlik",
+            "name_unidentified": "Çelik Siperlik"
+        },
+        "mask_crystal_visor": {
+            "name_identified": "Kristal Siperlik",
+            "name_unidentified": "Kristal Siperlik"
+        },
+        "mask_artifact_visor": {
+            "name_identified": "Valkür Peçesi",
+            "name_unidentified": "Kadim Siperlik"
+        },
+        "hat_circlet_wisdom": {
+            "name_identified": "Bilgelik Tacı",
+            "name_unidentified": "İnce Taç"
+        },
+        "hat_hood_apprentice": {
+            "name_identified": "Çırak Kukuletası",
+            "name_unidentified": "Kukuleta"
+        },
+        "hat_hood_assassin": {
+            "name_identified": "Suikastçı Kukuletası",
+            "name_unidentified": "Kukuleta"
+        },
+        "hat_hood_whispers": {
+            "name_identified": "Fısıltı Kukuletası",
+            "name_unidentified": "Kukuleta"
+        },
+        "ring_resolve": {
+            "name_identified": "Azim Yüzüğü",
+            "name_unidentified": "Yüzük"
+        },
+        "cloak_guardian": {
+            "name_identified": "Muhafız Pelerini",
+            "name_unidentified": "Pelerin"
+        },
+        "mask_marigold": {
+            "name_identified": "Kadife Çiçeği",
+            "name_unidentified": "Kadife Çiçeği"
+        },
+        "key_stone": {
+            "name_identified": "Taş Anahtar",
+            "name_unidentified": "Taş Anahtar"
+        },
+        "key_bone": {
+            "name_identified": "Ruh Anahtarı",
+            "name_unidentified": "Ruh Anahtarı"
+        },
+        "key_bronze": {
+            "name_identified": "Bronz Anahtar",
+            "name_unidentified": "Bronz Anahtar"
+        },
+        "key_iron": {
+            "name_identified": "Demir Anahtar",
+            "name_unidentified": "Demir Anahtar"
+        },
+        "key_silver": {
+            "name_identified": "Gümüş Anahtar",
+            "name_unidentified": "Gümüş Anahtar"
+        },
+        "key_gold": {
+            "name_identified": "Altın Anahtar",
+            "name_unidentified": "Altın Anahtar"
+        },
+        "key_crystal": {
+            "name_identified": "Kristal Anahtar",
+            "name_unidentified": "Kristal Anahtar"
+        },
+        "key_machine": {
+            "name_identified": "Makine Anahtarı",
+            "name_unidentified": "Makine Anahtarı"
+        },
+        "tool_foci_fire": {
+            "name_identified": "Alev Odağı",
+            "name_unidentified": "Odak"
+        },
+        "instrument_flute": {
+            "name_identified": "Flüt",
+            "name_unidentified": "Flüt"
+        },
+        "instrument_lyre": {
+            "name_identified": "Lir",
+            "name_unidentified": "Lir"
+        },
+        "instrument_drum": {
+            "name_identified": "Davul",
+            "name_unidentified": "Davul"
+        },
+        "instrument_lute": {
+            "name_identified": "Ut",
+            "name_unidentified": "Ut"
+        },
+        "instrument_horn": {
+            "name_identified": "Boru",
+            "name_unidentified": "Boru"
+        },
+        "rapier": {
+            "name_identified": "Meç",
+            "name_unidentified": "Meç"
+        },
+        "amulet_burningresist": {
+            "name_identified": "Yanma Direnci Muskası",
+            "name_unidentified": "Muska"
+        },
+        "grease_ball": {
+            "name_identified": "Yağ Topu",
+            "name_unidentified": "Yağ Topu"
+        },
+        "branch_staff": {
+            "name_identified": "Dal Değnek",
+            "name_unidentified": "Dal Değnek"
+        },
+        "branch_bow": {
+            "name_identified": "Dal Yayı",
+            "name_unidentified": "Dal Yayı"
+        },
+        "branch_bow_infected": {
+            "name_identified": "Hastalıklı Dal Yayı",
+            "name_unidentified": "Hastalıklı Dal Yayı"
+        },
+        "dust_ball": {
+            "name_identified": "Toz Topu",
+            "name_unidentified": "Toz Topu"
+        },
+        "bolas": {
+            "name_identified": "Bolas",
+            "name_unidentified": "Bolas"
+        },
+        "steel_flail": {
+            "name_identified": "Çelik Zincirli Topuz",
+            "name_unidentified": "Çelik Zincirli Topuz"
+        },
+        "food_ration": {
+            "name_identified": "Erzak",
+            "name_unidentified": "Erzak"
+        },
+        "food_ration_spicy": {
+            "name_identified": "Acılı Erzak",
+            "name_unidentified": "Erzak"
+        },
+        "food_ration_sour": {
+            "name_identified": "Ekşi Erzak",
+            "name_unidentified": "Erzak"
+        },
+        "food_ration_bitter": {
+            "name_identified": "Acımtırak Erzak",
+            "name_unidentified": "Erzak"
+        },
+        "food_ration_hearty": {
+            "name_identified": "Doyurucu Erzak",
+            "name_unidentified": "Erzak"
+        },
+        "food_ration_herbal": {
+            "name_identified": "Bitkisel Erzak",
+            "name_unidentified": "Erzak"
+        },
+        "food_ration_sweet": {
+            "name_identified": "Tatlı Erzak",
+            "name_unidentified": "Erzak"
+        },
+        "slop_ball": {
+            "name_identified": "Bulamaç Topu",
+            "name_unidentified": "Bulamaç Topu"
+        },
+        "tool_frying_pan": {
+            "name_identified": "Tava",
+            "name_unidentified": "Tava"
+        },
+        "cleat_boots": {
+            "name_identified": "Kramponlu Ayakkabı",
+            "name_unidentified": "Kramponlu Ayakkabı"
+        },
+        "bandit_breastpiece": {
+            "name_identified": "Haydut Deri Zırhı",
+            "name_unidentified": "Haydut Deri Zırhı"
+        },
+        "tunic_blouse": {
+            "name_identified": "Bluz",
+            "name_unidentified": "Bluz"
+        },
+        "bone_breastpiece": {
+            "name_identified": "Kemik Göğüslük",
+            "name_unidentified": "Kemik Göğüslük"
+        },
+        "blackiron_breastpiece": {
+            "name_identified": "Kara Demir Göğüslük",
+            "name_unidentified": "Kara Demir Göğüslük"
+        },
+        "silver_breastpiece": {
+            "name_identified": "Gümüş Göğüslük",
+            "name_unidentified": "Gümüş Göğüslük"
+        },
+        "iron_pauldrons": {
+            "name_identified": "Demir Omuzluk",
+            "name_unidentified": "Demir Omuzluk"
+        },
+        "quilted_gambeson": {
+            "name_identified": "Kapitone Yelek",
+            "name_unidentified": "Kapitone Yelek"
+        },
+        "robe_cultist": {
+            "name_identified": "Tarikatçı Cüppesi",
+            "name_unidentified": "Tarikatçı Cüppesi"
+        },
+        "robe_healer": {
+            "name_identified": "Şifacı Cüppesi",
+            "name_unidentified": "Şifacı Cüppesi"
+        },
+        "robe_monk": {
+            "name_identified": "Keşiş Cüppesi",
+            "name_unidentified": "Keşiş Cüppesi"
+        },
+        "robe_wizard": {
+            "name_identified": "Büyücü Cüppesi",
+            "name_unidentified": "Büyücü Cüppesi"
+        },
+        "shawl": {
+            "name_identified": "Şal",
+            "name_unidentified": "Şal"
+        },
+        "chain_hauberk": {
+            "name_identified": "Zincir Zırh",
+            "name_unidentified": "Zincir Zırh"
+        },
+        "bone_bracers": {
+            "name_identified": "Kemik Kolçak",
+            "name_unidentified": "Kemik Kolçak"
+        },
+        "blackiron_gauntlets": {
+            "name_identified": "Kara Demir Zırh Eldiveni",
+            "name_unidentified": "Kara Demir Zırh Eldiveni"
+        },
+        "silver_gauntlets": {
+            "name_identified": "Gümüş Zırh Eldiveni",
+            "name_unidentified": "Gümüş Zırh Eldiveni"
+        },
+        "quilted_gloves": {
+            "name_identified": "Kapitone Eldiven",
+            "name_unidentified": "Kapitone Eldiven"
+        },
+        "chain_gloves": {
+            "name_identified": "Zincir Eldiven",
+            "name_unidentified": "Zincir Eldiven"
+        },
+        "bone_boots": {
+            "name_identified": "Kemik Bot",
+            "name_unidentified": "Kemik Bot"
+        },
+        "blackiron_boots": {
+            "name_identified": "Kara Demir Bot",
+            "name_unidentified": "Kara Demir Bot"
+        },
+        "silver_boots": {
+            "name_identified": "Gümüş Bot",
+            "name_unidentified": "Gümüş Bot"
+        },
+        "quilted_boots": {
+            "name_identified": "Kapitone Bot",
+            "name_unidentified": "Kapitone Bot"
+        },
+        "loafers": {
+            "name_identified": "Makosen",
+            "name_unidentified": "Makosen"
+        },
+        "chain_boots": {
+            "name_identified": "Zincir Bot",
+            "name_unidentified": "Zincir Bot"
+        },
+        "scutum": {
+            "name_identified": "Skutum",
+            "name_unidentified": "Skutum"
+        },
+        "bone_shield": {
+            "name_identified": "Kemik Kalkan",
+            "name_unidentified": "Kemik Kalkan"
+        },
+        "blackiron_shield": {
+            "name_identified": "Kara Demir Kalkan",
+            "name_unidentified": "Kara Demir Kalkan"
+        },
+        "silver_shield": {
+            "name_identified": "Gümüş Kalkan",
+            "name_unidentified": "Gümüş Kalkan"
+        },
+        "cloak_dendrite": {
+            "name_identified": "Dendrit Pelerini",
+            "name_unidentified": "Dendrit Pelerini"
+        },
+        "bone_helm": {
+            "name_identified": "Kemik Miğfer",
+            "name_unidentified": "Kemik Miğfer"
+        },
+        "blackiron_helm": {
+            "name_identified": "Kara Demir Miğfer",
+            "name_unidentified": "Kara Demir Miğfer"
+        },
+        "silver_helm": {
+            "name_identified": "Gümüş Miğfer",
+            "name_unidentified": "Gümüş Miğfer"
+        },
+        "hat_felt": {
+            "name_identified": "Keçe Şapka",
+            "name_unidentified": "Keçe Şapka"
+        },
+        "quilted_cap": {
+            "name_identified": "Kapitone Başlık",
+            "name_unidentified": "Kapitone Başlık"
+        },
+        "hood_teal": {
+            "name_identified": "Cam Göbeği Kukuleta",
+            "name_unidentified": "Cam Göbeği Kukuleta"
+        },
+        "chain_coif": {
+            "name_identified": "Zincir Başlık",
+            "name_unidentified": "Zincir Başlık"
+        },
+        "food_shroom": {
+            "name_identified": "Mantar Dilimi",
+            "name_unidentified": "Mantar Dilimi"
+        },
+        "food_nut": {
+            "name_identified": "Fındık",
+            "name_unidentified": "Fındık"
+        },
+        "tool_foci_snow": {
+            "name_identified": "Kar Odağı",
+            "name_unidentified": "Odak"
+        },
+        "tool_foci_needles": {
+            "name_identified": "İğne Odağı",
+            "name_unidentified": "Odak"
+        },
+        "tool_foci_arcs": {
+            "name_identified": "Şimşek Odağı",
+            "name_unidentified": "Odak"
+        },
+        "tool_foci_sand": {
+            "name_identified": "Kum Fırtınası Odağı",
+            "name_unidentified": "Odak"
+        },
+        "tool_foci_dark_life": {
+            "name_identified": "Can Alma İkonu",
+            "name_unidentified": "İkon"
+        },
+        "tool_foci_dark_rift": {
+            "name_identified": "Boşluk Yarığı İkonu",
+            "name_unidentified": "İkon"
+        },
+        "tool_foci_dark_silence": {
+            "name_identified": "Sessizlik İkonu",
+            "name_unidentified": "İkon"
+        },
+        "tool_foci_dark_vengeance": {
+            "name_identified": "İntikam İkonu",
+            "name_unidentified": "İkon"
+        },
+        "tool_foci_dark_suppress": {
+            "name_identified": "Bastırma İkonu",
+            "name_unidentified": "İkon"
+        },
+        "tool_foci_light_peace": {
+            "name_identified": "Barış Sembolü",
+            "name_unidentified": "Sembol"
+        },
+        "tool_foci_light_justice": {
+            "name_identified": "Adalet Sembolü",
+            "name_unidentified": "Sembol"
+        },
+        "tool_foci_light_providence": {
+            "name_identified": "İnayet Sembolü",
+            "name_unidentified": "Sembol"
+        },
+        "tool_foci_light_purity": {
+            "name_identified": "Saflık Sembolü",
+            "name_unidentified": "Sembol"
+        },
+        "tool_foci_light_sanctuary": {
+            "name_identified": "Sığınak Sembolü",
+            "name_unidentified": "Sembol"
+        },
+        "magicstaff_scepter": {
+            "name_identified": "Arkon Asası",
+            "name_unidentified": "Asa"
+        },
+        "tome_sorcery": {
+            "name_identified": "Tablet",
+            "name_unidentified": "Tablet"
+        },
+        "tome_mysticism": {
+            "name_identified": "Tablet",
+            "name_unidentified": "Tablet"
+        },
+        "tome_thaumaturgy": {
+            "name_identified": "Tablet",
+            "name_unidentified": "Tablet"
+        },
+        "hat_circlet_sorcery": {
+            "name_identified": "Büyücülük Tacı",
+            "name_unidentified": "İnce Taç"
+        },
+        "hat_circlet_thaumaturgy": {
+            "name_identified": "Keramet Tacı",
+            "name_unidentified": "İnce Taç"
+        },
+        "tool_duck": {
+            "name_identified": "Ördek",
+            "name_unidentified": "Ördek"
+        },
+        "shillelagh_mace": {
+            "name_identified": "Shillelagh",
+            "name_unidentified": "Shillelagh"
+        },
+        "claymore_sword": {
+            "name_identified": "Claymore",
+            "name_unidentified": "Claymore"
+        },
+        "anelace_sword": {
+            "name_identified": "Anelace",
+            "name_unidentified": "Anelace"
+        },
+        "lance_spear": {
+            "name_identified": "Süvari Mızrağı",
+            "name_unidentified": "Süvari Mızrağı"
+        },
+        "steel_falshion": {
+            "name_identified": "Çelik Pala",
+            "name_unidentified": "Çelik Pala"
+        },
+        "steel_greataxe": {
+            "name_identified": "Büyük Çelik Balta",
+            "name_unidentified": "Büyük Çelik Balta"
+        },
+        "blackiron_axe": {
+            "name_identified": "Kara Demir Balta",
+            "name_unidentified": "Kara Demir Balta"
+        },
+        "blackiron_crossbow": {
+            "name_identified": "Kara Demir Arbalet",
+            "name_unidentified": "Kara Demir Arbalet"
+        },
+        "blackiron_dart": {
+            "name_identified": "Kara Demir Cirit",
+            "name_unidentified": "Kara Demir Cirit"
+        },
+        "blackiron_mace": {
+            "name_identified": "Kara Demir Topuz",
+            "name_unidentified": "Kara Demir Topuz"
+        },
+        "blackiron_sword": {
+            "name_identified": "Kara Demir Kılıç",
+            "name_unidentified": "Kara Demir Kılıç"
+        },
+        "blackiron_trident": {
+            "name_identified": "Kara Demir Üç Dişli Mızrak",
+            "name_unidentified": "Kara Demir Üç Dişli Mızrak"
+        },
+        "bone_axe": {
+            "name_identified": "Kemik Balta",
+            "name_unidentified": "Kemik Balta"
+        },
+        "bone_mace": {
+            "name_identified": "Kemik Topuz",
+            "name_unidentified": "Kemik Topuz"
+        },
+        "bone_shortbow": {
+            "name_identified": "Kemik Kısa Yay",
+            "name_unidentified": "Kemik Kısa Yay"
+        },
+        "bone_spear": {
+            "name_identified": "Kemik Mızrak",
+            "name_unidentified": "Kemik Mızrak"
+        },
+        "bone_sword": {
+            "name_identified": "Kemik Kılıç",
+            "name_unidentified": "Kemik Kılıç"
+        },
+        "bone_throwing": {
+            "name_identified": "Kemik",
+            "name_unidentified": "Kemik"
+        },
+        "silver_axe": {
+            "name_identified": "Gümüş Balta",
+            "name_unidentified": "Gümüş Balta"
+        },
+        "silver_glaive": {
+            "name_identified": "Gümüş Glev",
+            "name_unidentified": "Gümüş Glev"
+        },
+        "silver_mace": {
+            "name_identified": "Gümüş Topuz",
+            "name_unidentified": "Gümüş Topuz"
+        },
+        "silver_plumbata": {
+            "name_identified": "Gümüş Plumbata",
+            "name_unidentified": "Gümüş Plumbata"
+        },
+        "silver_sword": {
+            "name_identified": "Gümüş Kılıç",
+            "name_unidentified": "Gümüş Kılıç"
+        },
+        "quiver_bone": {
+            "name_identified": "Kemik Ok Sadağı",
+            "name_unidentified": "Sadak"
+        },
+        "quiver_blackiron": {
+            "name_identified": "Kara Demir Ok Sadağı",
+            "name_unidentified": "Sadak"
+        },
+        "gem_jewel": {
+            "name_identified": "Mücevher",
+            "name_unidentified": "Mücevher"
+        },
+        "spellbook_meteor": {
+            "name_identified": "Meteor Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_ice_wave": {
+            "name_identified": "Buz Dalgası Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_guard_body": {
+            "name_identified": "Beden Koruması Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_guard_spirit": {
+            "name_identified": "Ruh Koruması Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_divine_guard": {
+            "name_identified": "İlahi Koruma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_prof_nimbleness": {
+            "name_identified": "Atiklik Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_prof_greater_might": {
+            "name_identified": "Ulu Güç Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_prof_counsel": {
+            "name_identified": "Öğüt Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_prof_sturdiness": {
+            "name_identified": "Dayanıklılık Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_bless_food": {
+            "name_identified": "Kutsanmış Yemek Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_pinpoint": {
+            "name_identified": "Yer Saptama Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_donation": {
+            "name_identified": "Bağış Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_scry_allies": {
+            "name_identified": "Müttefikleri Görme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_scry_traps": {
+            "name_identified": "Tuzakları Görme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_scry_treasures": {
+            "name_identified": "Hazineleri Görme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_detect_enemy": {
+            "name_identified": "Düşman Sezme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_turn_undead": {
+            "name_identified": "Ruh Kovma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_heal_other": {
+            "name_identified": "Başkasına Küçük İyileştirme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_blood_ward": {
+            "name_identified": "Kan Koruması Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_divine_zeal": {
+            "name_identified": "İlahi Gayret Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_maximise": {
+            "name_identified": "Büyütme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_minimise": {
+            "name_identified": "Küçültme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_incoherence": {
+            "name_identified": "Afallatma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_overcharge": {
+            "name_identified": "Aşırı Yükleme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_envenom_weapon": {
+            "name_identified": "Silah Zehirleme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_psychic_spear": {
+            "name_identified": "Zihin Mızrağı Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_defy_flesh": {
+            "name_identified": "Bedene Meydan Okuma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_grease_spray": {
+            "name_identified": "Yağ Püskürtme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_blood_waves": {
+            "name_identified": "Kan Dalgaları Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_command": {
+            "name_identified": "Zorlama Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_metallurgy": {
+            "name_identified": "Metalurji Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_forge_key": {
+            "name_identified": "Anahtar Dövme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_reshape_weapon": {
+            "name_identified": "Silah Biçimlendirme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_alter_arrow": {
+            "name_identified": "Ok Değiştirme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_void_chest": {
+            "name_identified": "Boşluk Sandığı Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_lead_bolt": {
+            "name_identified": "Kurşun Ok Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_numbing_bolt": {
+            "name_identified": "Uyuşturan Ok Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_curse_flesh": {
+            "name_identified": "Et Laneti Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_cowardice": {
+            "name_identified": "Korkaklık Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_seek_ally": {
+            "name_identified": "Müttefik Arama Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_deep_shade": {
+            "name_identified": "Derin Gölge Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_spirit_weapon": {
+            "name_identified": "Ruh Silahı Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_spores": {
+            "name_identified": "Sporlar Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_windgate": {
+            "name_identified": "Rüzgâr Kapısı Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_telekinesis": {
+            "name_identified": "Telekinezi Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_disarm": {
+            "name_identified": "Silahsızlaştırma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_abundance": {
+            "name_identified": "Bolluk Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_preserve": {
+            "name_identified": "Koruma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_sabotage": {
+            "name_identified": "Sabotaj Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_mist_form": {
+            "name_identified": "Sis Formu Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_force_shield": {
+            "name_identified": "Kinetik Savunma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_splinter_gear": {
+            "name_identified": "Zırh Çatlatma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_attract_items": {
+            "name_identified": "Eşya Çekme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_absorb_magic": {
+            "name_identified": "Büyü Emme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_tunnel": {
+            "name_identified": "Geçit Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_null_area": {
+            "name_identified": "Büyüsüz Alan Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_fire_sprite": {
+            "name_identified": "Ateş Perisi Çağırma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_spin": {
+            "name_identified": "Döndürme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_cleanse_food": {
+            "name_identified": "Yiyecek Arındırma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_flame_cloak": {
+            "name_identified": "Alev Pelerini Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_lightning_bolt": {
+            "name_identified": "Yıldırım Oku Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_disrupt_earth": {
+            "name_identified": "Toprağı Sarsma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_fire_wall": {
+            "name_identified": "Ateş Duvarı Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_slam": {
+            "name_identified": "Havaya Kaldırma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_ignite": {
+            "name_identified": "Tutuşturma Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_shatter_objects": {
+            "name_identified": "Eşya Parçalama Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_kinetic_field": {
+            "name_identified": "Kinetik Alan Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_thorns": {
+            "name_identified": "Dikenler Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_magicians_armor": {
+            "name_identified": "Büyücü Baloncuğu Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_heal_minor": {
+            "name_identified": "Küçük İyileştirme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_sigil": {
+            "name_identified": "Kutsal Mühür Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_sanctuary": {
+            "name_identified": "İlahi Kale Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_holy_beam": {
+            "name_identified": "Kutsal Işın Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        },
+        "spellbook_dominate": {
+            "name_identified": "Boyun Eğdirme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        }
+    },
+    "spell_names": {
+        "spell_forcebolt": {
+            "name": "Kuvvet Oku"
+        },
+        "spell_magicmissile": {
+            "name": "Büyü Mermisi"
+        },
+        "spell_cold": {
+            "name": "Soğuk"
+        },
+        "spell_fireball": {
+            "name": "Ateş Topu"
+        },
+        "spell_lightning": {
+            "name": "Yıldırım"
+        },
+        "spell_removecurse": {
+            "name": "Lanet Kaldırma"
+        },
+        "spell_light": {
+            "name": "Işık"
+        },
+        "spell_identify": {
+            "name": "Tanımlama"
+        },
+        "spell_magicmapping": {
+            "name": "Harita Çıkarma"
+        },
+        "spell_sleep": {
+            "name": "Uyku"
+        },
+        "spell_confuse": {
+            "name": "Şaşkına Çevirme"
+        },
+        "spell_slow": {
+            "name": "Yavaşlatma"
+        },
+        "spell_opening": {
+            "name": "Kilit Açma"
+        },
+        "spell_locking": {
+            "name": "Kilitleme"
+        },
+        "spell_levitation": {
+            "name": "Havada Süzülme"
+        },
+        "spell_invisibility": {
+            "name": "Görünmezlik"
+        },
+        "spell_teleportation": {
+            "name": "Işınlanma"
+        },
+        "spell_healing": {
+            "name": "İyileştirme"
+        },
+        "spell_extrahealing": {
+            "name": "Güçlü İyileştirme"
+        },
+        "spell_cureailment": {
+            "name": "Hastalık Giderme"
+        },
+        "spell_dig": {
+            "name": "Kazma"
+        },
+        "spell_summon": {
+            "name": "İskelet Çağırma"
+        },
+        "spell_stoneblood": {
+            "name": "Taş Kan"
+        },
+        "spell_bleed": {
+            "name": "Kan Akıtma"
+        },
+        "spell_dominate": {
+            "name": "Boyun Eğdirme"
+        },
+        "spell_reflect_magic": {
+            "name": "Büyü Yansıtma"
+        },
+        "spell_acid_spray": {
+            "name": "Asit Püskürtme"
+        },
+        "spell_steal_weapon": {
+            "name": "Silah Çalma"
+        },
+        "spell_drain_soul": {
+            "name": "Ruh Emme"
+        },
+        "spell_vampiric_aura": {
+            "name": "Vampir Aurası"
+        },
+        "spell_charm": {
+            "name": "Canavar Cezbetme"
+        },
+        "spell_revert_form": {
+            "name": "Asıl Forma Dönme"
+        },
+        "spell_rat_form": {
+            "name": "Sıçan Formu"
+        },
+        "spell_spider_form": {
+            "name": "Eklembacaklı Formu"
+        },
+        "spell_troll_form": {
+            "name": "Trol Formu"
+        },
+        "spell_imp_form": {
+            "name": "Cin Formu"
+        },
+        "spell_spray_web": {
+            "name": "Ağ Püskürtme"
+        },
+        "spell_poison": {
+            "name": "Zehir"
+        },
+        "spell_speed": {
+            "name": "Hız"
+        },
+        "spell_fear": {
+            "name": "Korku"
+        },
+        "spell_strike": {
+            "name": "Güçlü Vuruş"
+        },
+        "spell_detect_food": {
+            "name": "Yiyecek Sezme"
+        },
+        "spell_weakness": {
+            "name": "Zayıflık"
+        },
+        "spell_amplify_magic": {
+            "name": "Element Odağı"
+        },
+        "spell_shadow_tag": {
+            "name": "Gizemli İşaret"
+        },
+        "spell_telepull": {
+            "name": "Başkasını Işınlama"
+        },
+        "spell_demon_illu": {
+            "name": "İçindeki İblis"
+        },
+        "spell_trolls_blood": {
+            "name": "Trol Kanı"
+        },
+        "spell_salvage": {
+            "name": "Sökme"
+        },
+        "spell_flutter": {
+            "name": "Kanat Çırpma"
+        },
+        "spell_dash": {
+            "name": "Atılma"
+        },
+        "spell_self_polymorph": {
+            "name": "Dönüşüm"
+        },
+        "spell_crab_form": {
+            "name": "Eklembacaklı Formu"
+        },
+        "spell_crab_web": {
+            "name": "Ağ Püskürtme"
+        },
+        "spell_ghost_bolt": {
+            "name": "Hayalet Oku"
+        },
+        "spell_slime_acid": {
+            "name": "Balçık Püskürtme (Asit)"
+        },
+        "spell_slime_water": {
+            "name": "Balçık Püskürtme (Su)"
+        },
+        "spell_slime_fire": {
+            "name": "Balçık Püskürtme (Magma)"
+        },
+        "spell_slime_tar": {
+            "name": "Balçık Püskürtme (Katran)"
+        },
+        "spell_slime_metal": {
+            "name": "Balçık Püskürtme (Metal)"
+        },
+        "spell_foci_fire": {
+            "name": "Alev Odağı"
+        },
+        "spell_foci_snow": {
+            "name": "Kar Odağı"
+        },
+        "spell_foci_needles": {
+            "name": "İğne Odağı"
+        },
+        "spell_foci_arcs": {
+            "name": "Şimşek Odağı"
+        },
+        "spell_foci_sandblast": {
+            "name": "Kum Fırtınası Odağı"
+        },
+        "spell_meteor": {
+            "name": "Meteor"
+        },
+        "spell_flames": {
+            "name": "Alevler"
+        },
+        "spell_ice_wave": {
+            "name": "Buz Dalgası"
+        },
+        "spell_earth_elemental": {
+            "name": "Toprak Perisi Çağırma"
+        },
+        "spell_bless_food": {
+            "name": "Kutsanmış Yemek"
+        },
+        "spell_shrub": {
+            "name": "Filizlendirme"
+        },
+        "spell_conjure_food": {
+            "name": "Yiyecek Yaratma"
+        },
+        "spell_guard_body": {
+            "name": "Beden Koruması"
+        },
+        "spell_guard_spirit": {
+            "name": "Ruh Koruması"
+        },
+        "spell_divine_guard": {
+            "name": "İlahi Koruma"
+        },
+        "spell_prof_nimbleness": {
+            "name": "Atiklik"
+        },
+        "spell_prof_greater_might": {
+            "name": "Ulu Güç"
+        },
+        "spell_prof_counsel": {
+            "name": "Öğüt"
+        },
+        "spell_prof_sturdiness": {
+            "name": "Dayanıklılık"
+        },
+        "spell_pinpoint": {
+            "name": "Yer Saptama"
+        },
+        "spell_donation": {
+            "name": "Bağış"
+        },
+        "spell_scry_allies": {
+            "name": "Müttefikleri Görme"
+        },
+        "spell_scry_shrines": {
+            "name": "Sunakları Görme"
+        },
+        "spell_scry_traps": {
+            "name": "Tuzakları Görme"
+        },
+        "spell_scry_treasures": {
+            "name": "Hazineleri Görme"
+        },
+        "spell_penance": {
+            "name": "Kefaret"
+        },
+        "spell_call_allies": {
+            "name": "Müttefik Çağırma"
+        },
+        "spell_sacred_path": {
+            "name": "Kutsal Yol"
+        },
+        "spell_manifest_destiny": {
+            "name": "Kaderin Tecellisi"
+        },
+        "spell_detect_enemy": {
+            "name": "Düşman Sezme"
+        },
+        "spell_detect_enemies": {
+            "name": "Düşmanları Sezme"
+        },
+        "spell_turn_undead": {
+            "name": "Ruh Kovma"
+        },
+        "spell_heal_other": {
+            "name": "Başkasına Küçük İyileştirme"
+        },
+        "spell_blood_ward": {
+            "name": "Kan Koruması"
+        },
+        "spell_true_blood": {
+            "name": "Has Kan"
+        },
+        "spell_divine_zeal": {
+            "name": "İlahi Gayret"
+        },
+        "spell_alter_instrument": {
+            "name": "Çalgı Değiştirme"
+        },
+        "spell_maximise": {
+            "name": "Büyütme"
+        },
+        "spell_minimise": {
+            "name": "Küçültme"
+        },
+        "spell_jump": {
+            "name": "Sıçrama"
+        },
+        "spell_incoherence": {
+            "name": "Afallatma"
+        },
+        "spell_overcharge": {
+            "name": "Aşırı Yükleme"
+        },
+        "spell_envenom_weapon": {
+            "name": "Silah Zehirleme"
+        },
+        "spell_psychic_spear": {
+            "name": "Zihin Mızrağı"
+        },
+        "spell_defy_flesh": {
+            "name": "Bedene Meydan Okuma"
+        },
+        "spell_grease_spray": {
+            "name": "Yağ Püskürtme"
+        },
+        "spell_blood_waves": {
+            "name": "Kan Dalgaları"
+        },
+        "spell_booby_trap": {
+            "name": "Bubi Tuzağı"
+        },
+        "spell_command": {
+            "name": "Zorlama"
+        },
+        "spell_metallurgy": {
+            "name": "Metalurji"
+        },
+        "spell_geomancy": {
+            "name": "Toprak Simyası"
+        },
+        "spell_forge_key": {
+            "name": "Anahtar Dövme"
+        },
+        "spell_forge_jewel": {
+            "name": "Mücevher Dövme"
+        },
+        "spell_enhance_weapon": {
+            "name": "Silah Güçlendirme"
+        },
+        "spell_reshape_weapon": {
+            "name": "Silah Biçimlendirme"
+        },
+        "spell_alter_arrow": {
+            "name": "Ok Değiştirme"
+        },
+        "spell_void_chest": {
+            "name": "Boşluk Sandığı"
+        },
+        "spell_puncture_void": {
+            "name": "Boşluğu Delme"
+        },
+        "spell_lead_bolt": {
+            "name": "Kurşun Ok"
+        },
+        "spell_mercury_bolt": {
+            "name": "Cıva Oku"
+        },
+        "spell_numbing_bolt": {
+            "name": "Uyuşturan Ok"
+        },
+        "spell_delay_pain": {
+            "name": "Acıyı Erteleme"
+        },
+        "spell_curse_flesh": {
+            "name": "Et Laneti"
+        },
+        "spell_revenant_curse": {
+            "name": "Hortlak Laneti"
+        },
+        "spell_cowardice": {
+            "name": "Korkaklık"
+        },
+        "spell_courage": {
+            "name": "Cesaret"
+        },
+        "spell_seek_ally": {
+            "name": "Müttefik Arama"
+        },
+        "spell_seek_foe": {
+            "name": "Düşman Arama"
+        },
+        "spell_deep_shade": {
+            "name": "Derin Gölge"
+        },
+        "spell_shade_bolt": {
+            "name": "Gölge Oku"
+        },
+        "spell_spirit_weapon": {
+            "name": "Ruh Silahı"
+        },
+        "spell_adorcism": {
+            "name": "Ruhlandırma"
+        },
+        "spell_taboo": {
+            "name": "Günah Keçisi"
+        },
+        "spell_wonderlight": {
+            "name": "Mucize Işık"
+        },
+        "spell_spores": {
+            "name": "Sporlar"
+        },
+        "spell_spore_bomb": {
+            "name": "Spor Bombası"
+        },
+        "spell_windgate": {
+            "name": "Rüzgâr Kapısı"
+        },
+        "spell_vortex": {
+            "name": "Girdap"
+        },
+        "spell_telekinesis": {
+            "name": "Telekinezi"
+        },
+        "spell_kinetic_push": {
+            "name": "Kinetik İtme"
+        },
+        "spell_disarm": {
+            "name": "Silahsızlaştırma"
+        },
+        "spell_strip": {
+            "name": "Soyma"
+        },
+        "spell_abundance": {
+            "name": "Bolluk"
+        },
+        "spell_greater_abundance": {
+            "name": "Büyük Bolluk"
+        },
+        "spell_preserve": {
+            "name": "Koruma"
+        },
+        "spell_restore": {
+            "name": "Onarma"
+        },
+        "spell_sabotage": {
+            "name": "Sabotaj"
+        },
+        "spell_harvest_trap": {
+            "name": "Tuzak Hasadı"
+        },
+        "spell_mist_form": {
+            "name": "Sis Formu"
+        },
+        "spell_hologram": {
+            "name": "Hologram"
+        },
+        "spell_force_shield": {
+            "name": "Kinetik Savunma"
+        },
+        "spell_reflector": {
+            "name": "Yansıtıcı"
+        },
+        "spell_splinter_gear": {
+            "name": "Zırh Çatlatma"
+        },
+        "spell_lighten_load": {
+            "name": "Yük Hafifletme"
+        },
+        "spell_attract_items": {
+            "name": "Eşya Çekme"
+        },
+        "spell_return_items": {
+            "name": "Eşya Geri Getirme"
+        },
+        "spell_absorb_magic": {
+            "name": "Büyü Emme"
+        },
+        "spell_seize_magic": {
+            "name": "Büyü Kapma"
+        },
+        "spell_deface": {
+            "name": "Tahribat"
+        },
+        "spell_sunder_monument": {
+            "name": "Anıt Parçalama"
+        },
+        "spell_demesne_door": {
+            "name": "Konak Kapısı"
+        },
+        "spell_tunnel": {
+            "name": "Geçit"
+        },
+        "spell_null_area": {
+            "name": "Büyüsüz Alan"
+        },
+        "spell_sphere_silence": {
+            "name": "Sessizlik Küresi"
+        },
+        "spell_forge_metal_scrap": {
+            "name": "Metal Dövme"
+        },
+        "spell_forge_magic_scrap": {
+            "name": "Büyü Dövme"
+        },
+        "spell_fire_sprite": {
+            "name": "Ateş Perisi Çağırma"
+        },
+        "spell_flame_elemental": {
+            "name": "Alev Elementali"
+        },
+        "spell_spin": {
+            "name": "Döndürme"
+        },
+        "spell_dizzy": {
+            "name": "Sersemletme"
+        },
+        "spell_vandalise": {
+            "name": "Tahrip Etme"
+        },
+        "spell_desecrate": {
+            "name": "Kutsallığı Bozma"
+        },
+        "spell_sanctify": {
+            "name": "Kutsama"
+        },
+        "spell_sanctify_water": {
+            "name": "Suyu Kutsama"
+        },
+        "spell_cleanse_food": {
+            "name": "Yiyecek Arındırma"
+        },
+        "spell_adorcise_instrument": {
+            "name": "Çalgı Ruhlandırma"
+        },
+        "spell_flame_cloak": {
+            "name": "Alev Pelerini"
+        },
+        "spell_critical_spell": {
+            "name": "Kritik Büyü"
+        },
+        "spell_magic_well": {
+            "name": "Büyü Kuyusu"
+        },
+        "spell_flame_shield": {
+            "name": "Alev Kalkanı"
+        },
+        "spell_lightning_bolt": {
+            "name": "Yıldırım Oku"
+        },
+        "spell_disrupt_earth": {
+            "name": "Toprağı Sarsma"
+        },
+        "spell_earth_spines": {
+            "name": "Toprak Dikenleri"
+        },
+        "spell_lightning_nexus": {
+            "name": "Yıldırım Düğümü"
+        },
+        "spell_fire_wall": {
+            "name": "Ateş Duvarı"
+        },
+        "spell_lift": {
+            "name": "Havaya Kaldırma"
+        },
+        "spell_slam": {
+            "name": "Havaya Kaldırma"
+        },
+        "spell_ignite": {
+            "name": "Tutuşturma"
+        },
+        "spell_shatter_objects": {
+            "name": "Eşya Parçalama"
+        },
+        "spell_kinetic_field": {
+            "name": "Kinetik Alan"
+        },
+        "spell_ice_block": {
+            "name": "Buz Kalıbı"
+        },
+        "spell_meteor_shower": {
+            "name": "Meteor Yağmuru"
+        },
+        "spell_chronomic_field": {
+            "name": "Zaman Alanı"
+        },
+        "spell_eternals_gaze": {
+            "name": "Ebedîlerin Bakışı"
+        },
+        "spell_shatter_earth": {
+            "name": "Yeri Yarma"
+        },
+        "spell_roots": {
+            "name": "Kökler"
+        },
+        "spell_mushroom": {
+            "name": "Filizlendirme"
+        },
+        "spell_mycelium": {
+            "name": "Misel"
+        },
+        "spell_mycelium_spores": {
+            "name": "Misel Sporları"
+        },
+        "spell_heal_pulse": {
+            "name": "İyileştirme Dalgası"
+        },
+        "spell_thorns": {
+            "name": "Dikenler"
+        },
+        "spell_bladevines": {
+            "name": "Kılıç Sarmaşıkları"
+        },
+        "spell_bastion_mushroom": {
+            "name": "Siper"
+        },
+        "spell_bastion_roots": {
+            "name": "Siper"
+        },
+        "spell_magicians_armor": {
+            "name": "Büyücü Baloncuğu"
+        },
+        "spell_project_spirit": {
+            "name": "Ruh Salma"
+        },
+        "spell_breathe_fire": {
+            "name": "Ateş Püskürtme"
+        },
+        "spell_heal_minor": {
+            "name": "Küçük İyileştirme"
+        },
+        "spell_holy_fire": {
+            "name": "Kutsal Ateş"
+        },
+        "spell_sigil": {
+            "name": "Kutsal Mühür"
+        },
+        "spell_sanctuary": {
+            "name": "İlahi Kale"
+        },
+        "spell_holy_beam": {
+            "name": "Kutsal Işın"
+        }
+    }
+}

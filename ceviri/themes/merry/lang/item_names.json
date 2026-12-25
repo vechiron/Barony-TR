@@ -1,0 +1,81 @@
+{
+    "version": 1,
+    "items": {
+        "leather_helm": {
+            "name_identified": "Elf Başlığı",
+            "name_unidentified": "Elf Başlığı"
+        },
+        "steel_helm": {
+            "name_identified": "Noel Başlığı",
+            "name_unidentified": "Noel Başlığı"
+        },
+        "food_bread": {
+            "name_identified": "Meyveli Kek",
+            "name_unidentified": "Meyveli Kek"
+        },
+        "food_cheese": {
+            "name_identified": "Baston Şeker",
+            "name_unidentified": "Baston Şeker"
+        },
+        "food_apple": {
+            "name_identified": "Turta Dilimi",
+            "name_unidentified": "Turta Dilimi"
+        },
+        "food_meat": {
+            "name_identified": "Hindi",
+            "name_unidentified": "Hindi"
+        },
+        "food_fish": {
+            "name_identified": "Kurabiye",
+            "name_unidentified": "Kurabiye"
+        },
+        "artifact_breastpiece": {
+            "name_identified": "Noel Baba Zırhı",
+            "name_unidentified": "Kadim Göğüslük"
+        },
+        "artifact_helm": {
+            "name_identified": "Noel Baba Peçesi",
+            "name_unidentified": "Kadim Miğfer"
+        },
+        "artifact_boots": {
+            "name_identified": "Noel Baba Adımları",
+            "name_unidentified": "Kadim Bot"
+        },
+        "artifact_cloak": {
+            "name_identified": "Noel Baba Cübbesi",
+            "name_unidentified": "Kadim Pelerin"
+        },
+        "artifact_gloves": {
+            "name_identified": "Noel Baba Kolçağı",
+            "name_unidentified": "Kadim Eldiven"
+        },
+        "food_tomalley": {
+            "name_identified": "Kızılcık Sosu",
+            "name_unidentified": "Kızılcık Sosu"
+        },
+        "artifact_orb_blue": {
+            "name_identified": "Mavi Hediye",
+            "name_unidentified": "Mavi Hediye"
+        },
+        "artifact_orb_red": {
+            "name_identified": "Kırmızı Çorap",
+            "name_unidentified": "Kırmızı Çorap"
+        },
+        "artifact_orb_purple": {
+            "name_identified": "Mor Süs",
+            "name_unidentified": "Mor Süs"
+        },
+        "artifact_orb_green": {
+            "name_identified": "Yeşil Minik Ağaç",
+            "name_unidentified": "Yeşil Minik Ağaç"
+        },
+        "hat_fez": {
+            "name_identified": "Elf Şapkası",
+            "name_unidentified": "Elf Şapkası"
+        },
+        "cloak_backpack": {
+            "name_identified": "Hediye Çuvalı",
+            "name_unidentified": "Hediye Çuvalı"
+        }
+    }
+}

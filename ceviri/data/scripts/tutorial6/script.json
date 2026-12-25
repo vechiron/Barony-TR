@@ -1,0 +1,885 @@
+{
+	"version": 1,
+	"default_attributes": {
+		"font_color": {
+			"r": 239,
+			"g": 237,
+			"b": 235,
+			"a": 255
+		},
+		"font_outline_color": {
+			"r": 50,
+			"g": 29,
+			"b": 25,
+			"a": 255
+		},
+		"font_highlight_color": {
+			"r": 18,
+			"g": 196,
+			"b": 131,
+			"a": 255
+		},
+		"font_highlight2_color": {
+			"r": 64,
+			"g": 192,
+			"b": 255,
+			"a": 255
+		}
+	},
+	"script_entries": {
+		"tutorial6a": {
+			"sign": [
+				"Görünmezken bile, özellikle",
+				"saldırdığında, çok",
+				"yakınındaki düşmanlar",
+				"seni fark edebilir.",
+				"",
+				"$ "
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0
+					],
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/invisible.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial6b": {
+			"sign": [
+				"Sağındaki avluda",
+				"bulunan iskeletleri",
+				"yok et.",
+				"",
+				"O zaman solundaki",
+				"parmaklık açılır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[
+						2
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial6c": {
+			"sign": [
+				"Gizlenip saldırırken",
+				"düşmanın hangi silah türüne",
+				"dayanıksız olduğunu unutma.",
+				"$",
+				"İlk darbenin ardından",
+				"yeniden vurmaya hazır ol!"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial6/swordmace.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial6/sign_ironmace.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial6d": {
+			"sign": [
+				"Arkadan vurmayı garantilemek",
+				"için düşmanın baktığı yönü",
+				"izle, zamanını iyi seç.",
+				"",
+				"Düşmanının arkası dönükse",
+				"gizlenmen gerekmez!"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						2,
+						3
+					],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial6/backturned.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial6do": {
+			"sign": [
+				"Kristal parçalar",
+				"hiç yanıp bitmeyen loş",
+				"meşalelerdir ama",
+				"çok kırılgandırlar.",
+				"",
+				"Seni ele vermeleri de",
+				"sıradan meşalelerin",
+				"yarısı kadardır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[
+						0
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial6e": {
+			"sign": [
+				"Zindanda sağ kalmak için",
+				"gizlilikten yararlanman",
+				"gerekebilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial6f": {
+			"sign": [
+				"Düşman başkasıyla",
+				"uğraşırken yandan",
+				"vurursan hasarın artar.",
+				"",
+				"Çok yaklaşma, yoksa",
+				"sana döner!"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1
+					]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial6/flanking.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial6g": {
+			"sign": [
+				"Dövüşmeyi bilmek iyidir",
+				"ama dövüşe üstün başlamak",
+				"zaferi garantileyebilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial6h": {
+			"sign": [
+				"$",
+				"Karanlıkta düşmanlar",
+				"seni daha zor fark",
+				"eder. Elinde meşale",
+				"varsa çok daha kolay",
+				"görülürsün."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						0
+					]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						0,
+						2
+					],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial6/sneaklight.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial1/sign_torch.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial6i": {
+			"sign": [
+				"$",
+				"",
+				"Gizlenmek için, yan elin",
+				"boşken$ basılı tut."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						0
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Stealth02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "Defend"
+				}
+			]
+		},
+		"tutorial6j": {
+			"sign": [
+				"Gizlenmek de savunmak gibi",
+				"seni yavaşlatır.",
+				"",
+				"Ama fark edilmen zorlaşır",
+				"ve karanlıkta daha iyi",
+				"görürsün."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0
+					],
+					[
+						1
+					],
+					[],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						0
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial6k": {
+			"sign": [
+				"Seni fark etmemiş",
+				"düşmana arkasından",
+				"saldırırsan ek arkadan",
+				"vurma hasarı verirsin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						1
+					],
+					[
+						1,
+						2
+					],
+					[
+						0
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial6l": {
+			"sign": [
+				"Düşmanı arkadan vururken",
+				"ilk saldırının hasarını",
+				"en yükseğe çıkarmak için$",
+				"basılı tut, kritik vuruşa",
+				"hazırlan."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					[
+						0
+					]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial6/followstrike.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				}
+			]
+		},
+		"tutorial6m": {
+			"sign": [
+				"Gizlilik becerin",
+				"şimdi sınanacak.",
+				"",
+				"Goblin önderini öldür",
+				"ve sağ salim kaç.",
+				"Ötekileri atlat ya da öldür!"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial6n": {
+			"sign": [
+				"Yandan vuruş, gizlenme,",
+				"arkadan vurma ve ışığı",
+				"iyi kullanma, zindanda",
+				"sağ kalmana yardım eder."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial6no": {
+			"sign": [
+				"Tebrikler!",
+				"Altı temel denemenin",
+				"sonuncusunu bitirdin.",
+				"Kahramanlar bu derslerle",
+				"büyük işler başarır.",
+				"",
+				"7 - 10. Denemeler özel",
+				"dersler verir. Daha çok",
+				"ustalaşmak istersen",
+				"onları da öğren."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						4
+					],
+					[
+						0
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[
+						0
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial6o": {
+			"sign": [
+				"Bu parmaklık yalnızca",
+				"goblin önderi ölünce",
+				"açılır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial6p": {
+			"sign": [
+				"Meşaleleri toplarsan ortalık",
+				"kararır, gizlenmek",
+				"kolaylaşır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial6/darken.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial6pa": {
+			"sign": [
+				"Sinsi maceracılar",
+				"fark edilince kaçıp",
+				"hedefe yeniden gizlice",
+				"yaklaşmayı deneyebilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						2
+					],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial6q": {
+			"sign": [
+				"Troller neredeyse kördür.",
+				"Algısı daha yüksek düşmanlar",
+				"seni daha uzaktan",
+				"fark edebilir.",
+				"",
+				"$"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0
+					],
+					[
+						0
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/CharSheet/HUD_CharSheet_PER_00.png",
+					"sizex": 48,
+					"sizey": 48
+				}
+			]
+		}
+	}
+}

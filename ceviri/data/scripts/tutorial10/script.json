@@ -1,0 +1,1435 @@
+{
+	"version": 1,
+	"default_attributes": {
+		"font_color": {
+			"r": 239,
+			"g": 237,
+			"b": 235,
+			"a": 255
+		},
+		"font_outline_color": {
+			"r": 50,
+			"g": 29,
+			"b": 25,
+			"a": 255
+		},
+		"font_highlight_color": {
+			"r": 18,
+			"g": 196,
+			"b": 131,
+			"a": 255
+		},
+		"font_highlight2_color": {
+			"r": 64,
+			"g": 192,
+			"b": 255,
+			"a": 255
+		}
+	},
+	"script_entries": {
+		"tutorial10a": {
+			"sign": [
+				"Sonraki odadaki düşman",
+				"saldırılarıyla seni",
+				"zehirleyebilir.",
+				"",
+				"Bazı maceracılar yanında",
+				"panzehir bulundurur.",
+				"Bazıları dişini sıkar",
+				"ya da darbe almamaya",
+				"bakar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[],
+					[
+						2,
+						3
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/blockcrab.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial10b": {
+			"sign": [
+				"$",
+				"Bulduğun eşyaları pazara",
+				"geri götürmek başarma",
+				"ihtimalini artırabilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						2
+					],
+					[
+						0,
+						1
+					],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/system/shopkeeper.png",
+					"sizex": 74,
+					"sizey": 74
+				}
+			]
+		},
+		"tutorial10c": {
+			"sign": [
+				"Dönüşüm etkisi altındaysan",
+				"dükkâncılar sana farklı",
+				"davranır.",
+				"",
+				"Canavarların çoğu da",
+				"üstüne dönüşüm iksiri",
+				"fırlatılınca bambaşka",
+				"davranır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						2
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[
+						1,
+						2
+					],
+					[
+						0
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/polythrow.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial10d": {
+			"sign": [
+				"Her sınıftan maceracı",
+				"eşyalarını iyi",
+				"değerlendirmelidir.",
+				"",
+				"Akıllıca alışveriş,",
+				"hazırlıklı olmakla ölü olmak",
+				"arasındaki fark olabilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial10e": {
+			"sign": [
+				"Dükkâncılar değer biçilmemiş",
+				"taşa iyi para vermez; ne de",
+				"olsa değersiz cam olabilir!",
+				"",
+				"Değer biçme becerin",
+				"yetmiyorsa Tanımlama",
+				"Parşömeni kullan."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1
+					],
+					[
+						0
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial10f": {
+			"sign": [
+				"Öldürülen dükkâncı",
+				"sattığı her şeyi düşürür.",
+				"Ama zindanda haber",
+				"çabuk yayılır.",
+				"",
+				"Tüccarlar Loncası'nın",
+				"düşmanlarına",
+				"görüldükleri yerde",
+				"saldırılır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0
+					]
+				],
+				"word_highlights2": [
+					[],
+					[
+						1,
+						2,
+						3
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial10g": {
+			"sign": [
+				"Dükkâncılar kendini",
+				"savunmayı çok iyi bilir ve",
+				"saldıran herkesi",
+				"gözünün yaşına bakmadan",
+				"yok etmeye çalışır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial10h": {
+			"sign": [
+				"Her dükkâncı belirli bir",
+				"türden mal alıp satar.",
+				"",
+				"Bu dükkâncı yalnızca şapka",
+				"alıp satar, taşını almaz.",
+				"",
+				"Başka alıcılar bulmak için",
+				"bu şalterle yolu aç."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						2,
+						3
+					],
+					[
+						0
+					],
+					[],
+					[
+						2,
+						3
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/nosale_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial10h_gamepad": {
+			"sign": [
+				"Her dükkâncı belirli bir",
+				"türden mal alıp satar.",
+				"",
+				"Bu dükkâncı yalnızca şapka",
+				"alıp satar, taşını almaz.",
+				"",
+				"Başka alıcılar bulmak için",
+				"bu şalterle yolu aç."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						2,
+						3
+					],
+					[
+						0
+					],
+					[],
+					[
+						2,
+						3
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/nosale_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial10i": {
+			"sign": [
+				"Dükkân menüsü açıkken",
+				"satmak için kendi",
+				"eşyanda$ tuşuna bas.",
+				"",
+				"Satın almak için",
+				"dükkâncının eşyasında$",
+				"tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/buysell_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				}
+			]
+		},
+		"tutorial10i_gamepad": {
+			"sign": [
+				"Dükkân menüsü açıkken",
+				"satmak için kendi",
+				"eşyanda$ tuşuna bas.",
+				"",
+				"Satın almak için",
+				"dükkâncının eşyasında$",
+				"tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/buysell_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				}
+			]
+		},
+		"tutorial10j": {
+			"sign": [
+				"Alışverişe başlamak için",
+				"dükkâncıya yaklaş ve$",
+				"tuşuna bas.",
+				"",
+				"Dükkân menüsünü kapatmak",
+				"için$ tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						2
+					],
+					[
+						1,
+						2
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Character Status"
+				}
+			]
+		},
+		"tutorial10j_gamepad": {
+			"sign": [
+				"Alışverişe başlamak için",
+				"dükkâncıya yaklaş ve$",
+				"tuşuna bas.",
+				"",
+				"Dükkân menüsünü kapatmak",
+				"için$ tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						2
+					],
+					[
+						1,
+						2
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuCancel"
+				}
+			]
+		},
+		"tutorial10k": {
+			"sign": [
+				"Dükkânlar nerede olursa",
+				"olsun hemen tanınır.",
+				"$",
+				"Ne alıp sattıklarını",
+				"dışarıdaki tabelalarından",
+				"anlayabilirsin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial10/sign_shophat.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial10l": {
+			"sign": [
+				"Bu taş sıradan bir taş gibi",
+				"fırlatılabilir ama asıl",
+				"değeri dükkâncının ona",
+				"verdiği paradır.",
+				"$",
+				"Yüksek ticaret becerisiyle",
+				"en iyi fiyatı alırsın."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial10/sign_gem.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial10m": {
+			"sign": [
+				"Çantandaki eşyanın",
+				"üstüne gelirsen kaç",
+				"altın ettiği yazar.",
+				"",
+				"Eşyanın değeri, ona değer",
+				"biçilince değişebilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						3
+					],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/value_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial10m_gamepad": {
+			"sign": [
+				"Çantandaki eşyanın",
+				"üstüne gelirsen kaç",
+				"altın ettiği yazar.",
+				"",
+				"Eşyanın değeri, ona değer",
+				"biçilince değişebilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						3
+					],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/value_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial10n": {
+			"sign": [
+				"Altın canavar öldürmez,",
+				"karnını da doyurmaz.",
+				"$",
+				"Ama dükkâncılarla",
+				"alışveriş yapmanı sağlar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0
+					],
+					[],
+					[],
+					[
+						1
+					],
+					[
+						0
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial10/sign_gold.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial10o": {
+			"sign": [
+				"Kuyumcu muska, yüzük",
+				"ve değerli taş alıp satar.",
+				"$",
+				"Taşını burada bol altına",
+				"satabilirsin!"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					[
+						0
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial10/sign_jeweler.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial10p": {
+			"sign": [
+				"Satacak çok şey",
+				"biriktirdiysen, bir Bakkal",
+				"bulmak büyük şanstır.",
+				"$",
+				"Her şeyi alır, rastgele",
+				"eşyalar satar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						2
+					],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial10/sign_general.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial10q": {
+			"sign": [
+				"Ne kadar altın biriktirdiğin",
+				"karakter sayfanda yazar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial10r": {
+			"sign": [
+				"Altın bırakmak için altınının",
+				"üstüne gel,$ basılı tut ve",
+				"ne kadar bırakacağını seç.",
+				"",
+				"Çok altın taşıyorsan",
+				"ağırlığı birikip seni",
+				"yavaşlatabilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/dropgold_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				}
+			]
+		},
+		"tutorial10r_gamepad": {
+			"sign": [
+				"Altın bırakmak için altınının",
+				"üstüne gel,$ tuşuna bas ve",
+				"ne kadar bırakacağını seç.",
+				"",
+				"Çok altın taşıyorsan",
+				"ağırlığı birikip seni",
+				"yavaşlatabilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/dropgold_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				}
+			]
+		},
+		"tutorial10s": {
+			"sign": [
+				"Zindanda malına alıcı",
+				"bulacak kadar şanslı",
+				"olmayabilirsin.",
+				"",
+				"Satmak için ağır eşya",
+				"taşımaya değer mi,",
+				"kendin karar vermelisin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						2
+					],
+					[
+						0
+					],
+					[],
+					[
+						2,
+						3
+					],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial10t": {
+			"sign": [
+				"Bu denemenin sınavına",
+				"gerektiği gibi donanmanın",
+				"tek yolu bu pazardaki",
+				"dükkâncılardır.",
+				"",
+				"Al, sat ve dilediğin",
+				"gibi hazırlan."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						3
+					],
+					[
+						0
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial10u": {
+			"sign": [
+				"Bu geçidin ardında",
+				"gitgide zorlaşan",
+				"dövüşler var.",
+				"İşine yarayacak",
+				"ne varsa satın al.",
+				"",
+				"Becerikliliğin sınanacak."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0
+			},
+			"variables": []
+		},
+		"tutorial10v": {
+			"sign": [
+				"Dükkânda masaların",
+				"üstünde ya da sandıklarda",
+				"bulduğun eşyaları",
+				"alabilirsin, senindir.",
+				"",
+				"Dükkâncı yalnızca kendi",
+				"çantasındakileri önemser."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial10w": {
+			"sign": [
+				"Aynı anda iki düşmanla",
+				"karşılaşmak dövüşü",
+				"çok zorlaştırabilir.",
+				"",
+				"Her maceracı hem",
+				"menzilli hem yakın dövüş",
+				"saldırılarına hazır olmalıdır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						2,
+						3
+					],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						2,
+						3
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/killtwo.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial10x": {
+			"sign": [
+				"Sonraki düşmanın büyülü asası",
+				"AC değerini aşar, seni çok",
+				"yavaşlatır ve ağır yaralar.",
+				"",
+				"Bazı eşyalar büyünün",
+				"etkisini azaltabilir. Büyülü",
+				"mermilerden kaçınmak için",
+				"pusu kur."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					],
+					[
+						0,
+						2,
+						3
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						1
+					],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial10/staffambush.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		}
+	}
+}

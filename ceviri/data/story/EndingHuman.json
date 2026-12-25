@@ -1,0 +1,27 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+        "*3Geçidin içinden zayıf bir büyü seni Hisar'dan çekip alıyor.\n",
+        "Yer şiddetle sarsılırken ayakların havada süzülüyor.\n",
+        "Borular ve pistonlar boğuk bir gürültüyle yıkılıyor...\n^",
+        "*1İçinde uzak bir huzur var. Olup biteni düşünecek bir an buluyorsun.\n^",
+        "*2Gözlerini açıyorsun. Büyücüler Loncası'nda bir büyücü ile bir piskopos duruyor.\n",
+        "Rahat bir soluk alıyorlar...\n",
+        "Sonraki günlerde, cehennem diyarları Hamlet'e bir daha\n",
+        "ayak basmasın diye onlarla gizlice çalışıyorsun.\n^",
+        "Hamlet eski görkemine doğru yükselmeye başlıyor. Loncalar, geride kalan canavarları\n",
+        "temizlemek ve şehri yeniden kurmak için sancağının altında birleşiyor.\n^",
+        "Halk yönetime geçmen için yalvarıyor, seni yeni Baron ilan ediyor. Lichlerin\n",
+        "gücünü sır tutmaya ve kimseyi o gücün peşine düşürmemeye yemin ediyorsun...\n^",
+        "*1Hep orada bekleyeceğini bildiğin bir güç."
+    ],
+    "images": [
+        "images/ui/Main Menus/Story/black.png",
+        "images/ui/Main Menus/Story/white.png",
+        "images/ui/Main Menus/Story/HeroRescued.png",
+        "images/ui/Main Menus/Story/intro1.png",
+        "images/ui/Main Menus/Story/HumanThrone.png",
+        "images/ui/Main Menus/Story/PowerWaiting.png"
+    ]
+}

@@ -1,0 +1,1382 @@
+{
+ "version": 1,
+ "descriptions": {
+  "human": {
+   "title": "İnsan",
+   "text_line_highlights": {
+    "traits_lines": [
+     1
+    ],
+    "benefit_lines": [
+     5,
+     8
+    ]
+   },
+   "line_spacing": [
+    4
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    2,
+    3
+   ],
+   "left_align": [
+    "",
+    "Özellikler",
+    "- Daha hızlı yüzer",
+    "- Dükkâncılar iyi karşılar",
+    "",
+    "Dirençler",
+    "Yok",
+    "",
+    "Dostları",
+    "İnsanlar, Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "Yok"
+   ]
+  },
+  "skeleton": {
+   "title": "İskelet",
+   "text_line_highlights": {
+    "traits_lines": [
+     1
+    ],
+    "benefit_lines": [
+     10,
+     16
+    ]
+   },
+   "traits_active_if_polymorphed_out_of": [
+    5
+   ],
+   "traits_active_if_polymorphed_into": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "line_spacing": [
+    4
+   ],
+   "left_align": [
+    "",
+    "Özellikler",
+    "- Acıkmaz, açlıktan ölmez",
+    "- HP ve MP yenilenmesi",
+    "    %75 azalır",
+    "- 75 MP ile kendini diriltir",
+    "- Yanmaya bağışık",
+    "- Boğulmaya bağışık",
+    "- Yüzme hızı %50 azalır",
+    "",
+    "Dirençler",
+    "- Kılıç",
+    "- Menzilli",
+    "- Balta",
+    "- Büyü",
+    "",
+    "Dostları",
+    "- Gulyabaniler, Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Topuz",
+    "- Kargı",
+    "-Kutsal Darbe"
+   ]
+  },
+  "vampire": {
+   "title": "Vampir",
+   "text_line_highlights": {
+    "traits_lines": [
+     3
+    ],
+    "benefit_lines": [
+     1,
+     12,
+     18
+    ]
+   },
+   "line_spacing": [
+    20,
+    0,
+    2,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -12,
+    2,
+    0
+   ],
+   "traits_active_if_polymorphed_out_of": [
+    8,
+    9,
+    10
+   ],
+   "traits_active_if_polymorphed_into": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "left_align": [
+    "",
+    "Doğuştan Büyüler",
+    "- Kan Akıtma, Süzülme",
+    "Özellikler",
+    "- MP bitince büyü yapmak ve",
+    "    sürdürmek için HP harcar",
+    "- Açlığını yalnızca",
+    "    Kan Şişesi giderir",
+    "- Avından Kan Şişesi düşebilir",
+    "- Kan Akıtma ve suikastla",
+    "    öldürürse kesin düşer",
+    "",
+    "Dirençler",
+    "- Kılıç",
+    "- Menzilli",
+    "- Balta",
+    "- Büyü",
+    "",
+    "Dostları",
+    "- Vampirler, Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Topuz",
+    "- Kargı",
+    "- Su",
+    "-Kutsal Darbe",
+    "",
+    "",
+    ""
+   ]
+  },
+  "succubus": {
+   "title": "Succubus",
+   "text_line_highlights": {
+    "traits_lines": [
+     3
+    ],
+    "benefit_lines": [
+     1,
+     12,
+     16
+    ]
+   },
+   "line_spacing": [
+    4,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -4,
+    0,
+    0,
+    0,
+    -8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "left_align": [
+    "",
+    "Doğuştan Büyüler",
+    "- Işınlanma, Dönüşüm",
+    "Özellikler",
+    "- Lanetli eşyayı çıkarabilir;",
+    "    ondan ek güç alır",
+    "- Kutsanmış eşya çıkmaz;",
+    "    ondan ek güç alır",
+    "- Boğulurken MP kazanır",
+    "- Sarhoş ya da şaşkın",
+    "    insanları yanına alabilir",
+    "",
+    "Dirençler",
+    "- Büyü",
+    "- Kargı",
+    "",
+    "Dostları",
+    "- Succubuslar, Incubuslar,",
+    "    Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Kılıç",
+    "-Kutsal Darbe",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "goatman": {
+   "title": "Keçi Adam",
+   "text_line_highlights": {
+    "traits_lines": [
+     1
+    ],
+    "benefit_lines": [
+     11,
+     16
+    ]
+   },
+   "line_spacing": [
+    4,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0
+   ],
+   "traits_active_if_polymorphed_out_of": [
+    2,
+    3,
+    9,
+    10
+   ],
+   "traits_active_if_polymorphed_into": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "left_align": [
+    "",
+    "Özellikler",
+    "- Alkol bağımlısıdır,",
+    "    akşamdan kalma olur",
+    "- Sarhoşken +STR/CON, hasar",
+    "    direnci, Serbest Hareket",
+    "- Sarhoşları yanına alabilir",
+    "- Konserveyi açacaksız yer",
+    "- Yağlanmaya bağışık",
+    "- Çeşmelerden fazladan",
+    "    iksir çıkarabilir",
+    "Dirençler",
+    "- Kılıç",
+    "",
+    "",
+    "",
+    "Dostları",
+    "- Keçi Adamlar, Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Kargı",
+    "- Balta",
+    "- Menzilli",
+    "- Büyü"
+   ]
+  },
+  "automaton": {
+   "title": "Otomaton",
+   "text_line_highlights": {
+    "traits_lines": [
+     3
+    ],
+    "benefit_lines": [
+     1,
+     12,
+     16
+    ]
+   },
+   "line_spacing": [
+    4,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    0,
+    0,
+    0,
+    -2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "left_align": [
+    "",
+    "Doğuştan Büyüler",
+    "- Sökme",
+    "Özellikler",
+    "- Yaşamak ve büyü yapmak",
+    "    için Isı (HT) gerekir",
+    "- Taş ve kâğıt yakan sıcak",
+    "    kazanıyla HT yeniler",
+    "- Lanetli eşyayı çıkarabilir",
+    "- Yanmaya bağışık",
+    "- Tamircilikte onarıma +20",
+    "- Dükkâncılar iyi karşılar",
+    "Dirençler",
+    "- Menzilli",
+    "- Silahsız",
+    "",
+    "Dostları",
+    "- Otomatonlar, İnsanlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Balta",
+    "- Topuz",
+    "- Büyü"
+   ]
+  },
+  "incubus": {
+   "title": "Incubus",
+   "text_line_highlights": {
+    "traits_lines": [
+     3
+    ],
+    "benefit_lines": [
+     1,
+     10,
+     15
+    ]
+   },
+   "line_spacing": [
+    4,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "left_align": [
+    "",
+    "Doğuştan Büyüler",
+    "- Işınlanma, Gizemli İşaret",
+    "Özellikler",
+    "- Lanetli eşyayı çıkarabilir;",
+    "    ondan ek güç alır",
+    "- Kutsanmış eşya çıkmaz;",
+    "    ondan ek güç alır",
+    "- Boğulurken MP kazanır",
+    "",
+    "Dirençler",
+    "- Büyü",
+    "- Kargı",
+    "",
+    "",
+    "Dostları",
+    "- Succubuslar, Incubuslar,",
+    "    Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Menzilli",
+    "- Kılıç",
+    "-Kutsal Darbe"
+   ]
+  },
+  "goblin": {
+   "title": "Goblin",
+   "text_line_highlights": {
+    "traits_lines": [
+     1
+    ],
+    "benefit_lines": [
+     9,
+     14
+    ]
+   },
+   "line_spacing": [
+    4
+   ],
+   "traits_active_if_polymorphed_out_of": [
+    7
+   ],
+   "traits_active_if_polymorphed_into": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "left_align": [
+    "",
+    "Özellikler",
+    "- Giydikleri daha seyrek",
+    "    yıpranır",
+    "- Yakın dövüş becerilerinin",
+    "    hepsi birlikte artar",
+    "- Silah becerisi yavaş artar",
+    "- Yeni büyü ezberleyemez",
+    "",
+    "Dirençler",
+    "- Kılıç",
+    "- Silahsız",
+    "",
+    "",
+    "Dostları",
+    "- Goblinler, Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Balta",
+    "- Kargı",
+    "- Menzilli"
+   ]
+  },
+  "insectoid": {
+   "title": "Böceksi",
+   "text_line_highlights": {
+    "traits_lines": [
+     4
+    ],
+    "benefit_lines": [
+     1,
+     12,
+     16
+    ]
+   },
+   "line_spacing": [
+    4,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -8,
+    0,
+    0,
+    0,
+    8
+   ],
+   "traits_active_if_polymorphed_out_of": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "traits_active_if_polymorphed_into": [
+    9,
+    10
+   ],
+   "left_align": [
+    "",
+    "Doğuştan Büyüler",
+    "- Kanat Çırpma, Atılma",
+    "- Asit Püskürtme",
+    "Özellikler",
+    "- Yaşamak ve büyü yapmak",
+    "    için Enerji (EN) gerekir",
+    "- Yiyecek ve tatlı sıvılarla",
+    "    EN yeniler",
+    "- Zehre bağışık",
+    "- Çürük yiyecek dokunmaz",
+    "",
+    "Dirençler",
+    "- Topuz",
+    "- Silahsız",
+    "",
+    "Dostları",
+    "- Böceksiler, Skarabeler,",
+    "    Akrepler, Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Balta",
+    "- Kargı",
+    "- Menzilli",
+    ""
+   ]
+  },
+  "rat": {
+   "title": "Sıçan",
+   "text_line_highlights": {
+    "traits_lines": [
+     1
+    ],
+    "benefit_lines": [
+     6,
+     14
+    ]
+   },
+   "line_spacing": [
+    4
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    2,
+    3,
+    4
+   ],
+   "left_align": [
+    "",
+    "Özellikler",
+    "- Seviye atlayınca DEX/INT",
+    "    artma ihtimali yüksektir",
+    "- Çürük yiyecek dokunmaz",
+    "",
+    "Dirençler",
+    "- Balta",
+    "- Kargı",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Dostları",
+    "- Sıçanlar, Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Silahsız",
+    "- Menzilli",
+    "- Kılıç",
+    "- Topuz"
+   ]
+  },
+  "spider": {
+   "title": "Örümcek",
+   "text_line_highlights": {
+    "traits_lines": [
+     1
+    ],
+    "benefit_lines": [
+     6,
+     14
+    ]
+   },
+   "line_spacing": [
+    4
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    2,
+    3,
+    4
+   ],
+   "left_align": [
+    "",
+    "Özellikler",
+    "- Seviye atlayınca PER/CON",
+    "    artma ihtimali yüksektir",
+    "- Çürük yiyecek dokunmaz",
+    "",
+    "Dirençler",
+    "- Yok",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Dostları",
+    "- Örümcekler, Skarabeler,",
+    "    Akrepler, Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Balta"
+   ]
+  },
+  "crab": {
+   "title": "Yengeç",
+   "text_line_highlights": {
+    "traits_lines": [
+     1
+    ],
+    "benefit_lines": [
+     6,
+     14
+    ]
+   },
+   "line_spacing": [
+    4
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    2,
+    3,
+    4
+   ],
+   "left_align": [
+    "",
+    "Özellikler",
+    "- Seviye atlayınca PER/CON",
+    "    artma ihtimali yüksektir",
+    "- Çürük yiyecek dokunmaz",
+    "",
+    "Dirençler",
+    "- Yok",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Dostları",
+    "- Yengeçler, Skarabeler,",
+    "    Akrepler, Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Balta"
+   ]
+  },
+  "troll": {
+   "title": "Trol",
+   "text_line_highlights": {
+    "traits_lines": [
+     1
+    ],
+    "benefit_lines": [
+     6,
+     12
+    ]
+   },
+   "line_spacing": [
+    4
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    2,
+    3,
+    4
+   ],
+   "left_align": [
+    "",
+    "Özellikler",
+    "- Seviye atlayınca STR/CON",
+    "    artma ihtimali yüksektir",
+    "- Çürük yiyecek dokunmaz",
+    "",
+    "Dirençler",
+    "- Topuz",
+    "- Kargı",
+    "- Silahsız",
+    "- Menzilli",
+    "",
+    "Dostları",
+    "- Troller, Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Kılıç",
+    "- Balta"
+   ]
+  },
+  "imp": {
+   "title": "Cin",
+   "text_line_highlights": {
+    "traits_lines": [
+     1
+    ],
+    "benefit_lines": [
+     7,
+     11
+    ]
+   },
+   "line_spacing": [
+    4
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "left_align": [
+    "",
+    "Özellikler",
+    "- Seviye atlayınca INT/DEX",
+    "    artma ihtimali yüksektir",
+    "- Havada süzülür",
+    "- Çürük yiyecek dokunmaz",
+    "",
+    "Dirençler",
+    "- Balta",
+    "",
+    "",
+    "Dostları",
+    "- Cinler, Otomatonlar"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Büyü",
+    "- Kılıç"
+   ]
+  },
+  "dryad": {
+   "title": "Dryad",
+   "text_line_highlights": {
+    "traits_lines": [
+     3
+    ],
+    "benefit_lines": [
+     1,
+     13,
+     18
+    ]
+   },
+   "line_spacing": [
+    22,
+    0,
+    2,
+    0,
+    -2,
+    -2,
+    0,
+    -2,
+    -2,
+    0,
+    0,
+    0,
+    -12,
+    0,
+    0,
+    0,
+    0,
+    -8,
+    0,
+    0
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "left_align": [
+    "",
+    "Doğuştan Büyüler",
+    "- Filizlendirme, Dikenler",
+    "Özellikler",
+    "- Başı açıkken seviye",
+    "    atlayınca yaprak açar,",
+    "    PWR ve MP RGN kazanır",
+    "- Su içince Büyüme ihtimali",
+    "    vardır; kısa formda daha",
+    "    yüksektir, +%5 EVA verir",
+    "- CHR %20 daha az gelişir",
+    "- Dükkâncılar iyi karşılar",
+    "",
+    "Dirençler",
+    "- Menzilli",
+    "- Silahsız",
+    "- Kargı",
+    "",
+    "Dostları",
+    "- Dryadlar;",
+    "    İnsanlar (tarafsız)"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Ateş",
+    "- Balta",
+    "- Kılıç",
+    "- Büyü",
+    "",
+    ""
+   ]
+  },
+  "myconid": {
+   "title": "Mantarımsı",
+   "text_line_highlights": {
+    "traits_lines": [
+     3
+    ],
+    "benefit_lines": [
+     1,
+     14,
+     18
+    ]
+   },
+   "line_spacing": [
+    22,
+    0,
+    2,
+    0,
+    -2,
+    -2,
+    0,
+    -2,
+    -2,
+    0,
+    0,
+    0,
+    -12,
+    0,
+    0,
+    0,
+    -8
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "left_align": [
+    "",
+    "Doğuştan Büyüler",
+    "- Filizlendirme, Sporlar",
+    "Özellikler",
+    "- Başı açıkken seviye",
+    "    atlayınca yaprak açar,",
+    "    fiziksel savunma kazanır",
+    "- Çürük yiyecekten MP ve",
+    "    Büyüme ihtimali; kısa",
+    "    formda daha yüksektir",
+    "- Mide bozulmasına bağışık",
+    "- DEX %20 daha az gelişir",
+    "- Dükkâncılar iyi karşılar",
+    "",
+    "Dirençler",
+    "- Topuz",
+    "- Büyü",
+    "",
+    "Dostları",
+    "- Mantarımsılar;",
+    "    İnsanlar (tarafsız)"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Kılıç",
+    "- Balta",
+    "",
+    ""
+   ]
+  },
+  "salamander": {
+   "title": "Semender",
+   "text_line_highlights": {
+    "traits_lines": [
+     3
+    ],
+    "benefit_lines": [
+     1,
+     14,
+     19
+    ]
+   },
+   "line_spacing": [
+    52,
+    -2,
+    0,
+    -2,
+    -2,
+    0,
+    0,
+    -2,
+    -2,
+    -2,
+    -2,
+    0,
+    0,
+    -16,
+    -2,
+    -2,
+    -2,
+    -10,
+    -4,
+    -2
+   ],
+   "traits_active_if_polymorphed_out_of": [
+    4,
+    5,
+    6,
+    10,
+    11
+   ],
+   "traits_active_if_polymorphed_into": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "left_align": [
+    "",
+    "Doğuştan Büyüler",
+    "- Ateş Püskürtme",
+    "Özellikler",
+    "- Büyüye Coşku (FR) harcar,",
+    "    %50'ye kadar yenilenir",
+    "- XP kazandıkça FR artar",
+    "- FR %75 iken Ateş Püskürtme",
+    "    Işıltılı Forma geçirir",
+    "- FR %25 iken Taş Form alır",
+    "- CHR, form ve FR'yi artırır",
+    "- %35 daha çabuk acıkır",
+    "- Dükkâncılar iyi karşılar",
+    "",
+    "Dirençler",
+    "- Kılıç",
+    "- Silahsız",
+    "- Ateş",
+    "",
+    "Dostları",
+    "- Semenderler;",
+    "    İnsanlar (tarafsız)"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Kargı",
+    "- Menzilli",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "gremlin": {
+   "title": "Gremlin",
+   "text_line_highlights": {
+    "traits_lines": [
+     3
+    ],
+    "benefit_lines": [
+     1,
+     11,
+     18
+    ]
+   },
+   "line_spacing": [
+    20,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -12,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -12
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "left_align": [
+    "",
+    "Doğuştan Büyüler",
+    "- Tahribat",
+    "Özellikler",
+    "- Nesne kırmakta ustadır;",
+    "    kırdıkça SPD, MP RGN ve",
+    "    DMG kazanır",
+    "- Kayganken kolay sıyrılır",
+    "- Gizlenirken iyi görür",
+    "- CON %20 daha az gelişir",
+    "",
+    "Dirençler",
+    "- Kargı",
+    "- Büyü",
+    "- Menzilli",
+    "- Silahsız",
+    "- Topuz",
+    "",
+    "Dostları",
+    "- Gremlinler;",
+    "    Goblinler (tarafsız)"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Kılıç",
+    "- Balta",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "gnome": {
+   "title": "Gnom",
+   "text_line_highlights": {
+    "traits_lines": [
+     3
+    ],
+    "benefit_lines": [
+     1,
+     13,
+     17
+    ]
+   },
+   "line_spacing": [
+    4,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    -8,
+    0,
+    0,
+    0
+   ],
+   "traits_active_if_polymorphed_out_of": [],
+   "traits_active_if_polymorphed_into": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "left_align": [
+    "",
+    "Doğuştan Büyüler",
+    "- Mücevher Dövme",
+    "Özellikler",
+    "- Körken altını sezer",
+    "- Kaplardan çok altın bulur",
+    "- Altın biriktirdikçe",
+    "    MP RGN artar",
+    "- Kazmayla iyi dövüşür",
+    "- STR %20 daha az gelişir",
+    "- Mücevherle yoldaş edinir",
+    "- Dükkâncılar iyi karşılar",
+    "",
+    "Dirençler",
+    "- Kargı",
+    "- Kılıç",
+    "",
+    "Tarafsız Kalanlar",
+    "- İnsanlar, Troller"
+   ],
+   "right_align": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "Zayıflıklar",
+    "- Büyü",
+    "- Menzilli",
+    "",
+    "",
+    ""
+   ]
+  }
+ }
+}

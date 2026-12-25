@@ -1,0 +1,1545 @@
+{
+    "ac": {
+        "blurb": [
+            "ZIRH SINIFI (AC), her puanı için gelen fiziksel",
+            "hasarı 1 azaltır; en çok %75'ini keser.",
+            "Savunurken AC fiziksel",
+            "hasarın tamamını kesebilir."
+        ],
+        "details": [
+            "Ne kadar çok AC toplarsan kendini o",
+            "kadar dokunulmaz hissedersin; bu",
+            "da elbette büyük bir üstünlüktür.",
+            "",
+            "Ama tuzakların, büyülerin ve",
+            "durum etkilerinin çoğuna AC engel",
+            "olmaz. Bazı düşman silahları da",
+            "zırh delmek için yapılmıştır.",
+            "",
+            "AC'yi ihmal etme ama",
+            "kendine fazla da güvenme!"
+        ],
+        "details_line_highlights": []
+    },
+    "alchemy skill": {
+        "blurb": [
+            "Simyacılar imbikle türlü türlü iksir",
+            "kaynatır. Bunlardan kararsız iksirler,",
+            "beceri yükseldikçe güçlenir. İksir içmek",
+            "ve fırlatmak da beceriyi geliştirir."
+        ],
+        "details": [
+            "İksir içip fırlatmak beceriyi biraz geliştirir",
+            "ama simya asıl imbik başında öğrenilir.",
+            "",
+            "Bir birincil malzemeyle bir ikincil",
+            "malzeme karışınca tarif ortaya çıkar.",
+            "Öğrendiğin her tarif becerini geliştirir.",
+            "",
+            "Boş şişeleri sakla, lavabolardan su doldur:",
+            "Suyla iksir çoğaltır, sorunlarını iksirle",
+            "çözmek için daha çok fırsat bulursun."
+        ],
+        "details_line_highlights": []
+    },
+    "lore skill": {
+        "blurb": [
+            "Bir eşyanın ne olduğunu herkes bakınca",
+            "anlar ama önemli büyülü yanlarını BİLGİ",
+            "becerisi ortaya çıkarır. Eşya ne kadar",
+            "değerliyse değer biçmek o kadar zordur.",
+            "Bilgisi derin olanlar ezgide de ustadır."
+        ],
+        "details": [
+            "Bilgi becerin geliştikçe hangi eşyaya değer",
+            "biçeceğini kendin seçmek önem kazanır.",
+            "Pahalı eşyaları tanımak çok daha uzun",
+            "sürebilir. İşine yarayacaklara bak,",
+            "gerisini at; çantayla daha az uğraşırsın.",
+            "",
+            "Algısı çok düşük birkaç sınıf, değer",
+            "biçmede kötü başlar. Tanımlanmamış iksir",
+            "ve parşömenleri kullanmak, Bilgi becerini",
+            "Temel (20) düzeye kadar yükseltebilir."
+        ],
+        "details_line_highlights": []
+    },
+    "axe skill": {
+        "blurb": [
+            "Ağır balta, tahta nesnelere karşı ek ATK",
+            "kazandırır; kilitli kapıyı ya da başıboş",
+            "bir taklitçiyi kırıp geçmeye yarar.",
+            "BALTA BECERİSİNDE efsane olan, efsanevi",
+            "vuruşuyla düşmanı her zaman yavaşlatır."
+        ],
+        "details": [
+            "Balta belli bir işin silahı değildir ama",
+            "güvenilirdir; ağır ağzına gerçekten",
+            "dayanabilen düşman azdır.",
+            "",
+            "Her vuruşta kesin 1 puan fazladan",
+            "hasar verir. Bu yüzden hem genel",
+            "dövüşte hem de zırhlı düşmanları",
+            "yavaş yavaş eritmekte iyidir."
+        ],
+        "details_line_highlights": []
+    },
+    "backstabs": {
+        "blurb": [
+            "Düşmanı ARKADAN VURMAK için henüz",
+            "hiçbir tehlikenin farkında değilken",
+            "arkasından yaklaşıp yakın dövüşle",
+            "saldır; daha çok hasar verirsin. Bu",
+            "vuruşla ölürse suikast sayılır!"
+        ],
+        "details": [
+            "Zor bir dövüşten kaçıp düşman seni gözden",
+            "kaybedince avına dönebilirsin. Böylece",
+            "yeniden arkadan vurma fırsatı bulur, canı",
+            "tek dövüşte bitmeyecek kadar çok olan",
+            "düşmanlara bile suikast düzenlersin.",
+            "",
+            "En hızlı kaçış için Hızlı Dön tuşunu kullan!"
+        ],
+        "details_line_highlights": []
+    },
+    "blocking": {
+        "blurb": [
+            "Yan elinde kalkan ya da meşale",
+            "tutan maceracı, gelen fiziksel",
+            "saldırıları karşılayabilir ama",
+            "elindeki eşya yıpranabilir. Beceri",
+            "yükseldikçe karşılanan hasar artar."
+        ],
+        "details": [
+            "Savunurken her yönden gelen",
+            "saldırıyı karşılarsın. Kaçmaya karar",
+            "verirsen savunmayı bırakmamak,",
+            "sırtın dönükken hayatını kurtarabilir!",
+            "",
+            "Her yakın dövüş saldırısında savunmak",
+            "çoğu zaman iyidir. Ama bazen saldırmayı",
+            "sürdürüp bir darbeyi göze almak",
+            "toplamda daha az hasara mal olur.",
+            "",
+            "Unutma, AC büyü hasarını kesmez.",
+            "Büyüye karşı yalnızca kalkanının",
+            "özel bir gücü varsa savun."
+        ],
+        "details_line_highlights": []
+    },
+    "blocking skill": {
+        "blurb": [
+            "ENGELLEME BECERİSİ, kalkanının verdiği",
+            "zırhı savunmadığın zaman bile artırır. Bu",
+            "beceride efsane olanların savunduğu",
+            "eşya, darbe alınca yıpranmaz."
+        ],
+        "details": [
+            "Engellemeyi geliştirmenin",
+            "yolu alıştırmadan geçer.",
+            "",
+            "Düşmanı hemen öldürme, yanında",
+            "yedek kalkan taşı. Onu yenmeden",
+            "önce, kendini tehlikeye atmadan",
+            "olabildiğince çok darbe karşıla.",
+            "",
+            "Meşaleyle bu beceri en çok 40'a",
+            "çıkar. Sonrası için kalkan gerekir."
+        ],
+        "details_line_highlights": []
+    },
+    "chr": {
+        "blurb": [
+            "Her KARİZMA (CHR) puanı, dükkâncılarla",
+            "alışverişte fiyatları lehine çevirir.",
+            "Yoldaşlarının hızını, liderlik becerini ve",
+            "karizmaya bağlı büyüleri de geliştirir."
+        ],
+        "details": [
+            "KARİZMASI yüksek bir maceracı,",
+            "kendini tehlikeye atmak yerine",
+            "zor işi başkasına yaptırabilir.",
+            "",
+            "Liderlik becerisi bu niteliğe bağlıdır.",
+            "Yüksek CHR tecrübesizliği kapatır;",
+            "yoldaş komutlarını erken açar,",
+            "cezbetme büyülerini güçlendirir.",
+            "",
+            "Ticareti de geliştirir; dükkânda iyi",
+            "pazarlık etmenin değerini küçümseme.",
+            "Dükkâncının özel stoğuna erken",
+            "ulaşmak, harika bir macera ile umutsuz",
+            "bir macera arasındaki fark olabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "class": {
+        "blurb": [
+            "Sınıf; başlangıç becerilerini, HP ve",
+            "MP/EN/ST değerlerini, ekipmanı,",
+            "büyüleri, nitelikleri ve seviye atlayınca",
+            "her niteliğin artma ihtimalini belirler."
+        ],
+        "details": [
+            "Çoğu maceracı güçlü yanlarına",
+            "yüklenerek başarır, bazısı ise",
+            "zayıf yanlarını kapatarak.",
+            "",
+            "Duruma göre, elindekini iyi kullanmak",
+            "ham yetenekten daha önemli olabilir.",
+            "",
+            "Grup kurarken birbirinizin açığını",
+            "kapatan ya da ortak gücünüzü",
+            "artıran sınıfları birlikte seçin."
+        ],
+        "details_line_highlights": []
+    },
+    "classes list": {
+        "blurb": [
+            "Maceracı ilerledikçe zindanın gerektirdiği",
+            "beceri ve ekipmanlarla uyum sağlar.",
+            "Yine de güçlü bir başlangıç ve sürekli",
+            "gelişim için sınıf seçimi çok önemlidir."
+        ],
+        "details": [
+            ""
+        ],
+        "details_line_highlights": []
+    },
+    "con": {
+        "blurb": [
+            "Her BÜNYE (CON) puanı doğal zırh (AC)",
+            "ekler. Bünyesi yüksek olan, zararlı",
+            "durum etkilerini daha çabuk atlatabilir",
+            "ve iyileşirken daha çok can kazanabilir."
+        ],
+        "details": [
+            "CON'u hızlı gelişen sınıflar,",
+            "ekipman seçerken verdiği AC'ye",
+            "değil öteki yararlarına bakabilir.",
+            "",
+            "AC'si düşük olanlar ise zırha ve",
+            "koruma etkilerine öncelik verebilir.",
+            "",
+            "Her iki durumda da düşmanların",
+            "fiziksel saldırılarından çok hasar",
+            "almamak için AC önemini korur."
+        ],
+        "details_line_highlights": []
+    },
+    "crits": {
+        "blurb": [
+            "Yakın dövüşte, kolun gerginlikten",
+            "titremeye başlayana kadar saldırı tuşunu",
+            "basılı tut. Ondan sonra bıraktığın an KRİTİK",
+            "VURUŞ yapar, daha çok hasar verirsin!"
+        ],
+        "details": [
+            "Silahın titremeye başladığı",
+            "anda vuruşun kritik olur.",
+            "",
+            "Tuşu, hedefe tam yaklaştığın anda bırak.",
+            "Düşmanın sırtı dönükse daha da etkili olur.",
+            "",
+            "Dövüşün ortasında kritik vuruş yapmayı",
+            "sürdürmek genelde iyi fikir değildir."
+        ],
+        "details_line_highlights": []
+    },
+    "dex": {
+        "blurb": [
+            "Her ÇEVİKLİK (DEX) puanı,",
+            "ulaşabileceğin hareket hızını ve",
+            "menzilli saldırı (ATK) gücünü artırır."
+        ],
+        "details": [
+            "Hızlı hareket herkesin işine",
+            "yarar ama DEX en çok menzilli",
+            "saldırıları sevenlere kazandırır.",
+            "",
+            "Çeviklik menzilli saldırıları güçlendirir, hız",
+            "da vur kaç dövüşünü kolaylaştırır. Hızlı",
+            "bir maceracı düşman menzilinden uzak",
+            "durur, tuzaklardan kaçar, üstüne",
+            "gelen mermilerden daha kolay sıyrılır.",
+            "",
+            "Ayağına çabuk olman",
+            "gerekiyorsa DEX şarttır!"
+        ],
+        "details_line_highlights": []
+    },
+    "equipment degradation": {
+        "blurb": [
+            "Çoğu eşya kullanıldıkça yıpranabilir:",
+            "zırh darbe alınca, büyülü eşya şarj",
+            "harcayınca, silah saldırınca. Yıpranan",
+            "eşya, yenisi kadar iyi iş görmeyebilir."
+        ],
+        "details": [
+            "Ekipman onarma fırsatı az çıkar ya da",
+            "pahalıya patlar. Dövüşün ortasında",
+            "kırılan ekipman ise ölüm getirebilir.",
+            "",
+            "Ekipmanını düzenli olarak daha",
+            "iyi durumdakilerle değiştirmek",
+            "çoğu zaman iyi fikirdir.",
+            "",
+            "Tamirciler demirci değildir ama becerisi çok",
+            "yüksek olanlar, bir bedel karşılığında eşya",
+            "onarabilir. Onarım Parşömeni az bulunsa",
+            "da çoğu maceracı için daha güvenilirdir."
+        ],
+        "details_line_highlights": []
+    },
+    "flanking": {
+        "blurb": [
+            "Başkasıyla dövüşe dalmış düşman,",
+            "kendini savunmakta zorlanır!",
+            "Arkasından saldırırsan YANDAN",
+            "VURUŞ sayılır, ek hasar verirsin."
+        ],
+        "details": [
+            "Düşman başkasıyla uğraşırken hızlı",
+            "hızlı vurmak, yandan vuruşun ek",
+            "hasarından sonuna kadar yararlanıp",
+            "onu devirmenin en iyi yolu olabilir.",
+            "",
+            "Tek başınayken yandan vurma fırsatı",
+            "pek çıkmaz. Ama yanında müttefik ya",
+            "da yoldaş varsa gruptan biri çoğu",
+            "zaman bundan yararlanır!"
+        ],
+        "details_line_highlights": []
+    },
+    "hp": {
+        "blurb": [
+            "CAN PUANI (HP) yaşam gücünü gösterir.",
+            "Her hasar puanı 1 HP götürür, her",
+            "iyileşme puanı 1 HP geri verir. HP'si 0'a",
+            "ya da altına düşen ölür."
+        ],
+        "details": [
+            "Macera boyunca seviye atladıkça",
+            "azami HP epey artar ama HP'nin",
+            "yenilenme hızı genelde artmaz.",
+            "",
+            "Bu yüzden dövüşlerde az HP",
+            "kaybetmeye her zaman dikkat et,",
+            "ağır yara alınca toparlanmak",
+            "için HP yenileyecek bir şeyler edin."
+        ],
+        "details_line_highlights": []
+    },
+    "int": {
+        "blurb": [
+            "Her ZEKÂ (INT) puanı, büyü gücünü ve",
+            "MP yenilenmesini yüzde olarak artırır.",
+            "Büyü becerilerine de katkısı vardır,",
+            "daha zor büyüleri ezberlemeni sağlar."
+        ],
+        "details": [
+            "INT büyüyü her yönden geliştirir: RGN ve",
+            "PWR artar, büyü öğrenmek kolaylaşır.",
+            "",
+            "Yine de kendini büyüye",
+            "adayanlar, doğrudan RGN ya da",
+            "PWR artıran eşyalardan yalın",
+            "INT'ten daha iyi sonuç alabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "leadership skill": {
+        "blurb": [
+            "Eğitimsiz bir maceracı da dört yoldaş",
+            "toplayabilir ama onlara pek bir şey",
+            "yaptıramaz. LİDERLİK BECERİSİ",
+            "yükseldikçe birçok yararlı komut açılır."
+        ],
+        "details": [
+            "Çağırdığın ya da yanına aldığın yoldaşlar",
+            "iyi yetiştirilirse epey güçlenir. Düşmana",
+            "son darbeyi onlar indirsin; özgüvenleri de",
+            "seviyeleri de hızla yükselir!",
+            "",
+            "Onlara menzilli silah ver, elinde",
+            "iyileştirme büyüsü bulundur, düşmanın",
+            "dikkatini dağıtıp aklını karıştır; sadık",
+            "yoldaşların güvende kalsın!",
+            "",
+            "Taç takarsan onlara daha da ilham",
+            "verir, türlü yararlar sağlarsın."
+        ],
+        "details_line_highlights": []
+    },
+    "legendary strikes": {
+        "blurb": [
+            "Yakın dövüşte EFSANE olan bir",
+            "maceracı, kritik vuruşu kendiliğinden",
+            "inene kadar tutarsa kurbanına bir",
+            "durum etkisi de verebilir. Hangi etki",
+            "olduğu silaha göre değişir."
+        ],
+        "details": [
+            "Yakın dövüş becerisinde efsane olacak",
+            "kadar puan toplamak zor olabilir.",
+            "",
+            "Yeterince dayanıklıysan kritik vuruş yapma;",
+            "daha çok darbe indirir, silah becerini",
+            "geliştirmek için daha çok fırsat bulursun.",
+            "",
+            "Efsane olursan bu beceri, zindanın en azılı",
+            "düşmanlarına karşı hayatını kurtarabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "leveling up": {
+        "blurb": [
+            "Karakter her 100 XP kazandığında",
+            "seviye atlar! Her seviyede herkes",
+            "şunları kazanır: +5 azami HP, +5",
+            "azami MP ve 3 ayrı nitelikte artış."
+        ],
+        "details": [
+            "Her beceri bir niteliğe bağlıdır.",
+            "",
+            "Seviye atlayınca artan niteliğe",
+            "bağlı becerileri iyi çalıştıysan",
+            "artış +1 yerine +2 olabilir.",
+            "",
+            "Seviyelerden en çok yararı",
+            "almak için sınıfında hızlı gelişen",
+            "niteliklerin becerilerini kullan."
+        ],
+        "details_line_highlights": []
+    },
+    "mace skill": {
+        "blurb": [
+            "Topuz, düşmanın zırhını öteki silahlardan",
+            "daha çok kırabilir. TOPUZ BECERİSİNDE",
+            "efsane olan daha çok hasar verir,",
+            "efsanevi vuruşuyla düşmanı felç edebilir."
+        ],
+        "details": [
+            "Zindanların başında topuz alıp",
+            "kullanmaktan çekinme, hele menzilli",
+            "silah, büyü ya da kılıç kullanıyorsan.",
+            "",
+            "Yaşayan ölüleri ezmekteki başarısı,",
+            "başka bir sanatta ustalaşacak",
+            "kadar uzun yaşamanı sağlayabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "melee": {
+        "blurb": [
+            "Yumruğunla ya da topuz, kargı, kılıç,",
+            "balta gibi bir yakın dövüş silahıyla",
+            "SALDIR! Hızlı vuruşlarla düşmanı",
+            "karşılık veremeden öldürebilirsin."
+        ],
+        "details": [
+            "Yakın dövüşte tuşa bir kez basmak",
+            "yeter, vuruşun gücü eksilmez.",
+            "",
+            "Tuşu yalnızca vuruşunu zamanlamak ya",
+            "da kritik vuruşa hazırlanmak için basılı tut.",
+            "",
+            "Pusu kuran, kritik vuruşun ardından",
+            "çoğu zaman bir iki hızlı saldırıya",
+            "daha vakit bulur. Zayıf düşmanların",
+            "çoğu daha tepki veremeden ölür."
+        ],
+        "details_line_highlights": []
+    },
+    "memorized": {
+        "blurb": [
+            "Ezberlediğin büyüyü artık",
+            "kitapsız yapabilirsin.",
+            "",
+            "MP, EN ve ST büyü yapılırken azar azar",
+            "harcanır; büyü boşa giderse geri gelmez."
+        ],
+        "details": [
+            "Büyü listesindeki Hızlı büyü seçeneğiyle",
+            "bir büyüyü kuşanmadan ya da kısayol",
+            "çubuğuna koymadan hemen",
+            "yapabilirsin. Arada bir gereken önemli",
+            "büyüler böylece elinin altında olur.",
+            "",
+            "Daha çok PWR için kitaptan yapmayacaksan",
+            "ezberlediğin büyünün kitabını gönül",
+            "rahatlığıyla atabilir ya da satabilirsin.",
+            "Lanetli büyü kitabı okumaktan kaçın, bildiğin",
+            "büyülerden rastgele birini unutturur!"
+        ],
+        "details_line_highlights": []
+    },
+    "missiles": {
+        "blurb": [
+            "Sapan, arbalet ve yay ile MENZİLLİ",
+            "SALDIRI yapılır. Bu silahları atıştan önce",
+            "doldurmak zaman alabilir. Yan eline özel",
+            "oklar alırsan arbalet ve yay onları atar."
+        ],
+        "details": [
+            "Özel oklar arbaletin ve yayın",
+            "hasarını artırır, tehlikeli hedefleri",
+            "güçten düşüren durum etkileri verir.",
+            "",
+            "Vurulan düşman, atışın nereden",
+            "geldiğini her zaman bilir. Onu istediğin",
+            "yere çekmek için bunu kullan.",
+            "",
+            "Birçok düşman küçük mermilere",
+            "dirençlidir ama vurup kaçarak canını",
+            "azar azar eritecek zamanı kazanırsın."
+        ],
+        "details_line_highlights": []
+    },
+    "mp": {
+        "blurb": [
+            "Ezberden ya da kitaptan büyü yapmak",
+            "için MANA (MP), ENERJİ (EN) ya da BUHAR",
+            "(ST) gerekir. Elindeki miktar çoğu zaman",
+            "en az büyünün bedeli kadar olmalıdır."
+        ],
+        "details": [
+            "MP yetmiyorsa ölmek üzere olan düşmanı",
+            "büyüsüz bitir. Altınını dükkânlara sakla,",
+            "mana yenileyen iksir satabilirler.",
+            "",
+            "VAMPİRLERİN KAN BÜYÜSÜ:",
+            "Vampirler MP bitince de büyü",
+            "yapabilir, bedelini HP ile öder.",
+            "Süren büyülerde dikkatli ol!",
+            "",
+            "OTOMATONLARIN BUHARI:",
+            "Buharın yenilenmesi kazanın ısısına",
+            "bağlıdır. Bazı yakıtlar kazanı aşırı ısıtır,",
+            "buhar hızla birikir. Kazan soğursa buhar",
+            "basıncı düşer ve otomaton sonunda ölür.",
+            "",
+            "BÖCEKSİLERİN ENERJİSİ:",
+            "Böceksiler yediğini büyü enerjisine",
+            "çevirir ama yiyebilecekleri sınırlıdır.",
+            "Enerjilerinin bir üst sınırı vardır,",
+            "kendiliğinden de yenilenmez. Yine de her",
+            "yiyeceği yiyip büyüye harcadıklarını",
+            "hızla geri kazanırlar. Büyü iksirleri ve",
+            "meyve suyu da bol enerji verir."
+        ],
+        "details_line_highlights": [
+            {},
+            {},
+            {},
+            {},
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "per": {
+        "blurb": [
+            "ALGI (PER) karanlıkta daha uzağı görmeni",
+            "sağlar, değer biçmeni kolaylaştırır.",
+            "",
+            "PER, menzilli saldırıların hedefin",
+            "zırhını %50 delme ihtimalini de artırır."
+        ],
+        "details": [
+            "Menzilli silahlara ağırlık verenler için",
+            "PER şarttır; çetin düşmanlar menzilli",
+            "saldırılara daha açık hâle gelir.",
+            "",
+            "Tamircilik ve değer biçme de",
+            "güçlü bir algıdan yararlanır.",
+            "",
+            "Değer biçmekte zorlanıyorsan PER'deki",
+            "ufak bir artış çok şey değiştirebilir."
+        ],
+        "details_line_highlights": []
+    },
+    "polearm skill": {
+        "blurb": [
+            "Kargı vuruşları daha isabetlidir, aynı",
+            "düzeydeki öteki yakın dövüş becerilerine",
+            "göre hasarı daha az oynar. KARGI",
+            "BECERİSİNDE efsane olan, efsanevi",
+            "vuruşuyla düşmanı her zaman geri iter."
+        ],
+        "details": [
+            "Kargı birçok sınıfın gözdesidir.",
+            "",
+            "İnsan boyundaki hedeflere karşı etkili",
+            "olduğu için genelde her işe yarayan,",
+            "çok iyi bir başlangıç silahıdır.",
+            "",
+            "Bazı iri ya da minicik canavarlara",
+            "dikkat et, onları şişlemek zor olabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "pwr": {
+        "blurb": [
+            "BÜYÜ GÜCÜ (PWR), yapılan büyüleri yüzde",
+            "olarak güçlendirir: hasarı, iyileştirmeyi",
+            "ya da durum etkisinin süresini artırır."
+        ],
+        "details": [
+            "Bazı büyüler ya tutar ya tutmaz; bu",
+            "yüzden PWR her büyüyü etkilemez.",
+            "",
+            "Ama hasar ve iyileştirme büyülerinde",
+            "çok işe yarar, hele büyü kutsanmış",
+            "bir kitaptan yapılıyorsa.",
+            "",
+            "PWR arttıkça durum etkileri de uzayabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "races": {
+        "blurb": [
+            "Zindanlardaki akıllı yaratıklar yalnızca",
+            "insanlar değildir. Her IRKIN kendi",
+            "dostları ve düşmanları vardır.",
+            "Başlangıç yetenekleri, dirençleri, sevdiği",
+            "yiyecekler ve zayıf yanları da ayrıdır."
+        ],
+        "details": [
+            "Çoğu ırk kendi soyundan olanları",
+            "yanına alabilir. İnsan dükkâncılar",
+            "tehlikeli gördüğüne anında saldırır",
+            "ama semender, mantarımsı, dryad, gnom",
+            "ve otomatonlara dükkânlar açıktır.",
+            "",
+            "Irk seçerken \"Irk Bilgisini Göster\"",
+            "düğmesi bütün güçlü ve zayıf yanları,",
+            "yetenekleri ve dostlukları gösterir.",
+            "Zindanlar kolaylaşsın istiyorsan ırkı,",
+            "eksiklerini azaltıp üstünlüklerini",
+            "katlayan bir sınıfla eşleştir."
+        ],
+        "details_line_highlights": []
+    },
+    "ranged skill": {
+        "blurb": [
+            "Menzilli atışlar düşmanın zırhını delebilir.",
+            "MENZİLLİ BECERİSİNDE efsane olan okçunun",
+            "menzilli silahları kullanmakla yıpranmaz."
+        ],
+        "details": [
+            "Sapan ya da kısa yay gibi az",
+            "hasarlı silahlarla bir düşmanı",
+            "devirmek çok atış ister; beceriyi",
+            "yükseltmenin güvenilir yolu budur.",
+            "",
+            "Ama zindanlar pek cömert",
+            "değildir, kaçarken atış yapacağın",
+            "güvenli yer az bulunur.",
+            "",
+            "Alıştırma yaparken önce sağ kalmaya bak."
+        ],
+        "details_line_highlights": []
+    },
+    "res": {
+        "blurb": [
+            "Büyü hasarı AC'ye takılmaz ama",
+            "BÜYÜ DİRENCİ (RES) alınan hasarı",
+            "yüzde olarak azaltır. Zararlı",
+            "büyü etkilerinin süresini de kısaltır."
+        ],
+        "details": [
+            "AC büyülerin hasarını",
+            "azaltmadığından büyü direnci",
+            "sağlayan şeyler aramak iyi fikirdir.",
+            "",
+            "Büyü yansıtma, büyülü mermileri tümüyle",
+            "boşa çıkarır ama bir bedeli vardır. Direnç",
+            "ise kendiliğinden işler ve güvenilirdir.",
+            "",
+            "Bazı ırklar büyü saldırılarına",
+            "doğuştan dirençli ya da dayanıksızdır."
+        ],
+        "details_line_highlights": []
+    },
+    "rgn": {
+        "blurb": [
+            "Zindandakilerin çoğu zamanla",
+            "toparlanır, yitirdiği HP ve MP geri gelir.",
+            "YENİLENME (RGN) arttıkça bu hızlanır."
+        ],
+        "details": [
+            "HP ve MP çok hızlı tükenebilir ama",
+            "biraz alıştırmayla ne kadar sürede",
+            "yenilendiklerini kestirmeye başlarsın.",
+            "",
+            "Tükendiğinde keşfe çık, çantanı",
+            "düzenle, tehlikeden uzak dur;",
+            "RGN'den tam yararlanırsın.",
+            "",
+            "Oyun Ayarları'nda açlık",
+            "kapalıysa HP yenilenmez."
+        ],
+        "details_line_highlights": []
+    },
+    "skills": {
+        "blurb": [
+            "Maceracıların yaptığı birçok iş,",
+            "BECERİ düzeylerine göre değişir.",
+            "",
+            "Kullanıldıkça beceriler kendiliğinden",
+            "gelişir, bazen de yepyeni olanaklar açar."
+        ],
+        "details": [
+            "Sınıfın başlangıç becerileri, o",
+            "sınıfla nasıl başarılı olacağını",
+            "gösteren çok iyi bir kılavuzdur.",
+            "",
+            "Bazı sınıfların becerisi vardır ama onu",
+            "kullanacak ekipmanı yoktur; bu da belli",
+            "eşyaların peşine düşmek için iyi bir nedendir.",
+            "",
+            "Her beceri efsane düzeyine (100)",
+            "ulaşınca yeni bir yetenek açar."
+        ],
+        "details_line_highlights": []
+    },
+    "sneaking": {
+        "blurb": [
+            "Yan elin boşken ya da özel ok tutarken",
+            "yavaşça süzülebilir, düşmanın seni fark",
+            "etmesini zorlaştırırsın. Dikkatle GİZLENMEK,",
+            "karanlıkta daha iyi görmeni de sağlar."
+        ],
+        "details": [
+            "Düşmanlar sana rahat vermiyor",
+            "ya da hep gafil avlıyorsa ışığın",
+            "seni ne kadar ele verdiğini düşün.",
+            "",
+            "Karanlıktan yararlanıp",
+            "gizlenen bir maceracıyı, en usta",
+            "avcılar dışında herkes zor bulur."
+        ],
+        "details_line_highlights": []
+    },
+    "spellbook casting": {
+        "blurb": [
+            "Her maceracı yan eline bir büyü kitabı alıp",
+            "içindeki büyüyü yapmayı deneyebilir. INT'i",
+            "yüksek olanlar kitaptan yapınca, ezberden",
+            "yapmaya göre fazladan PWR kazanır."
+        ],
+        "details": [
+            "Kendini büyüye adayanlar, en",
+            "sevdiği saldırı büyüsünü",
+            "elindeki kitapta hazır tutabilir.",
+            "",
+            "Kitap daha çok PWR verir, üstelik ezberden",
+            "bir büyü daha hazır durabilir; böylece",
+            "birden çok büyü hemen elinin altında olur.",
+            "",
+            "Yan eldeki kitap her ekipman",
+            "gibi kutsanabilir, bu da kitabın",
+            "PWR'sini çok artırır. Güvendiğin",
+            "kitabı Efsunlu Tüy ile onar!"
+        ],
+        "details_line_highlights": []
+    },
+    "stats metastats": {
+        "blurb": [
+            "Nitelikler karakterin gücünü ölçer,",
+            "her becerinin temelinde biri vardır:",
+            "STR, CON, DEX, INT, PER, CHR. PWR, AC,",
+            "RGN ve ATK gibi türetilmiş nitelikler ise",
+            "seviye atlayınca doğrudan artmaz."
+        ],
+        "details": [
+            "Her maceracıya başka nitelikler gerekir.",
+            "Karakter sayfanı izle, en çok işine",
+            "yarayan nitelikleri artıran ekipmanı topla.",
+            "",
+            "Beceri sayfasında her becerinin bağlı",
+            "olduğu nitelik yazar, buna dikkat et. Yüksek",
+            "nitelik bazen zayıf beceriyi telafi eder.",
+            "",
+            "Türetilmiş nitelikler yalnızca seviyeden",
+            "ya da sınıftan gelmez; nitelik, beceri,",
+            "seviye ve ekipmanın birleşimidir."
+        ],
+        "details_line_highlights": []
+    },
+    "stealth skill": {
+        "blurb": [
+            "GİZLİLİK BECERİSİ yükseldikçe düşmandan",
+            "saklanmak kolaylaşır, arkadan ve",
+            "yandan vuruşların hasarı artar.",
+            "",
+            "Gizlilikte efsane olanlar, istediği",
+            "an neredeyse görünmez olabilir."
+        ],
+        "details": [
+            "Zindanlarda gizlice ilerlerken düşman",
+            "görünce dur. Başka yana bakmasını",
+            "biraz beklersen atılıp arkadan",
+            "vurabilir, hatta suikast yapabilirsin!",
+            "",
+            "Bunlar gizlilik becerini geliştirme",
+            "ihtimalini yükseltir. Yakın dövüşte",
+            "pusu kurmaya kendini adayan bir",
+            "maceracı, gizlilikte efsane olabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "str": {
+        "blurb": [
+            "Her GÜÇ (STR) puanı yakın dövüş saldırı",
+            "(ATK) gücünü artırır. Güçlü maceracılar",
+            "daha ağır ekipmanı, çantasında daha",
+            "çok yükü yavaşlamadan taşır."
+        ],
+        "details": [
+            "Yakın dövüşe dayanan bir karakter,",
+            "STR arttıkça her zaman kazançlı çıkar.",
+            "",
+            "Yakın dövüş gücünü daha da artırmak",
+            "için STR veren ekipmana öncelik ver."
+        ],
+        "details_line_highlights": []
+    },
+    "strafing": {
+        "blurb": [
+            "Maceracılar ileri doğru tam hızla yürür",
+            "ama geriye ya da yana adım atarken",
+            "yavaşlar. Yakınında olmak istemediğin",
+            "bir tehlike varsa bunu bilmek önemlidir."
+        ],
+        "details": [
+            "Göz korkutan bir düşmandan geri",
+            "geri, yuvarlanan bir kayadan yana",
+            "doğru kaçmak isteyebilirsin ama",
+            "dönüp koşmak çok daha hızlıdır!",
+            "",
+            "Birçok maceracı, sonunu getirecek",
+            "şeye bakakaldığı için ezildi.",
+            "",
+            "Hızlı dönmekte zorlanıyorsan",
+            "Hızlı Dön tuşunu kullan!"
+        ],
+        "details_line_highlights": []
+    },
+    "sword skill": {
+        "blurb": [
+            "Kılıç darbeleri düşmanın kanama",
+            "ihtimalini artırır. KILIÇ BECERİSİNDE",
+            "efsane olan, efsanevi vuruşuyla",
+            "düşmanı her zaman kanatır."
+        ],
+        "details": [
+            "Kılıç başta zayıf görünebilir, çünkü",
+            "İskeletler keskin ağzına çok dirençlidir.",
+            "",
+            "Daha çok düşmanla karşılaştıkça",
+            "bazı çetin düşmanların kılıca hiç",
+            "dayanamadığını göreceksin.",
+            "",
+            "Kılıçta acemiyken sabırlı ve dikkatli ol."
+        ],
+        "details_line_highlights": []
+    },
+    "thrown": {
+        "blurb": [
+            "Fırlatılan silahlar zırh deler, DEX",
+            "arttıkça daha çok hasar verir.",
+            "",
+            "FIRLATMADAN önce güç toplamak,",
+            "menzili ve hasarı epeyce artırır."
+        ],
+        "details": [
+            "Fırlatılan silahlar hedefin AC'sini",
+            "%50 azaltır, çetin düşmanları",
+            "bile çabucak devirebilir.",
+            "",
+            "Attıklarını dövüşten sonra, hatta",
+            "dövüş sürerken toplaman gerekir;",
+            "gözünü açık tut, eşyalarına dikkat et.",
+            "",
+            "Dövüşe silah kuşağın dolu girebilmek",
+            "için düşmanı etkisiz bırakmaya ya da",
+            "gizlice uzaklaşmaya hazır ol."
+        ],
+        "details_line_highlights": []
+    },
+    "tinkering skill": {
+        "blurb": [
+            "Yetenekli bir tamirci tek bir maymuncukla",
+            "bile çok iş görür. Ama tamirciliğin asıl gücü",
+            "tamir takımıyla ortaya çıkar. Tamircinin",
+            "her soruna mekanik bir çözümü vardır."
+        ],
+        "details": [
+            "Eşya sökmek seni Uzman (60)",
+            "düzeyine kadar getirir, sonrasında",
+            "tamirciliği yükseltmek zorlaşır.",
+            "",
+            "Olabildiğince çok tuzak yap ve son darbeyi",
+            "nöbetçi robotlara bırak; tamircilik",
+            "becerinin artma ihtimali yükselir.",
+            "",
+            "Elinde çok hurda birikince ateş ve",
+            "donma tuzakları ile ayı kapanlarını",
+            "asıl saldırı yolun yap. Bunlar da",
+            "tamircilik becerini artırabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "trading skill": {
+        "blurb": [
+            "TİCARET BECERİSİ, alırken de",
+            "satarken de altınının hakkını almanı",
+            "sağlar. Dükkâncıyı özel stoğundaki",
+            "sarf eşyalarını satmaya yalnızca",
+            "ticaretten anlayan biri ikna edebilir."
+        ],
+        "details": [
+            "Ticaret becerisi yalnızca eşya satın",
+            "alınca artar. Eşyanın altın fiyatı,",
+            "becerinin artma ihtimalidir (en çok 100).",
+            "",
+            "Yani 100 altınlık eşya, beceriyi",
+            "%100 ihtimalle artırır.",
+            "",
+            "Dükkânın özel stoğundaki eşyalar",
+            "hem beceriyi büyük ihtimalle artırır",
+            "hem de çoğu zaman yanında",
+            "bulunması yararlı şeylerdir. Beceri",
+            "40 olana kadar her 10 düzeyde bir,",
+            "özel stoktan yeni bir eşya açılır."
+        ],
+        "details_line_highlights": []
+    },
+    "unarmed skill": {
+        "blurb": [
+            "SİLAHSIZ BECERİSİ yüksek olanlar,",
+            "kritik vuruşla düşmanı geri itebilir.",
+            "Efsane olanlar ise arkadan",
+            "indirdiği güçlü bir efsanevi vuruşla",
+            "düşmanı kısa süre felç edebilir."
+        ],
+        "details": [
+            "Yumruk genelde daha az hasar verir,",
+            "birçok hedefe karşı da daha az",
+            "etkilidir. Yine de dayanıklı bir dövüşçü,",
+            "silahsız becerisini çabuk geliştirir.",
+            "",
+            "Bunun bir nedeni, düşmanı devirmek",
+            "için çok vurmak gerekmesidir.",
+            "",
+            "Büyük beceriye ulaşan bir",
+            "silahsız dövüş ustası, az şeye",
+            "gerek duyan ciddi bir tehdittir."
+        ],
+        "details_line_highlights": []
+    },
+    "wanted": {
+        "blurb": [
+            "Tüccarlar Loncası'nın ARANIYOR dediği",
+            "maceracıya dükkâncılar gördüğü yerde",
+            "saldırır. Irkın, bazı eşyalar ve büyü etkileri,",
+            "dükkâncıların sana bakışını değiştirebilir."
+        ],
+        "details": [
+            "Dükkâncılar o kadar çetindir ki onlara",
+            "saldırmak zaten risklidir. Hepsini düşman",
+            "etmek ise sana çok fırsat kaçırtır.",
+            "",
+            "Doğru araçlarla dükkân soyup sonra",
+            "müşteri olarak geri dönmek mümkündür.",
+            "",
+            "Dükkâncı soyarken Haydut Maskesi tak,",
+            "işin bitince çıkar. Gerçek kimliğin",
+            "aranıyorsa cezbetme büyüsüyle",
+            "dükkâncılara suçlarını bağışlatabilirsin."
+        ],
+        "details_line_highlights": []
+    },
+    "weapon quality": {
+        "blurb": [
+            "Kötü durumdaki her silah daha az",
+            "hasar verir. Yüksek Tamircilik becerisi",
+            "ya da Onarım Parşömeni, silahın",
+            "hasarını en üst düzeyine çıkarabilir."
+        ],
+        "details": [
+            "Bütün yakın dövüş silahları ve menzilli",
+            "silahlar yıprandıkça ATK kaybeder.",
+            "",
+            "Hasarlı bir silaha bağlanıp kalma.",
+            "",
+            "Kutsanmış bile olsa kırılmak üzere",
+            "olan bir silahtan, yeni ama sıradan",
+            "bir silah çok daha iyi olabilir.",
+            "",
+            "Sevdiğin silahı onarmayı umuyorsan",
+            "yanında sıradan bir yedek de bulundur."
+        ],
+        "details_line_highlights": []
+    },
+    "wgt": {
+        "blurb": [
+            "Kuşandığın ve çantanda duran her eşya",
+            "AĞIRLIK (WGT) ekler. STR yükseldikçe",
+            "yavaşlamadan daha çok WGT taşırsın.",
+            "WGT ne kadar çoksa o kadar yavaşlarsın."
+        ],
+        "details": [
+            "Birçok maceracı gördüğü her",
+            "eşyayı toplama hatasına düşer;",
+            "yükü ağırlaşır, kendisi yavaşlar.",
+            "",
+            "Bu, ölüme davetiyedir.",
+            "",
+            "Birkaç dakika içinde kullanmayacağını",
+            "düşündüğün eşyaları atmak genelde",
+            "akıllıcadır, ayağına çabuk kalırsın."
+        ],
+        "details_line_highlights": []
+    },
+    "xp": {
+        "blurb": [
+            "Bir becerisi her arttığında karakter 2",
+            "DENEYİM PUANI (XP) kazanır. Canavar",
+            "öldürmek de zorluğuna göre XP verir.",
+            "",
+            "100 XP toplayınca seviye atlarsın!"
+        ],
+        "details": [
+            "Vaktin varsa XP için öldürecek canavar",
+            "ve türlü becerileri geliştirecek fırsat",
+            "ara. Yeterince seviye atlamadan hızla",
+            "inmek çoğu zaman ölümle biter!",
+            "",
+            "Birlikte oynarken dövüşten gelen XP",
+            "bütün oyuncular arasında paylaşılır.",
+            "",
+            "Bir becerin sonuna kadar geliştiyse",
+            "deneyim kazanmayı sürdürmek için",
+            "başka bir beceriye çalış."
+        ],
+        "details_line_highlights": []
+    },
+    "sorcery skill": {
+        "blurb": [
+            "BÜYÜCÜLÜK BECERİSİ, daha ileri Büyücülük",
+            "büyüleri öğrenmeni sağlar ve bu",
+            "büyülerin PWR'sini artırır. Büyücülükte",
+            "efsane olan, Büyücülük büyülerini daha",
+            "hızlı yapar ve daha da çok PWR kazanır."
+        ],
+        "details": [
+            "Büyücülük, macerada en dolaysız",
+            "büyü okuludur. Başka hiçbir okul,",
+            "her beceri düzeyinde bu kadar çok",
+            "savaş büyüsü sunmaz. Büyücünün",
+            "kitabında güçlü yardımcı büyüler",
+            "ve savunma büyüleri de bulunur.",
+            "",
+            "Büyü yapan herkes gibi büyücüler",
+            "de becerileri geliştikçe büyülerini",
+            "değiştirmelidir. Ama zorlu anlarda",
+            "en güvendikleri büyüleri",
+            "unutmamakta yarar var."
+        ],
+        "details_line_highlights": []
+    },
+    "thaumaturgy skill": {
+        "blurb": [
+            "KERAMET BECERİSİ, daha ileri Keramet",
+            "büyüleri öğrenmeni sağlar ve bu",
+            "büyülerin PWR'sini artırır. Keramette",
+            "efsane olan, Keramet büyülerini daha",
+            "hızlı yapar ve daha da çok PWR kazanır."
+        ],
+        "details": [
+            "Dindar maceracıların gözde okuludur.",
+            "Keramet ehli korur, yeniler, ilahi bilgeliğe",
+            "ve inayete ulaşır; hem tek tek maceracılara",
+            "hem de gruplarına yardım eder.",
+            "",
+            "En çok yardımcı işlerde güvenilirdir",
+            "ama bazı büyüleri, yaşayan ölülere",
+            "ve iblislere ilahi gazap yağdırır.",
+            "",
+            "Keramet ehli, büyüyü işe yarar",
+            "öteki maceracılık becerilerine",
+            "destek yaptığında başarılı olur."
+        ],
+        "details_line_highlights": []
+    },
+    "mysticism skill": {
+        "blurb": [
+            "MİSTİSİZM BECERİSİ, daha ileri Mistisizm",
+            "büyüleri öğrenmeni sağlar ve bu",
+            "büyülerin PWR'sini artırır. Mistisizmde",
+            "efsane olan, Mistisizm büyülerini daha",
+            "hızlı yapar ve daha da çok PWR kazanır."
+        ],
+        "details": [
+            "Mistiklerin büyüleri daha çok denetim",
+            "kurmaya yarar. Öteki okullara göre çoğu",
+            "zaman dolaylıdır; başarılı bir mistik fırsat",
+            "yaratıp ondan yararlanmayı sever.",
+            "",
+            "Savaş büyüleri büyücülüğünkiler",
+            "kadar güvenilir değildir ama",
+            "başka türden fırsatlar açar ya",
+            "da onları yıkıcı bir sonuca bağlar.",
+            "",
+            "Mistisizm, stratejik düşünen",
+            "maceracıya nesneler ve zihinler",
+            "üzerinde güvenilir bir hâkimiyet verir."
+        ],
+        "details_line_highlights": []
+    },
+    "offhand casting": {
+        "blurb": [
+            "YAN ELDEN BÜYÜ yapmak için türlü büyülü",
+            "eşyalar tutulabilir; bunlarla bir büyü",
+            "etkisi sürdürülür. Tuşu bırakana kadar",
+            "eşyanın etkisi hızla yinelenebilir ya da",
+            "büyü güç toplayabilir."
+        ],
+        "details": [
+            "Yan elden büyü yapılan eşyaların üç",
+            "türü, üç ana büyü okuluna karşılık gelir.",
+            "O okulun büyülerine ek PWR verir, kendi",
+            "büyülü etkilerini de taşırlar. Dördüncü",
+            "tür ise Bilgi becerisinden yararlanır.",
+            "",
+            "KAYNAK ODAĞI:",
+            "Daha incelikli büyülerini hazır",
+            "tutmak isteyen büyücüler içindir. Bir",
+            "elementin kaynak odağı, hızlı hasar",
+            "patlamalarını hep el altında tutar.",
+            "",
+            "KUTSAL SEMBOL:",
+            "Keramet ehlinin inançla taşıdığı kutsal",
+            "semboller, çoğu önleyici olan",
+            "yararlarla hazırlıklı olanı ödüllendirir.",
+            "",
+            "KARANLIK İKON:",
+            "Dövüşte zaman kazandıracak",
+            "müttefiklerin varsa birebirdir;",
+            "uzaktan güçlü lanetler verir. Lanet",
+            "bir alana işler, düşmanlar üzerinde",
+            "daha çok denetim kurmanı sağlayabilir.",
+            "",
+            "OZAN ÇALGILARI:",
+            "Oyuncuya, yakındaki müttefik ve yoldaşlara",
+            "durmadan güçlü destekler verir. Çalgıcı,",
+            "doğaüstü yararlar için ezgisine MP",
+            "akıtırken Bilgi ve Karizma ona yardım eder."
+        ],
+        "details_line_highlights": [
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "gold": {
+        "blurb": [
+            "ALTIN en çok dükkânlarda alışverişe",
+            "yarar. Ağırlığı vardır, boş yere yanında",
+            "taşımamak akıllıcadır. Bazı büyüler,",
+            "maddeyi değiştirmek için altın harcar."
+        ],
+        "details": [
+            "Altın çoğu zaman zafer için büyük bir",
+            "fırsat satın alır. Şifa, yeni bir büyü,",
+            "yiyecek ya da yeni bir ekipman",
+            "gerekiyorsa, doğru satıcıyı bulunca bütün",
+            "bu sorunları tek başına altın çözebilir.",
+            "",
+            "Altın her oyunun puanına katkı yapar",
+            "ama canavar ırklar dükkânlara pek",
+            "giremediğinden, bu sevilen metal",
+            "onların çok az işine yarayabilir."
+        ],
+        "details_line_highlights": []
+    }
+}

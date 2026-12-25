@@ -1,0 +1,400 @@
+# English language file
+# all entries must contain a string number, followed by a space, followed by a string, ended by a pound character
+# lines beginning with pound character are a comment
+# blank lines are ignored
+
+98 Kardan Adam#
+103 Elf#
+110 Noel Baba'nın Yardımcısı#
+119 Kardan Adamlar#
+124 Elfler#
+131 Noel Baba'nın Yardımcıları#
+158 Blitzen#
+159 Cupid#
+160 Comet#
+161 Dasher#
+162 Dancer#
+163 Donner#
+164 Kringle#
+165 Noel Baba#
+166 Claus#
+167 Sanctus#
+168 Noel Dede#
+169 Drummer#
+170 Niklaus#
+171 Nicholas#
+172 Nicolas#
+173 Prancer#
+174 Rudolph#
+175 Jack#
+176 Santa#
+177 St.Nick#
+178 Nicolo#
+179 Nikola#
+180 Frosty#
+181 Scrooge#
+182 Ebenezer#
+183 Yul#
+194 İyi bayramlar!#
+195 Ho ho ho!
+Mutlu Noeller!#
+196 Mutlu tatiller!#
+197 Bu yıl yaramazlık
+ettin mi?#
+198 Kömür dolu bir
+çoraptan iyidir!#
+199 Teşekkür kartı
+yollamayı unutma!#
+200 Vermek, almaktan
+güzeldir.#
+201 Bunu görünce
+ aklıma sen geldin.#
+202 Ne güzel hediyeleştik!#
+203 Ho ho ho! Yok yok yok.#
+204 Yaramazlar listeme
+girmek istemezsin!#
+205 Sana altın dolu
+bir çorap lazım!#
+206 Ne cömert bir hediye!#
+207 Ne zahmet ettin!#
+208 Çok naziksin!#
+209 Bunu isteyen uslu
+bir oğlan tanıyorum.#
+210 Bunu isteyen uslu
+bir kız tanıyorum.#
+211 Çocuklar hep
+bunlardan ister.#
+212 Şimdi onun mevsimi değil.#
+213 İncirli puding olsa neyse.#
+214 O benim listemde yok.#
+216 Noel'de bütün
+yollar eve çıkar.#
+
+217 Yürek yüreğe, el ele
+durduğumuz sürece
+Noel hep olacak.#
+
+218 Paylaşılan sevinç
+iki kat olur.#
+
+219 Anılar mum gibidir,
+en parlak Noel'de
+yanar.#
+
+220 Noel, biri için biraz
+fazlasını yapmaktır.#
+
+221 Noel, konukseverliğin
+ateşini yakma
+mevsimidir.#
+
+222 Günlerin neşeli
+ve aydınlık olsun!#
+
+223 Mevsim, verme
+mevsimi!#
+
+224 Noel bu dünyanın üstünde
+sihirli değneğini sallar,
+bir de bakarsın her şey
+daha yumuşak, daha güzel.#
+
+225 Önemli olan ne kadar
+verdiğimiz değil, verirken
+ne kadar sevgi kattığımız.#
+
+226 Yılın en
+harika zamanı
+geldi!#
+
+227 Noel yalnızca bir gün
+değil, bir ruh hâlidir.#
+
+228 Noel yalnızca sevinme
+değil, düşünme
+mevsimidir de.#
+
+229 Dünya yıllar içinde
+yorgun düştü ama
+Noel gelince
+yeniden gençleşir.#
+
+230 Yüreğinde Noel olmayan,
+onu bir ağacın altında
+asla bulamaz.#
+
+231 Başkalarının hayatını
+aydınlatmanın sevinci,
+bizim için bayramın
+sihrine dönüşür.#
+
+232 Oyuncakların felsefesini
+yazmalıyım: Hayatta başka
+hiçbir şeyi ciddiye almaya
+gerek olmadığını gösteren.#
+
+233 Belki de en güzel
+Noel süsü, yüzü saran
+bir gülümsemedir.#
+
+234 Gitme, dışarısı soğuk.#
+
+235 Mevsim, neşelenme mevsimi!#
+255 Süslü bir meşale görüyorsun.#
+262 Süslü bir çeşme görüyorsun.#
+266 Bir hediye kutusu görüyorsun.#
+267 Süslü, parmaklıklı bir kapı görüyorsun.#
+270 Dev bir kar topu görüyorsun.#
+271 Bir Noel ağacı görüyorsun.#
+373 Gift Box Inventory#
+374 Hediye kutusundan %s aldın.#
+400 Büyün hediye kutusunu kilitledi!#
+404 Büyün hediye kutusunun kilidini açtı!#
+405 Büyün dev kar topunu paramparça etti!#
+455 Üstüne dev bir kar topu yuvarlandı!#
+456 Dev kar topunu itmeye gücün yetmiyor.#
+459 Hediye kutusunun kapağı ardına kadar açıldı!#
+460 Hediye kutusunu sıkıca kapattın!#
+461 Biri hediye kutusunu kapattı!#
+462 Hediye kutusu kilitli!#
+463 Hediye kutusuna %s koydun.#
+
+# headstone messages
+
+485 Ağaçta bir kart var:
+  "İnanıyorum... İnanıyorum...
+  Saçma ama inanıyorum."#
+
+486 Ağaçta bir kart var:
+  "Rahat bir vicdan,
+  hiç bitmeyen bir Noel'dir."#
+
+487 Ağaçta bir kart var:
+  "Gerçekten mutlu bir Noel'in
+  temel malzemesi, armağan
+  edilen vakit ve sevgidir."#
+
+488 Ağaçta bir kart var:
+  "Noel mucizesi, ailenin
+  bütün gün bir kez bile
+  kavga etmemesidir."#
+
+489 Ağaçta bir kart var:
+  "Ya Noel dükkândan
+  gelmiyorsa? Ya biraz daha
+  fazla anlam taşıyorsa?"#
+
+490 Ağaçta bir kart var:
+  "Noel'de doğruyu
+  söylersin."#
+
+491 Ağaçta bir kart var:
+  "Dostu olan kimse
+  başarısız sayılmaz."#
+
+492 Ağaçta bir kart var:
+  "Noel'de kimse
+  yalnız kalmamalı."#
+
+493 Ağaçta bir kart var:
+  "Noel zorunludur, tıpkı
+  fırtına gibi. Hepimiz
+  birlikte atlatırız."#
+
+494 Ağaçta bir kart var:
+  "Yılda en az bir gün bize
+  yalnızca kendimiz için
+  yaşamadığımızı
+  anımsatmalı."#
+
+495 Ağaçta bir kart var:
+  "Geçmişteki talihsizliklerini
+  değil, şimdi elinde olan
+  nimetleri düşün: İlki herkeste
+  biraz bulunur, ikincisi
+  herkeste çoktur."#
+
+496 Ağaçta bir kart var:
+  "Güm de güm, güm güm,
+  güm de güm, güm güm,
+  bak Frosty'ye, gidiyor!"#
+
+497 Ağaçta bir kart var:
+  "Ökseotu. Çoğu zaman
+  nargıllarla doludur."#
+
+498 Ağaçta bir kart var:
+  "Noel Baba'nın bu kadar neşeli
+  olmasının asıl nedeni, bütün
+  yaramaz kızların evini bilmesi."#
+
+499 Ağaçta bir kart var:
+  "Seninle birlikte
+  kızağa binmek için
+  ne güzel bir hava."#
+
+500 Ağaçta bir kart var:
+  "Tatlı gümüş çanlar
+  hep bir ağızdan der:
+  Ding dong, tamam mı?"#
+
+501 Ağaçta bir kart var:
+  "O beni sever, ben seni.
+  Demek ki dolaylı yoldan
+  o da seni sever."#
+
+502 Ağacın içinden bir kardan adam çıktı!#
+540 "Biliyor muydun?"
+"Noel Baba'nın yardımcıları bilinmeyen taşa para vermez."
+"Vallahi doğru!"#
+563 "Biliyor muydun?"
+"Elflerle troller can dostudur."
+"Vallahi doğru!"#
+564 "Biliyor muydun?"
+"Noel Baba GERÇEKTEN bir büyü dehasıdır!"
+"Vallahi doğru!"#
+568 "Biliyor muydun?"
+"Kırılan hediye kutusundan pek eşya çıkmaz."
+"Vallahi doğru!"#
+663 Dev kar topunu parçaladın!#
+667 Hediye kutusuna vurdun!#
+671 Hediye kutusu paramparça oldu!#
+675 hediye kutusu#
+716 Dev kar toplarının hafif çıtırtısını duyuyorsun.#
+1003 Geçen Yıldan Kalma %+2d #
+1004 Artık %+2d #
+1005 El Değiştirmiş %+2d #
+1029 %d Geçen Yıldan Kalma %+2d #
+1030 %d Artık %+2d #
+1031 %d El Değiştirmiş %+2d #
+1055 Geçen Yıldan Kalma #
+1056 Artık #
+1057 El Değiştirmiş #
+1081 %d Geçen Yıldan Kalma #
+1082 %d Artık #
+1083 %d El Değiştirmiş #
+1097 Hediye kutusunun kilidini açtın.#
+1098 Hediye kutusunu kilitledin.#
+1102 Hediye kutusunun kilidini açamadın.#
+1105 Bu hediye kutusunun kilidi zaten açık.#
+1505 üstüne yuvarlanan dev kar topundan kaçamadı.#
+1521 bir elfin elinde yaramazlar listesinden silindi.#
+1527 Noel Baba'nın yaramazlar listesine girdi.#
+1969 Grab All From Gift Box#
+
+2366 Kaidede bir Noel süsünün yeri var gibi.#
+2367 Noel süsü avucundan kayıyor, geri alamıyorsun!#
+2368 Noel süsünü yuvaya yerleştirdin...#
+2370 Noel süsü havalanmaya başladı!#
+2377 Bir kaidenin üstünde bir Noel süsü görüyorsun.#
+2520 Büyün hediye kutusunu paramparça etti!#
+
+2712 %s
+ Noel Baba'nın yardımcıları, Baron'un zindanından sonra daha da çetinleşti.#
+2821 %s
+ Süsü şu kaideye koyduğunda içindeki gücü hissettim.#
+2823 %s
+ Herx'in süsünden yayılan gücün bir kısmını yakalayabildim.#
+2824 %s
+ Bu geçit, süsün gücüyle Mağaralar'ın mührünü delip geçiyor.#
+2834 %s
+ Ben yalnızca bu diyarın en nadir
+ eserleriyle ilgilenirim.            
+ Özellikle de Herx'in çaldığı Noel süsleriyle.#
+2836 %s
+ Benim gibi üst düzey bir lonca
+ üyesi, o büyücülerin değerli 
+ Noel süslerini geri vermek için 
+ onları son kuruşuna kadar soyabilir!#
+3088 O geçen yıldan kalmaymış!#
+3099 hediye kutusu#
+3243 Yaramazlar listemdesin, seni %s %s!#
+3244 "yaramazlar: %s" yazan listeyi gördü. Listenin sahibi: %s.#
+3317 Locks doors and gift boxes#
+3897 Hediye kutusunun içinde gizli bir bölme fark ettin!#
+3974 Dev kar topu o yöne itilemez.#
+4004 Hediye kutusunu kapat#
+4005 Hediye kutusunu aç#
+4010 Noel ağacını incele#
+4021 Kar topunu it#
+4022 Noel süsünü al#
+4088 Hediye kutusunda %d altın buldun!#
+4098 Hediye kutusunda buna yer kalmadı:
+ %s!#
+4099 Hediye kutusundan %d eşya aldın.#
+4126 Süsü doğrudan bana ver.
+Altın gibi formalitelere
+hiç gerek yok, haydi!#
+4197 Hediye kutusuna %d %s koydun.#
+
+# NPC insults
+
+4217 yaramaz#
+4218 sevimsiz#
+4219 söz dinlemez#
+4220 açgözlü#
+4221 kalp kıran#
+4222 huysuz#
+4223 kaba#
+4224 dağınık#
+4225 sorumsuz#
+4226 laf yetiştiren#
+4227 savurgan#
+4228 bencil#
+4229 yalancı#
+4230 hırsız#
+4231 arsız#
+4232 ortalık karıştıran#
+4233 ispiyoncu#
+
+4234 Yaramaz#
+4235 Sevimsiz#
+4236 Söz Dinlemez#
+4237 Açgözlü#
+4238 Kalp Kıran#
+4239 Huysuz#
+4240 Kaba#
+4241 Dağınık#
+4242 Sorumsuz#
+4243 Laf Yetiştiren#
+4244 Savurgan#
+4245 Bencil#
+4246 Yalancı#
+4247 Hırsız#
+4248 Arsız#
+4249 Ortalık Karıştıran#
+4250 İspiyoncu#
+
+# shop try to buy hidden item
+4252 Kusura bakma, onlar
+ çok uslu çocuklara.#
+4253 Olmaz, o başka
+ bir çocuğa.#
+4254 Gelecek yıl daha uslu
+ olursan belki!#
+
+# shop buy added consumables
+4255 Sen çok uslular
+ listemdesin!#
+4256 Onun üstünde
+ senin adın yazıyor!#
+4257 Atölyemde özel olarak
+ senin için yapıldı.#
+4258 Çuvalımın gizli
+ ceplerinden!#
+4259 Kızağımda hep bir iki
+tane bulundururum.#
+4304 Artık Noel Baba'nın yardımcılarının düşmanı değilsin.#
+4305 Şiddete başvurduğun için artık
+Noel Baba'nın yardımcılarının düşmanısın!#
+4306 Şiddete ortak olduğun için artık
+Noel Baba'nın yardımcılarının düşmanısın!#
+4349 kar topu tuzağı#
+4357 Noel ağacı#
+4358 dev kar topu#
+5120 Eşyaların, Noel ağaçlarının ve konuşmaların üstünde çıkan baloncukların boyutunu ayarlar.#
+5122 Bölünmüş ekranda eşyaların, Noel ağaçlarının ve konuşmaların üstünde çıkan baloncukların boyutunu ayarlar.#
+5715 Elfler sana gülüyor!
+Bunu yanlarına mı bırakacaksın?#
+5805 Dev Kar Topu#
+5959 Hediye Kutusu#

@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+        "*3Geçidin içinden zayıf bir büyü seni Hisar'dan çekip alıyor.\n",
+        "Yer şiddetle sarsılırken ayakların havada süzülüyor.\n",
+        "Borular ve pistonlar boğuk bir gürültüyle yıkılıyor...\n^",
+        "*1Geçidin seni sağ salim götüreceğinden emin, gözlerini sımsıkı yumuyorsun.\n^",
+        "*2Anlaşılan ne için geldiysen onu aldın, ama umduğun biçimde değil.\n",
+        "Güç yalnızca elde tutulmaz... kullanılmalıdır.\n^",
+        "Sonraki yıllar yeryüzü için kolay geçmiyor. Sonunda herkes\n",
+        "sevincin de şanın da güçte olduğunu öğreniyor.\n^",
+        "*1Sana karşı çıkanları yok ediyorsun. Sonunda insanlar bile sancağını taşıyor.\n",
+        "*2Kurduğun imparatorluğa kim karşı koyabilir? Kâhinler insan ruhunun\n",
+        "her şeyden güçlü olduğunu öğretiyor. O gücün gerçek olmasından korkuyorsun...\n^",
+        "*1Hep orada bekleyeceğini bildiğin bir güç."
+    ],
+    "images": [
+        "images/ui/Main Menus/Story/black.png",
+        "images/ui/Main Menus/Story/white.png",
+        "images/ui/Main Menus/Story/PowerWaiting.png",
+        "images/ui/Main Menus/Story/intro3.png",
+        "images/ui/Main Menus/Story/EvilThrone.png",
+        "images/ui/Main Menus/Story/PowerWaiting.png"
+    ]
+}

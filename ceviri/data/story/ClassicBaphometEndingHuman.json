@@ -1,0 +1,30 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+        "*3Önüne çıkan her iblisi biçe biçe ilerleyip bir an bile duraksamadan\n",
+        "geçide atlıyorsun. Neresi olsa buradan iyidir...\n",
+        "ya da sen öyle sanıyorsun.\n^",
+        "*3Birden kendini bitkin hâlde, uçsuz bucaksız beyaz bir salonda buluyorsun.\n",
+        "Dev sütunlar gözünün erişemeyeceği yüksekliğe uzanıyor. Yorgunluktan\n",
+        "silahlarını bırakıp öne doğru bir adım atıyorsun.\n",
+        "*2Şimdi bir şey olsa işin kesin biterdi. Ama birden, nedenini anlamadan,\n",
+        "gücünün geri geldiğini seziyorsun. Bir ses gürlüyor:\n^",
+        "*3\"Selam sana, ölümlü. Verdiğin sınavları, çektiğin çileleri gördük.\n",
+        "Dayanıklılığına ve iradenin gücüne hayran kaldık. Bu yüzden\n",
+        "sana bir teklifimiz var...\"\n^",
+        "*3Ses konuştukça, söylediklerini ya geri çevirmek istemiyorsun ya da\n",
+        "çeviremiyorsun. Sonunda ölümlü varlığında anlatılmaz bir değişim oluyor,\n",
+        "silinip gittiğini hissediyorsun...\n^",
+        "*3\"Kötülük ölümlü dünyadan siliniyor, Bekçisi uyuyor. Birinci çağ\n",
+        "kapanıyor, kaos çağı başlıyor. Şimdi dinlen, ey yiğit:\n",
+        "senin zamanın yine gelecek.\""
+    ],
+    "images": [
+        "*images/ui/Main Menus/Story/black.png",
+        "*images/ui/Main Menus/Story/NoEternals.png",
+        "*images/ui/Main Menus/Story/Eternals.png",
+        "*images/ui/Main Menus/Story/white.png",
+        "*images/ui/Main Menus/Story/black.png"
+    ]
+}

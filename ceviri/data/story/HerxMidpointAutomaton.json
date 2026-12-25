@@ -1,0 +1,27 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+        "Baron'u yenip mor küresini kaideye yerleştirdikten sonra\n",
+        "geçide adım atıyorsun. Bedenini güçlü bir büyünün sardığını algılıyorsun.\n^",
+        "Beyaz bir ışık çakıyor, bedenin taşınıyor.^ Hamlet madenlerinin önünde\n",
+        "beliriyor, kapalı havanın hızla düzelişini izliyorsun.\n",
+        "Kırlara ılık bir gün ışığı yayılıyor. Madenin kapıları ardına kadar açılınca\n",
+        "insanların sokaklara koştuğunu görüyorsun. Çok memnun görünüyorlar.\n^",
+        "*3Herx'in Küresi hakkında bilgi almak için Büyücüler Loncası'na ilerliyorsun.\n",
+        "Ama kapıdaki görevli seni içeri almıyor. Aşındığını fark etmiş olmalı ki\n",
+        "handa onarılıp yarın gelmeni söylüyor.\n",
+        "Sokağa dönünce yüz kadar insanın seni beklediğini görüyorsun.\n",
+        "Belli ki şenliklerine katılmanı istiyorlar. Sende eğlence programı\n",
+        "yüklü olmasa da insanlar seni zorla eğlendirme görevine alıyor.\n",
+        "*2Sonunda insanlar yatışıyor. Asıl görevine, Büyücüler Loncası'na\n",
+        "gitmeye dönebilirsin..."
+    ],
+    "images": [
+        "*images/ui/Main Menus/Story/black.png",
+        "*images/ui/Main Menus/Story/white.png",
+        "*images/ui/Main Menus/Story/Hamlet_Rescue.png",
+        "*images/ui/Main Menus/Story/MagiciansGuild.png",
+        "*images/ui/Main Menus/Story/black.png"
+    ]
+}

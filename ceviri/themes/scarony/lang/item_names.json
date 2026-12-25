@@ -1,0 +1,166 @@
+{
+    "version": 1,
+    "items": {
+        "bronze_sword": {
+            "name_identified": "Kasap Bıçağı",
+            "name_unidentified": "Kasap Bıçağı"
+        },
+        "bronze_mace": {
+            "name_identified": "Beyzbol Sopası",
+            "name_unidentified": "Beyzbol Sopası"
+        },
+        "bronze_axe": {
+            "name_identified": "Satır",
+            "name_unidentified": "Satır"
+        },
+        "iron_spear": {
+            "name_identified": "Dirgen",
+            "name_unidentified": "Dirgen"
+        },
+        "iron_sword": {
+            "name_identified": "Demir Pala",
+            "name_unidentified": "Demir Pala"
+        },
+        "iron_mace": {
+            "name_identified": "Demir Çekiç",
+            "name_unidentified": "Demir Çekiç"
+        },
+        "iron_axe": {
+            "name_identified": "Demir Kanca",
+            "name_unidentified": "Demir Kanca"
+        },
+        "steel_halberd": {
+            "name_identified": "Çelik Tırpan",
+            "name_unidentified": "Çelik Tırpan"
+        },
+        "steel_axe": {
+            "name_identified": "Yarasa Kanatlı Balta",
+            "name_unidentified": "Yarasa Kanatlı Balta"
+        },
+        "cloak": {
+            "name_identified": "Sırt Kostümü",
+            "name_unidentified": "Sırt Kostümü"
+        },
+        "cloak_magicreflection": {
+            "name_identified": "Büyü Yansıtma Kostümü",
+            "name_unidentified": "Sırt Kostümü"
+        },
+        "cloak_invisibility": {
+            "name_identified": "Görünmezlik Kostümü",
+            "name_unidentified": "Sırt Kostümü"
+        },
+        "cloak_protection": {
+            "name_identified": "Koruma Kostümü",
+            "name_unidentified": "Sırt Kostümü"
+        },
+        "hat_phrygian": {
+            "name_identified": "Firavun Başlığı",
+            "name_unidentified": "Firavun Başlığı"
+        },
+        "hat_hood": {
+            "name_identified": "Kafa Kostümü",
+            "name_unidentified": "Kafa Kostümü"
+        },
+        "mask_steel_visor": {
+            "name_identified": "Korkunç Maske",
+            "name_unidentified": "Korkunç Maske"
+        },
+        "hat_wizard": {
+            "name_identified": "Cadı Şapkası",
+            "name_unidentified": "Cadı Şapkası"
+        },
+        "hat_jester": {
+            "name_identified": "Palyaço Peruğu",
+            "name_unidentified": "Palyaço Peruğu"
+        },
+        "leather_helm": {
+            "name_identified": "Şaka Tacı",
+            "name_unidentified": "Şaka Tacı"
+        },
+        "iron_helm": {
+            "name_identified": "Karabüyücü Miğferi",
+            "name_unidentified": "Karabüyücü Miğferi"
+        },
+        "steel_helm": {
+            "name_identified": "Kostüm Miğferi",
+            "name_unidentified": "Kostüm Miğferi"
+        },
+        "scroll_food": {
+            "name_identified": "Şeker Parşömeni",
+            "name_unidentified": "Parşömen"
+        },
+        "tool_tinopener": {
+            "name_identified": "Makas",
+            "name_unidentified": "Makas"
+        },
+        "tool_torch": {
+            "name_identified": "Ruh Alevi",
+            "name_unidentified": "Ruh Alevi"
+        },
+        "tool_lantern": {
+            "name_identified": "Bal Kabağı Feneri",
+            "name_unidentified": "Bal Kabağı Feneri"
+        },
+        "tool_glasses": {
+            "name_identified": "Kılık Değiştirme Gözlüğü",
+            "name_unidentified": "Kılık Değiştirme Gözlüğü"
+        },
+        "food_bread": {
+            "name_identified": "Lolipop",
+            "name_unidentified": "Lolipop"
+        },
+        "food_cheese": {
+            "name_identified": "Yumuşak Çikolata",
+            "name_unidentified": "Yumuşak Çikolata"
+        },
+        "food_apple": {
+            "name_identified": "Karamelli Elma",
+            "name_unidentified": "Karamelli Elma"
+        },
+        "food_meat": {
+            "name_identified": "Dev Boy Çikolata",
+            "name_unidentified": "Dev Boy Çikolata"
+        },
+        "food_fish": {
+            "name_identified": "Kurukafa Şekeri",
+            "name_unidentified": "Kurukafa Şekeri"
+        },
+        "food_tin": {
+            "name_identified": "Şeker Çuvalı",
+            "name_unidentified": "Şeker Çuvalı"
+        },
+        "artifact_orb_blue": {
+            "name_identified": "Mavi Yarasa Sembolü",
+            "name_unidentified": "Mavi Yarasa Sembolü"
+        },
+        "artifact_orb_red": {
+            "name_identified": "Turuncu Kabak Sembolü",
+            "name_unidentified": "Turuncu Kabak Sembolü"
+        },
+        "artifact_orb_purple": {
+            "name_identified": "Mor Hayalet Sembolü",
+            "name_unidentified": "Mor Hayalet Sembolü"
+        },
+        "artifact_orb_green": {
+            "name_identified": "Yeşil Kurukafa Sembolü",
+            "name_unidentified": "Yeşil Kurukafa Sembolü"
+        },
+        "hat_fez": {
+            "name_identified": "Kedi Kulakları",
+            "name_unidentified": "Kedi Kulakları"
+        },
+        "cloak_backpack": {
+            "name_identified": "Yastık Kılıfı",
+            "name_unidentified": "Yastık Kılıfı"
+        },
+        "spellbook_detect_food": {
+            "name_identified": "Şeker Sezme Kitabı",
+            "name_unidentified": "Büyü Kitabı"
+        }
+    },
+    "spell_names": {
+        "spell_detect_food": {
+            "name": "Şeker Sezme"
+        }
+    }
+}

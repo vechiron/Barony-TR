@@ -1,0 +1,1747 @@
+{
+	"version": 1,
+	"default_attributes": {
+		"font_color": {
+			"r": 239,
+			"g": 237,
+			"b": 235,
+			"a": 255
+		},
+		"font_outline_color": {
+			"r": 50,
+			"g": 29,
+			"b": 25,
+			"a": 255
+		},
+		"font_highlight_color": {
+			"r": 18,
+			"g": 196,
+			"b": 131,
+			"a": 255
+		},
+		"font_highlight2_color": {
+			"r": 64,
+			"g": 192,
+			"b": 255,
+			"a": 255
+		}
+	},
+	"script_entries": {
+		"tutorial5a": {
+			"sign": [
+				"Kapılar, mobilyalar ve",
+				"sandıklar yolunu kapatabilir.",
+				"Ateş topları, düşmanlar ve",
+				"kayalar gibi yakın dövüş",
+				"saldırıları da onları",
+				"yıkar geçer."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial5/furniture.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial5b": {
+			"sign": [
+				"Hazır büyüler, kuşanılan",
+				"büyü kitapları ve büyülü",
+				"asalar sayesinde türlü türlü",
+				"büyüyü çabucak yaparsın.",
+				"",
+				"$ $ $"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						3
+					],
+					[
+						0
+					],
+					[
+						1
+					],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/SpellbookGreen.png",
+					"sizex": 36,
+					"sizey": 36
+				},
+				{
+					"type": "image",
+					"value": "*#items/images/spells/forcebolt.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#items/images/RedMysticStaff.png",
+					"sizex": 36,
+					"sizey": 36
+				}
+			]
+		},
+		"tutorial5c": {
+			"sign": [
+				"Büyü bilgini kullan,",
+				"bu odayı yaşayan",
+				"ölülerden temizle."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial5d": {
+			"sign": [
+				"Zor kitapları kısayol",
+				"çubuğundan kullanırsan",
+				"kendiliğinden kuşanırsın.",
+				"",
+				"Kitabı ezberlemeye",
+				"kalkışmadan kuşanmak için",
+				"kullanmadan önce$",
+				"tuşunu basılı tut."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0
+					],
+					[
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						1
+					],
+					[
+						0
+					],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/Glyphs/KeyboardGlyphs/Rendered/NamedKeys/Unpressed_Text_Alt_00.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5d_gamepad": {
+			"sign": [
+				"Zor kitapları ya da önceden",
+				"ezberlediğin kitapları",
+				"kısayol çubuğundan",
+				"kullanırsan kuşanırsın.",
+				"",
+				"Bazı büyüler, kuşanılan",
+				"kitaptan yapılınca",
+				"daha güçlüdür."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial5e": {
+			"sign": [
+				"Bu parşömenler eşyalardaki",
+				"laneti kaldırır.",
+				"",
+				"Çantandan$ ile kullan.",
+				"$"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				},
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_cursed.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5e_gamepad": {
+			"sign": [
+				"Bu parşömenler eşyalardaki",
+				"laneti kaldırır.",
+				"",
+				"Çantandan$ ile kullan.",
+				"$"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				},
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_cursed.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5f": {
+			"sign": [
+				"Büyü becerilerin düşükse",
+				"büyün boşa gidebilir.",
+				"",
+				"$",
+				"",
+				"Yeniden dene!",
+				"Yapa yapa öğrenirsin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial5/fizzle.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Casting02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5g": {
+			"sign": [
+				"Zindan birçok sır saklar.",
+				"Bazılarına ulaşmak",
+				"yetenek ister.",
+				"",
+				"Çoğunun ardında",
+				"büyük ödüller vardır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						2
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial5h": {
+			"sign": [
+				"Büyü kitapları, ezberlenen",
+				"büyüler, parşömenler ve",
+				"büyülü asalar, büyü yapanlara",
+				"zindanı fethetmek için",
+				"birçok yol sunar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial5i": {
+			"sign": [
+				"Büyü kitaplarından",
+				"büyü ezberleyebilirsin.",
+				"",
+				"$",
+				"",
+				"Çantandaki kitabı$ ile",
+				"seç, [Oku] dersen",
+				"büyüyü ezberlersin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0,
+						1
+					],
+					[
+						1
+					]
+				],
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Magic02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				}
+			]
+		},
+		"tutorial5i_gamepad": {
+			"sign": [
+				"Büyü kitaplarından",
+				"büyü ezberleyebilirsin.",
+				"",
+				"$",
+				"",
+				"Çantandaki kitabı$ ile",
+				"seç, [Oku] dersen",
+				"büyüyü ezberlersin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0,
+						1
+					],
+					[
+						1
+					]
+				],
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Magic02_32.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				}
+			]
+		},
+		"tutorial5j": {
+			"sign": [
+				"$",
+				"Büyülü asaların her birinde",
+				"tek bir büyü yüklüdür ve",
+				"her maceracı onu",
+				"kullanabilir. Asayı kuşan,",
+				"$ ile büyüyü yap."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						2,
+						3
+					]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[
+						3
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_firestaff.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				}
+			]
+		},
+		"tutorial5k": {
+			"sign": [
+				"Zindanlarda sağ kalmak",
+				"isteyen maceracı",
+				"büyüden anlamalıdır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial5l": {
+			"sign": [
+				"Bazı büyüleri ezberlemek",
+				"daha yüksek INT ya da büyü",
+				"becerisi ister.",
+				"",
+				"$ $",
+				"",
+				"Yine de kitabı kuşanırsan",
+				"o büyüleri yapabilirsin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						3
+					],
+					[]
+				],
+				"word_highlights2": [
+					[
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[
+						2
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/CharSheet/HUD_CharSheet_INT_00.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Magic01.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5m": {
+			"sign": [
+				"Ezberlenen büyüler büyü",
+				"listende görünür, kısayol",
+				"çubuğuna konabilir.",
+				"$",
+				"Listeyi$ ile aç,",
+				"büyüyü$ ile hazırla."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					]
+				],
+				"word_highlights2": [
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial5/magiclist_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_readyspell.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "Spell List"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				}
+			]
+		},
+		"tutorial5m_gamepad": {
+			"sign": [
+				"Ezberlenen büyüler büyü",
+				"listende görünür, çabuk",
+				"kullanmak için kısayol",
+				"çubuğuna konabilir.",
+				"$",
+				"Çantadayken listeyi$ ile",
+				"aç, büyüyü$ ile hazırla."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				],
+				"word_highlights2": [
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0
+					],
+					[
+						2
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial5/magiclist_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_readyspell.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuPageLeftAlt"
+				},
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				}
+			]
+		},
+		"tutorial5n": {
+			"sign": [
+				"Hazırladığın büyüyü",
+				"$ ile yap.",
+				"",
+				"Her büyü MP harcar,",
+				"miktarı büyüye bağlıdır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						0
+					],
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial5/cast_memorized.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Cast Spell"
+				}
+			]
+		},
+		"tutorial5o": {
+			"sign": [
+				"Çantandaki büyü kitabını",
+				"kuşanmak için$ tuşuna bas",
+				"ve [Kuşan] seçeneğini seç.",
+				"",
+				"Elindeki kitaptan büyüyü",
+				"$ ile yap."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						1,
+						2
+					],
+					[
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						1,
+						2
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Defend"
+				}
+			]
+		},
+		"tutorial5o_gamepad": {
+			"sign": [
+				"Çantandaki büyü kitabını",
+				"kuşanmak için$ tuşuna bas",
+				"ve [Kuşan] seçeneğini seç.",
+				"",
+				"Elindeki kitaptan büyüyü",
+				"$ ile yap."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						1,
+						2
+					],
+					[
+						0,
+						2,
+						3
+					],
+					[
+						1,
+						2,
+						3
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						1,
+						2
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Defend"
+				}
+			]
+		},
+		"tutorial5p": {
+			"sign": [
+				"$",
+				"Parşömenlerde özel",
+				"bir büyü bulunur ama",
+				"her biri yalnızca",
+				"bir kez kullanılır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0
+					],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial4/sign_scroll.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5q": {
+			"sign": [
+				"Bu parmaklığı yalnızca",
+				"kuşanılan kitaptan yapılan",
+				"bir büyü açar.",
+				"",
+				"$ $"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						2
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial5/open_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Defend"
+				},
+				{
+					"type": "image",
+					"value": "*#items/images/spells/opening.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5q_gamepad": {
+			"sign": [
+				"Bu parmaklığı yalnızca",
+				"kuşanılan kitaptan yapılan",
+				"bir büyü açar.",
+				"",
+				"$ $"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						2
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial5/open_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Defend"
+				},
+				{
+					"type": "image",
+					"value": "*#items/images/spells/opening.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5r": {
+			"sign": [
+				"Büyünden en iyi",
+				"biçimde yararlanmak için",
+				"çabuk düşünmelisin.",
+				"",
+				"Hazır olduğundan emin ol."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial5s": {
+			"sign": [
+				"Sınanmaya hazır olunca bu",
+				"büyülü geçidi$ ile",
+				"çalıştır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						2
+					],
+					[
+						0
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				}
+			]
+		},
+		"tutorial5t": {
+			"sign": [
+				"Büyücü şapkası INT",
+				"değerini artırabilir, bu da",
+				"büyü yeteneğini geliştirir.",
+				"$",
+				"Kutsanmış büyücü şapkası",
+				"INT değerini daha da artırır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						2
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						0
+					],
+					[
+						2,
+						3,
+						4
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_wizardhat.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5u": {
+			"sign": [
+				"Havada Süzülme",
+				"",
+				"$ ",
+				"",
+				"Maceracı sıvıların",
+				"ve çukurların üstünden",
+				"rahatça geçer."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						1
+					],
+					[
+						1
+					],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/levitation.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5v": {
+			"sign": [
+				"Şarj Parşömeni",
+				"$ ",
+				"Büyülü asalar",
+				"bu parşömenle",
+				"yeniden doldurulur."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_recharge.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5w": {
+			"sign": [
+				"Sürdürülen büyüler",
+				"yapıldıktan sonra açık",
+				"kalır, MP harcamayı sürdürür.",
+				"",
+				"$",
+				"",
+				"Kapatmak için aynı",
+				"büyüyü yeniden yap."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					]
+				],
+				"word_highlights2": [
+					[
+						0,
+						1
+					],
+					[
+						2
+					],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial5/sustained.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/light.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5x": {
+			"sign": [
+				"Uyku",
+				"",
+				"$ ",
+				"",
+				"Hedefi kısa bir uykuya",
+				"daldırır. Uyuyan hedef",
+				"hasar alırsa uyanır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						3
+					],
+					[],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial5/sleep.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/sleep.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5y": {
+			"sign": [
+				"$$",
+				"MP zamanla, yavaş yavaş",
+				"yenilenir (RGN).",
+				"Mana Yenileme İksiri",
+				"bulursan MP anında dolar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0
+					],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						1,
+						2,
+						3
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_restoremp.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#images/ui/CharSheet/HUD_CharSheet_REGEN_00.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5z": {
+			"sign": [
+				"Soğuk",
+				"",
+				"$ ",
+				"",
+				"Hedefe hasar verir",
+				"ve onu yavaşlatır"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						2
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial5/cold.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/cold.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5aa": {
+			"sign": [
+				"$ $ $",
+				"Büyücülük, Keramet ve",
+				"Mistisizm, büyü becerisinin",
+				"üç okuludur.",
+				"",
+				"Her birinin kendi",
+				"büyüleri ve",
+				"büyülü eşyaları vardır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0,
+						2
+					],
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_sorcery.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_thaumaturgy.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_mysticism.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial5ab": {
+			"sign": [
+				"$",
+				"Büyüyü yapınca becerin",
+				"gelişebilecekse, büyünün",
+				"yanında bir işaret çıkar.",
+				"",
+				"İlerlemek için becerini",
+				"zorlayan işaretli büyüleri",
+				"yap."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[
+						0
+					],
+					[
+						1,
+						2
+					],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial5/sign_spell_training.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		}
+	}
+}

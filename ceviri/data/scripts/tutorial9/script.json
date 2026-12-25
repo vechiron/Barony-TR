@@ -1,0 +1,2224 @@
+{
+	"version": 1,
+	"default_attributes": {
+		"font_color": {
+			"r": 239,
+			"g": 237,
+			"b": 235,
+			"a": 255
+		},
+		"font_outline_color": {
+			"r": 50,
+			"g": 29,
+			"b": 25,
+			"a": 255
+		},
+		"font_highlight_color": {
+			"r": 18,
+			"g": 196,
+			"b": 131,
+			"a": 255
+		},
+		"font_highlight2_color": {
+			"r": 64,
+			"g": 192,
+			"b": 255,
+			"a": 255
+		}
+	},
+	"script_entries": {
+		"tutorial9a": {
+			"sign": [
+				"Bu eşyaların hepsi",
+				"kırık ve işe yaramaz.",
+				"",
+				"$"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						2,
+						3
+					],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/recycle.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial9b": {
+			"sign": [
+				"$",
+				"Jirokopter, tamircinin",
+				"gezici yardımcısıdır.",
+				"Kurduktan sonra emirler",
+				"vererek ona türlü türlü",
+				"iş yaptırabilirsin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0
+					],
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/gyrobotdeploy.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_gyrobot.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial9c": {
+			"sign": [
+				"Sana verilen kukla robot",
+				"hasarlı.",
+				"",
+				"Bu tuzaktan sağ çıkmak",
+				"için onu onar.",
+				"Kırıldıysa tamirat",
+				"menüsünden yenisini",
+				"[Yap] seçeneğiyle yap."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight2_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0
+					]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0
+					],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9d": {
+			"sign": [
+				"Tamir takımı onarım",
+				"için de kullanılır.",
+				"",
+				"Makineleri ve takımın",
+				"kendisini çalışır durumda",
+				"tutmak için bu şarttır.",
+				"Takımın kırılırsa",
+				"bir daha bulamayabilirsin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					]
+				],
+				"word_highlights2": [
+					[
+						2
+					],
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						3
+					],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9e": {
+			"sign": [
+				"UYARI:",
+				"Kapana kısıldın.",
+				"",
+				"Şalter parmaklığı açar",
+				"ama üstüne seni ezecek",
+				"bir kaya da salar.",
+				"",
+				"İlerlemek için tamirci",
+				"tuzaklarını kullanmalısın."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[
+						1,
+						2,
+						3
+					],
+					[
+						0,
+						1,
+						3
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						2
+					],
+					[
+						0,
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/boulder_block.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial9f": {
+			"sign": [
+				"Bunun gibi tamirci",
+				"tuzakları yere, duvara,",
+				"kapıya, hatta sandığa",
+				"fırlatılabilir.",
+				"",
+				"Maymuncukla ayarlanmadıkça",
+				"kurulan tuzaklar",
+				"müttefiklere çalışmaz."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1
+					],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/firetrap.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial9g": {
+			"sign": [
+				"Tamir takımını kullanıp",
+				"tamirat menüsünü aç,",
+				"Onar sekmesini seç, sonra",
+				"geliştirilecek eşyaları seç.",
+				"",
+				"Makinelerini onarılmış",
+				"ve geliştirilmiş tut."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[],
+					[
+						1
+					],
+					[
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9h": {
+			"sign": [
+				"Tamircilikteki stratejin",
+				"ve becerikliliğin",
+				"şimdi sınanacak.",
+				"",
+				"Hazır olduğundan emin ol."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						1
+					],
+					[
+						1
+					],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9i": {
+			"sign": [
+				"Aynı anda kaç makine",
+				"kurabileceğin tamircilik",
+				"becerine bağlıdır.",
+				"",
+				"İyi seç ve makine",
+				"yoldaşlarını gözden",
+				"kaçırma."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[
+						2,
+						3
+					],
+					[
+						1
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[
+						1
+					],
+					[
+						0
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9is": {
+			"sign": [
+				"Çantandaki eşyaları tamirat",
+				"menüsünden sökebilirsin.",
+				"",
+				"Takımın üstünde$ tuşuna",
+				"bas, [Tamirat] seçeneğini",
+				"seç. [Sök] sekmesinde",
+				"hurdaya çevireceğin",
+				"eşyaları seç."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						2
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/salvage.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuRightClick"
+				}
+			]
+		},
+		"tutorial9is_gamepad": {
+			"sign": [
+				"Çantandaki eşyaları tamirat",
+				"menüsünden sökebilirsin.",
+				"",
+				"Takımın üstünde$ tuşuna",
+				"bas, [Tamirat] seçeneğini",
+				"seç. [Sök] sekmesinde",
+				"hurdaya çevireceğin",
+				"eşyaları seç."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						2
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/salvage.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "MenuConfirm"
+				}
+			]
+		},
+		"tutorial9j": {
+			"sign": [
+				"Yapacağın eşyaları tamirat",
+				"menüsünün Yap sekmesinden",
+				"seç. Hurda bedelini görmek",
+				"için eşyanın üstüne gel.",
+				"",
+				"Yaptığın eşyaları kullanarak",
+				"bir sağ kalma sınavı",
+				"vereceksin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0
+					],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9k": {
+			"sign": [
+				"Tamir takımı kuşanılıyken$",
+				"basılı tutarsan anında",
+				"sökme açılır.",
+				"",
+				"O sırada$ ile aldığın",
+				"eşyalar işe yarar",
+				"hurdaya dönüşür."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0
+					],
+					[],
+					[
+						2
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/autoscrap.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Defend"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				}
+			]
+		},
+		"tutorial9l": {
+			"sign": [
+				"Tamir takımı kuşanılıyken",
+				"tamirat menüsünü çabucak",
+				"açmak için$ basılıyken$",
+				"tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						2
+					],
+					[
+						0
+					]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/repair_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Defend"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				}
+			]
+		},
+		"tutorial9l_gamepad": {
+			"sign": [
+				"Tamir takımı kuşanılıyken",
+				"tamirat menüsünü çabucak",
+				"açmak için$ basılıyken$",
+				"tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						2
+					],
+					[
+						0
+					]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/repair_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Defend"
+				},
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				}
+			]
+		},
+		"tutorial9m": {
+			"sign": [
+				"İşte karşında!",
+				"$",
+				"Tamir takımı ile makineler,",
+				"tuzaklar ve işe yarar",
+				"eşyalar yapabilirsin; yeter ki",
+				"becerin ve hurdan yetsin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[
+						2
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_tinkerkit.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial9n": {
+			"sign": [
+				"Tamircinin makineleri ve",
+				"tuzakları dövüşte hasar",
+				"görebilir. Kırılmadıysa",
+				"onarılıp yeniden kullanılır.",
+				"",
+				"Kırık döküğün bile",
+				"tamirci için değeri",
+				"olabilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						2
+					],
+					[
+						0
+					],
+					[
+						0,
+						1,
+						2
+					],
+					[],
+					[],
+					[
+						2
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9o": {
+			"sign": [
+				"Nöbetçiler dayanıksızdır,",
+				"düşmanlar onları çabucak",
+				"yok edebilir.",
+				"",
+				"Başka araçlarla düşmanı",
+				"uzakta tutarsan nöbetçiler",
+				"rahatça ateş eder."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						1
+					],
+					[
+						0
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[
+						0,
+						1,
+						2
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9p": {
+			"sign": [
+				"$",
+				"Kukla Robotlar sağlamdır,",
+				"düşmanı kendileriyle",
+				"oyalamakta iyidir.",
+				"",
+				"Unutma, onların",
+				"içinden ateş edemezsin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						1,
+						2
+					]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/dummybot.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_dummy.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial9q": {
+			"sign": [
+				"Kilitli bir sandığı",
+				"maymuncukla açınca",
+				"biraz hurda çıkar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/chest_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial9q_gamepad": {
+			"sign": [
+				"Kilitli bir sandığı",
+				"maymuncukla açınca",
+				"biraz hurda çıkar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						1
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/chest_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial9r": {
+			"sign": [
+				"Meşaleler sürekli bir",
+				"metal hurda kaynağı",
+				"olabilir.",
+				"",
+				"Durmadan eşya sökmek",
+				"tamircilik becerini",
+				"biraz geliştirebilir.",
+				"",
+				"$"
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/torcher.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#images/ui/SkillSheet/Icons/Tinkering02_32.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial9re": {
+			"sign": [
+				"Becerikli tamirciler",
+				"eşya sökerken bazen",
+				"fazladan hurda kazanır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9s": {
+			"sign": [
+				"$",
+				"Menzilli ya da fırlatılan",
+				"silahın yok. Ama bir nöbetçi",
+				"senin yerine düşmanla",
+				"dövüşebilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/sentry.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_sentry.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial9t": {
+			"sign": [
+				"$",
+				"Ayı kapanları yere$ ile",
+				"kurulur. Üstüne basan",
+				"düşman yerinden kıpırdayamaz",
+				"ve bir süre kolay hedef",
+				"olur."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						3
+					],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[
+						3,
+						4
+					],
+					[
+						0
+					]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_beartrap.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				}
+			]
+		},
+		"tutorial9u": {
+			"sign": [
+				"Bu kapı kilitli.",
+				"",
+				"$ ",
+				"Kilitli kapı ve sandıklar",
+				"kırılabilir ama tamircilikte",
+				"iyiysen maymuncukla açmak",
+				"genellikle daha çabuktur."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[
+						2
+					],
+					[
+						1,
+						2
+					],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/lockpick.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/spells/locking.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial9v": {
+			"sign": [
+				"$  $",
+				"",
+				"Sökülen eşyadan metal hurda",
+				"ve büyülü hurda çıkar.",
+				"",
+				"Büyülü hurda daha az",
+				"bulunur ve daha karmaşık",
+				"işlere gerekir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#items/images/metal_scrap.png",
+					"sizex": 32,
+					"sizey": 32
+				},
+				{
+					"type": "image",
+					"value": "*#items/images/magic_scrap.png",
+					"sizex": 32,
+					"sizey": 32
+				}
+			]
+		},
+		"tutorial9w": {
+			"sign": [
+				"$",
+				"Makinelere$ ile emir",
+				"ver. Yeniden kullanmak",
+				"için kapat, topla ve",
+				"yanında götür."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0
+					],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/deactivate_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_deactivate.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				}
+			]
+		},
+		"tutorial9w_gamepad": {
+			"sign": [
+				"$",
+				"Makinelere$ ile emir",
+				"ver. Yeniden kullanmak",
+				"için kapat, topla ve",
+				"yanında götür."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0
+					],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/deactivate_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_deactivate.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				}
+			]
+		},
+		"tutorial9x": {
+			"sign": [
+				"$",
+				"Gürültü yapıcı, tamircilerin",
+				"yaptığı basit ama işe yarar",
+				"bir düzenektir. Canavarları",
+				"istediğin yere çekmek",
+				"için kullan."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				]
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_noisemaker.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial9y": {
+			"sign": [
+				"Tamircinin makine ve",
+				"tuzaklarının çoğu",
+				"silah gibi kuşanılır.",
+				"",
+				"Önüne kurmak için",
+				"$ tuşuna bas."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						2
+					],
+					[],
+					[
+						1
+					],
+					[
+						1,
+						2
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/deploy.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "input_glyph",
+					"value": "Attack"
+				}
+			]
+		},
+		"tutorial9z": {
+			"sign": [
+				"Bu parmaklığın ardında,",
+				"elindekilerle dövüşemeyeceğin",
+				"bir trol var.",
+				"",
+				"Yanından geçmek için",
+				"elinden geleni kullan.",
+				"Arana mesafe koymayı",
+				"unutma."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						1
+					],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/noisemaker.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial9ab": {
+			"sign": [
+				"Bu şalter tam olarak",
+				"çalışması için sonuna",
+				"kadar kurulmalıdır.",
+				"",
+				"Bir süre sonra",
+				"kendiliğinden kapanır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/timedlever.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial9ac": {
+			"sign": [
+				"Topladığın makine ve",
+				"tuzaklarla düşmana karşı",
+				"kendini savunabilirsin.",
+				"",
+				"Onları oyala ve",
+				"ölüme sürükle."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[
+						0,
+						1
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9ace": {
+			"sign": [
+				"$",
+				"Yardımına artık gerek",
+				"kalmadıysa jirokopterine",
+				"[Dön ve in] emrini ver."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/land.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_land.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial9ad": {
+			"sign": [
+				"İlerleyebilmen için",
+				"buradaki hücrelerde duran",
+				"yaşayan ölüleri",
+				"öldürmelisin.",
+				"",
+				"Hazır olunca",
+				"şalteri çek."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						0
+					],
+					[],
+					[
+						0
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9ae": {
+			"sign": [
+				"Nöbetçiler çevreyi rastgele",
+				"tarayıp düşman arar.",
+				"$",
+				"[Şuraya bak] emrini ver,",
+				"bakacağı yönü$ ile göster."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/lookat_mk.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_lookat.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				}
+			]
+		},
+		"tutorial9ae_gamepad": {
+			"sign": [
+				"Nöbetçiler çevreyi rastgele",
+				"tarayıp düşman arar.",
+				"$",
+				"[Şuraya bak] emrini ver,",
+				"bakacağı yönü$ ile göster."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/lookat_gamepad.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_lookat.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "input_glyph",
+					"value": "Use"
+				}
+			]
+		},
+		"tutorial9af": {
+			"sign": [
+				"$ $ $",
+				"Jirokopterin [Etkileşime gir]",
+				"emriyle eşya toplar.",
+				"",
+				"[Şuraya git] ile yakınına",
+				"çağır, [Eşyayı bırak] ile",
+				"uzanabileceğin yere bıraktır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[
+						1,
+						2
+					],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[
+						2
+					],
+					[],
+					[],
+					[],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_half_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/retrieve.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": [
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_interact.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_move.png",
+					"sizex": 0,
+					"sizey": 0
+				},
+				{
+					"type": "image",
+					"value": "*#data/scripts/tutorial9/sign_drop.png",
+					"sizex": 0,
+					"sizey": 0
+				}
+			]
+		},
+		"tutorial9ag": {
+			"sign": [
+				"Gelişmiş jirokopterler",
+				"eşyayı bırak emriyle",
+				"tuzak kurabilir.",
+				"",
+				"Şalterleri de çalıştırır,",
+				"kurulu tuzakları da",
+				"kurcalarlar."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[],
+					[],
+					[
+						0
+					]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9ah": {
+			"sign": [
+				"Kurulu jirokopterler dost",
+				"makineleri tanır, geride",
+				"kalanı sonraki kata taşır.",
+				"",
+				"Düşmanlar jirokopterlere",
+				"aldırmaz ama bazı tuzaklar",
+				"onları yok edebilir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						2,
+						3
+					],
+					[
+						1,
+						2
+					]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[],
+					[],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9ai": {
+			"sign": [
+				"UYARI:",
+				"",
+				"Kurulu makineler bu",
+				"geçitten peşinden gelmez.",
+				"Götüreceklerini önce",
+				"topla. Buradan geri",
+				"dönemezsin."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[
+						0
+					],
+					[],
+					[],
+					[],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[],
+					[],
+					[],
+					[],
+					[],
+					[
+						0
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9aj": {
+			"sign": [
+				"Platformun ucundaki şalteri",
+				"çekersen canavarlar",
+				"saldırmaya başlar. Tamircilik",
+				"bilginle saldırıdan sağ",
+				"çıkarsan parmaklık açılır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						0,
+						1
+					],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						2
+					],
+					[
+						0
+					],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0
+					]
+				],
+				"video": {
+					"background_img": "data/scripts/video_frame_noalpha.png",
+					"background_border": 8,
+					"path": "data/scripts/tutorial9/necrotron.ogv",
+					"x": 0,
+					"y": 0,
+					"w": 0,
+					"h": 0
+				}
+			},
+			"variables": []
+		},
+		"tutorial9ajz": {
+			"sign": [
+				"UYARI:",
+				"Nöbetçiler gördüğü düşmana,",
+				"müttefiklerin arada kalsa",
+				"bile ateş eder.",
+				"",
+				"Kukla robotları ve kendini",
+				"buna göre yerleştir."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"font_highlight_color": {
+					"r": 255,
+					"g": 64,
+					"b": 64,
+					"a": 255
+				},
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights": [
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[
+						0
+					],
+					[],
+					[],
+					[]
+				],
+				"word_highlights2": [
+					[
+						0
+					],
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[],
+					[
+						0,
+						1
+					],
+					[]
+				]
+			},
+			"variables": []
+		},
+		"tutorial9ak": {
+			"sign": [
+				"Tamirciliğe ağırlık veren",
+				"maceracılar zindanlarda",
+				"birçok stratejik üstünlük",
+				"kazanır."
+			],
+			"attributes": {
+				"font": "fonts/pixelmix.ttf#16#2",
+				"horizontal_justify": "center",
+				"vertical_justify": "center",
+				"line_padding": 0,
+				"top_padding": 0,
+				"inline_img_adjust_x": 0,
+				"word_highlights2": [
+					[],
+					[],
+					[
+						1,
+						2
+					],
+					[]
+				]
+			},
+			"variables": []
+		}
+	}
+}

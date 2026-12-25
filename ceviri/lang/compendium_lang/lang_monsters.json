@@ -1,0 +1,1180 @@
+{
+    "algernon": {
+        "blurb": [
+            "Yiyecek kıt olduğu için zindanda",
+            "sıçanların işi zordur. Ama bazen bol bir",
+            "yiyecek bulunur ve sayıları birden artar.",
+            "",
+            "Böyle zamanlarda çok akıllı bir",
+            "sıçan çıkar, ötekilerin kralı olur."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Zümrüt",
+            "- Et, Peynir"
+        ]
+    },
+    "artemisia": {
+        "blurb": [
+            "Öteki Ebedîlere ihanet ettiği için",
+            "Yeraltı Dünyası'na sürülen",
+            "ARTEMISIA, hayalet güçleriyle",
+            "eskisinden de kurnaz bir avcı oldu.",
+            "Büyülü yayını elinden ölüm bile alamadı."
+        ],
+        "abilities": [
+            "- Başkasının Kılığına Girme",
+            "- Havada Süzülme",
+            "- Işınlanma",
+            "- Boyun Eğmez"
+        ],
+        "inventory": [
+            "- Khryselakatos",
+            "- Gümüş Ok Sadağı",
+            "- Ürkütücü Maske"
+        ]
+    },
+    "automaton": {
+        "blurb": [
+            "Büyücüler Loncası'nın yaptığı",
+            "OTOMATON, hizmet etsin diye büyü",
+            "ve teknolojiyle hayat bulmuştur.",
+            "",
+            "Bugüne dek yalnızca emir alınca",
+            "saldırganlaştığı görüldü."
+        ],
+        "abilities": [
+            "- Sökme",
+            "- Kendini Yok Etme"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "baratheon": {
+        "blurb": [
+            "Öfkeden doğan bu karanlık ruh, büyük",
+            "amaçları olanların peşine düşer.",
+            "",
+            "BARATHEON kendi geleceğini umursamaz;",
+            "yalnızca kahramanları yüce",
+            "yazgılarından alıkoymak için vardır."
+        ],
+        "abilities": [
+            "- Başkasının Kılığına Girme",
+            "- Havada Süzülme",
+            "- Işınlanma",
+            "- Boyun Eğmez"
+        ],
+        "inventory": [
+            "- Hayalet Maskesi",
+            "- Ürkütücü Maske"
+        ]
+    },
+    "bat": {
+        "blurb": [
+            "Hamlet madenlerini son zamanlarda",
+            "kan emen yabani yarasalar bastı.",
+            "YARASALAR küçüktür, durmadan",
+            "kanat çırpar; en usta maceracı bile",
+            "onları zor vurur. Saldırılarının",
+            "yarıdan fazlası boşa gidecektir!"
+        ],
+        "abilities": [
+            "- Havada Süzülme",
+            "- Sıyrılma",
+            "- Kanatan Saldırılar",
+            "- Boyun Eğmez"
+        ],
+        "inventory": []
+    },
+    "bram kindly": {
+        "blurb": [
+            "Avcılar Loncası'nın gizemli ustası BRAM",
+            "KINDLY, çoğalan yaşayan ölüleri",
+            "araştırırken ortadan kayboldu derler.",
+            "",
+            "Görünen o ki aradığını tam olarak bulmuş."
+        ],
+        "abilities": [
+            "- Ruh Emme",
+            "- Vampir Aurası",
+            "- Boyun Eğmez"
+        ],
+        "inventory": [
+            "- Tayf Cübbesi",
+            "- Kan Akıtma Asası",
+            "- Vampir Cepkeni"
+        ]
+    },
+    "bram succubi": {
+        "blurb": [
+            "Çok güçlü varlıkların peşine takılan eksik",
+            "olmaz. Verona, Aleera ve Marishka da",
+            "güçlü bir vampire bağlandı.",
+            "",
+            "O da onlara kasvetli kalesinde",
+            "vampir büyülerini seve seve öğretti."
+        ],
+        "abilities": [
+            "- Canavar Cezbetme",
+            "- Işınlanma"
+        ],
+        "inventory": [
+            "- Kan Akıtma Kitabı",
+            "- Canavar Cezbetme Asası",
+            "- Balo Maskesi"
+        ]
+    },
+    "bubbles": {
+        "blurb": [
+            "BUBBLES'ın elinden kurtulanlar, onun",
+            "yengeç falan olmadığını, yengeç kılığına",
+            "girmiş şeytani bir ruh olduğunu söyler.",
+            "",
+            "Kurbanlarından topladığı",
+            "hazineyi yanında taşır."
+        ],
+        "abilities": [
+            "- Zehirli Saldırılar",
+            "- Ağ Püskürtme"
+        ],
+        "inventory": [
+            "- Dyrnwyn",
+            "- Görünmezlik Yüzüğü"
+        ]
+    },
+    "bugbear": {
+        "blurb": [
+            "Bu aptal zorbalar yüzeydeki insanlara",
+            "karşı büyük bir savaş düzenleyemez ama",
+            "yağma çeteleri kurup köyleri ele geçirirler.",
+            "UMACILAR çoğu zaman",
+            "yıkıntılarda yaşar; geçenlerde",
+            "Hamlet'in altında kamp kurdular."
+        ],
+        "abilities": [
+            "- Yana Kaçma",
+            "- Kalkan Darbesi"
+        ],
+        "inventory": [
+            "- Çelik Kılıç/Balta",
+            "- Ağır Arbalet",
+            "- Skutum"
+        ]
+    },
+    "cockatrice": {
+        "blurb": [
+            "Uzun süre soyu tükendi sanılan",
+            "KOKATRİS, güçlü bir uçan canavardır.",
+            "",
+            "Nefesiyle felç ettiği avın işini jilet gibi",
+            "pençeleriyle çabucak bitirir.",
+            "Tüylerinin büyülü olduğu düşünülür."
+        ],
+        "abilities": [
+            "- Taş Kan",
+            "- Havada Süzülme",
+            "- Çifte Vuruş"
+        ],
+        "inventory": [
+            "- Efsunlu Tüy",
+            "- Taş Kan Kitabı",
+            "- Değerli Taşlar",
+            "- İksirler"
+        ]
+    },
+    "coral grimes": {
+        "blurb": [
+            "Gulyabani avcısı CORAL GRIMES ve çetesi",
+            "büyük ün kazandı. Ama zangoçlar uyarır:",
+            "Ölüler, yaşarken neye düşkünse öyle kalır.",
+            "",
+            "GRIMES'ın çetesi can verince herkes",
+            "onun mezarında kalması için dua etti."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Ödül Avcısı Şapkası",
+            "- Yakut",
+            "- Et"
+        ]
+    },
+    "crab": {
+        "blurb": [
+            "Zindanın dev YENGEÇLERİ sabırlı avcılardır.",
+            "",
+            "Yavaş çalışan bedenleri ve zehirli",
+            "kıskaçları, pusuya yatıp avı",
+            "beklemek, sonra da onu parçalayıp",
+            "yemek için biçilmiş kaftandır."
+        ],
+        "abilities": [
+            "- Zehirli Saldırılar",
+            "- Ağ Püskürtme"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "crystalgolem": {
+        "blurb": [
+            "Otomatonun ağabeyi sayılan",
+            "KRİSTAL GOLEM, büyülü maddenin ve",
+            "iradenin fazlasından doğmuştur.",
+            "",
+            "Kollarını kaldırdığında başka",
+            "bir yerde olmakta fayda var."
+        ],
+        "abilities": [
+            "- Güçlü Vuruş"
+        ],
+        "inventory": [
+            "- Kristal ekipman",
+            "- Değerli Taşlar"
+        ]
+    },
+    "demon": {
+        "blurb": [
+            "İlkel şiddetin beden bulmuş hâli",
+            "denen İBLİSLER, en büyük kötülük",
+            "kaynaklarının yakınında görülür.",
+            "",
+            "Düşmanı pençeleriyle parçalar ya da",
+            "önce cehennem ateşinde kızartırlar."
+        ],
+        "abilities": [
+            "- Ateş Topu"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "deudebreau": {
+        "blurb": [
+            "İblisler iğrençtir ama aralarında",
+            "yükselenler onlardan da iğrençtir.",
+            "",
+            "Kötücül bir kardeşliğin kurucusu",
+            "olan DEU DE'BREAU, yaltakçı iblislerden",
+            "oluşan maiyeti olmadan gezmez."
+        ],
+        "abilities": [
+            "- Ateş Topu"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "devil": {
+        "blurb": [
+            "Şeytan BAPHOMET, kulları, büyüsü",
+            "ve kükürdüyle çevresindeki",
+            "cehennemlere hükmeder.",
+            "",
+            "Davetsiz gelenlerin emellerine",
+            "engel olmasına izin vermez."
+        ],
+        "abilities": [
+            "- Ateş Topu Yağmuru",
+            "- Cehennem Yaratığı Çağırma",
+            "- Gölge Çağırma",
+            "- Kaya Yağmuru",
+            "- Boyun Eğmez",
+            "- Telepati",
+            "- Lav Geçidi"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "dummybot": {
+        "blurb": [
+            "KUKLA ROBOT olağanüstü dayanıklıdır. İyi",
+            "bakılırsa bu kalkanlı yoldaşların, sen işine",
+            "bakarken güçlü birer koruyucu olur!"
+        ],
+        "abilities": [
+            "- Kışkırtma"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "enslaved ghoul": {
+        "blurb": [
+            "Ölürken KÖLE olanlar, efendilerine",
+            "duydukları nefretle beslenen",
+            "doğaüstü bir açlık çeker.",
+            "",
+            "Yaşayanları yedikçe güçlenir,",
+            "vahşi bir hızla koşarlar."
+        ],
+        "abilities": [
+            "- Vampir Aurası"
+        ],
+        "inventory": [
+            "- Et",
+            "- Çeşitli aletler",
+            "- Kutsanmış Su"
+        ]
+    },
+    "funny bones": {
+        "blurb": [
+            "Madenin güvenliği ve kölelerin hizaya",
+            "sokulması, çok zalim bir paralı asker",
+            "yüzbaşısından sorulurdu.",
+            "",
+            "İyi donanımı ve asık suratıyla",
+            "kendine alaycı bir lakap kazandı."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Parashu",
+            "- Koruma Pelerini",
+            "- Göz Bandı",
+            "- Deri, Tahta, Demir kalkan/",
+            "    miğfer"
+        ]
+    },
+    "gharbad": {
+        "blurb": [
+            "Bir keçi adamın postu gümüşe dönecek",
+            "kadar yaşadığı pek görülmez. Gümüş postla",
+            "doğanı da neredeyse o kadar nadirdir.",
+            "",
+            "Postunu hak etsin etmesin, bu şanslıların",
+            "peşine sadık yoldaşlar takılır."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Demir, Çelik, Kristal zırh",
+            "- Çelik, Kristal Balta/Topuz",
+            "- Kristal Şuriken",
+            "- Çelik Çakram",
+            "- İyileştirme İksiri",
+            "- İçki Şişesi"
+        ]
+    },
+    "ghost": {
+        "blurb": [
+            "Hamlet'in laneti, birbirine bağlı bir maceracı",
+            "grubunu öldükten sonra da ruhen bir",
+            "arada tutar; hem de sözün tam anlamıyla.",
+            "",
+            "Israr edilirse çevredeki ölüm büyüsü",
+            "bir bedeni yeniden var edebilir."
+        ],
+        "abilities": [
+            "- Gizlenme",
+            "- İtme",
+            "- Musallat Olma",
+            "- Ürpertme",
+            "- Seslenme",
+            "- Havada Süzülme"
+        ],
+        "inventory": []
+    },
+    "ghoul": {
+        "blurb": [
+            "Yaşayanlardan nefret eden GULYABANİLER,",
+            "huzurları bozulunca saldırır.",
+            "",
+            "Bir ölüyü GULYABANİ yapanın ne olduğu",
+            "bilinmez; bunu özel gömme törenleriyle",
+            "önlemeye çalışanlar vardır."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Et",
+            "- Çeşitli aletler",
+            "- Kutsanmış Su"
+        ]
+    },
+    "gnome": {
+        "blurb": [
+            "GNOMLAR yaramazlıklarıyla tanınır",
+            "ama servet uğruna kazmaya bağımlı",
+            "olanlar için artık umut yoktur.",
+            "",
+            "Bir gnomun yiyeceğine ve",
+            "servetine göz diken dikkatli olmalı."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Kazma",
+            "- Yıldırım Asası",
+            "- Balık",
+            "- Pipo",
+            "- Fener",
+            "- Değerli Taşlar",
+            "- Efsunlu Tüy"
+        ]
+    },
+    "gnome thief": {
+        "blurb": [
+            "Altına bağımlı gnomlar kazacak altın",
+            "bulamayınca örgütlenip altın avına çıkar.",
+            "",
+            "Tuzağı da silahı da ölümcül bir ustalıkla",
+            "kullanan pusucu GNOM HIRSIZLARDAN sakın."
+        ],
+        "abilities": [
+            "- Tuzak Kurma"
+        ],
+        "inventory": [
+            "- Çelik Kılıç/Topuz",
+            "- Kısa Yay/Arbalet ve Sadak",
+            "- Okçu Şapkası (Hırsız Lideri)",
+            "- Fısıltı Kukuletası",
+            "- Bandana",
+            "- Haydut Maskesi",
+            "- Ağız Bıçağı",
+            "- Ayı Kapanı/Tamirci Tuzağı",
+            "- Efsunlu Tüy"
+        ]
+    },
+    "goatman": {
+        "blurb": [
+            "Komşu dağlardan gelen bir kabile halkı olan",
+            "KEÇİ ADAMLAR dayanıklı ama kalın kafalıdır.",
+            "Bütün kültürleri içki çevresinde",
+            "döner. Yine de karınları doyunca",
+            "birçok işin üstesinden gelebilirler."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Demir, Çelik, Kristal zırh",
+            "- Çelik, Kristal Balta/Topuz",
+            "- Çeşitli asalar",
+            "- Fener, Kristal Parça",
+            "- Ayna Kalkan",
+            "- Çelik Çakram",
+            "- İyileştirme İksiri",
+            "- İçki Şişesi"
+        ]
+    },
+    "goblin": {
+        "blurb": [
+            "Zindandaki GOBLİNLER insana benzer",
+            "ama acımasız, vahşi koşullarda yaşar.",
+            "",
+            "Çok beceriklidirler. Ne var ki akılları",
+            "körelmiş, çoğu insanları",
+            "yağmalamadan geçinemez olmuştur."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Bronz, Demir Topuz/Balta",
+            "- Kısa Yay ve Sadak",
+            "- Ateş Asası",
+            "- Büyü Yansıtma Pelerini",
+            "- Tatlı Ot Dalı",
+            "- Deri, Bronz zırh",
+            "- Pelerin",
+            "- Hayvan Şapkaları",
+            "- Büyücü Başlığı"
+        ]
+    },
+    "gyrobot": {
+        "blurb": [
+            "Havada uçan JİROKOPTER çoğu",
+            "tehlikeden kaçar ama bazıları",
+            "kaçılamayacak kadar büyüktür.",
+            "Meraklı JİROKOPTERLER istemeden",
+            "bir tuzağı çalıştırıp bozulabilir."
+        ],
+        "abilities": [
+            "- Havada Süzülme",
+            "- Sezme",
+            "- Işık"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "human": {
+        "blurb": [
+            "Hamlet halkı bir zamanlar",
+            "birçok ülkeden gelir, barış içinde",
+            "birlikte çalışıp ticaret yapardı.",
+            "",
+            "İNSANLAR kendilerini verdikleri",
+            "her işte ustalaşabilir."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Yakın dövüş ve menzilli silahlar",
+            "- Deri, Bronz, Demir, Çelik",
+            "zırh"
+        ]
+    },
+    "imp": {
+        "blurb": [
+            "Korkunç birer baş belası olan CİNLER,",
+            "nereye acı verebileceklerse oraya gider.",
+            "",
+            "Kanatları ve büyüleri sayesinde, çoğu",
+            "zaman erişilmeyecek yerden, durmadan",
+            "kıkırdayarak düşmanı perişan ederler."
+        ],
+        "abilities": [
+            "- Ateş Topu",
+            "- Havada Süzülme"
+        ],
+        "inventory": [
+            "- Çeşitli büyü kitapları"
+        ]
+    },
+    "incubus": {
+        "blurb": [
+            "Kibir lanetinin beden bulmuş",
+            "hâli olan INCUBUS, başkalarına",
+            "hükmetmeyi kafaya takmıştır.",
+            "",
+            "Büyüyle, silahla kurbanıyla oynar; bazıları",
+            "ise kötülük yolunda doğrudan saldırır."
+        ],
+        "abilities": [
+            "- Işınlanma",
+            "- Silah Çalma"
+        ],
+        "inventory": [
+            "- Soğuk Asası",
+            "- Arbalet",
+            "- Çelik, Kristal kargılar",
+            "- İçki Şişesi",
+            "- Şaşkınlık İksiri",
+            "- Balo Maskesi",
+            "- Ayna Kalkan"
+        ]
+    },
+    "insectoid": {
+        "blurb": [
+            "Uzak diyarlarda dolaşan ve ele geçmeyen",
+            "böcek halkı hakkında pek az şey bilinir.",
+            "",
+            "Becerileri ve gizemli bedenleri",
+            "savaşta onlara üstünlük sağlar,",
+            "birçok insanın yüreğine korku salar."
+        ],
+        "abilities": [
+            "- Asit Püskürtme"
+        ],
+        "inventory": [
+            "- Demir, Çelik, Kristal zırh",
+            "- Çelik, Kristal Kılıç/Kargı",
+            "- Kısa Yay/Uzun Yay/Makaralı",
+            "    Yay",
+            "- Arbalet",
+            "- Demir Hançer"
+        ]
+    },
+    "kobold": {
+        "blurb": [
+            "Ufak tefek, pullu KOBOLDLAR bölgenin",
+            "azılı tarikatçıları ve haydutlarıdır.",
+            "",
+            "Büyüye doğuştan dirençlidirler;",
+            "Büyücüler Loncası'nın başına",
+            "uzun zamandır derttirler."
+        ],
+        "abilities": [
+            "- Yavaşlatma"
+        ],
+        "inventory": [
+            "- Demir, Çelik yakın dövüş ve",
+            "    menzilli silahları",
+            "- Efsunlu Tüy",
+            "- Konserve Açacağı",
+            "- Havlu"
+        ]
+    },
+    "lich": {
+        "blurb": [
+            "Etinin ölümüyle bedeni kapkara kesilen",
+            "BARON HERX, muazzam bir büyü gücü",
+            "ve Cehennem'le karanlık bir bağ taşır.",
+            "",
+            "Onunla göğüs göğüse gelecek",
+            "olan, büyülerine iyi hazırlanmalı."
+        ],
+        "abilities": [
+            "- Yıldırım Yaylımı",
+            "- Cehennem Yaratığı Çağırma",
+            "- Karanlığa Hükmetme",
+            "- Havada Süzülme",
+            "- Boyun Eğmez",
+            "- Atılma"
+        ],
+        "inventory": [
+            "- Mor Mistik Küre",
+            "- Altın"
+        ]
+    },
+    "lichfire": {
+        "blurb": [
+            "ORPHEUS büyüsünü tutkusuyla",
+            "besler, sorunlarının üstesinden",
+            "yüz yüze gelmeyi sever.",
+            "",
+            "Büyük, güçlü büyüleri ve gözdağı",
+            "sayesinde işi çabuk bitirir."
+        ],
+        "abilities": [
+            "- Ateş Topu",
+            "- Telepati",
+            "- Havada Süzülme",
+            "- Boyun Eğmez",
+            "- Ateş Fırtınası Çağırma",
+            "- Işınlanma",
+            "- Kan Alanı"
+        ],
+        "inventory": [
+            "- Kristal Kılıç",
+            "- Altın Maske"
+        ]
+    },
+    "lichice": {
+        "blurb": [
+            "ERUDYCE, olayları kendi lehine",
+            "çevirmek için doğru büyüyü tam",
+            "yerinde, acımadan kullanır.",
+            "",
+            "Karşı karşıya gelmeyi başkalarına",
+            "bırakır, kendisi perde arkasından yönetir."
+        ],
+        "abilities": [
+            "- Soğuk",
+            "- Havada Süzülme",
+            "- Telepati",
+            "- Boyun Eğmez",
+            "- Büyü Mermisi Yaylımı",
+            "- Kan Alanı",
+            "- Işınlanma",
+            "- Otomatonlara Hükmetme"
+        ],
+        "inventory": [
+            "- Soğuk Asası",
+            "- Büyücü Başlığı"
+        ]
+    },
+    "lilith": {
+        "blurb": [
+            "Bu ad efsanede ilk succubus'a",
+            "verilmiştir. Succubus'lara önderlik edip",
+            "esin verenler de bazen bu unvanı alır.",
+            "",
+            "Etkisine kapılma; düşmanlarının",
+            "saf değiştirdiği bilinir."
+        ],
+        "abilities": [
+            "- Canavar Cezbetme",
+            "- Işınlanma"
+        ],
+        "inventory": [
+            "- Canavar Cezbetme Asası",
+            "- Gül"
+        ]
+    },
+    "mimic": {
+        "blurb": [
+            "TAKLİTÇİNİN aslı pek bilinmez ama her zaman",
+            "hazine sandığına benzemediği sanılıyor.",
+            "",
+            "Araştırmacıları notlarıyla birlikte",
+            "yediği için daha fazlası öğrenilemedi."
+        ],
+        "abilities": [
+            "- Eşya Yutma",
+            "- Boyun Eğmez"
+        ],
+        "inventory": [
+            "- Sandığın içindekiler",
+            "- Altın"
+        ]
+    },
+    "minotaur": {
+        "blurb": [
+            "Nereden geldiği bilinmeyen, dev ve",
+            "efsanevi bir canavar olan MİNOTOR",
+            "zindan duvarlarını yıkıp geçer;",
+            "efsunlu olduğu için havada süzülür.",
+            "Efendisinin düşmanlarını",
+            "acımasızca kovalar."
+        ],
+        "abilities": [
+            "- Havada Süzülme",
+            "- Engel Yıkma",
+            "- Telepati",
+            "- Boyun Eğmez"
+        ],
+        "inventory": [
+            "- Pahalı değerli taşlar"
+        ]
+    },
+    "mysterious shop": {
+        "blurb": [
+            "Bu GİZEMLİ TÜCCAR, bilmesi mümkün",
+            "olmayan şeyleri bilir, elinde olması",
+            "mümkün olmayan eserleri satar.",
+            "",
+            "Yalnızca mistik küre karşılığında, o",
+            "da vermeye kıyabilenle takas yapar."
+        ],
+        "abilities": [
+            "- Büyü Mermisi",
+            "- Boyun Eğmez",
+            "- Ruh Emme",
+            "- Kan Akıtma",
+            "- Işınlanma"
+        ],
+        "inventory": [
+            "- Dükkânın çeşitli malları"
+        ]
+    },
+    "potato king": {
+        "blurb": [
+            "PATATES KRALI, soydaşlarının tersine neşeli",
+            "ve kaygısız görünür; tabii bir de deli.",
+            "Öteki goblinler onun bu karmakarışık",
+            "hâline kapılır. Belki de bataklıkta",
+            "biraz neşeye muhtaçtırlar."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Sharur",
+            "- Soytarı Şapkası",
+            "- Büyü Yansıtma Pelerini",
+            "- Tatlı Ot Dalı",
+            "- Deri, Bronz zırh",
+            "- Pelerin"
+        ]
+    },
+    "rat": {
+        "blurb": [
+            "Zindan bu SIÇANLARI",
+            "saldırgan ve iri yapmıştır.",
+            "",
+            "Sürülere ve sinsi SIÇANLARA karşı tetikte",
+            "olmak akıllıcadır ama onları görmek",
+            "çoğu zaman yiyecek var demektir."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Et, Peynir"
+        ]
+    },
+    "scarab": {
+        "blurb": [
+            "Dayanıklı SKARABENİN yoğun, büyülü",
+            "maddeleri oyduğu söylenir; kabuğundaki",
+            "güçlü büyü direnci de bundandır.",
+            "",
+            "Sümüksü eti herkesin iştahını",
+            "açmaz ama çok besleyicidir."
+        ],
+        "abilities": [
+            "- Zayıflık Lanetli Saldırılar"
+        ],
+        "inventory": [
+            "- Istakoz Ciğeri",
+            "- Ucuz değerli taşlar"
+        ]
+    },
+    "scorpion": {
+        "blurb": [
+            "Usta ellerdeki iyi bir kalkan, AKREBİN",
+            "ölümcül, felç eden iğnesini engelleyebilir.",
+            "",
+            "AKREP kurbanlarının cesedi,",
+            "çoğu zaman yüzünde donup",
+            "kalmış bir şaşkınlıkla bulunur."
+        ],
+        "abilities": [
+            "- Felç Eden Saldırılar"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "sentrybot": {
+        "blurb": [
+            "Çoğu kişi yeni bir buluş sanır ama bu",
+            "NÖBETÇİ ROBOT tasarımının benzerleri,",
+            "eski yıkıntılarda hâlâ çalışırken bulundu.",
+            "",
+            "Kolay bozulsa da tamirciler",
+            "verdiği yüksek hasara güvenir."
+        ],
+        "abilities": [],
+        "inventory": [
+            ""
+        ]
+    },
+    "shadow": {
+        "blurb": [
+            "Ortalıkta gezinen, kendi benliği",
+            "yok gibi görünen kötü bir ruh.",
+            "",
+            "GÖLGE, karşılaştığı kişinin kimliğini",
+            "çalar ve aslını öldürüp onun yerine",
+            "geçmeye çalışır; ama boşuna."
+        ],
+        "abilities": [
+            "- Başkasının Kılığına Girme",
+            "- Havada Süzülme",
+            "- Işınlanma",
+            "- Boyun Eğmez"
+        ],
+        "inventory": [
+            "- Ürkütücü Maske"
+        ]
+    },
+    "shelob": {
+        "blurb": [
+            "SHELOB'un elinden kurtulanlar, onun",
+            "örümcek falan olmadığını, örümcek kılığına",
+            "girmiş şeytani bir ruh olduğunu söyler.",
+            "",
+            "Kurbanlarından topladığı",
+            "hazineyi yanında taşır."
+        ],
+        "abilities": [
+            "- Zehirli Saldırılar",
+            "- Ağ Püskürtme"
+        ],
+        "inventory": [
+            "- Dyrnwyn",
+            "- Görünmezlik Yüzüğü"
+        ]
+    },
+    "shopkeeper": {
+        "blurb": [
+            "İyi bir DÜKKÂNCI işini her yerde",
+            "yürütmenin yolunu bulur.",
+            "Ne satın alacağı konusunda",
+            "titizdir, hırsıza da hiç göz yummaz.",
+            "",
+            "Tüccarlar Loncası'nda haber tez yayılır."
+        ],
+        "abilities": [
+            "- Büyü Mermisi",
+            "- Ruh Emme",
+            "- Boyun Eğmez",
+            "- Kan Akıtma"
+        ],
+        "inventory": [
+            "- Dükkânın çeşitli malları"
+        ]
+    },
+    "skeleton": {
+        "blurb": [
+            "Bir paralı asker ordusunun lanetli",
+            "kalıntısı olan İSKELETLER türlü eşya taşır.",
+            "",
+            "Dövüşürken de yağmalarken de",
+            "dikkat et: Yıpranmış eşyaların",
+            "yararından çok zararı dokunabilir."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Bronz, Demir Balta/Kılıç/",
+            "    Kargı",
+            "- Deri, Tahta, Demir kalkan/",
+            "    miğfer"
+        ]
+    },
+    "skrabblag": {
+        "blurb": [
+            "Bu canavarın kabuğu, kendinden",
+            "zayıf avlarla boğuşmaktan kalma",
+            "sayısız çatlak ve çizikle doludur.",
+            "Doğa bilginleri, SKRABBLAG gibi akreplerin",
+            "yaşlandıkça ölümsüzleşebildiğini öne sürer."
+        ],
+        "abilities": [
+            "- Felç Eden Saldırılar"
+        ],
+        "inventory": [
+            "- Yakut"
+        ]
+    },
+    "slime": {
+        "blurb": [
+            "Türlü renkte olan BALÇIKLAR",
+            "akılsızdır, durmadan yiyecek arar.",
+            "Eritecek canlı artığı ararken",
+            "çoğu zaman borulardan ve su",
+            "yollarından kayıp geçerler."
+        ],
+        "abilities": [
+            "- Su Üstünde Yürüme (Mavi/Mor)",
+            "- Lav Üstünde Yürüme (Turuncu)",
+            "- Asit Püskürtme (Yeşil)",
+            "- Su Püskürtme (Mavi)",
+            "- Alev Püskürtme (Turuncu)",
+            "- Katran Püskürtme (Mor)",
+            "- Çamur Püskürtme (Gümüş)"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "spellbot": {
+        "blurb": [
+            "Tamircilerin bütün otomatik",
+            "düzenekleri büyülü hurdayla çalışır.",
+            "",
+            "BÜYÜ ROBOTUNDA bundan bolca",
+            "bulunur, bu sayede büyü hasarı verir."
+        ],
+        "abilities": [
+            "- Kuvvet Oku",
+            "- Büyü Mermisi"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "spider": {
+        "blurb": [
+            "Zindanın dev ÖRÜMCEKLERİ sabırlı avcılardır.",
+            "",
+            "Yavaş çalışan bedenleri ve zehirli dişleri,",
+            "pusuya yatıp avı beklemek, sonra da onu",
+            "parçalayıp yemek için biçilmiş kaftandır."
+        ],
+        "abilities": [
+            "- Zehirli Saldırılar",
+            "- Ağ Püskürtme"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "succubus": {
+        "blurb": [
+            "Şehvet lanetinin beden bulmuş hâli",
+            "olan SUCCUBUS kurnaz ve zalimdir.",
+            "",
+            "Başkalarını parmağında oynatmak için",
+            "her şeyi vardır; bazıları ise kötülük",
+            "yolunda tek başına yürümeyi seçer."
+        ],
+        "abilities": [
+            "- Canavar Cezbetme",
+            "- Işınlanma"
+        ],
+        "inventory": [
+            "- Canavar Cezbetme Asası",
+            "- Balo Maskesi"
+        ]
+    },
+    "thumpus": {
+        "blurb": [
+            "Trollerle gnomların iyi geçindiği herkesçe",
+            "bilinir ama genellikle bu iri canavarlarla",
+            "eğlenen taraf gnomlardır.",
+            "",
+            "THUMPUS ise gnomların",
+            "saygısını kazanmışa benziyor."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Zindanın yerinden çıkan eşyalar",
+            "- Gül"
+        ]
+    },
+    "troll": {
+        "blurb": [
+            "Neredeyse kör olan bu devler zindanda",
+            "tesadüfen dolaşıyor gibidir; birbirlerinden",
+            "bile uzakta, yalnız yaşamayı severler.",
+            "Birinin yoluna çıkarsan",
+            "sıkı bir dayağa hazır ol."
+        ],
+        "abilities": [],
+        "inventory": [
+            "- Zindanın yerinden çıkan eşyalar",
+            "- Gül"
+        ]
+    },
+    "vampire": {
+        "blurb": [
+            "VAMPİRLER ölümsüzlük lanetlerini",
+            "sürdürmek için yaşayanların",
+            "kanını içmek zorundadır.",
+            "Akıl almaz büyü güçleri vardır;",
+            "bunları ruhlarından vazgeçerek",
+            "kazandıkları söylenir."
+        ],
+        "abilities": [
+            "- Ruh Emme",
+            "- Vampir Aurası"
+        ],
+        "inventory": [
+            "- Kan Akıtma Asası",
+            "- Vampir Cepkeni"
+        ]
+    },
+    "xyggi": {
+        "blurb": [
+            "Büyücüler tarikatı, bütün zekânın",
+            "büyüden doğduğuna inanır: Biri",
+            "neredeyse öteki de oraya gelir.",
+            "",
+            "Söylentiye göre XYGGI adlı skarabede",
+            "ikisi de ürkütücü ölçüde vardır."
+        ],
+        "abilities": [
+            "- Soğuk",
+            "- Büyü Yansıtma"
+        ],
+        "inventory": [
+            "- Efsunlu Tüy",
+            "- Istakoz Ciğeri",
+            "- Ucuz değerli taşlar"
+        ]
+    },
+    "gremlin": {
+        "blurb": [
+            "GREMLİNLER kargaşaya öyle",
+            "düşkündür ki Cehennem halkıyla",
+            "bile bir arada yaşayamadılar.",
+            "Onlara yalnızca goblinler",
+            "katlanır, o da belli bir mesafeden.",
+            "SAKIN GÜVENME."
+        ],
+        "abilities": [
+            "- Tahribat",
+            "- Tahrip Etme"
+        ],
+        "inventory": [
+            "- Kemik ve Kara Demir silahlar",
+            "- Şal ve Kukuleta"
+        ]
+    },
+    "dryad": {
+        "blurb": [
+            "Nedeni tam bilinmez ama yeterince",
+            "büyük ve yaşlı ormanlar çoğu zaman",
+            "koruyucu DRYADLARIN himayesindedir.",
+            "Hiçbir diyarda sık görülmezler. Biri",
+            "seni bulursa gözüne girmeye bak."
+        ],
+        "abilities": [
+            "- Kökler",
+            "- Dikenler"
+        ],
+        "inventory": [
+            "- Fındık",
+            "- Dal silahlar"
+        ]
+    },
+    "myconid": {
+        "blurb": [
+            "Dryadların koruduğu ormanda çürüyen",
+            "bir şey varsa orada MANTARIMSILAR da",
+            "vardır. İkisi birbirine düşman değildir ama",
+            "birlikte yaşadıkları da görülmez. Mantar",
+            "dolu mağaralardan sakın; bekçisi olabilir."
+        ],
+        "abilities": [
+            "- Sporlar"
+        ],
+        "inventory": [
+            "- Mantar Dilimi",
+            "- Kemik silahlar"
+        ]
+    },
+    "salamander": {
+        "blurb": [
+            "Efsaneye göre SEMENDERLER, yüreklerinde",
+            "Ebedîlere duydukları ateşli bağlılıkla",
+            "sadakat ve adaletin alevini taşır.",
+            "Öfkelenince alev alev yanan birer meleğe",
+            "benzerler; durgun zamanlarında",
+            "sarsılmaz geleneklerine tutunurlar."
+        ],
+        "abilities": [
+            "- Ateş Püskürtme",
+            "- Işıltılı Form",
+            "- Taş Form"
+        ],
+        "inventory": [
+            "- Gümüş silah ve zırhlar",
+            "- Claymore",
+            "- Kutsal Semboller"
+        ]
+    },
+    "revenant_skull": {
+        "blurb": [
+            "Karanlık mistisizmin ürünü olan HORTLAK",
+            "KAFATASI, lanetli bir ruh tam öte yana",
+            "geçerken boşluk delinerek çağrılır. İşe",
+            "yarar ama büyücüler tarikatı onu",
+            "yarım kalmış bir büyü sayar."
+        ],
+        "abilities": [
+            "- Havada Süzülme",
+            "- Yavaşlatma"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "fire sprite": {
+        "blurb": [
+            "Saflıktan mı yaramazlıktan mı bilinmez,",
+            "ATEŞ PERİLERİ başkalarına yakıcı",
+            "alevler armağan etmeyi sever. Çaylak",
+            "büyücüler onlardan çok şey öğrenir;",
+            "ateş ruhlarının en sakini onlardır. Ağır",
+            "ağır yanarlar da diyebiliriz."
+        ],
+        "abilities": [
+            "- Havada Süzülme",
+            "- Ateş Ciriti"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "earth_elemental": {
+        "blurb": [
+            "İnatçı TOPRAK PERİSİNİ çağırmak usta",
+            "bir mistik ister. Bulunduğun yerin",
+            "toprağına çekilince gümbürtüyle",
+            "yere iner ve bedeni dağılmadığı",
+            "sürece dayanıklı bir koruyucu olur."
+        ],
+        "abilities": [
+            "- Göçük",
+            "- Havada Süzülme",
+            "- Dönme (kendi çevresinde)",
+            "- Engelleme"
+        ],
+        "inventory": [
+            ""
+        ]
+    },
+    "duck": {
+        "blurb": [
+            "Birçok kuş gibi ÖRDEKLER de bölgesini",
+            "korur, eşine ömür boyu sadık kalır.",
+            "Ölümcül düşmana bile cesaretle",
+            "sataşır, zarar görmemeyi şaşılacak",
+            "kadar iyi becerirler. Ama balık",
+            "görünce akılları başka yere gidebilir."
+        ],
+        "abilities": [
+            "- Dikkat Dağıtma",
+            "- Havada Süzülme",
+            "- Hasar Almaz"
+        ],
+        "inventory": [
+            ""
+        ]
+    }
+}

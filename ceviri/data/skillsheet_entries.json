@@ -1,0 +1,868 @@
+{
+ "version": 1,
+ "colors": {
+  "default": {
+   "r": 201,
+   "g": 162,
+   "b": 100,
+   "a": 255
+  },
+  "novice": {
+   "r": 74,
+   "g": 196,
+   "b": 20,
+   "a": 255
+  },
+  "expert": {
+   "r": 55,
+   "g": 149,
+   "b": 215,
+   "a": 255
+  },
+  "legend": {
+   "r": 230,
+   "g": 183,
+   "b": 20,
+   "a": 255
+  }
+ },
+ "skill_background_icons": {
+  "default": "#*images/ui/SkillSheet/UI_Skills_Icons_BG00_00.png",
+  "default_selected": "#*images/ui/SkillSheet/UI_Skills_Icons_BG00Select_00.png",
+  "novice": "#*images/ui/SkillSheet/UI_Skills_Icons_BG20_00.png",
+  "novice_selected": "#*images/ui/SkillSheet/UI_Skills_Icons_BG20Select_00.png",
+  "expert": "#*images/ui/SkillSheet/UI_Skills_Icons_BG60_00.png",
+  "expert_selected": "#*images/ui/SkillSheet/UI_Skills_Icons_BG60Select_00.png",
+  "legend": "#*images/ui/SkillSheet/UI_Skills_Icons_BG100_00.png",
+  "legend_selected": "#*images/ui/SkillSheet/UI_Skills_Icons_BG100Select_00.png"
+ },
+ "skill_select_images": {
+  "highlight_left": "#*images/ui/SkillSheet/UI_Skills_SkillSelector_01.png",
+  "selected_left": "#*images/ui/SkillSheet/UI_Skills_SkillUnselected100_01.png",
+  "highlight_right": "#*images/ui/SkillSheet/UI_Skills_SkillSelectorR_01.png",
+  "selected_right": "#*images/ui/SkillSheet/UI_Skills_SkillUnselected100R_01.png"
+ },
+ "window_scaling": {
+  "standard_scale_modifier_x": 2.0,
+  "standard_scale_modifier_y": 1.2,
+  "compact_scale_modifier_x": 0.5,
+  "compact_scale_modifier_y": 0.0
+ },
+ "alchemy_potion_names_to_filter": [
+  " İksiri",
+  " Şişesi"
+ ],
+ "skills": [
+  {
+   "name": "Gizlilik",
+   "id": 1,
+   "sfx": 549,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Stealth01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Stealth01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Stealth02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Stealth02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_DEX_00.png",
+   "description": "Düşmanlar seni daha zor fark eder. Gizlice yaklaşıp yakından vurunca fazladan hasar verir, gizlenirken daha uzağı görürsün. Gizlenmek için elinde kalkan yokken Savun komutunu kullan.",
+   "legend_text": "Gizlenince görünmez olursun. Arkadan vurmanın ek hasarı iki katına çıkar.",
+   "effects_position": {
+    "effect_start_offset_x": 80,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 88
+   },
+   "effects": [
+    {
+     "tag": "STEALTH_VIS_REDUCTION",
+     "title": "Görünürlük azalması:",
+     "value": "%+d%%"
+    },
+    {
+     "tag": "STEALTH_SNEAK_VIS",
+     "title": "Gizlenirken ek görüş:",
+     "value": "%+d Işık"
+    },
+    {
+     "tag": "STEALTH_BACKSTAB",
+     "title": "Arkadan vurma\n ek hasarı:",
+     "value": "%+d ATK",
+     "realtime_update": true
+    },
+    {
+     "tag": "STEALTH_CURRENT_VIS",
+     "title": "Şu anki görünürlük:",
+     "value": "%d Kare",
+     "realtime_update": true
+    }
+   ]
+  },
+  {
+   "name": "Engelleme",
+   "id": 13,
+   "sfx": 599,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Blocking01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Blocking01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Blocking02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Blocking02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_CON_00.png",
+   "description": "Savunurken Zırh Sınıfı (AC) daha çok artar.\n Elindeki kalkan savunmadığın zaman da AC kazandırır. Yan El eşyaların dövüşte daha geç yıpranır.",
+   "legend_text": "Kalkanlar darbe alınca hiç yıpranmaz.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "BLOCK_AC_INCREASE",
+     "title": "Savunurken AC artışı:\n(Kalkan)",
+     "value": "%+d AC"
+    },
+    {
+     "tag": "BLOCK_AC_INCREASE_OFFHAND",
+     "title": "Savunurken AC artışı:\n(Kalkan dışında)",
+     "value": "%+d AC"
+    },
+    {
+     "tag": "PASSIVE_AC_INCREASE",
+     "title": "Sürekli AC artışı:\n(Kalkan)",
+     "value": "%+d AC"
+    },
+    {
+     "tag": "BLOCK_DEGRADE_NORMAL_CHANCE",
+     "title": "Kalkanın yıpranma\n ihtimali:\n (Hasar alınca)",
+     "value": "%.2f%%"
+    },
+    {
+     "tag": "BLOCK_DEGRADE_DEFENDING_CHANCE",
+     "title": "Kalkanın yıpranma\n ihtimali:\n (Savunurken)",
+     "value": "%.2f%%"
+    }
+   ]
+  },
+  {
+   "name": "Menzilli",
+   "id": 8,
+   "sfx": 600,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Ranged01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Ranged01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Ranged02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Ranged02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_DEX_00.png",
+   "description": "Menzilli ve fırlatılan silahların hasarını artırır, menzilli silahlar daha geç yıpranır.",
+   "legend_text": "Menzilli silahlar kullanınca hiç yıpranmaz.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "WEAPON_DMG_EFFECTIVENESS",
+     "title": "Menzilli ATK\n hasar aralığı:",
+     "value": "%d%% - %d%%",
+     "custom_value_width_offset": 32
+    },
+    {
+     "tag": "RANGED_DEGRADE_CHANCE",
+     "title": "Menzilli silahın\n yıpranma ihtimali:",
+     "value": "%.2f%%"
+    },
+    {
+     "tag": "RANGED_PIERCE_CHANCE",
+     "title": "Okun delip geçme\n ihtimali:\n (PER ile)",
+     "value": "%+d%%"
+    },
+    {
+     "tag": "RANGED_THROWN_DMG",
+     "title": "Fırlatılan silah ATK:",
+     "value": "%+d%%"
+    }
+   ]
+  },
+  {
+   "name": "Silahsız",
+   "id": 14,
+   "sfx": 594,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Unarmed01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Unarmed01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Unarmed02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Unarmed02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_STR_00.png",
+   "description": "Çıplak elle ve yumruk silahlarıyla verdiğin hasarı artırır. Yumruk silahların daha geç yıpranır, tam güçle vurunca düşmanı geri iter.",
+   "legend_text": "Gizlice arkadan tam güçle vurunca +5 ATK kazanır, düşmanı 1 saniye felç edersin.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "WEAPON_DMG_EFFECTIVENESS",
+     "title": "Silahsız ATK\n hasar aralığı:",
+     "value": "%d%% - %d%%",
+     "custom_value_width_offset": 32
+    },
+    {
+     "tag": "UNARMED_BONUS_DMG",
+     "title": "Silahsız ek ATK:",
+     "value": "%+d ATK"
+    },
+    {
+     "tag": "GLOVE_DEGRADE_CHANCE",
+     "title": "Yumruk silahının\n yıpranma ihtimali:\n (Normal darbede)",
+     "value": "%.2f%%"
+    },
+    {
+     "tag": "GLOVE_DEGRADE0_CHANCE",
+     "title": "Yumruk silahının\n yıpranma ihtimali:\n (0 hasar verince)",
+     "value": "%.2f%%"
+    },
+    {
+     "tag": "UNARMED_KNOCKBACK_DIST",
+     "title": "Yumruk silahının\n geri itme mesafesi:",
+     "value": "%+d%%"
+    }
+   ]
+  },
+  {
+   "name": "Kılıç",
+   "id": 9,
+   "sfx": 588,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Swords01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Swords01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Swords02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Swords02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_STR_00.png",
+   "description": "Kılıçların hasarını artırır, kılıçlar daha geç yıpranır.",
+   "legend_text": "Tam güçle vurunca +5 ATK kazanır, düşmanı 5 saniye kanatırsın.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "WEAPON_DMG_EFFECTIVENESS",
+     "title": "Kılıç ATK\n hasar aralığı:",
+     "value": "%d%% - %d%%",
+     "custom_value_width_offset": 32
+    },
+    {
+     "tag": "SWORD_DEGRADE_CHANCE",
+     "title": "Silahın yıpranma\n ihtimali:\n (Normal darbede)",
+     "value": "%.2f%%"
+    },
+    {
+     "tag": "SWORD_DEGRADE0_CHANCE",
+     "title": "Silahın yıpranma\n ihtimali:\n (0 hasar verince)",
+     "value": "%.2f%%"
+    }
+   ]
+  },
+  {
+   "name": "Kargı",
+   "id": 12,
+   "sfx": 578,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Polearms01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Polearms01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Polearms02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Polearms02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_STR_00.png",
+   "description": "Kargıların hasarını artırır, kargılar daha geç yıpranır.",
+   "legend_text": "Tam güçle vurunca +5 ATK kazanır, düşmanı geri itersin.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "WEAPON_DMG_EFFECTIVENESS",
+     "title": "Kargı ATK\n hasar aralığı:",
+     "value": "%d%% - %d%%",
+     "custom_value_width_offset": 32
+    },
+    {
+     "tag": "POLEARM_DEGRADE_CHANCE",
+     "title": "Silahın yıpranma\n ihtimali:\n (Normal darbede)",
+     "value": "%.2f%%"
+    },
+    {
+     "tag": "POLEARM_DEGRADE0_CHANCE",
+     "title": "Silahın yıpranma\n ihtimali:\n (0 hasar verince)",
+     "value": "%.2f%%"
+    }
+   ]
+  },
+  {
+   "name": "Balta",
+   "id": 11,
+   "sfx": 570,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Axes01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Axes01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Axes02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Axes02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_STR_00.png",
+   "description": "Baltaların hasarını artırır, baltalar daha geç yıpranır.",
+   "legend_text": "Tam güçle vurunca +10 ATK kazanır, düşmanı 3 saniye yavaşlatırsın.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "WEAPON_DMG_EFFECTIVENESS",
+     "title": "Balta ATK\n hasar aralığı:",
+     "value": "%d%% - %d%%",
+     "custom_value_width_offset": 32
+    },
+    {
+     "tag": "AXE_DEGRADE_CHANCE",
+     "title": "Silahın yıpranma\n ihtimali:\n (Normal darbede)",
+     "value": "%.2f%%"
+    },
+    {
+     "tag": "AXE_DEGRADE0_CHANCE",
+     "title": "Silahın yıpranma\n ihtimali:\n (0 hasar verince)",
+     "value": "%.2f%%"
+    }
+   ]
+  },
+  {
+   "name": "Topuz",
+   "id": 10,
+   "sfx": 575,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Maces01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Maces01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Maces02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Maces02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_STR_00.png",
+   "description": "Topuzların hasarını artırır, topuzlar daha geç yıpranır.",
+   "legend_text": "Tam güçle vurunca +5 ATK kazanır, %25 ihtimalle düşmanı 1,5 saniye felç edersin.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "WEAPON_DMG_EFFECTIVENESS",
+     "title": "Topuz ATK\n hasar aralığı:",
+     "value": "%d%% - %d%%",
+     "custom_value_width_offset": 32
+    },
+    {
+     "tag": "MACE_DEGRADE_CHANCE",
+     "title": "Silahın yıpranma\n ihtimali:\n (Normal darbede)",
+     "value": "%.2f%%"
+    },
+    {
+     "tag": "MACE_DEGRADE0_CHANCE",
+     "title": "Silahın yıpranma\n ihtimali:\n (0 hasar verince)",
+     "value": "%.2f%%"
+    }
+   ]
+  },
+  {
+   "name": "Liderlik",
+   "id": 5,
+   "sfx": 603,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Leadership01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Leadership01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Leadership02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Leadership02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_CHA_00.png",
+   "description": "Aynı anda daha çok yoldaş toplayabilir, onlarla etkileşirken daha çok komut verebilirsin.",
+   "legend_text": "Irkının dostlarının yanı sıra goblinleri, keçi adamları ve böceksileri de yanına alabilirsin.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "LEADER_MAX_FOLLOWERS",
+     "title": "En çok yoldaş:",
+     "value": "%d"
+    },
+    {
+     "tag": "LEADER_FOLLOWER_SPEED",
+     "title": "Yoldaşların ek\n hareket hızı:",
+     "value": "+%d DEX"
+    },
+    {
+     "tag": "LEADER_CHARM_MONSTER",
+     "title": "Canavar Cezbetme\n temel ihtimali:\n (Beceri + CHR ile)",
+     "value": "+%d%%"
+    },
+    {
+     "tag": "LIST_LEADER_AVAILABLE_FOLLOWERS",
+     "title": "Yanına alabileceğin\n ırklar:",
+     "value": "%s",
+     "auto_resize_value": true
+    }
+   ]
+  },
+  {
+   "name": "Ticaret",
+   "id": 2,
+   "sfx": 552,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Trading01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Trading01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Trading02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Trading02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_CHA_00.png",
+   "description": "Dükkâncılardan daha ucuza alır, onlara daha pahalıya satarsın.",
+   "legend_text": "Her dükkâncıya her türden eşya satabilirsin.",
+   "effects_position": {
+    "effect_start_offset_x": 102,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 110
+   },
+   "effects": [
+    {
+     "tag": "TRADING_BUY_PRICE",
+     "title": "Dükkândan alırken\nfiyat artışı:",
+     "value": "%+.f%% Altın"
+    },
+    {
+     "tag": "TRADING_SELL_PRICE",
+     "title": "Dükkâna satarken\ndeğer kaybı:\n (Beceri + CHR ile)",
+     "value": "%.f%% Altın"
+    }
+   ]
+  },
+  {
+   "name": "Bilgi",
+   "id": 3,
+   "sfx": 568,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Lore01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Lore01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Lore02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Lore02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_PER_00.png",
+   "description": "Eşyalara daha çabuk değer biçer, daha pahalı eşyalara da değer biçebilirsin. PER ne kadar yüksekse o kadar iyi değer biçersin.",
+   "legend_text": "Bütün eşyalara %25 daha hızlı değer biçersin. Tanımlanmamış eşyaların kaç altın ettiğini görürsün.",
+   "effects_position": {
+    "effect_start_offset_x": 88,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 96
+   },
+   "effects": [
+    {
+     "tag": "APPRAISE_GOLD_FAST",
+     "title": "Hızlıca değer biçilebilen\n en yüksek altın değeri:",
+     "value": "%d Altın"
+    },
+    {
+     "tag": "APPRAISE_MAX_GOLD_VALUE",
+     "title": "Yavaşça değer biçilebilen\n en yüksek altın değeri:",
+     "value": "%d Altın"
+    },
+    {
+     "tag": "APPRAISE_SPEEDUP_CONSUMABLES",
+     "title": "Değer biçmede kısalma\n Yiyecek/Parşömen/İksir:",
+     "value": "%.f%%"
+    },
+    {
+     "tag": "APPRAISE_SPEEDUP",
+     "title": "Değer biçmede kısalma\n Öteki bütün eşyalar:\n (Toplam beceri 50+)",
+     "value": "%.f%%"
+    },
+    {
+     "tag": "APPRAISE_FLOOR_BONUS",
+     "title": "Sonraki kata geçince\n çantadaki her eşya için\n değer biçmede kısalma: ",
+     "value": "%.f%%"
+    },
+    {
+     "tag": "APPRAISE_WORTHLESS_GLASS",
+     "title": "Değersiz Cam'a\n değer biçebilir misin:",
+     "value": "%s"
+    }
+   ]
+  },
+  {
+   "name": "Tamircilik",
+   "id": 0,
+   "sfx": 552,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Tinkering01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Tinkering01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Tinkering02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Tinkering02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_PER_00.png",
+   "description": "Tamir takımıyla daha çok çeşit eşya yapabilir, aynı anda daha çok makine kurabilirsin. Kilitleri maymuncukla açma ihtimalin artar.",
+   "legend_text": "Tamir takımıyla çoğu silahı ve zırhı onarabilir, sandıkları maymuncukla açınca fazladan eşya ya da altın bulabilirsin.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "TINKERING_LOCKPICK_CHESTS_DOORS",
+     "title": "Sandık ve kapıları\n maymuncukla açma:",
+     "value": "%d%%"
+    },
+    {
+     "tag": "TINKERING_SCRAP_CHESTS",
+     "title": "Sandık kilidi açınca\n hurda çıkma ihtimali:",
+     "value": "%d%%"
+    },
+    {
+     "tag": "TINKERING_SCRAP_AUTOMATONS",
+     "title": "Otomaton kilidi açınca\n hurda çıkma ihtimali:",
+     "value": "%d%%"
+    },
+    {
+     "tag": "TINKERING_DISARM_ARROWS",
+     "title": "Ok tuzağını etkisiz\n kılma ihtimali:",
+     "value": "%d%%"
+    },
+    {
+     "tag": "TINKERING_KIT_SCRAP_BONUS",
+     "title": "Sökerken çıkan\n ek hurda:\n (Beceri + PER ile)",
+     "value": "+%d%%"
+    },
+    {
+     "tag": "TINKERING_KIT_REPAIR_ITEM",
+     "title": "Onarılabilen en iyi\n Metal/Büyülü eşya:\n (Beceri + PER ile)",
+     "value": "%s",
+     "auto_resize_value": true
+    },
+    {
+     "tag": "TINKERING_MAX_ALLIES",
+     "title": "Aynı anda kurulu\n en çok makine:",
+     "value": "%d"
+    }
+   ]
+  },
+  {
+   "name": "Simya",
+   "id": 15,
+   "sfx": 552,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Alchemy01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Alchemy01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Alchemy02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Alchemy02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_PER_00.png",
+   "description": "İmbikle daha iyi iksir kaynatır, fırlattığın saldırı iksirleriyle daha çok hasar verirsin.\nSimyada işe yarayan malzemeleri öğrenmek için iksir iç ya da kaynat.",
+   "legend_text": "İmbikler hiç yıpranmaz.\nKaynattığın iksirler +2 kutsanmış olur.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "ALCHEMY_POTION_EFFECT_DMG",
+     "title": "İksir etkisinin hasarı:",
+     "value": "+%d%%"
+    },
+    {
+     "tag": "ALCHEMY_THROWN_IMPACT_DMG",
+     "title": "Fırlatılan iksirin\n çarpma hasarı:",
+     "value": "+%d%%"
+    },
+    {
+     "tag": "ALCHEMY_DUPLICATION_CHANCE",
+     "title": "Su kullanarak iksir\n çoğaltma ihtimali:",
+     "value": "%d%%"
+    },
+    {
+     "tag": "ALCHEMY_EMPTY_BOTTLE_CONSUME",
+     "title": "İksiri içince boş\n şişenin kalması:",
+     "value": "%d%%"
+    },
+    {
+     "tag": "ALCHEMY_EMPTY_BOTTLE_BREW",
+     "title": "İksir kaynatınca boş\n şişenin kalması:",
+     "value": "%d%%"
+    },
+    {
+     "tag": "ALCHEMY_LEARNT_INGREDIENTS_BASE",
+     "title": "Öğrendiğin simya\n malzemeleri:\n (Birincil)",
+     "value": "%s",
+     "custom_value_width_offset": 0,
+     "auto_resize_value": true,
+     "realtime_update": true
+    },
+    {
+     "tag": "ALCHEMY_LEARNT_INGREDIENTS_SECONDARY",
+     "title": "Öğrendiğin simya\n malzemeleri:\n (İkincil)",
+     "value": "%s",
+     "custom_value_width_offset": 0,
+     "auto_resize_value": true,
+     "realtime_update": true
+    }
+   ]
+  },
+  {
+   "name": "Büyücülük",
+   "id": 7,
+   "sfx": 597,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Sorcery01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Sorcery01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Sorcery02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Sorcery02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_INT_00.png",
+   "description": "Büyü kitaplarından daha yüksek kademeli Büyücülük büyüleri öğrenebilirsin. Beceri Uzman düzeyini (60) aşınca INT bu büyülere daha da çok güç verir.",
+   "legend_text": "INT, Büyücülük büyülerine %40 daha çok güç verir; DEX, yapılma sürelerini %100 daha çok kısaltır.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "MAGIC_SPELLPOWER_INT",
+     "title": "Temel büyü gücü artışı:\n (2x INT ile)",
+     "value": "%+d%%"
+    },
+    {
+     "tag": "MAGIC_CURRENT_TIER",
+     "title": "Öğrenilebilen en yüksek\n Büyücülük kademesi:\n (Beceri + INT ile)",
+     "value": "%s"
+    },
+    {
+     "tag": "MAGIC_MEMORIZED_LEVEL_SPELLS",
+     "title": "Büyücülük becerini\n şu an geliştirebilen\n bildiğin büyüler:",
+     "title_short": "Büyücülüğü\n şu an\n geliştirebilen\n büyülerin:",
+     "value": "%s",
+     "auto_resize_value": true
+    },
+    {
+     "tag": "MAGIC_CURRENT_TIER_SPELLS",
+     "title": "Şu anki Büyücülük\n kademesinin büyüleri:",
+     "value": "%s",
+     "auto_resize_value": true
+    },
+    {
+     "tag": "CASTING_BEGINNER",
+     "title": "Büyü yaparken\n becerememe olur mu:",
+     "value": "%s"
+    },
+    {
+     "tag": "CASTING_SPELLBOOK_FUMBLE",
+     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Büyücülük kademesi:\n (Beceri + INT ile)",
+     "value": "%s"
+    }
+   ]
+  },
+  {
+   "name": "Mistisizm",
+   "id": 6,
+   "sfx": 596,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Mysticism01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Mysticism01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Mysticism02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Mysticism02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_INT_00.png",
+   "description": "Büyü kitaplarından daha yüksek kademeli Mistisizm büyüleri öğrenebilirsin. Beceri Uzman düzeyini (60) aşınca INT ve CHR bu büyülere daha da çok güç verir.",
+   "legend_text": "INT ve CHR, Mistisizm büyülerine %40 daha çok güç verir; DEX, yapılma sürelerini %100 daha çok kısaltır.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "MAGIC_SPELLPOWER_INT",
+     "title": "Temel büyü gücü artışı:\n (INT + CHR ile)",
+     "value": "%+d%%"
+    },
+    {
+     "tag": "MAGIC_CURRENT_TIER",
+     "title": "Öğrenilebilen en yüksek\n Mistisizm kademesi:\n (Beceri + INT ile)",
+     "value": "%s"
+    },
+    {
+     "tag": "MAGIC_MEMORIZED_LEVEL_SPELLS",
+     "title": "Mistisizm becerini\n şu an geliştirebilen\n bildiğin büyüler:",
+     "title_short": "Mistisizmi\n şu an\n geliştirebilen\n bildiğin\n büyüler:",
+     "value": "%s",
+     "auto_resize_value": true
+    },
+    {
+     "tag": "MAGIC_CURRENT_TIER_SPELLS",
+     "title": "Şu anki Mistisizm\n kademesinin büyüleri:",
+     "value": "%s",
+     "auto_resize_value": true
+    },
+    {
+     "tag": "CASTING_BEGINNER",
+     "title": "Büyü yaparken\n becerememe olur mu:",
+     "value": "%s"
+    },
+    {
+     "tag": "CASTING_SPELLBOOK_FUMBLE",
+     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Mistisizm kademesi:\n (Beceri + INT ile)",
+     "value": "%s"
+    }
+   ]
+  },
+  {
+   "name": "Keramet",
+   "shortname": "Keramet",
+   "id": 4,
+   "sfx": 552,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Thaumaturgy01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Thaumaturgy01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Thaumaturgy02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Thaumaturgy02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_CON_00.png",
+   "description": "Büyü kitaplarından daha yüksek kademeli Keramet büyüleri öğrenebilirsin. Beceri Uzman düzeyini (60) aşınca INT ve CON bu büyülere daha da çok güç verir.",
+   "legend_text": "INT ve CON, Keramet büyülerine %40 daha çok güç verir; DEX, yapılma sürelerini %100 daha çok kısaltır.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "MAGIC_SPELLPOWER_INT",
+     "title": "Temel büyü gücü artışı:\n (INT + CON ile)",
+     "value": "%+d%%"
+    },
+    {
+     "tag": "MAGIC_CURRENT_TIER",
+     "title": "Öğrenilebilen en yüksek\n Keramet kademesi:\n (Beceri + INT ile)",
+     "value": "%s"
+    },
+    {
+     "tag": "MAGIC_MEMORIZED_LEVEL_SPELLS",
+     "title": "Keramet becerini\n şu an geliştirebilen\n bildiğin büyüler:",
+     "title_short": "Kerameti\n şu an\n geliştirebilen\n bildiğin\n büyüler:",
+     "value": "%s",
+     "auto_resize_value": true
+    },
+    {
+     "tag": "MAGIC_CURRENT_TIER_SPELLS",
+     "title": "Şu anki Keramet\n kademesinin büyüleri:",
+     "title_short": "Şu anki\n Keramet\n büyüleri:",
+     "value": "%s",
+     "auto_resize_value": true
+    },
+    {
+     "tag": "CASTING_BEGINNER",
+     "title": "Büyü yaparken\n becerememe olur mu:",
+     "value": "%s"
+    },
+    {
+     "tag": "CASTING_SPELLBOOK_FUMBLE",
+     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Keramet kademesi:\n (Beceri + INT ile)",
+     "value": "%s"
+    }
+   ]
+  },
+  {
+   "name": "Büyü",
+   "id": 33,
+   "sfx": 597,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Magic01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Magic01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Magic02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Magic02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_INT_00.png",
+   "description": "Büyü kitaplarından daha yüksek kademeli büyüler öğrenebilirsin. Büyü menüsünden bir büyü seçip Büyü Yap komutunu kullan ya da büyü kitabını eline alıp Savun komutuyla büyü yap.",
+   "legend_text": "Boyun Eğdirme büyüsünü kendiliğinden öğrenirsin.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "MAGIC_SPELLPOWER_INT",
+     "title": "Temel büyü gücü artışı:\n (INT ile)",
+     "value": "%+d%%"
+    },
+    {
+     "tag": "MAGIC_CURRENT_TIER",
+     "title": "Öğrenilebilen en yüksek\n Büyü kademesi:\n (Beceri + INT ile)",
+     "value": "%s"
+    },
+    {
+     "tag": "MAGIC_CURRENT_TIER_SPELLS",
+     "title": "Şu anki Büyü\n kademesinin büyüleri:",
+     "value": "%s",
+     "auto_resize_value": true
+    }
+   ]
+  },
+  {
+   "name": "Büyü Yapma",
+   "id": 34,
+   "sfx": 596,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Casting01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Casting01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Casting02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Casting02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_INT_00.png",
+   "description": "Ezberden ya da kitaptan büyü yaparken becerememe ve fazla mana harcama ihtimalini azaltır. Manan kendiliğinden daha hızlı yenilenir.",
+   "legend_text": "Kuvvet Oku büyüsünü 0 mana bedeliyle kendiliğinden öğrenirsin.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "CASTING_MP_REGEN_SKILL_MULTIPLIER",
+     "title": "MP yenilenmesinde INT\n çarpanı (beceriden):",
+     "value": "%dx INT",
+     "auto_resize_value": true
+    },
+    {
+     "tag": "CASTING_MP_REGEN",
+     "title": "Temel MP yenilenmesi:\n (Eşya ve ırk etkileri\n hariç)",
+     "value": "Her %.2f sn'de\n1 MP",
+     "auto_resize_value": true
+    },
+    {
+     "tag": "CASTING_BEGINNER",
+     "title": "Büyü yaparken\n becerememe olur mu:",
+     "value": "%s"
+    },
+    {
+     "tag": "CASTING_SPELLBOOK_FUMBLE",
+     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Büyü kademesi:\n (Beceri + INT ile)",
+     "value": "%s"
+    }
+   ]
+  },
+  {
+   "name": "Yüzme",
+   "id": 32,
+   "sfx": 552,
+   "icon_base_path": "#*images/ui/SkillSheet/Icons/Swimming01.png",
+   "icon_legend_path": "#*images/ui/SkillSheet/Icons/Swimming01_Gold.png",
+   "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Swimming02_32.png",
+   "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Swimming02_32Gold.png",
+   "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_CON_00.png",
+   "description": "Suda ve öteki sıvılarda daha hızlı yüzersin.",
+   "legend_text": "Suyun ve lavın üzerinde her zaman yürüyebilirsin.",
+   "effects_position": {
+    "effect_start_offset_x": 72,
+    "effect_background_offset_x": 8,
+    "effect_background_width": 80
+   },
+   "effects": [
+    {
+     "tag": "SWIM_SPEED_TOTAL",
+     "title": "Yüzerken\n hareket hızı:",
+     "value": "%d%%"
+    },
+    {
+     "tag": "SWIM_SPEED_BASE",
+     "title": "Sıvıların temel hızını\n düşürme oranı:",
+     "value": "%+d%%"
+    },
+    {
+     "tag": "SWIM_SPEED_BONUS",
+     "title": "Yüzme becerisinin\n kattığı ek hız:",
+     "value": "+%d%%"
+    }
+   ]
+  }
+ ]
+}

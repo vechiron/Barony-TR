@@ -1,0 +1,680 @@
+{
+ "oyunSurumu": "5.0.2",
+ "dosyalar": {
+  "books/A Brief Survey of Goblins.txt": {
+   "tur": "metin",
+   "ozgun": "644630d1cc618584d0714b500cea9e2307d48839",
+   "bizim": "af79962b9db35fd9eeb3527c554614d3202067575f565abe773182058fd355d5"
+  },
+  "books/Assessing the ZAP Brigade.txt": {
+   "tur": "metin",
+   "ozgun": "10a2f47dc0940ba22595716eb74947ee11f790e8",
+   "bizim": "c594620f10df4300d8a238f7aa5b2461d4c66c4611fc309ed9a9cbf667f03919"
+  },
+  "books/Bottle Book.txt": {
+   "tur": "metin",
+   "ozgun": "6bc538262495a5a1cbcf160cdade61ab26ae77f6",
+   "bizim": "bc6026a0cb1a1dfdd12bd2000b10501acd17464adbb180676d70b0adcbe0e0fd"
+  },
+  "books/Cave Beasts.txt": {
+   "tur": "metin",
+   "ozgun": "6181890970229e4f3913ed080c9dff53b0855432",
+   "bizim": "87e2c497ab6434858dce28915f3a092bfbd2d9693d37999727a10e7fbae0f55b"
+  },
+  "books/Character Attributes.txt": {
+   "tur": "metin",
+   "ozgun": "91dcbd884d9640c6b076dee8bad47238d6db6e41",
+   "bizim": "80670008f09879b3bd15ccd9a82c6d3f40091c916706e0e082130112cf963ad5"
+  },
+  "books/Citadel Servant FAQ.txt": {
+   "tur": "metin",
+   "ozgun": "91cb4eaa69bb0315f78e9583b553027de26045f3",
+   "bizim": "4fa42be8747ee0a8c4097b86a74f0d3b838dc3f7c2dadcf4aba183c519328e11"
+  },
+  "books/compiled_books.json": {
+   "tur": "metin",
+   "ozgun": "be97428dac14b3d915a859fca7861bb0e809c77c",
+   "bizim": "8cbee0f27f12b5477b04cac5cc049aebbb5569a42974b95dd36c78290f16d47e"
+  },
+  "books/Concerning the Undead.txt": {
+   "tur": "metin",
+   "ozgun": "1138153694d7f6b1e11ae63df593a300d7369f61",
+   "bizim": "b53f07771bd595ed5a6f5cf1b7217f3ba56ee4233669b47feede74405984625e"
+  },
+  "books/Controlling Goblins.txt": {
+   "tur": "metin",
+   "ozgun": "0416314564701000c88891ae9c7b9bfd3cb5e468",
+   "bizim": "16cf9211a983063d442badd0144494fa544107614a80d4bc76dccddc99188695"
+  },
+  "books/Dethroning Herx.txt": {
+   "tur": "metin",
+   "ozgun": "ebbb625acc04d882ea17f1d92ee0fe7452a8507e",
+   "bizim": "bc781685e7e11df2b93e6461dc62235a7cf6a2dbce38a8e31e57b4997876bd76"
+  },
+  "books/How to be Strong.txt": {
+   "tur": "metin",
+   "ozgun": "7e080ab50befb05450f3cbe12a1af18f3620aaba",
+   "bizim": "79e9d499c1e28ba16e32fea1df15d24e636fd3215fdf0a28308c8a3a53d75e8d"
+  },
+  "books/Lost Journal.txt": {
+   "tur": "metin",
+   "ozgun": "c7cd9818097ec104f477526fd0ab1711c92d45b7",
+   "bizim": "7a05e5b26070b2a7ad7121a002963ee1e739a52830241454e60e143085533373"
+  },
+  "books/Miner's Christmas.txt": {
+   "tur": "metin",
+   "ozgun": "2c4b82798c90f0dede322e996cc31d23b6cba5b3",
+   "bizim": "67e37e8f8884fc2819d10e6605f345b78bd6f9c0059cd7f1f2e48f91e1f6014b"
+  },
+  "books/Mining My Soul.txt": {
+   "tur": "metin",
+   "ozgun": "65085c1c56ae1f4b01bed8bdf7237e11cb363d53",
+   "bizim": "d60fe1703aaeb0542a7389b5ae8e4b079691cabb30625b62d6bfed81d5473777"
+  },
+  "books/My Journal.txt": {
+   "tur": "metin",
+   "ozgun": "d78180fdfd428f8883a178d5d7a1472fe343e304",
+   "bizim": "b3642f2195b43e205482699f45a0ce4659579a3dd63d3cc0f1b64ff77c00ccaa"
+  },
+  "books/Newspaper Clipping.txt": {
+   "tur": "metin",
+   "ozgun": "dd257f060e11705d9a4a563a093ee913f31b5876",
+   "bizim": "3f9c2bab9b52547f16f39619a6063abb722b445d1064d48fd2ad61ec23adc05a"
+  },
+  "books/On Giantism, Vol 1.txt": {
+   "tur": "metin",
+   "ozgun": "24b846ee40eeac1c88ab4da23e267e459281d4db",
+   "bizim": "6bf13910fdf9b57578147eb4c36537e012a6a7a95cdaeaacf54b2e9de3e52444"
+  },
+  "books/On Giantism, Vol 2.txt": {
+   "tur": "metin",
+   "ozgun": "ef9b712a2654aafb5644a2d94e6b18e356af6504",
+   "bizim": "8f3925bf0ae9b29b79d908270ddb62df6ccc3daa0614ab10550bbd6fc7693ccc"
+  },
+  "books/Poem of the Mines.txt": {
+   "tur": "metin",
+   "ozgun": "98d367d16d698a48fb788054e2d3aa48ff93e8d4",
+   "bizim": "7537a1a0f91e84f985d6e0f2b5b300066c79c64b4599c12f6262ac6740077662"
+  },
+  "books/Sightings of the Lich.txt": {
+   "tur": "metin",
+   "ozgun": "cb891f97668be7a0cede5e4db54cd567d9d4e366",
+   "bizim": "e39bce2a38ba75c19363f0bd80ef9ea8f88b25b4e353ff05c79b0b1111a58ec1"
+  },
+  "books/Surviving the Mines.txt": {
+   "tur": "metin",
+   "ozgun": "4a11ccf48a2e80b6609319b175b79e9268f397e3",
+   "bizim": "bceea8fe0181b259cbae83e303c740342566014d58b03073e11477f21940a730"
+  },
+  "books/The Adventurer Who Went To Hell.txt": {
+   "tur": "metin",
+   "ozgun": "7c422a547fe585b8eb88d337cc5ce83810b31809",
+   "bizim": "12cc5058e3bff9e723b80aeb37042ed4c0a92925514fcf64edd1869f64ee1fce"
+  },
+  "books/The Art of Mine Warfare.txt": {
+   "tur": "metin",
+   "ozgun": "0afedb4d89f3abc0e3530fffd15e8ca34befb8f4",
+   "bizim": "f6cd9b1b85787268e7256176e8a9d5ec1dda8fd36f8528f606b9c0a219caf5c7"
+  },
+  "books/The Campaign.txt": {
+   "tur": "metin",
+   "ozgun": "251daa3e0a392cd9838cfbe514f6500b9fbc7cc8",
+   "bizim": "1eb6b2b6c547d1d44bd41a9357ed28aedc8428e9eba4ec1c89449c67a3cf47d7"
+  },
+  "books/The Flying Minecart.txt": {
+   "tur": "metin",
+   "ozgun": "f5ee3ca4132a25fb815c0725f5894f10910c09e4",
+   "bizim": "e14b3e0c9497ef6c24f9cb63a073ad5f0d84df168ab8078f1e4bfdf76ec7c16c"
+  },
+  "books/The History of Baron Herx.txt": {
+   "tur": "metin",
+   "ozgun": "81c8d084e550b8fd8bab2d45b32ca9278c722c24",
+   "bizim": "75643b17600c990fb170ef2a5f69e5820d21e4e496cb7e96aed1d8ff0f6da8d6"
+  },
+  "books/The Lusty Goblin Maid.txt": {
+   "tur": "metin",
+   "ozgun": "2a2b218c407a26616a4fb97a0218592089343b36",
+   "bizim": "5034582d24adbfd5054362211a981511ec52c9f0fc2c3b13d8c7af14796314ff"
+  },
+  "books/The Meaning of the Labyrinth.txt": {
+   "tur": "metin",
+   "ozgun": "8307f316685d73bf6123906e2f2cc5c8bd871d4f",
+   "bizim": "1cf366160eb48471b73cd58ad954ec06ba97fbab4c6a938f679c6f5f8ffffa89"
+  },
+  "books/The Pirate King.txt": {
+   "tur": "metin",
+   "ozgun": "2561a9b673794739d9f7166f298481c4f7e96079",
+   "bizim": "92ff774a65408d4fa22c06edd3137634e63118d212312f17a915529bdae87961"
+  },
+  "books/To Emily.txt": {
+   "tur": "metin",
+   "ozgun": "55f935ef1505cb7c3590bd4e2aed41ede5239d35",
+   "bizim": "4bc14c25cc3ad760fdd0bef1775b19542461b7ef7d39f53f3340ec0df6e4db20"
+  },
+  "books/Winny's Report.txt": {
+   "tur": "metin",
+   "ozgun": "bc7813b989c49c6522e30e2f8ec43537110a9475",
+   "bizim": "7386c85bee078f6341d2db64765447c1bb9b206009e6fe348495efd6fd99e202"
+  },
+  "books/Worker's Journal, Entry 1.txt": {
+   "tur": "metin",
+   "ozgun": "470d91c41bd45c80f977cba222c96d806303ca43",
+   "bizim": "fd167a01995aff4f36651eedfca73d36c912973cf2e58ee8b07ef0afae2af8ce"
+  },
+  "books/Worker's Journal, Entry 2.txt": {
+   "tur": "metin",
+   "ozgun": "80a318ce01ed01a26f4cc807ecae27dcad85e9d4",
+   "bizim": "0db1110995008c7d150fe0c45c1a093ade7dd6031bb3c0a82de066e556047ed9"
+  },
+  "books/Worker's Journal, Entry 3.txt": {
+   "tur": "metin",
+   "ozgun": "94aa9414e4046be3bce874cfc7d640c3e41d489f",
+   "bizim": "22b0e60604e33d7a7239253ada33f2267ba7914aae9ad27763beb2a335af5172"
+  },
+  "books/Worker's Journal, Entry 4.txt": {
+   "tur": "metin",
+   "ozgun": "479ae12d16ed935b0366a2ddfd13dcff1e72f70e",
+   "bizim": "5ac9b7d6cec508b46a14716cc49bd3bea5df883fa838f2617991e2ecc52a0fa0"
+  },
+  "data/achievements.json": {
+   "tur": "metin",
+   "ozgun": "50feda36893b07a3579d759ff00faa0958599d48",
+   "bizim": "274be7be203983271711c441568c30e387960c3322ee9c9bf3164ec6afb66748"
+  },
+  "data/callout_wheel.json": {
+   "tur": "metin",
+   "ozgun": "7db8a99dc735e895889faa3789e399a84c716ed7",
+   "bizim": "0dda71fd62c95d9341e626c9578b4f1b9c5f2722411bc70b6d7ef63fbc8207f3"
+  },
+  "data/charsheet.json": {
+   "tur": "metin",
+   "ozgun": "235266056f4b3c2a254b971478416f5fbdc59f9e",
+   "bizim": "d2eddb44e718f09b4152eb1b2f622150a26943d674a51a35a5353b1fc48dc8b3"
+  },
+  "data/class_descriptions.json": {
+   "tur": "metin",
+   "ozgun": "375732a579fb5d3d0356dc9e8663625a31ed2ba1",
+   "bizim": "837ec19b0fc23904346885969608dcbea135fc7fbe27aa9459d7eb8f14920e1c"
+  },
+  "data/compendium/events_text.json": {
+   "tur": "metin",
+   "ozgun": "4465f2a993b1a0ae84a4254c3c62c3c67e3c9c77",
+   "bizim": "a81b1ea60a567ddbe90943882af28ce4d59ceff784626b16f6ff96f8c05808a3"
+  },
+  "data/follower_wheel.json": {
+   "tur": "metin",
+   "ozgun": "04e418ef348f1d0af4a27f9935fb9387452560eb",
+   "bizim": "5feb880be024bd62691d799587cc51e8e130b2ff07d78fe58a1f643d784e7f30"
+  },
+  "data/HUD_settings.json": {
+   "tur": "metin",
+   "ozgun": "61f0699ad24a29a2615ca54ae9e4ab9ac377ee1f",
+   "bizim": "f6ce199c4dc10befccf0b7f641866e34e1935a93fc7f8befd463c7983e6104e8"
+  },
+  "data/monster_data.json": {
+   "tur": "metin",
+   "ozgun": "917856deb4d31e74213de1db2a240a6f5314ef1d",
+   "bizim": "14c44673cf54f9db226bf12d54ae70fa6221a47245b5e342b64fb7239ca89d4a"
+  },
+  "data/race_descriptions.json": {
+   "tur": "metin",
+   "ozgun": "82bf1fb66fb5d4b216d73dc5423235e417121aa3",
+   "bizim": "73cf363b627b70b6002a0b00129b1c6e7c216fddeb6fbc03272237746afcf256"
+  },
+  "data/scripts/dungeon_signs/script.json": {
+   "tur": "metin",
+   "ozgun": "4f81850958424d08c8a85f7519fc027f850d1b80",
+   "bizim": "80c71584a98dd594ebe2ff92ac5b9139aad53dc29f7561dc4462cbf8650a1964"
+  },
+  "data/scripts/sample_script.json": {
+   "tur": "metin",
+   "ozgun": "607a1fd57e025cc1f3d18e842362d7931c8c30ad",
+   "bizim": "d24cd38e6a3f58bebc6c4faa752dd9e274ddc791e480d54789babbf98d5737d0"
+  },
+  "data/scripts/tutorial1/script.json": {
+   "tur": "metin",
+   "ozgun": "467f3147acafc694c586a6c27edd40d335418d01",
+   "bizim": "c1dfa4441663fd7ff4e947dcbdc066879acc47da40c4d4ea2f59848b880da88b"
+  },
+  "data/scripts/tutorial10/script.json": {
+   "tur": "metin",
+   "ozgun": "5303d364c268c05ab01f1bf66e24fb170cd46057",
+   "bizim": "ea353bd0804a3622f02112fd8f6ee1c9cc0a4eeedd66593a1b6fd3f6c3d8f877"
+  },
+  "data/scripts/tutorial2/script.json": {
+   "tur": "metin",
+   "ozgun": "ba87a074878d8fdc7e9a26060166f3e80b406b89",
+   "bizim": "3f4f0501a786381274b8605ecc001eea260420874d2110d2e094a6b62e2e5c69"
+  },
+  "data/scripts/tutorial3/script.json": {
+   "tur": "metin",
+   "ozgun": "874cb7d1c62deb2dbcd83e94ab7f9a1d0e0bcee8",
+   "bizim": "0604d72db9a91c84941ec434baa0865fba12450f55141352d9b6048171116a5d"
+  },
+  "data/scripts/tutorial4/script.json": {
+   "tur": "metin",
+   "ozgun": "92ce57a37c4e3034a89d0d9a70c797cc258ed174",
+   "bizim": "11e0db162eb833814a0389a511afb812a1fa2cc3fecedc59740a2001a19c1c26"
+  },
+  "data/scripts/tutorial5/script.json": {
+   "tur": "metin",
+   "ozgun": "a79a443298e14ef631464cbba70616d82fdd0cd7",
+   "bizim": "ba85f011dd43182179a7c1eb654e15a9dc3616863a9048095a97e73da460fc38"
+  },
+  "data/scripts/tutorial6/script.json": {
+   "tur": "metin",
+   "ozgun": "e277d3aaa5a9955063b51fb8d97fe192f77473b2",
+   "bizim": "d2a043963d676b7c8481d0d4bc73f08d35440a37e48d0aac5fdbaf48135eea42"
+  },
+  "data/scripts/tutorial7/script.json": {
+   "tur": "metin",
+   "ozgun": "5569e064ae0d29fd863e4a46842de849c8e8b939",
+   "bizim": "4559d040423ba43c818a656ada64ddd6af9b16e9678843b644dc7607edeea4ce"
+  },
+  "data/scripts/tutorial8/script.json": {
+   "tur": "metin",
+   "ozgun": "4f907a4f956de6ece4a31a38f29bc83c9b650846",
+   "bizim": "95894164cfa9d737edda4cb31cabd6012b95f2e9efdfc1acebe6c9371b6f713e"
+  },
+  "data/scripts/tutorial9/script.json": {
+   "tur": "metin",
+   "ozgun": "3f5d81965d6efc07641d7ad330bf9db1b4c763cb",
+   "bizim": "3351b43e13855d24c745bb1d1b5c007076ee0d1f84e2977ba2e9632c7816a7d7"
+  },
+  "data/scripts/tutorial_hub/script.json": {
+   "tur": "metin",
+   "ozgun": "b76a21ce5aebb8440246d7864796335621ed3d0a",
+   "bizim": "dbcb69c2bbaaff79a6e3d1f6fc5df79293ead223891a19538f0ca2c3df2d417c"
+  },
+  "data/seed_names.json": {
+   "tur": "metin",
+   "ozgun": "3af938ac3e16669d4944f7bce6943291edb4ea6d",
+   "bizim": "178c2d35a1a1329144112df27a8037dcfd5ae865ede6a8a403756e6c61478a85"
+  },
+  "data/skillsheet_entries.json": {
+   "tur": "metin",
+   "ozgun": "e5f8c84d3cd1d1810da6e34abb7bf923d73a309c",
+   "bizim": "0129ded28ccc4b5f2a6f05946edd4d1de1b2d407c1d8c29b9388a24a75efb8c1"
+  },
+  "data/skillsheet_leadership_entries.json": {
+   "tur": "metin",
+   "ozgun": "57bd67ea51ca20e359248ebc580b801f7250cce3",
+   "bizim": "4f56b766adef9bbc802d347a762f3672f547a4f9e3912344fe1ffbd5670b0cc6"
+  },
+  "data/status_effects.json": {
+   "tur": "metin",
+   "ozgun": "ec09a9ba631fca448243fbf9690c98de7dc69528",
+   "bizim": "bf40dacc5d009614ceddfc93574e5577f776e660d908b3829c70e81607d190a5"
+  },
+  "data/story/BaphometMidpointAutomaton.json": {
+   "tur": "metin",
+   "ozgun": "8b5d3082c04fadafd72629efdf799b814ea54397",
+   "bizim": "eb741d20940dc8df01d5d39e9e956bc25f55b9077a882b571488fe6e4f211d48"
+  },
+  "data/story/BaphometMidpointBeast.json": {
+   "tur": "metin",
+   "ozgun": "2f78c016fc7006972ca34060b1bd993c0da027d7",
+   "bizim": "8d30b5d5c2952ee655e26b94374c8d435fd6a14eabe33fb69637f45f26b0ad5e"
+  },
+  "data/story/BaphometMidpointEvil.json": {
+   "tur": "metin",
+   "ozgun": "928b379e030f534dc9ec22536cd6b955e177fb23",
+   "bizim": "685481094dd579ccd310c7aab9be6fda8a088dc2bed72f853bf29158176c212f"
+  },
+  "data/story/BaphometMidpointHuman.json": {
+   "tur": "metin",
+   "ozgun": "b0843eca081ea28d55f2ca814d2d099f743d3ddb",
+   "bizim": "bebdbb6e9eefd6c8c875659aa2897ffb72db690781801d82a282bd83d9b53ee9"
+  },
+  "data/story/ClassicBaphometEndingAutomaton.json": {
+   "tur": "metin",
+   "ozgun": "d6a17f5cedc7bae6c0a5123a9feb2890a5dc09c1",
+   "bizim": "a81c55a2bd0acdec20ea7ba300d94015da49231e26be2de3c361ead7a62a43a3"
+  },
+  "data/story/ClassicBaphometEndingBeast.json": {
+   "tur": "metin",
+   "ozgun": "5151499970acc828146e7a5de40f7f57c392f4a4",
+   "bizim": "5865935339a16e85d015f9a790a78e6702f5c17d3f0b7ee3daad26908730bfc8"
+  },
+  "data/story/ClassicBaphometEndingEvil.json": {
+   "tur": "metin",
+   "ozgun": "407ed8e1360e85aaa407c618c3d5e4f0772c26f8",
+   "bizim": "8af86e9fa317974a7bcea84f485f714cbe75c3457aa9b17013e94c4398915051"
+  },
+  "data/story/ClassicBaphometEndingHuman.json": {
+   "tur": "metin",
+   "ozgun": "ceeae2a929411f30067b0dc82a66a91edba17e7c",
+   "bizim": "0165b074fa0a8947321f260957bdbd5f28f3f738515f30060b57e39fa8067f2b"
+  },
+  "data/story/ClassicEndingAutomaton.json": {
+   "tur": "metin",
+   "ozgun": "b36fdf1583518e2ccb0fd12562b2e7a189270294",
+   "bizim": "108014d74d2586a623a97f304d8500ca92aa5d03d1f76859dc81300751f60073"
+  },
+  "data/story/ClassicEndingBeast.json": {
+   "tur": "metin",
+   "ozgun": "19941ef5cf75e516420ec60eaecdb8dd081e2b17",
+   "bizim": "3b2f6e18f1fe916fb2250eaca47af94ab9e4c8863ce81f86c09cd08f386bc688"
+  },
+  "data/story/ClassicEndingEvil.json": {
+   "tur": "metin",
+   "ozgun": "19941ef5cf75e516420ec60eaecdb8dd081e2b17",
+   "bizim": "3b2f6e18f1fe916fb2250eaca47af94ab9e4c8863ce81f86c09cd08f386bc688"
+  },
+  "data/story/ClassicEndingHuman.json": {
+   "tur": "metin",
+   "ozgun": "b36fdf1583518e2ccb0fd12562b2e7a189270294",
+   "bizim": "108014d74d2586a623a97f304d8500ca92aa5d03d1f76859dc81300751f60073"
+  },
+  "data/story/EndingAutomaton.json": {
+   "tur": "metin",
+   "ozgun": "c2d386ffd989f29ade75c6c6689b0da9b144ffe4",
+   "bizim": "82f37d29a95f77e4da1b9dfdc59afc71dbda68ffde28dcf26e05cf528f75e026"
+  },
+  "data/story/EndingBeast.json": {
+   "tur": "metin",
+   "ozgun": "1666b0582140de5ba42222c5e0b2f5ef18d4fd5b",
+   "bizim": "1fe5f9d51a55415f126ba8eb624e228ec629475962027fffbe12e6ad22dcc12e"
+  },
+  "data/story/EndingEvil.json": {
+   "tur": "metin",
+   "ozgun": "0c4374041290aae97f73c19051d9c2d264c89641",
+   "bizim": "096b921c6dc1dc03c0626de82f7d8ef14a5af1e0cbe73402bbcf559785bf574c"
+  },
+  "data/story/EndingHuman.json": {
+   "tur": "metin",
+   "ozgun": "e2dedf3dabaed54929659977a4a0ef8fc5a0a637",
+   "bizim": "d1f3b53a8671482dee18467486853c51142cf5f582b4f57ea41a29d23c663140"
+  },
+  "data/story/HerxMidpointAutomaton.json": {
+   "tur": "metin",
+   "ozgun": "772de5e04785c6531c068ac00ac8b06e97d53144",
+   "bizim": "d8771bd981eab2f823cb5d51e9ec9229f55c6b81e826edd244cf8a7ac2b48050"
+  },
+  "data/story/HerxMidpointBeast.json": {
+   "tur": "metin",
+   "ozgun": "36fd0d4e0081e25f4ca78d095ec6acc8cf6aac62",
+   "bizim": "472e7597d21e8c92492cddf3e0f1574cab230c526f41865e79d76d4812516dfa"
+  },
+  "data/story/HerxMidpointEvil.json": {
+   "tur": "metin",
+   "ozgun": "79e26e1e6f4c790629c5a5be3bef3c5a8984e087",
+   "bizim": "b9cda37105910fdafdd664f23013611aca515811e6170b986ff2d84564f75d70"
+  },
+  "data/story/HerxMidpointHuman.json": {
+   "tur": "metin",
+   "ozgun": "46bbdf14be5cbcf65b316ac3d0ac3cd829973f6f",
+   "bizim": "83038112daab8cf6cad93e37d924ab909c6b318b1093114ef545654d2de0fada"
+  },
+  "data/story/intro.json": {
+   "tur": "metin",
+   "ozgun": "b69eac1e9829415da798ec93a61517c912410125",
+   "bizim": "82bbcdba1b643e269b920e830004b1571b1a8370843fb81a2a320e980ef4a6f2"
+  },
+  "data/story/Readme.txt": {
+   "tur": "metin",
+   "ozgun": "a30e8e6697e7f826833ed23592dafb0e18e5d4f4",
+   "bizim": "cb2f8e10dc31362305c75681d8a3792bafbece41fb394318692f8dce4903862f"
+  },
+  "data/tutorial_strings.json": {
+   "tur": "metin",
+   "ozgun": "61e61d47d71f28f8f961ffba830323f0c8da010c",
+   "bizim": "3ca80b0066795de25a22b66de5b5d058ac0562be5024cc405e3fb57d55623cf9"
+  },
+  "fonts/alphbeta.ttf": {
+   "tur": "fark",
+   "ozgun": "739fd2112b905dcb9b0c195f30ca751db7cebfeb",
+   "bizim": "e21cad400fa2b6f5ff81ae0b58a3e7b7378416c24bf430f8e1501648d206f3bf"
+  },
+  "fonts/kongtext.ttf": {
+   "tur": "fark",
+   "ozgun": "d9c083c4adeb23a0233181e677faff6ad394d67e",
+   "bizim": "cc6d95942b27c41b64e5c5026e2b0193a13c71851ab50338a51687c6901eaa7b"
+  },
+  "fonts/PixelMaz_monospace.ttf": {
+   "tur": "fark",
+   "ozgun": "1720c8739ed80a763f0d9673d1fe1f14a4c66508",
+   "bizim": "825cde7f8460e84ab408ad8d0010e0d2abfc68668007c582e32261eb91618094"
+  },
+  "fonts/pixelmix.ttf": {
+   "tur": "fark",
+   "ozgun": "6d05f86d95245c83f647e89d27ddf284e2670dfb",
+   "bizim": "ab75bd4bce85fda709853c2218bcb1769bae5e5666edf88b3054eea13bf8c024"
+  },
+  "fonts/pixelmix_bold.ttf": {
+   "tur": "fark",
+   "ozgun": "a9f0765d0a340784dfd1680da47415c83eb1e4fa",
+   "bizim": "617feedf4379360be98fe2ecb4c68a1dc68f4c2bb6b136dd9dfbc3fa010b8298"
+  },
+  "fonts/pixel_maz.ttf": {
+   "tur": "fark",
+   "ozgun": "d51e95d44b36ad3d32d20b9cb839d15d9e1edf24",
+   "bizim": "80539703a22beddafce0f8d97ed60d32e13ebe140584d387f1d6beeacedd5bf1"
+  },
+  "fonts/pixel_maz_large.ttf": {
+   "tur": "fark",
+   "ozgun": "e46b9cfaf8412a8852227862d35f69787e63b76f",
+   "bizim": "fe470da6437a94e635635f7498a90bc6c82a6035e9d8c8718d1ed89f20bf52ba"
+  },
+  "fonts/pixel_maz_multiline.ttf": {
+   "tur": "fark",
+   "ozgun": "6c0c6bd62f77610e0396c8c3773806e4c9f6913a",
+   "bizim": "3971c7018250ec891593382efb526ba6ee5274442c20151082a706b400615291"
+  },
+  "fonts/scream.ttf": {
+   "tur": "fark",
+   "ozgun": "fbfe4784e24afb39f6ba6fa5bd1fdd10d02ffeff",
+   "bizim": "2fcad57d05bb51612f4f6c122823a542a65299865cdaaaee1e9195796b3d95a2"
+  },
+  "images/ui/Main Menus/Play/PlayerCreation/LobbySettings/GameSettings/CustomDifficulty_Window_01.png": {
+   "tur": "fark",
+   "ozgun": "40acc593e2856c3d6d810aeefa1354bdd6f8bff4",
+   "bizim": "8eb2f2ad0ccbfd42359ce36f7f301824982370f6dcaab41752b3c7017ba6b22e"
+  },
+  "items/item_tooltips.json": {
+   "tur": "metin",
+   "ozgun": "fd6d19876e687efdecbfadec8012b5168c49f38d",
+   "bizim": "6f4e7f15fbde86c0f62a5b4d29fda76069dc60b818a9737f48a07942d6d9a36f"
+  },
+  "lang/book_names.json": {
+   "tur": "metin",
+   "ozgun": "93d4665ec6f965872fa67ca4e4419e9aca4504b4",
+   "bizim": "a21167a4f89e4ab19209a9ebf8678221363c74beae32bbac048485963312407a"
+  },
+  "lang/compendium_lang/contents_achievements.json": {
+   "tur": "metin",
+   "ozgun": "e33e5811b55d15474ac2d432df9298c30a127d1e",
+   "bizim": "811502cf4ed440903a1cdcd25b370ff225e9cc7e273d7d3dbb87eccb93314641"
+  },
+  "lang/compendium_lang/contents_codex.json": {
+   "tur": "metin",
+   "ozgun": "f0fd19a3573f653ce20f07d41c5ff8a772a7abe3",
+   "bizim": "82be41e96fd5ad75d196cce4634beba9ba1e8003ba2fe6f3e1f4f998cee76424"
+  },
+  "lang/compendium_lang/contents_items.json": {
+   "tur": "metin",
+   "ozgun": "95a8c0fe7b0628d71ee7a468c87efa726bdd80d0",
+   "bizim": "fef44695b831e7e9a7e9ec31463bc94eb129020932b8f785f113c994ba4c5eba"
+  },
+  "lang/compendium_lang/contents_magic.json": {
+   "tur": "metin",
+   "ozgun": "2e3b6d8dcee546c5b5e0376c99ae7137d6ad8e61",
+   "bizim": "0d8fb6f0fdab33a631477733848855415c372b288f8b56d3993f9b58c8213fdb"
+  },
+  "lang/compendium_lang/contents_monsters.json": {
+   "tur": "metin",
+   "ozgun": "e0e2aa9505c8fd3945dad571218c66d0718da1a9",
+   "bizim": "de68fcb6be6f5af484837aa6f4cb4dbfcb6536a15f6314457aca4dc32a3b2697"
+  },
+  "lang/compendium_lang/contents_world.json": {
+   "tur": "metin",
+   "ozgun": "7227fb0728af489f5bb5026ef5c9227668ae13e0",
+   "bizim": "0fa72326a209f0ff55f690139432f56c5279a16c9b0b290a89a67595c6453dd9"
+  },
+  "lang/compendium_lang/lang_codex.json": {
+   "tur": "metin",
+   "ozgun": "0055cfe36c28551fcfab6b68a2a7eeed7b0ce693",
+   "bizim": "e45ef5bcc30886b4de75a916553588e6343519f6d33bef98dd6d22f03c77e1ab"
+  },
+  "lang/compendium_lang/lang_items.json": {
+   "tur": "metin",
+   "ozgun": "fe7965dbd2e7079fdefa5199d1d36943a1272f71",
+   "bizim": "89f4c9faa9575ab5b9daf151887a3e1c24a61f7cc5a8fcfcbb8e0f6e05f4f115"
+  },
+  "lang/compendium_lang/lang_magic.json": {
+   "tur": "metin",
+   "ozgun": "6adcadf46bb0cd7f3c88f945dc71dff3784aaa83",
+   "bizim": "58630b5a2f10bb3c7a7f734cc94c5ff39bb057d2d57c71d4147ff52c1d3acfb4"
+  },
+  "lang/compendium_lang/lang_monsters.json": {
+   "tur": "metin",
+   "ozgun": "76aff1948cad09b1ce4a8456c91e99d5cd6db073",
+   "bizim": "523961347bca004a81583d4d7a1f74fedb9066b409843e23e8dbf6efca475ecb"
+  },
+  "lang/compendium_lang/lang_world.json": {
+   "tur": "metin",
+   "ozgun": "2a18738a43432ad20173b4e0f4f4e34ee05e309c",
+   "bizim": "4917447f6b6f066ae36c7b3940d1904ff1fa0d1f18e06c71931eb4a0b5a39145"
+  },
+  "lang/en.ttf": {
+   "tur": "fark",
+   "ozgun": "5f91e42aed6cbc7db7197181a378b4e4e2a41b6f",
+   "bizim": "cbf2d8aec9b1b7c3055efc2f10373813859bdcb802003c203fe30aa3aacf919a"
+  },
+  "lang/en.txt": {
+   "tur": "metin",
+   "ozgun": "dcf60e447c9af1daf84ebbb081810fa4d1c403a9",
+   "bizim": "bae798a893a593502b0856b46d197a2a58aea3902429fc380fdd7efc16596f33"
+  },
+  "lang/item_names.json": {
+   "tur": "metin",
+   "ozgun": "74dd6eb511de3f1312bf530bd268e12678cb0f42",
+   "bizim": "84b794f429f4eb922b1358afbdc57251379c7313664cce6070accc3c99b2a4db"
+  },
+  "maps/baphoexit.lmp": {
+   "tur": "fark",
+   "ozgun": "a7f831f03c14516223dd388c897eb398ce3b9730",
+   "bizim": "980b9991b6b7e9d8e9972346f226c8c0a137521adf20be07f704526b6ca737d2"
+  },
+  "maps/gnomishmines.lmp": {
+   "tur": "fark",
+   "ozgun": "2430e3299293bee57ea1883b0c0697226c852179",
+   "bizim": "249fa1b5804d109981603fb20cf0cdcad2af2e481c3cdd3fc5677a54861e63a7"
+  },
+  "maps/greatcastle.lmp": {
+   "tur": "fark",
+   "ozgun": "de5e2c099afbc89278e88ef15b5e948c93ada557",
+   "bizim": "8ef5ad3e85ae48f14076a58b1bdcdc7b70f32387c169aeaf5238a8d489b24362"
+  },
+  "maps/hamlet.lmp": {
+   "tur": "fark",
+   "ozgun": "1215f99d1583bd8dd3ccbe34639297009b87cfed",
+   "bizim": "8a0f8d38d15e08cfeb4ad3a0bedcfc03cf4523d7cc04b8a4bb496e534d71a6de"
+  },
+  "maps/minotaur.lmp": {
+   "tur": "fark",
+   "ozgun": "c678178d5b712047accba17f15f0a3f33586eac4",
+   "bizim": "b5e59afadf9c0dc989dc74cfb3b1db267541a2d20d262dc3eca0818484a49b94"
+  },
+  "maps/start.lmp": {
+   "tur": "fark",
+   "ozgun": "6b026fd24ba2e79f995cc5247ad4a5cf443be5f6",
+   "bizim": "57e9824c9958a726985188132f83962f247f97f491152b899c98b66890bb8a33"
+  },
+  "maps/swamp24e.lmp": {
+   "tur": "fark",
+   "ozgun": "a78dba6a04aeb171f5cdaa8c8aac05ae9ff4f465",
+   "bizim": "ff244b1ab74f671afd039d25b1119f1ed9a510983235e4e5be3311865231bfb5"
+  },
+  "maps/swamp30e.lmp": {
+   "tur": "fark",
+   "ozgun": "ac93fe5783add9620fc5ba5aae9987880f732079",
+   "bizim": "bf6818c1f929bda6c49dff98edef04d9e11241464f5e587af3765a97502d5b6a"
+  },
+  "maps/tutorial1.lmp": {
+   "tur": "fark",
+   "ozgun": "420a84708a334e682d596123b328abf6e33d5519",
+   "bizim": "10a22cfc8a468672e923855f463d2a9182013af1596e11eab80e0fdf8ac8ec3f"
+  },
+  "maps/tutorial10.lmp": {
+   "tur": "fark",
+   "ozgun": "7e7f17e1b16397371d1cd71257d9b6466e0a7c17",
+   "bizim": "0ae8cbbbb44df6342f4da364e7547bffe875f9da1b7e97f65de0a2380ff70ddf"
+  },
+  "maps/tutorial2.lmp": {
+   "tur": "fark",
+   "ozgun": "1fef85bfd65fc12934fd5e4969d52b9cbf31ff0e",
+   "bizim": "b5c109a88c18acf7f8df3d2844521d5d75a71b35a82bf7596a928a5824743d2e"
+  },
+  "maps/tutorial3.lmp": {
+   "tur": "fark",
+   "ozgun": "a565fb13c3a2e664cc17aee594d3361132bfb731",
+   "bizim": "47ea94bac88bade73c8cb591be117971edaaea5dd20392ad6dc13a63ca8c38b0"
+  },
+  "maps/tutorial4.lmp": {
+   "tur": "fark",
+   "ozgun": "312db91f4b41eb015ea370918502e1e522a06927",
+   "bizim": "b9120601786d88e423692895084a3dc7abd9df0b73457883d025389744c8a5c3"
+  },
+  "maps/tutorial5.lmp": {
+   "tur": "fark",
+   "ozgun": "b2c54953cbdc7bee1fbd12000ad529fefe9db205",
+   "bizim": "5fcd444b8887ba29a716e9138dcd9b10f41a9cb20917cee910448aec5bcd28f4"
+  },
+  "maps/tutorial6.lmp": {
+   "tur": "fark",
+   "ozgun": "11934a1f039edf055c3a415f65eeb3fbfa8cdf24",
+   "bizim": "234741bfe32cd680e6f2f9fd1810be7a6375ca73f342097230c8431c77fa17de"
+  },
+  "maps/tutorial7.lmp": {
+   "tur": "fark",
+   "ozgun": "33836f2886328227fe322d6d920bdd1c2e1a4b0d",
+   "bizim": "e17015b603470cbee3c65ee0dd8769c93f7fc338c66aa277f5c22ac6deb67c17"
+  },
+  "maps/tutorial8.lmp": {
+   "tur": "fark",
+   "ozgun": "818a6c740daa8f07c6a89d73e450dca25f7bf5ff",
+   "bizim": "8e284a446d4dd2da4ea24fd07117b2b4a06abcf967331fac9de9f1dcd4f24913"
+  },
+  "maps/tutorial9.lmp": {
+   "tur": "fark",
+   "ozgun": "8c8a9ec2b2cf9d291b87f7ec5ad6ed57f668e355",
+   "bizim": "fa0540ec514ac778168b03d53366bb8b5a87f72d474488107b76853746a86821"
+  },
+  "maps/tutorial_hub.lmp": {
+   "tur": "fark",
+   "ozgun": "da4a41727dd5119bf622685e4b1824d8e4879c06",
+   "bizim": "9205db1dbe7199645486e1f29cdc86129b4d431f5aba66c59c26d4362e75045f"
+  },
+  "themes/merry/items/item_tooltips.json": {
+   "tur": "metin",
+   "ozgun": "76d85c3b1eeae4aa0b81bb9d5235310453541862",
+   "bizim": "e0cddf581863986671df36aa2cf0d7a05b7b018b6161262ad570c69ec5c51bd2"
+  },
+  "themes/merry/lang/en.txt": {
+   "tur": "metin",
+   "ozgun": "32837fe2f9168c9f7c9b032a69d19750ba265cfc",
+   "bizim": "71ae533634571b9d675302ce89911b5cab1483c5b855a03b4b3a2163277212b1"
+  },
+  "themes/merry/lang/item_names.json": {
+   "tur": "metin",
+   "ozgun": "585db8f38d3a6e6d464f2defd7a243c9d95d2ce3",
+   "bizim": "befb05d05ce0aed0a3eb12ef6dc798e3c6718667c4095c02e48e546e7177da37"
+  },
+  "themes/scarony/items/item_tooltips.json": {
+   "tur": "metin",
+   "ozgun": "ff531f5a497583e0d49e72f346c3e6a2b7d2f051",
+   "bizim": "e470d16296abf686ec524fc144654d35ff1bde51faa84e3142c194053f15531f"
+  },
+  "themes/scarony/lang/en.txt": {
+   "tur": "metin",
+   "ozgun": "3e2517e900e7dfad76c59f5636314b7c1c08cc59",
+   "bizim": "228ee56c534c0b7d84e195c8ec4345875b4bd46806d3ee093faa828b7088b6b6"
+  },
+  "themes/scarony/lang/item_names.json": {
+   "tur": "metin",
+   "ozgun": "02099ddf30a706caa57b499b961d52e2b28cf81a",
+   "bizim": "f8d8c0e3f77f27d19d75d3e96a1fe30f3e456fbc1fffdb37afab2d8cea5c3ea5"
+  }
+ }
+}

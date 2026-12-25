@@ -1,0 +1,2714 @@
+{
+  "version": 1,
+  "tags": [
+    {
+      "BLOCKED_ATTACKS": {
+        "default": "Tam Engellenen Saldırı:",
+        "format": "%d Vuruş"
+      }
+    },
+    {
+      "BROKEN_BY_BLOCKING": {
+        "default": "Engellerken Kırılan:",
+        "format_crystal shard": "%d Parça",
+        "format_torch and lantern": "%d Kez",
+        "format": "%d Kalkan"
+      }
+    },
+    {
+      "BROKEN": {
+        "default": "Toplam Kırılan:",
+        "magicstaffs": "Tükenen Asa:",
+        "format_mirrors": "%d Yıl Uğursuzluk"
+      }
+    },
+    {
+      "BLESSED_MAX": {
+        "default": "En Yüksek Kutsama:",
+        "format": "(%p)"
+      }
+    },
+    {
+      "ATTACKS": {
+        "default": "İsabet Eden Saldırı:",
+        "format": "%d Vuruş"
+      }
+    },
+    {
+      "THROWN": {
+        "default": "FIRLATMA SAYISI:",
+        "defensive potions": "Fırlatılan Şişe:",
+        "booze": "Fırlatılan Şişe:",
+        "offensive potions": "Fırlatılan Şişe:",
+        "water": "Fırlatılan Şişe:",
+        "cream pie": "Fırlatılan Pasta:",
+        "rocks & gems": "Fırlatılan Taş:",
+        "format_defensive potions": "%d İksir",
+        "format_booze": "%d İksir",
+        "format_offensive potions": "%d İksir",
+        "format_water": "%d Şişe",
+        "format_cream pie": "%d Kez",
+        "format_rocks & gems": "%d Kez"
+      }
+    },
+    {
+      "SHOTS_FIRED": {
+        "default": "YAPILAN ATIŞ:"
+      }
+    },
+    {
+      "AMMO_FIRED": {
+        "default": "HARCANAN CEPHANE:"
+      }
+    },
+    {
+      "CONSUMED": {
+        "default": "Tüketilen:",
+        "scrolls": "Okunan Parşömen (Tanımlanmış):",
+        "defensive potions": "İçilen Şişe:",
+        "booze": "İçilen Şişe:",
+        "offensive potions": "İçilen Şişe:",
+        "blood vials": "İçilen Kan:",
+        "water": "İçilen Şişe:",
+        "food_tin": "Yenen Konserve:",
+        "meat, fish, and bread": "Yenen Yemek:",
+        "tomalley": "Yenen Kalıntı:",
+        "cheese and apples": "Yenen Lokma:",
+        "rations": "Yenen Erzak:",
+        "cream pie": "Yenen Pasta:",
+        "format_tin and tin opener": "%d Kez",
+        "format_defensive potions": "%d İksir",
+        "format_booze": "%d İksir",
+        "format_offensive potions": "%d İksir",
+        "format_water": "%d Şişe",
+        "format_blood vials": "%d Şişe",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "TOWEL_USES": {
+        "default": "HAVLU KULLANIMI:"
+      }
+    },
+    {
+      "PICKAXE_WALLS_DUG": {
+        "default": "Kazılan Duvar:"
+      }
+    },
+    {
+      "SINKS_TAPPED": {
+        "default": "Kullanılan Lavabo:",
+        "format": "%d Serinleme"
+      }
+    },
+    {
+      "ALEMBIC_BREWED": {
+        "default": "ALEMBIC_BREWED:"
+      }
+    },
+    {
+      "TINKERKIT_CRAFTS": {
+        "default": "Yapılan Toplam Eşya:",
+        "format": "%d Eşya"
+      }
+    },
+    {
+      "TORCH_WALLS": {
+        "default": "Duvardan Alınan:",
+        "format": "%d Meşale",
+        "format_crystal shard": "%d Parça"
+      }
+    },
+    {
+      "SHIELD_REFLECT": {
+        "default": "Kalkanla Yansıtılan Büyü:"
+      }
+    },
+    {
+      "BLESSED_TOTAL": {
+        "default": "Kutsanma Sayısı:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "DMG_MAX": {
+        "default": "En Yüksek Hasar:",
+        "boomerang": "En Yüksek Hasar:",
+        "tomahawks & daggers": "En Yüksek Hasar:",
+        "chakrams and shurikens": "En Yüksek Hasar:",
+        "rocks & gems": "En Yüksek Fırlatma Hasarı:",
+        "defensive potions": "En Yüksek Fırlatma Hasarı:",
+        "booze": "En Yüksek Fırlatma Hasarı:",
+        "offensive potions": "En Yüksek Fırlatma Hasarı:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "TRADING_GOLD_EARNED": {
+        "default": "Satıştan Kazanılan Altın:",
+        "format": "%dG"
+      }
+    },
+    {
+      "FOUNTAINS_TAPPED": {
+        "default": "Kullanılan Çeşme:",
+        "format": "%d Serinleme"
+      }
+    },
+    {
+      "ALEMBIC_DECANTED": {
+        "default": "Şişelenen İksir:",
+        "format": "%d Şişeleme"
+      }
+    },
+    {
+      "TINKERKIT_REPAIRS": {
+        "default": "Tamir Edilen Toplam Eşya:",
+        "format": "%d Eşya"
+      }
+    },
+    {
+      "MIRROR_TELEPORTS": {
+        "default": "Aynayla Işınlanma:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "BLOCKED_HIGHEST_DMG": {
+        "default": "Engellenen En Yüksek Hasar:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "TRADING_SOLD": {
+        "default": "Dükkânlara Satılan:",
+        "format": "%d Eşya"
+      }
+    },
+    {
+      "DMG_0": {
+        "default": "0 Hasarlı Vuruş:",
+        "format": "%d *Çınlama*"
+      }
+    },
+    {
+      "BOTTLE_FROM_BREWING": {
+        "default": "GERİ KAZANILAN BOŞ ŞİŞE:"
+      }
+    },
+    {
+      "ALEMBIC_DUPLICATED": {
+        "default": "POTIONS DUPLICATED:"
+      }
+    },
+    {
+      "TINKERKIT_METAL_SCRAPPED": {
+        "default": "SÖKÜLEN METAL HURDA:"
+      }
+    },
+    {
+      "INSPIRATION_XP": {
+        "default": "YOLDAŞLARA İLHAM XP'Sİ:"
+      }
+    },
+    {
+      "CLOAK_BURNED": {
+        "default": "CLOAKS BURNED UP:"
+      }
+    },
+    {
+      "BOTTLES_FROM_CONSUME": {
+        "default": "İÇİNCE GERİ KAZANILAN BOŞ ŞİŞE:"
+      }
+    },
+    {
+      "ALEMBIC_BROKEN": {
+        "default": "KIRILAN İMBİK:"
+      }
+    },
+    {
+      "TINKERKIT_MAGIC_SCRAPPED": {
+        "default": "SÖKÜLEN BÜYÜLÜ HURDA:"
+      }
+    },
+    {
+      "TINKERKIT_SALVAGED": {
+        "default": "SÖKÜLEN EŞYA:"
+      }
+    },
+    {
+      "APPRAISED": {
+        "default": "Değer Biçme Sayısı:",
+        "rocks & gems": "Değer Biçilen Taş:",
+        "format_rocks & gems": "%d Taş"
+      }
+    },
+    {
+      "TOWEL_BLEEDING": {
+        "default": "Durdurulan Kanama:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "TOWEL_MESSY": {
+        "default": "Temizlenen Kir:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "TOWEL_GREASY": {
+        "default": "Temizlenen Yağ:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "RUNS_COLLECTED": {
+        "default": "Edinildiği Oyun:",
+        "spells": "Büyünün Öğrenildiği:",
+        "format": "%d Oyun"
+      }
+    },
+    {
+      "ATTACKS_MISSES": {
+        "default": "ISKALAYAN SALDIRI:"
+      }
+    },
+    {
+      "THROWN_HITS": {
+        "default": "Fırlatarak Vurulan Hedef:",
+        "defensive potions": "Fırlatarak Vurulan Hedef:",
+        "booze": "Fırlatarak Vurulan Hedef:",
+        "offensive potions": "Fırlatarak Vurulan Hedef:",
+        "water": "Fırlatarak Vurulan Hedef:",
+        "cream pie": "Fırlatarak Vurulan Hedef:",
+        "format": "%d Vuruş",
+        "format_cream pie": "%d Palyaço"
+      }
+    },
+    {
+      "SHOTS_HIT": {
+        "default": "Vurulan Hedef:",
+        "format": "%d Vuruş"
+      }
+    },
+    {
+      "AMMO_HIT": {
+        "default": "Vurulan Hedef:",
+        "format": "%d Vuruş"
+      }
+    },
+    {
+      "MAGICSTAFF_RECHARGED": {
+        "default": "Şarj Edilen Asa:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "MAGICSTAFF_CASTS": {
+        "default": "Kullanım Sayısı:",
+        "format": "%d Büyü"
+      }
+    },
+    {
+      "FEATHER_ENSCRIBED": {
+        "default": "Yazılan Boş Parşömen:",
+        "format": "%d Parşömen"
+      }
+    },
+    {
+      "FEATHER_CHARGE_USED": {
+        "default": "Kullanılan Toplam Şarj:",
+        "format": "%d%"
+      }
+    },
+    {
+      "FEATHER_SPELLBOOKS": {
+        "default": "Tamir Edilen Büyü Kitabı:",
+        "format": "%d Büyü Kitabı"
+      }
+    },
+    {
+      "CONSUMED_UNIDENTIFIED": {
+        "default": "Okunan Parşömen (Tanımlanmamış):",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "SPELL_CASTS": {
+        "default": "Toplam Yapılan Büyü:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "SPELL_FAILURES": {
+        "default": "Beceremediğin Büyü:",
+        "format": "%d Başarısızlık"
+      }
+    },
+    {
+      "SPELLBOOK_CASTS": {
+        "default": "Kitaptan Yapılan Toplam Büyü:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "SPELLBOOK_LEARNT": {
+        "default": "Büyü Kitabından Öğrenilen:",
+        "format": "%d Büyü"
+      }
+    },
+    {
+      "KILLED_SOLO": {
+        "default": "Toplam Öldürülen:",
+        "format": "%d %s"
+      }
+    },
+    {
+      "KILLED_PARTY": {
+        "default": "Öldürülen (Grupça):"
+      }
+    },
+    {
+      "KILLED_BY": {
+        "default": "Seni Öldürme Sayısı:"
+      }
+    },
+    {
+      "GHOST_SPAWNED": {
+        "default": "Hayalet Olarak Dönüş:"
+      }
+    },
+    {
+      "GHOST_TELEPORTS": {
+        "default": "Yapılan Işınlanma:"
+      }
+    },
+    {
+      "GHOST_PINGS": {
+        "default": "Yapılan Seslenme:"
+      }
+    },
+    {
+      "GHOST_PUSHES": {
+        "default": "İtilen Eşya:"
+      }
+    },
+    {
+      "MINEHEAD_ENTER": {
+        "default": "Zindan Seferi:"
+      }
+    },
+    {
+      "MINEHEAD_RETURN": {
+        "default": ""
+      }
+    },
+    {
+      "GATE_OPENED_SPELL": {
+        "default": "Büyüyle Açılan:"
+      }
+    },
+    {
+      "GATE_MINOTAUR": {
+        "default": "Minotorların Kırdığı:"
+      }
+    },
+    {
+      "LEVER_PULLED": {
+        "default": "Çekilen Şalter:"
+      }
+    },
+    {
+      "LEVER_FOLLOWER_PULLED": {
+        "default": "Yoldaşların Çektiği Şalter:"
+      }
+    },
+    {
+      "DOOR_BROKEN": {
+        "default": "Kırılan Kapı:"
+      }
+    },
+    {
+      "DOOR_OPENED": {
+        "default": "Açılan Kapı:"
+      }
+    },
+    {
+      "DOOR_UNLOCKED": {
+        "default": "Kilidi Açılan Kapı:"
+      }
+    },
+    {
+      "LEVELS_ENTERED": {
+        "default": "Varış Sayısı:",
+        "transition floor": "Varılan Geçiş Katı:",
+        "format": "%d"
+      }
+    },
+    {
+      "LEVELS_EXITED": {
+        "default": "LEVELS_EXITED"
+      }
+    },
+    {
+      "LEVELS_MAX_LVL": {
+        "default": "Çıkışta En Yüksek Seviye:"
+      }
+    },
+    {
+      "LEVELS_MAX_GOLD": {
+        "default": "Çıkışta En Çok Altın:"
+      }
+    },
+    {
+      "SINKS_USED": {
+        "default": "Kullanılan Lavabo:"
+      }
+    },
+    {
+      "SINKS_RINGS": {
+        "default": "Bulunan Yüzük:"
+      }
+    },
+    {
+      "SINKS_SLIMES": {
+        "default": "Çıkan Balçık:"
+      }
+    },
+    {
+      "FOUNTAIN_FOOCUBI": {
+        "default": "Çıkan Succubus/Incubus:"
+      }
+    },
+    {
+      "FOUNTAIN_DRUNK": {
+        "default": "İçince Görülen Etki:"
+      }
+    },
+    {
+      "FOUNTAIN_BLESS": {
+        "default": "Kutsanan Ekipman (Tek):"
+      }
+    },
+    {
+      "FOUNTAIN_BLESS_ALL": {
+        "default": "Kutsanan Ekipman (Hepsi):"
+      }
+    },
+    {
+      "CHESTS_OPENED": {
+        "default": "Açılan Kapak:"
+      }
+    },
+    {
+      "CHESTS_MIMICS_AWAKENED": {
+        "default": "Uyandırılan Taklitçi:"
+      }
+    },
+    {
+      "CHESTS_UNLOCKED": {
+        "default": "Kilidi Açılan Sandık:"
+      }
+    },
+    {
+      "CHESTS_DESTROYED": {
+        "default": "Parçalanan Sandık:"
+      }
+    },
+    {
+      "BARRIER_DESTROYED": {
+        "default": "Yıkılan Engel:"
+      }
+    },
+    {
+      "GRAVE_GHOULS": {
+        "default": "Rahatsız Edilen Gulyabani:"
+      }
+    },
+    {
+      "GRAVE_EPITAPHS_READ": {
+        "default": "Okunan Mezar Yazısı:"
+      }
+    },
+    {
+      "GRAVE_EPITAPHS_PERCENT": {
+        "default": "Okunan Mezar Yazısı (%):"
+      }
+    },
+    {
+      "GRAVE_GHOULS_ENSLAVED": {
+        "default": "Rahatsız Edilen Köle Gulyabani:"
+      }
+    },
+    {
+      "SHOP_BOUGHT": {
+        "default": "Satın Alınan Eşya:"
+      }
+    },
+    {
+      "SHOP_SOLD": {
+        "default": "Satılan Eşya:"
+      }
+    },
+    {
+      "SHOP_GOLD_EARNED": {
+        "default": "Satıştan Kazanılan Altın:",
+        "format": "%dG"
+      }
+    },
+    {
+      "TRAP_KILLED_BY": {
+        "default": "Tuzakta Ölüm:",
+        "boulder trap": "Kaya Tuzağında Ölüm:",
+        "arrow trap": "Ok Tuzağında Ölüm:",
+        "spike trap": "Kazık Tuzağında Ölüm:",
+        "magic trap": "Büyü Tuzağında Ölüm:"
+      }
+    },
+    {
+      "TRAP_DAMAGE": {
+        "default": "Tuzaklardan Alınan Toplam Hasar:"
+      }
+    },
+    {
+      "TRAP_FOLLOWERS_KILLED": {
+        "default": "Kaybedilen Yoldaş:"
+      }
+    },
+    {
+      "BOULDERS_PUSHED": {
+        "default": "İtilen Kaya:"
+      }
+    },
+    {
+      "ARROWS_PILFERED": {
+        "default": "Ok Aşırma Sayısı:"
+      }
+    },
+    {
+      "SWIM_TIME": {
+        "default": "Suda Geçen Süre:",
+        "format": "%t",
+        "format_time": "%02d:%02d:%02d"
+      }
+    },
+    {
+      "SWIM_KILLED_WHILE": {
+        "default": "Yüzme Kazası:",
+        "format": "%d Ölüm"
+      }
+    },
+    {
+      "SWIM_BURN_CURED": {
+        "default": "Yüzerek Söndürülen Yangın:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "LAVA_DAMAGE": {
+        "default": "Lavda Alınan Hasar:"
+      }
+    },
+    {
+      "LAVA_ITEMS_BURNT": {
+        "default": "Lavda Yanan Eşya:"
+      }
+    },
+    {
+      "SOKOBAN_SOLVES": {
+        "default": "Çözüm Sayısı:"
+      }
+    },
+    {
+      "SOKOBAN_FASTEST_SOLVE": {
+        "default": "En Hızlı Çözüm:"
+      }
+    },
+    {
+      "TRAP_MAGIC_STATUSED": {
+        "default": "Etki Büyüsü Yeme Sayısı:"
+      }
+    },
+    {
+      "OBELISK_USES": {
+        "default": "Dokunulan Dikilitaş:"
+      }
+    },
+    {
+      "OBELISK_FOLLOWER_USES": {
+        "default": "Dokunulan Dikilitaş (Yoldaşlar):"
+      }
+    },
+    {
+      "TRIALS_ATTEMPTS": {
+        "default": "Girilen Deneme:"
+      }
+    },
+    {
+      "TRIALS_PASSED": {
+        "default": "Geçilen Deneme:"
+      }
+    },
+    {
+      "TRIALS_DEATHS": {
+        "default": "TRIALS_DEATHS:"
+      }
+    },
+    {
+      "LEVELS_BIOME_CLEAR": {
+        "default": "LEVELS_BIOME_CLEAR:"
+      }
+    },
+    {
+      "DOOR_CLOSED": {
+        "default": "Kapatılan Kapı:"
+      }
+    },
+    {
+      "SINKS_HEALTH_RESTORED": {
+        "default": "Net İyileşen Can:",
+        "format": "%d Can"
+      }
+    },
+    {
+      "FOUNTAIN_USED": {
+        "default": "Kullanılan Çeşme:"
+      }
+    },
+    {
+      "CHESTS_MIMICS_AWAKENED1ST": {
+        "default": "Rahatsız Edilen Taklitçi:"
+      }
+    },
+    {
+      "SHOP_SPENT": {
+        "default": "Dükkânda Harcanan Altın:",
+        "format": "%dG"
+      }
+    },
+    {
+      "SOKOBAN_PERFECT_SOLVES": {
+        "default": "Kusursuz Çözüm:"
+      }
+    },
+    {
+      "PITS_ITEMS_LOST": {
+        "default": "Derinliklere Düşen Eşya:"
+      }
+    },
+    {
+      "PITS_LEVITATED": {
+        "default": "Çukur Üstünde Uçulan Süre:",
+        "format": "%t",
+        "format_time": "%02d:%02d:%02d"
+      }
+    },
+    {
+      "PITS_DEATHS": {
+        "default": "Çukurda Ölüm:"
+      }
+    },
+    {
+      "PITS_ITEMS_VALUE_LOST": {
+        "default": "Derinliklere Düşen Eşya Değeri:",
+        "format": "%dG"
+      }
+    },
+    {
+      "KILLED_MULTIPLAYER": {
+        "default": "Toplam Öldürülen:",
+        "format": "%d (Çok Oyunculu)"
+      }
+    },
+    {
+      "RECRUITED": {
+        "default": "Yoldaş Edinilen:"
+      }
+    },
+    {
+      "RACE_GAMES_STARTED": {
+        "default": "En Sevilen Irk:",
+        "format": "%s (%d Oyun)"
+      }
+    },
+    {
+      "RACE_RECRUITS": {
+        "default": "En Çok Yoldaş Edinen:",
+        "format": "%s (%d Yoldaş)"
+      }
+    },
+    {
+      "RACE_GAMES_WON": {
+        "default": "En Çok Zafer:",
+        "format": "%s (%d Zafer)"
+      }
+    },
+    {
+      "DISTANCE_TRAVELLED": {
+        "default": "Gidilen Toplam Yol:",
+        "format": "%m"
+      }
+    },
+    {
+      "DISTANCE_MAX_RUN": {
+        "default": "Bir Oyunda En Uzun Yol:",
+        "format": "%m"
+      }
+    },
+    {
+      "XP_KILLS": {
+        "default": "Öldürerek Kazanılan XP:",
+        "format": "%d XP"
+      }
+    },
+    {
+      "XP_SKILLS": {
+        "default": "Beceriyle Kazanılan XP:",
+        "format": "%d XP"
+      }
+    },
+    {
+      "XP_MAX_IN_FLOOR": {
+        "default": "Bir Katta En Çok XP:",
+        "format": "%d XP"
+      }
+    },
+    {
+      "XP_MAX_INSTANCE": {
+        "default": "Tek Öldürmede En Çok XP:",
+        "format": "%d XP"
+      }
+    },
+    {
+      "CLASS_LVL_MAX": {
+        "default": "En Yüksek Seviye:",
+        "format": "LVL %d (%s)"
+      }
+    },
+    {
+      "CLASS_LVL_GAINED": {
+        "default": "En Çok Seviye Atlayan:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_GAMES_STARTED": {
+        "default": "En Çok Oynanan:",
+        "classes list": "Oynama Sayısı:",
+        "format": "%s (%d Oyun)"
+      }
+    },
+    {
+      "CLASS_GAMES_WON": {
+        "default": "En Çok Zafer:",
+        "format": "%s (%d Zafer)"
+      }
+    },
+    {
+      "CLASS_GAMES_SOLO": {
+        "default": "CLASS_GAMES_SOLO"
+      }
+    },
+    {
+      "CLASS_GAMES_MULTI": {
+        "default": "CLASS_GAMES_MULTI"
+      }
+    },
+    {
+      "STAT_MAX": {
+        "default": "STAT_MAX",
+        "str": "Ekipman/Etkiden En Çok STR:",
+        "dex": "Ekipman/Etkiden En Çok DEX:",
+        "con": "Ekipman/Etkiden En Çok CON:",
+        "int": "Ekipman/Etkiden En Çok INT:",
+        "per": "Ekipman/Etkiden En Çok PER:",
+        "chr": "Ekipman/Etkiden En Çok CHR:",
+        "format": "+%d %s"
+      }
+    },
+    {
+      "CLASS_STAT_STR_MAX": {
+        "default": "CLASS_STAT_STR_MAX",
+        "str": "En Yüksek Temel STR:",
+        "format": "%d STR (%s)"
+      }
+    },
+    {
+      "STAT_INCREASES": {
+        "default": "STAT_INCREASES",
+        "str": "Kazanılan Toplam STR:",
+        "dex": "Kazanılan Toplam DEX:",
+        "con": "Kazanılan Toplam CON:",
+        "int": "Kazanılan Toplam INT:",
+        "per": "Kazanılan Toplam PER:",
+        "chr": "Kazanılan Toplam CHR:",
+        "format": "%d Puan"
+      }
+    },
+    {
+      "STAT_DOUBLED": {
+        "default": "STAT_DOUBLED",
+        "str": "+2 STR Gelen Seviye:",
+        "con": "+2 CON Gelen Seviye:",
+        "dex": "+2 DEX Gelen Seviye:",
+        "int": "+2 INT Gelen Seviye:",
+        "per": "+2 PER Gelen Seviye:",
+        "chr": "+2 CHR Gelen Seviye:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "HP_MAX": {
+        "default": "En Yüksek Toplam Can:",
+        "format": "%d Can"
+      }
+    },
+    {
+      "CLASS_HP_MAX": {
+        "default": "En Yüksek Toplam Can:",
+        "format": "%d Can (%s)"
+      }
+    },
+    {
+      "MP_MAX": {
+        "default": "En Yüksek Toplam Mana:",
+        "format": "%d Mana"
+      }
+    },
+    {
+      "CLASS_MP_MAX": {
+        "default": "En Yüksek Toplam Mana:",
+        "format": "%d Mana (%s)"
+      }
+    },
+    {
+      "CLASS_SKILL_UPS": {
+        "default": "CLASS_SKILL_UPS"
+      }
+    },
+    {
+      "CLASS_SKILL_MAX": {
+        "default": "Ulaşılan En Yüksek Beceri:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_SKILL_UPS_RUN_MAX": {
+        "default": "Bir Oyunda En Çok Beceri Artışı:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_STAT_DEX_MAX": {
+        "default": "CLASS_STAT_DEX_MAX",
+        "dex": "En Yüksek Temel DEX:",
+        "format": "%d DEX (%s)"
+      }
+    },
+    {
+      "CLASS_STAT_CON_MAX": {
+        "default": "CLASS_STAT_CON_MAX",
+        "con": "En Yüksek Temel CON:",
+        "format": "%d CON (%s)"
+      }
+    },
+    {
+      "CLASS_STAT_INT_MAX": {
+        "default": "CLASS_STAT_INT_MAX",
+        "int": "En Yüksek Temel INT:",
+        "format": "%d INT (%s)"
+      }
+    },
+    {
+      "CLASS_STAT_PER_MAX": {
+        "default": "CLASS_STAT_PER_MAX",
+        "per": "En Yüksek Temel PER:",
+        "format": "%d PER (%s)"
+      }
+    },
+    {
+      "CLASS_STAT_CHR_MAX": {
+        "default": "CLASS_STAT_CHR_MAX",
+        "chr": "En Yüksek Temel CHR:",
+        "format": "%d CHR (%s)"
+      }
+    },
+    {
+      "RES_MAX": {
+        "default": "RES_MAX"
+      }
+    },
+    {
+      "CLASS_RES_MAX": {
+        "default": "En Yüksek Büyü Direnci:",
+        "format": "+%d%% RES"
+      }
+    },
+    {
+      "RES_DMG_RESISTED": {
+        "default": "Direncin Koruduğu Can:",
+        "format": "+%d Can"
+      }
+    },
+    {
+      "RES_DMG_RESISTED_RUN": {
+        "default": "RES_DMG_RESISTED_RUN"
+      }
+    },
+    {
+      "AC_MAX": {
+        "default": "AC_MAX"
+      }
+    },
+    {
+      "CLASS_AC_MAX": {
+        "default": "En Yüksek Toplam AC:",
+        "format": "%d AC (%s)"
+      }
+    },
+    {
+      "AC_MAX_FROM_BLESS": {
+        "default": "Aynı Anda En Çok Kutsama:",
+        "format": "+%d Kutsama"
+      }
+    },
+    {
+      "HP_LOST_RUN": {
+        "default": "Bir Oyunda En Çok Can Kaybı:",
+        "format": "%d Can"
+      }
+    },
+    {
+      "MP_SPENT_RUN": {
+        "default": "Bir Oyunda En Çok Mana Harcaması:",
+        "format": "%d Mana"
+      }
+    },
+    {
+      "MP_SPENT_TOTAL": {
+        "default": "Harcanan Toplam Mana:",
+        "format": "%d Mana"
+      }
+    },
+    {
+      "CLASS_LVL_WON_MAX": {
+        "default": "En Yüksek Seviyede Zafer:",
+        "format": "LVL %d (%s)"
+      }
+    },
+    {
+      "CLASS_LVL_WON_MIN": {
+        "default": "En Düşük Seviyede Zafer:",
+        "format": "LVL %d (%s)"
+      }
+    },
+    {
+      "CLASS_GAMES_WON_CLASSIC": {
+        "default": "CLASS_GAMES_WON_CLASSIC",
+        "format": "%s (%d Klasik Zafer)"
+      }
+    },
+    {
+      "CLASS_GAMES_WON_HELL": {
+        "default": "CLASS_GAMES_WON_HELL",
+        "format": "%s (%d Cehennem Zaferi)"
+      }
+    },
+    {
+      "CLASS_LVL_WON_CLASSIC_MAX": {
+        "default": "CLASS_LVL_WON_CLASSIC_MAX"
+      }
+    },
+    {
+      "CLASS_LVL_WON_HELL_MIN": {
+        "default": "CLASS_LVL_WON_HELL_MIN"
+      }
+    },
+    {
+      "RACE_GAMES_WON_CLASSIC": {
+        "default": "RACE_GAMES_WON_CLASSIC",
+        "format": "%s (%d Klasik Zafer)"
+      }
+    },
+    {
+      "RACE_GAMES_WON_HELL": {
+        "default": "RACE_GAMES_WON_HELL",
+        "format": "%s (%d Cehennem Zaferi)"
+      }
+    },
+    {
+      "DISTANCE_MAX_FLOOR": {
+        "default": "Bir Katta En Uzun Yol:",
+        "format": "%m"
+      }
+    },
+    {
+      "PWR_MAX": {
+        "default": "PWR_MAX"
+      }
+    },
+    {
+      "CLASS_PWR_MAX": {
+        "default": "INT'ten En Yüksek PWR:",
+        "format": "+%d%% (%s)"
+      }
+    },
+    {
+      "RGN_HP_SUM": {
+        "default": "RGN_HP_SUM"
+      }
+    },
+    {
+      "RGN_HP_RUN": {
+        "default": "RGN_HP_RUN"
+      }
+    },
+    {
+      "RGN_MP_SUM": {
+        "default": "RGN_MP_SUM"
+      }
+    },
+    {
+      "RGN_MP_RUN": {
+        "default": "RGN_MP_RUN"
+      }
+    },
+    {
+      "RGN_HP_RATE_MAX": {
+        "default": "En Hızlı Can Yenilenmesi:",
+        "format": "%h%% Can RGN"
+      }
+    },
+    {
+      "RGN_MP_RATE_MAX": {
+        "default": "En Hızlı Mana Yenilenmesi:",
+        "format": "%e%% Mana RGN"
+      }
+    },
+    {
+      "CLASS_WGT_MAX": {
+        "default": "Taşınan En Çok WGT:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_WGT_MAX_MOVE_100": {
+        "default": "En Yüksek Hızda En Çok WGT:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "MELEE_HITS": {
+        "default": "Yakın Dövüşte Toplam Vuruş:",
+        "format": "%d Vuruş"
+      }
+    },
+    {
+      "MELEE_DMG_TOTAL": {
+        "default": "Verilen Toplam Hasar:",
+        "melee": "Yakın Dövüşte Toplam Hasar:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "CLASS_MELEE_HITS_RUN": {
+        "default": "Bir Oyunda En Çok Vuruş:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "MELEE_KILLS": {
+        "default": "Yakın Dövüşte Öldürme:",
+        "format": "%d Öldürme"
+      }
+    },
+    {
+      "CRIT_HITS": {
+        "default": "Toplam Kritik Vuruş:",
+        "format": "%d Vuruş"
+      }
+    },
+    {
+      "CRITS_DMG_TOTAL": {
+        "default": "Kritik Vuruşla Toplam Hasar:",
+        "format": "%d Can"
+      }
+    },
+    {
+      "CLASS_CRITS_HITS_RUN": {
+        "default": "Bir Oyunda En Çok Kritik Vuruş:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CRIT_KILLS": {
+        "default": "Kritik Vuruşla Öldürme:",
+        "format": "%d Öldürme"
+      }
+    },
+    {
+      "CLASS_WGT_SLOWEST": {
+        "default": "Ölürken En Çok WGT:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_SKILL_LEGENDS": {
+        "default": "Efsaneye Ulaşan Beceri:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "SKILL_LEGENDARY_PROCS": {
+        "default": "SKILL_LEGENDARY_PROCS"
+      }
+    },
+    {
+      "DEGRADED": {
+        "default": "DEGRADED"
+      }
+    },
+    {
+      "REPAIRS": {
+        "default": "REPAIRS"
+      }
+    },
+    {
+      "RANGED_HITS": {
+        "default": "Menzilli Toplam Vuruş:",
+        "format": "%d Vuruş"
+      }
+    },
+    {
+      "RANGED_DMG_TOTAL": {
+        "missiles": "Menzilli Toplam Hasar:",
+        "default": "Verilen Toplam Hasar:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "CLASS_RANGED_HITS_RUN": {
+        "default": "Bir Oyunda En Çok Vuruş:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "RANGED_KILLS": {
+        "default": "Menzilli Öldürme:",
+        "format": "%d Öldürme"
+      }
+    },
+    {
+      "THROWN_TOTAL_HITS": {
+        "default": "Fırlatarak Toplam Vuruş:",
+        "format": "%d Vuruş"
+      }
+    },
+    {
+      "THROWN_DMG_TOTAL": {
+        "default": "Fırlatarak Toplam Hasar:",
+        "gem_rock": "Verilen Toplam Hasar:",
+        "boomerang": "Verilen Toplam Hasar:",
+        "tomahawks & daggers": "Verilen Toplam Hasar:",
+        "chakrams and shurikens": "Verilen Toplam Hasar:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "CLASS_THROWN_HITS_RUN": {
+        "default": "Bir Oyunda En Çok Vuruş:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "THROWN_KILLS": {
+        "default": "Fırlatarak Öldürme:",
+        "format": "%d Öldürme"
+      }
+    },
+    {
+      "FLANK_HITS": {
+        "default": "Yandan Toplam Vuruş:",
+        "format": "%d Vuruş"
+      }
+    },
+    {
+      "FLANK_DMG": {
+        "default": "Yandan Vurarak Toplam Hasar:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "CLASS_FLANK_HITS_RUN": {
+        "default": "Bir Oyunda En Çok Yandan Vuruş:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_FLANK_DMG_RUN": {
+        "default": "Bir Oyunda En Çok Yandan Hasar:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "BACKSTAB_HITS": {
+        "default": "Arkadan Toplam Vuruş:",
+        "format": "%d Vuruş"
+      }
+    },
+    {
+      "CLASS_BACKSTAB_KILLS_RUN": {
+        "default": "Bir Oyunda Arkadan Öldürme:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_BACKSTAB_HITS_RUN": {
+        "default": "Bir Oyunda Arkadan Vuruş:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "BACKSTAB_KILLS": {
+        "default": "Öldüren Arkadan Vuruş:",
+        "format": "%d"
+      }
+    },
+    {
+      "CLASS_BACKSTAB_DMG_RUN": {
+        "default": "CLASS_BACKSTAB_DMG_RUN"
+      }
+    },
+    {
+      "CLASS_BLOCK_DEFENDED": {
+        "default": "En Çok Savunulan Vuruş:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_BLOCK_UNDEFENDED": {
+        "default": "En Çok Savunmasız Yenen Vuruş:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_BLOCK_DEFENDED_RUN": {
+        "default": "Bir Oyunda En Çok Savunulan:",
+        "format": "%d"
+      }
+    },
+    {
+      "CLASS_BLOCK_UNDEFENDED_RUN": {
+        "default": "Bir Oyunda En Çok Savunmasız:",
+        "format": "%d"
+      }
+    },
+    {
+      "CLASS_SPELL_CASTS_RUN": {
+        "default": "Bir Oyunda En Çok Yapılan Büyü:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_SPELL_FIZZLES_RUN": {
+        "default": "Bir Oyunda En Çok Boşa Giden Büyü:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_SNEAK_TIME": {
+        "default": "En Sinsi Sınıf:",
+        "format": "%s (%t)",
+        "format_time": "%02d:%02d:%02d"
+      }
+    },
+    {
+      "CLASS_SNEAK_SKILLUP_FLOOR": {
+        "default": "Bir Katta En Çok Beceri Artışı:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "WANTED_RUNS": {
+        "default": "Arandığın Oyun:",
+        "format": "%d Oyun"
+      }
+    },
+    {
+      "WANTED_TIMES_RUN": {
+        "default": "Bir Oyunda En Çok Aranma:",
+        "format": "%d Kimlik"
+      }
+    },
+    {
+      "WANTED_INFLUENCE": {
+        "default": "Aranır Hâle Getirilen Müttefik:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "WANTED_CRIMES_RUN": {
+        "default": "Bir Oyunda En Çok Suç:",
+        "format": "%d Suç"
+      }
+    },
+    {
+      "CUSTOM_TAG": {
+        "default": "CUSTOM_TAG"
+      }
+    },
+    {
+      "SPELLBOOK_CAST_DEGRADES": {
+        "default": "Kullanınca Yıpranma:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "CLASS_SPELLBOOK_CASTS_RUN": {
+        "default": "Bir Oyunda En Çok Yapılan Büyü:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_SPELLBOOK_FIZZLES_RUN": {
+        "default": "Bir Oyunda En Çok Boşa Giden Büyü:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_MOVING_TIME": {
+        "default": "CLASS_MOVING_TIME:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_IDLING_TIME": {
+        "default": "CLASS_IDLING_TIME:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_SKILL_UPS_ALL_RUN": {
+        "default": "Bir Oyunda En Çok Beceri Artışı:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_WGT_EQUIPPED_MAX": {
+        "default": "Kuşanılan En Çok WGT:",
+        "format": "%d (%s)"
+      }
+    },
+    {
+      "CLASS_PWR_MAX_CASTED": {
+        "default": "En Yüksek PWR ile Yapılan Büyü:",
+        "format": "%d%% (%s)"
+      }
+    },
+    {
+      "PWR_MAX_EQUIP": {
+        "default": "Ekipman/Etkiden En Çok PWR:",
+        "format": "+%d%%"
+      }
+    },
+    {
+      "PWR_MAX_SPELLBOOK": {
+        "default": "Büyü Kitabından En Çok PWR:",
+        "format": "+%d%%"
+      }
+    },
+    {
+      "RES_DMG_TAKEN": {
+        "default": "Büyülere Kaybedilen Toplam Can:",
+        "format": "%d Can"
+      }
+    },
+    {
+      "RES_SPELLS_HIT": {
+        "default": "Yenen Büyülerin Toplam Hasarı:",
+        "format": "%d"
+      }
+    },
+    {
+      "HP_MOST_DMG_LOST_ONE_HIT": {
+        "default": "Tek Saldırıda En Çok Can Kaybı:",
+        "format": "%d Can"
+      }
+    },
+    {
+      "HP_LOST_TOTAL": {
+        "default": "Kaybedilen Toplam Can:",
+        "format": "%d Can"
+      }
+    },
+    {
+      "AC_EFFECTIVENESS_MAX": {
+        "default": "Kutsamadan En Çok AC % Engelleme:",
+        "format": "%d%%"
+      }
+    },
+    {
+      "AC_EQUIPMENT_MAX": {
+        "default": "Ekipmandan En Yüksek AC:",
+        "format": "+%d AC"
+      }
+    },
+    {
+      "LEVELS_MIN_COMPLETION": {
+        "default": "LEVELS_MIN_COMPLETION:"
+      }
+    },
+    {
+      "LEVELS_MAX_COMPLETION": {
+        "default": "LEVELS_MAX_COMPLETION:"
+      }
+    },
+    {
+      "LEVELS_DEATHS": {
+        "default": "LEVELS_DEATHS:"
+      }
+    },
+    {
+      "LEVELS_DEATHS_FASTEST": {
+        "default": "LEVELS_DEATHS_FASTEST:"
+      }
+    },
+    {
+      "LEVELS_DEATHS_SLOWEST": {
+        "default": "LEVELS_DEATHS_SLOWEST:"
+      }
+    },
+    {
+      "LEVELS_MIN_LVL": {
+        "default": "LEVELS_MIN_LVL:"
+      }
+    },
+    {
+      "BIOMES_MIN_COMPLETION": {
+        "default": "BIOMES_MIN_COMPLETION:"
+      }
+    },
+    {
+      "BIOMES_MAX_COMPLETION": {
+        "default": "BIOMES_MAX_COMPLETION:"
+      }
+    },
+    {
+      "LEVELS_TIME_SPENT": {
+        "default": "LEVELS_TIME_SPENT:"
+      }
+    },
+    {
+      "MINEHEAD_ENTER_SOLO": {
+        "default": "MINEHEAD_ENTER_SOLO:"
+      }
+    },
+    {
+      "MINEHEAD_ENTER_ONLINE_MP": {
+        "default": "MINEHEAD_ENTER_ONLINE_MP:"
+      }
+    },
+    {
+      "MINEHEAD_ENTER_LAN_MP": {
+        "default": "MINEHEAD_ENTER_LAN_MP:"
+      }
+    },
+    {
+      "MINEHEAD_TOTAL_PLAYTIME": {
+        "default": "MINEHEAD_TOTAL_PLAYTIME:"
+      }
+    },
+    {
+      "MINEHEAD_ENTER_SPLIT_MP": {
+        "default": "MINEHEAD_ENTER_SPLIT_MP:"
+      }
+    },
+    {
+      "TOTAL_TIME_SPENT": {
+        "default": "TOTAL_TIME_SPENT:"
+      }
+    },
+    {
+      "TRAP_SUMMONED_MONSTERS": {
+        "default": "Çıkan Canavar:"
+      }
+    },
+    {
+      "LORE_READ": {
+        "default": "LORE_READ:",
+        "scroll_mail": "Açılan Posta:",
+        "readable_book": "Okunan Kitap:"
+      }
+    },
+    {
+      "LORE_BURNT": {
+        "default": "LORE_BURNT:",
+        "scroll_mail": "Otomaton Kazanına Atılan:",
+        "readable_book": "Otomaton Kazanına Atılan:"
+      }
+    },
+    {
+      "LORE_PERCENT_READ": {
+        "default": "LORE_PERCENT_READ:",
+        "format": "%d%%",
+        "scroll_mail": "Bulunan İleti (%):",
+        "readable_book": "Okunan Bölüm (%):"
+      }
+    },
+    {
+      "LORE_PERCENT_READ_2": {
+        "default": "LORE_PERCENT_READ_2:",
+        "format": "%d%%",
+        "scroll_mail": "Bulunan İleti (%):",
+        "readable_book": "Okunan Bölüm (%):"
+      }
+    },
+    {
+      "MERCHANT_ORBS": {
+        "default": "Verilen Mistik Küre:",
+        "format": "%d Küre"
+      }
+    },
+    {
+      "SPELL_DMG": {
+        "default": "Verilen Hasar:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "SPELL_HEAL": {
+        "default": "İyileştirilen Can:",
+        "format": "%d Can"
+      }
+    },
+    {
+      "TIME_WORN": {
+        "default": "Giyilen Süre:",
+        "format": "%t",
+        "format_time": "%02d:%02d:%02d"
+      }
+    },
+    {
+      "LOCKPICK_DOOR_UNLOCK": {
+        "default": "LOCKPICK_DOOR_UNLOCK:",
+        "format": "%d"
+      }
+    },
+    {
+      "LOCKPICK_DOOR_LOCK": {
+        "default": "LOCKPICK_DOOR_LOCK:",
+        "format": "%d"
+      }
+    },
+    {
+      "LOCKPICK_ARROWTRAPS": {
+        "default": "Bozulan Ok Tuzağı:",
+        "format": "%d Tuzak"
+      }
+    },
+    {
+      "LOCKPICK_TINKERTRAPS": {
+        "default": "Açılıp Kapatılan Tamirci Tuzağı:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "LOCKPICK_CHESTS_UNLOCK": {
+        "default": "LOCKPICK_CHESTS_UNLOCK:",
+        "format": "%d"
+      }
+    },
+    {
+      "LOCKPICK_MIMICS_LOCKED": {
+        "default": "Sersemletilen Taklitçi:",
+        "format": "%d Taklitçi"
+      }
+    },
+    {
+      "LOCKPICK_CHESTS_LOCK": {
+        "default": "LOCKPICK_CHESTS_LOCK:",
+        "format": "%d"
+      }
+    },
+    {
+      "ALEMBIC_DUPLICATION_FAIL": {
+        "default": "ALEMBIC_DUPLICATION_FAIL:",
+        "format": "%d"
+      }
+    },
+    {
+      "ALEMBIC_EXPLOSIONS": {
+        "default": "ALEMBIC_EXPLOSIONS:",
+        "format": "%d"
+      }
+    },
+    {
+      "BEARTRAP_DEPLOYED": {
+        "default": "Kurulan:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "BEARTRAP_TRAPPED": {
+        "default": "Kapana Kısılan Düşman:",
+        "format": "%d"
+      }
+    },
+    {
+      "BEARTRAP_DMG": {
+        "default": "Verilen Hasar:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "GADGET_CRAFTED": {
+        "default": "Yapılan:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "GADGET_DEPLOYED": {
+        "default": "Kurulan:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "NOISEMAKER_LURED": {
+        "default": "Üstüne Çekilen Düşman:",
+        "format": "%d"
+      }
+    },
+    {
+      "NOISEMAKER_MOST_LURED": {
+        "default": "Aynı Anda En Çok Çekilen Düşman:",
+        "format": "%d"
+      }
+    },
+    {
+      "DUMMY_HITS_TAKEN": {
+        "default": "Yediği Toplam Vuruş:",
+        "format": "%d Vuruş"
+      }
+    },
+    {
+      "DUMMY_DMG_TAKEN": {
+        "default": "Aldığı Toplam Hasar:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "SENTRY_DEPLOY_KILLS": {
+        "default": "Bununla Öldürülen Düşman:",
+        "format": "%d"
+      }
+    },
+    {
+      "SENTRY_DEPLOY_DMG": {
+        "default": "Verilen Hasar:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "GYROBOT_BOULDERS": {
+        "default": "Kayaların Ezdiği:",
+        "format": "%d Jirokopter"
+      }
+    },
+    {
+      "GYROBOT_TIME_SPENT": {
+        "default": "Birlikte Geçen Güzel Vakit:",
+        "duck": "Sarılma Süresi:",
+        "format": "%t",
+        "format_time": "%02d:%02d:%02d"
+      }
+    },
+    {
+      "BOMB_DMG": {
+        "default": "Verilen Hasar:",
+        "format": "%d Hasar"
+      }
+    },
+    {
+      "BOMB_DETONATED": {
+        "default": "Vurulan Düşman:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "BOMB_DETONATED_ALLY": {
+        "default": "Vurulan Kendin/Müttefik:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "DETONATOR_SCRAPPED": {
+        "default": "Sökülen Fünye:",
+        "format": "%d Parça"
+      }
+    },
+    {
+      "DETONATOR_SCRAPPED_METAL": {
+        "default": "Sökerek Kazanılan Metal Hurda:",
+        "format": "%d"
+      }
+    },
+    {
+      "DETONATOR_SCRAPPED_MAGIC": {
+        "default": "Sökerek Kazanılan Büyülü Hurda:",
+        "format": "%d"
+      }
+    },
+    {
+      "DEATHBOX_OPEN_OWN": {
+        "default": "Açılan Kendi Kutun:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "DEATHBOX_OPEN_OTHERS": {
+        "default": "Açılan Başkasının Kutusu:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "DEATHBOX_TO_EXIT": {
+        "default": "Çıkışa Taşınan Toplam:",
+        "format": "%d Kutu"
+      }
+    },
+    {
+      "DEATHBOX_MOST_CARRIED": {
+        "default": "Aynı Anda En Çok Taşınan:",
+        "format": "%d Kutu"
+      }
+    },
+    {
+      "PICKAXE_BOULDERS_DUG": {
+        "default": "Parçalanan Kaya:",
+        "format": "%d"
+      }
+    },
+    {
+      "TIN_GREASY": {
+        "default": "Elden Kayma:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "TIN_REGEN_HP": {
+        "default": "TIN_REGEN_HP:",
+        "format": "%d"
+      }
+    },
+    {
+      "TIN_REGEN_MP": {
+        "default": "TIN_REGEN_MP:",
+        "format": "%d"
+      }
+    },
+    {
+      "SPELL_TARGETS": {
+        "default": "Etkilenen Hedef:",
+        "dark_icons": "Lanetlenen Hedef:",
+        "duck": "Zorbalık Edilen Düşman:",
+        "format": "%d Vuruş",
+        "format_duck": "%d Kez"
+      }
+    },
+    {
+      "GYROBOT_FLIPS": {
+        "default": "Müttefiklerin Havalı Taklası:",
+        "format": "%d Takla"
+      }
+    },
+    {
+      "KILL_XP": {
+        "default": "Öldürerek Kazanılan XP:",
+        "format": "%d XP"
+      }
+    },
+    {
+      "CONTAINER_BROKEN": {
+        "default": "Kırılan Kap:",
+        "format": "%d"
+      }
+    },
+    {
+      "CONTAINER_ITEMS": {
+        "default": "Bulunan Eşya:",
+        "format": "%d"
+      }
+    },
+    {
+      "CONTAINER_GOLD": {
+        "default": "Bulunan Altın:",
+        "format": "%dG"
+      }
+    },
+    {
+      "CONTAINER_MONSTERS": {
+        "default": "Bulunan Canavar:",
+        "format": "%d"
+      }
+    },
+    {
+      "DAED_USES": {
+        "default": "Dokunulan Sunak:",
+        "format": "%d"
+      }
+    },
+    {
+      "DAED_EXIT_REVEALS": {
+        "default": "Açığa Çıkan Çıkış:",
+        "format": "%d"
+      }
+    },
+    {
+      "DAED_SPEED_BUFFS": {
+        "default": "Verilen Hız Kutsaması:",
+        "format": "%d"
+      }
+    },
+    {
+      "DAED_KILLED_MINO": {
+        "default": "DAED_KILLED_MINO:",
+        "format": "%d"
+      }
+    },
+    {
+      "BELL_RUNG_TIMES": {
+        "default": "Çalınan Çan:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "BELL_LOOT_ITEMS": {
+        "default": "BELL_LOOT_ITEMS:",
+        "format": "%d"
+      }
+    },
+    {
+      "BELL_BROKEN": {
+        "default": "BELL_BROKEN:",
+        "format": "%d"
+      }
+    },
+    {
+      "BELL_BUFFS_AGILITY": {
+        "default": "BELL_BUFFS_AGILITY:",
+        "format": "%d"
+      }
+    },
+    {
+      "BELL_BUFFS_STAMINA": {
+        "default": "BELL_BUFFS_STAMINA:",
+        "format": "%d"
+      }
+    },
+    {
+      "BELL_BUFFS_STRENGTH": {
+        "default": "BELL_BUFFS_STRENGTH:",
+        "format": "%d"
+      }
+    },
+    {
+      "BELL_BUFFS_MENTALITY": {
+        "default": "BELL_BUFFS_MENTALITY:",
+        "format": "%d"
+      }
+    },
+    {
+      "BELL_BUFFS_HEALS": {
+        "default": "BELL_BUFFS_HEALS:",
+        "format": "%d"
+      }
+    },
+    {
+      "BELL_LOOT_GOLD": {
+        "default": "BELL_LOOT_GOLD:",
+        "format": "%d"
+      }
+    },
+    {
+      "BELL_LOOT_BATS": {
+        "default": "BELL_LOOT_BATS:",
+        "format": "%d"
+      }
+    },
+    {
+      "BELL_CLAPPER_BROKEN": {
+        "default": "BELL_CLAPPER_BROKEN:"
+      }
+    },
+    {
+      "SKILL_NOVICES": {
+        "default": "SKILL_NOVICES:"
+      }
+    },
+    {
+      "FOLLOWER_KILLS": {
+        "default": "Yoldaşların Öldürdüğü:",
+        "format": "%d Öldürme"
+      }
+    },
+    {
+      "COMBAT_MASONRY_BOULDERS": {
+        "default": "COMBAT_MASONRY_BOULDERS:",
+        "format": "%d"
+      }
+    },
+    {
+      "MERLINS": {
+        "default": "Merlin ile Dostluk:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "RITUALS_COMPLETED": {
+        "default": "Tamamlanan Ayin:",
+        "format": "%d Küre Etkin"
+      }
+    },
+    {
+      "HUMANS_SAVED": {
+        "default": "Kurtarılan İnsan:",
+        "format": "Hamlet'e Dönen %d Kişi"
+      }
+    },
+    {
+      "SPELLS_LEARNED": {
+        "default": "Öğrenilen Toplam Büyü:",
+        "format": "%d Büyü"
+      }
+    },
+    {
+      "ALLIES_FED": {
+        "default": "Doyurulan Aç:",
+        "format": "%d Öğün Verildi"
+      }
+    },
+    {
+      "COMBAT_MASONRY_GEMS": {
+        "default": "COMBAT_MASONRY_GEMS:",
+        "format": "%d"
+      }
+    },
+    {
+      "COMBAT_MASONRY_ROCKS": {
+        "default": "COMBAT_MASONRY_ROCKS:",
+        "format": "%d"
+      }
+    },
+    {
+      "GOLD_LEFT_BEHIND": {
+        "default": "Yerde Bırakılan Altın:",
+        "format": "%dG"
+      }
+    },
+    {
+      "MONSTERS_LEFT_BEHIND": {
+        "default": "Bağışlanan Düşman:",
+        "format": "%d Sağ Kalan"
+      }
+    },
+    {
+      "ITEMS_LEFT_BEHIND": {
+        "default": "Yerde Bırakılan Eşya:",
+        "format": "%d"
+      }
+    },
+    {
+      "ITEM_VALUE_LEFT_BEHIND": {
+        "default": "Yerde Kalan Eşyanın Değeri:",
+        "format": "%dG"
+      }
+    },
+    {
+      "OFFHAND_CASTING_MP": {
+        "default": "Büyüye Harcanan Toplam Mana:",
+        "format": "%d Mana"
+      }
+    },
+    {
+      "OFFHAND_CHARGING_TIME": {
+        "default": "Büyü Yaparak Geçen Süre:",
+        "format": "%t",
+        "format_time": "%02d:%02d:%02d"
+      }
+    },
+    {
+      "OFFHAND_CHARGING_TIME_RUN": {
+        "default": "Bir Oyunda En Uzun Büyü Yapma:",
+        "format": "%t",
+        "format_time": "%02d:%02d:%02d"
+      }
+    },
+    {
+      "OFFHAND_CHR_MAX": {
+        "default": "Büyü Yaparken En Yüksek CHR:",
+        "format": "%d CHR"
+      }
+    },
+    {
+      "GOLD_COLLECTED": {
+        "default": "Toplanan Toplam Altın:",
+        "format": "%dG"
+      }
+    },
+    {
+      "GOLD_COLLECTED_RUN": {
+        "default": "Bir Oyunda En Çok Toplanan Altın:",
+        "format": "%dG"
+      }
+    },
+    {
+      "GOLD_CASTED": {
+        "default": "Büyünün Tükettiği Altın:",
+        "format": "%dG"
+      }
+    },
+    {
+      "GOLD_CASTED_RUN": {
+        "default": "Bir Oyunda En Çok Tüketilen Altın:",
+        "format": "%dG"
+      }
+    },
+    {
+      "BUTTON_PRESSED": {
+        "default": "Basılan Düğme:"
+      }
+    },
+    {
+      "BUTTON_FOLLOWER_PRESSED": {
+        "default": "Yoldaşların Bastığı Düğme:"
+      }
+    },
+    {
+      "BUTTON_SHOT": {
+        "default": "Atışla Basılan Düğme:"
+      }
+    },
+    {
+      "KEYLOCK_UNLOCKED_KEY": {
+        "default": "Kullanılan Anahtar:"
+      }
+    },
+    {
+      "KEYLOCK_PICKED": {
+        "default": "Maymuncukla Açılan:"
+      }
+    },
+    {
+      "KEYLOCK_SKELETON_KEY": {
+        "default": "Ana Anahtarla Açılan:"
+      }
+    },
+    {
+      "ASSIST_MASKS": {
+        "default": "Alınan Aksesuar:",
+        "format": "%d Eşya"
+      }
+    },
+    {
+      "ASSIST_CLOAKS": {
+        "default": "Alınan Pelerin:",
+        "format": "%d Eşya"
+      }
+    },
+    {
+      "ASSIST_AMULETS": {
+        "default": "Alınan Muska:",
+        "format": "%d Eşya"
+      }
+    },
+    {
+      "ASSIST_RINGS": {
+        "default": "Alınan Yüzük:",
+        "format": "%d Eşya"
+      }
+    },
+    {
+      "CAULDRON_INTERACTS": {
+        "default": "CAULDRON_INTERACTS"
+      }
+    },
+    {
+      "WORKBENCH_INTERACTS": {
+        "default": "WORKBENCH_INTERACTS"
+      }
+    },
+    {
+      "WORKBENCH_SALVAGE": {
+        "default": "Sökülen Toplam Eşya:",
+        "format": "%d Eşya"
+      }
+    },
+    {
+      "WORKBENCH_CRAFTS": {
+        "default": "Yapılan Toplam Eşya:",
+        "format": "%d Eşya"
+      }
+    },
+    {
+      "WORKBENCH_REPAIRED": {
+        "default": "Tamir Edilen Toplam Eşya:",
+        "format": "%d Eşya"
+      }
+    },
+    {
+      "WORKBENCH_SKILLUPS": {
+        "default": "Tamircilik Artışı:",
+        "format": "%d Puan"
+      }
+    },
+    {
+      "COOK_MEALS": {
+        "default": "Hazırlanan Erzak:",
+        "format_rations": "%d Porsiyon"
+      }
+    },
+    {
+      "COOK_FLAVORED_MEALS": {
+        "default": "COOK_FLAVORED_MEALS"
+      }
+    },
+    {
+      "CAULDRON_SKILLUPS": {
+        "default": "Simya Artışı:",
+        "format": "%d Puan"
+      }
+    },
+    {
+      "COOK_SLOP_BALLS": {
+        "default": "COOK_SLOP_BALLS:"
+      }
+    },
+    {
+      "COOK_GREASE_BALLS": {
+        "default": "COOK_GREASE_BALLS:"
+      }
+    },
+    {
+      "PARRIES": {
+        "default": "PARRIES:"
+      }
+    },
+    {
+      "PARRIES_DMG": {
+        "default": "PARRIES_DMG:"
+      }
+    },
+    {
+      "ARCHON_SPELLS_FORGOTTEN": {
+        "default": "Unutulan Büyü:",
+        "format": "%d Büyü"
+      }
+    },
+    {
+      "MULTI_HITS": {
+        "default": "Birden Çok Düşman Vurma:",
+        "format": "%d Kez"
+      }
+    },
+    {
+      "MAGIC_KILLS": {
+        "default": "MAGIC_KILLS:"
+      }
+    },
+    {
+      "EFFECT_DURATION": {
+        "default": "EFFECT_DURATION:",
+        "holy_symbols": "Korunan Toplam Süre:",
+        "instruments": "İlham Alınan Toplam Süre:",
+        "bolas": "Kapana Kısılan Toplam Süre:",
+        "format": "%t",
+        "format_time": "%02d:%02d:%02d"
+      }
+    },
+    {
+      "JEWEL_RECRUIT_DECREPIT": {
+        "default": "JEWEL_RECRUIT_DECREPIT:"
+      }
+    },
+    {
+      "JEWEL_RECRUIT_WORN": {
+        "default": "JEWEL_RECRUIT_WORN:"
+      }
+    },
+    {
+      "JEWEL_RECRUIT_SERVICABLE": {
+        "default": "JEWEL_RECRUIT_SERVICABLE:"
+      }
+    },
+    {
+      "JEWEL_RECRUIT_EXCELLENT": {
+        "default": "JEWEL_RECRUIT_EXCELLENT:"
+      }
+    },
+    {
+      "FORGED": {
+        "default": "Dövülen Mücevher:",
+        "format_jewels": "%d Kez"
+      }
+    },
+    {
+      "UPGRADED": {
+        "default": "Geliştirilen Mücevher:",
+        "format_jewels": "%d Kez"
+      }
+    },
+    {
+      "SHILLELAGH_DEBUFFS_MAX": {
+        "default": "SHILLELAGH_DEBUFFS_MAX:"
+      }
+    },
+    {
+      "DUCK_DODGE": {
+        "default": "Sıyrılınan Tehlike:",
+        "format": "%d Tehlike"
+      }
+    },
+    {
+      "DUCK_CAUGHT": {
+        "default": "Tutulan Balık:",
+        "format": "%d Balık"
+      }
+    }
+  ],
+  "custom_tags": {
+    "CUSTOM_MOST_STAT_GAINS": {
+      "default": "En Çok Artan Nitelik:",
+      "format": "%d %s"
+    },
+    "CUSTOM_LEAST_STAT_GAINS": {
+      "default": "En Az Artan Nitelik:",
+      "format": "%d %s"
+    },
+    "CUSTOM_HIGHEST_STAT": {
+      "default": "En Yüksek Nitelik:",
+      "format": "%d %s"
+    },
+    "CUSTOM_STAT_TOTAL_INCREASES": {
+      "default": "Toplam Nitelik Artışı:",
+      "format": "%d"
+    },
+    "CUSTOM_CLASS_LEAST_GAMES": {
+      "default": "En Az Oynanan:",
+      "format": "%s (%d Oyun)"
+    },
+    "CUSTOM_CLASS_LEAST_GAMES_WON": {
+      "default": "En Az Zafer:",
+      "format": "%s (%d Zafer)"
+    },
+    "CUSTOM_CLASS_LEAST_GAMES_WON_CLASSIC": {
+      "default": "En Az Zafer:",
+      "format": "%s (%d Klasik Zafer)"
+    },
+    "CUSTOM_CLASS_LEAST_GAMES_WON_HELL": {
+      "default": "En Az Zafer:",
+      "format": "%s (%d Cehennem Zaferi)"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_SWORD": {
+      "default": "Kazanılan Kılıç Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_AXE": {
+      "default": "Kazanılan Balta Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_POLEARM": {
+      "default": "Kazanılan Kargı Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_MACE": {
+      "default": "Kazanılan Topuz Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_UNARMED": {
+      "default": "Kazanılan Silahsız Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_STEALTH": {
+      "default": "Kazanılan Gizlilik Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_BLOCKING": {
+      "default": "Kazanılan Engelleme Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_RANGED": {
+      "default": "Kazanılan Menzilli Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_MAGIC": {
+      "default": "Kazanılan Büyü Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_CASTING": {
+      "default": "Kazanılan Büyü Yapma Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_SORCERY": {
+      "default": "Kazanılan Büyücülük Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_MYSTICISM": {
+      "default": "Kazanılan Mistisizm Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_THAUMATURGY": {
+      "default": "Kazanılan Keramet Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_APPRAISAL": {
+      "default": "Kazanılan Bilgi Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_SWIMMING": {
+      "default": "Kazanılan Yüzme Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_LEADERSHIP": {
+      "default": "Kazanılan Liderlik Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_TRADING": {
+      "default": "Kazanılan Ticaret Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_ALCHEMY": {
+      "default": "Kazanılan Simya Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_SKILL_TOTAL_LVLS_TINKERING": {
+      "default": "Kazanılan Tamircilik Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_LEGEND_SKILL_MELEE_100": {
+      "default": "En Çok Efsane Olan Beceri:",
+      "format": "%s (%d)"
+    },
+    "CUSTOM_LEGEND_TOTAL_PROCS": {
+      "default": "Toplam Efsanevi Vuruş:",
+      "format": "%d Vuruş"
+    },
+    "CUSTOM_LEGEND_MOST_SKILL_PROCS": {
+      "default": "En Çok Vuran Beceri:",
+      "format": "%s (%d)"
+    },
+    "CUSTOM_CLASS_MOST_LEGEND_MELEES": {
+      "default": "En Çok Vuran Sınıf:",
+      "format": "%s (%d)"
+    },
+    "CUSTOM_SPELL_ITEM_CASTS": {
+      "default": "Ezberden Yapılan Toplam Büyü:",
+      "format": "%d"
+    },
+    "CUSTOM_SPELL_ITEM_FIZZLES": {
+      "default": "Ezberden Boşa Giden Toplam Büyü:",
+      "format": "%d"
+    },
+    "CUSTOM_SPELLBOOK_ITEM_CASTS": {
+      "default": "Kitaptan Yapılan Toplam Büyü:",
+      "format": "%d"
+    },
+    "CUSTOM_SPELLBOOK_ITEM_FIZZLES": {
+      "default": "Kitaptan Boşa Giden Toplam Büyü:",
+      "format": "%d"
+    },
+    "CUSTOM_SPELLBOOK_CAST_DEGRADES": {
+      "default": "Yıpranan Büyü Kitabı:",
+      "format": "%d"
+    },
+    "CUSTOM_SNEAK_TOTAL_TIME": {
+      "default": "Gizlenerek Geçen Toplam Süre:",
+      "format": "%t",
+      "format_time": "%02d:%02d:%02d"
+    },
+    "CUSTOM_LVL_GAINED_FOR_CLASS": {
+      "default": "Atlanan Toplam Seviye:",
+      "format": "%d Seviye"
+    },
+    "CUSTOM_CLASS_GAMES_STARTED": {
+      "default": "Başlanan Toplam Oyun:",
+      "format": "%d Oyun"
+    },
+    "CUSTOM_CLASS_GAMES_WON": {
+      "default": "Toplam Zafer:",
+      "format": "%d Zafer"
+    },
+    "CUSTOM_CLASS_GAMES_WON_CLASSIC": {
+      "default": "Toplam Zafer:",
+      "format": "%d Klasik Zafer"
+    },
+    "CUSTOM_CLASS_GAMES_WON_HELL": {
+      "default": "Toplam Zafer:",
+      "format": "%d Cehennem Zaferi"
+    },
+    "CUSTOM_SKILLS_GAINED_FOR_CLASS": {
+      "default": "Kazanılan Toplam Beceri Puanı:",
+      "format": "%d Puan"
+    },
+    "CUSTOM_CLASS_PLAYTIME": {
+      "default": "Oynama Süresi:",
+      "format": "Sıra: #"
+    },
+    "CUSTOM_ITEMS_DEGRADED": {
+      "default": "Hasar Gören Ekipman:",
+      "format": "%d"
+    },
+    "CUSTOM_ITEMS_REPAIRED": {
+      "default": "Tamir Edilen Ekipman:",
+      "format": "%d"
+    },
+    "CUSTOM_ITEMS_BROKEN": {
+      "default": "Kırılan Silah:",
+      "format": "%d"
+    },
+    "CUSTOM_ITEMS_BROKEN_ARMOR": {
+      "default": "Kırılan Zırh:",
+      "format": "%d"
+    },
+    "CUSTOM_MOST_SKILL_GAINS": {
+      "default": "Gözde Beceri:",
+      "format": "%s (%d Puan)"
+    },
+    "CUSTOM_LEAST_SKILL_GAINS": {
+      "default": "Boşlanan Beceri:",
+      "format": "%s (%d Puan)"
+    },
+    "CUSTOM_LEGEND_SKILL_SUM": {
+      "default": "Efsaneye Ulaşan Beceri:",
+      "format": "%d Kez"
+    },
+    "CUSTOM_HP_MP_RGN": {
+      "default": "Toplam Yenilenme:",
+      "format": "%s Can / %s Mana"
+    },
+    "CUSTOM_HP_MP_RGN_RUN": {
+      "default": "Bir Oyunda En Çok Yenilenme:",
+      "format": "%s Can / %s Mana"
+    },
+    "CUSTOM_BIOME_COMPLETIONS": {
+      "default": "Bölge:",
+      "format0": "Bölge Bitirme: %d",
+      "format1": "En Hızlı Bitiriş: %t",
+      "format2": "En Yavaş Bitiriş: %t",
+      "format_time": "%02d:%02d:%02d"
+    },
+    "CUSTOM_LEVEL_COMPLETIONS": {
+      "default": "Bölge:",
+      "format0": "Bitirme: %d",
+      "format1": "En Hızlı Çıkış: %t",
+      "format2": "En Yavaş Çıkış: %t",
+      "format_time": "%02d:%02d:%02d"
+    },
+    "CUSTOM_MINEHEAD_COMPLETIONS": {
+      "default": "Bölge:",
+      "format0": "En Hızlı Çıkış: %t",
+      "format1": "En Hızlı Çıkış: %t",
+      "format2": "En Yavaş Çıkış: %t",
+      "format_time": "%02d:%02d:%02d"
+    },
+    "CUSTOM_LEVEL_DEATHS": {
+      "default": "Ölüm:",
+      "minehead": "Hatalı Çıkış:",
+      "format0": "Toplam Ölüm: %d",
+      "format1": "En Hızlı Ölüm: %t",
+      "format2": "En Yavaş Ölüm: %t",
+      "format_time": "%02d:%02d:%02d"
+    },
+    "CUSTOM_LEVEL_PLAYTIME": {
+      "default": "Oynama Süresi:",
+      "format0": "Geliş Sayısı: %d",
+      "format1": "Geçen Süre: %t",
+      "format2": "Geçen Süre: %t",
+      "format_time": "%02d:%02d:%02d"
+    },
+    "CUSTOM_MINEHEAD_PLAYTIME": {
+      "default": "Hazırlık:",
+      "format0": "Geçen Süre: %t",
+      "format_time": "%02d:%02d:%02d"
+    },
+    "CUSTOM_BIOME_PLAYTIME": {
+      "default": "Oynama Süresi:",
+      "format0": "Girilen Kat: %d",
+      "format1": "Bitirilen Kat: %d",
+      "format2": "Geçen Süre: %t",
+      "format_time": "%02d:%02d:%02d"
+    },
+    "CUSTOM_LEVEL_STATS": {
+      "default": "Karakter:",
+      "format0": "En Yüksek Seviye: LVL %d",
+      "format1": "En Düşük Seviye: LVL %d",
+      "format2": "En Çok Altın: %dG"
+    },
+    "CUSTOM_SOKOBAN": {
+      "default": "Sokoban Bulmacası:",
+      "format0": "Toplam Çözüm: %d",
+      "format2": "Kusursuz Çözüm: %d",
+      "format1": "En Hızlı Çözüm: %t",
+      "format_time": "%02d:%02d:%02d"
+    },
+    "CUSTOM_HALLOFTRIALS_TIME": {
+      "default": "Oynama Süresi:",
+      "format0": "Geçen Süre: %t",
+      "format_time": "%02d:%02d:%02d"
+    },
+    "CUSTOM_MINEHEAD_GAMES": {
+      "default": "Zindan Seferi:",
+      "format0": "Başlanan Oyun: %d",
+      "format1": "Oynama Süresi: %t",
+      "format2": "Tek Kişilik Oyun: %d",
+      "format3": "Çevrimiçi Oyun: %d",
+      "format4": "LAN Oyunu: %d",
+      "format5": "Bölünmüş Ekran Oyunu: %d",
+      "format_time": "%02d:%02d:%02d"
+    },
+    "CUSTOM_RACE_LEAST_GAMES_WON": {
+      "default": "En Az Zafer:",
+      "format": "%s (%d Zafer)"
+    },
+    "CUSTOM_RACE_LEAST_GAMES_WON_CLASSIC": {
+      "default": "En Az Zafer:",
+      "format": "%s (%d Klasik Zafer)"
+    },
+    "CUSTOM_RACE_LEAST_GAMES_WON_HELL": {
+      "default": "En Az Zafer:",
+      "format": "%s (%d Cehennem Zaferi)"
+    },
+    "CUSTOM_TINKERKIT_SCRAPS": {
+      "default": "Sökülen Hurda:",
+      "format0": "%d Metal Hurda",
+      "format1": "%d Büyülü Hurda"
+    },
+    "CUSTOM_LOCKPICK_UNLOCKS": {
+      "default": "Kilidi Açılan:",
+      "format0": "%d Kapı",
+      "format1": "%d Sandık"
+    },
+    "CUSTOM_LOCKPICK_LOCKS": {
+      "default": "Kilitlenen:",
+      "format0": "%d Kapı",
+      "format1": "%d Sandık"
+    },
+    "CUSTOM_ALEMBIC_DUPLICATED": {
+      "default": "Çoğaltılan İksir:",
+      "format0": "%d Başarılı",
+      "format1": "%d Başarısızlık"
+    },
+    "CUSTOM_ALEMBIC_BREWED": {
+      "default": "Karıştırılan İksir:",
+      "format0": "%d Karışım",
+      "format1": "%d Patlama"
+    },
+    "CUSTOM_BOTTLE_RECOVERY": {
+      "default": "Geri Kazanılan Şişe:",
+      "format0": "%d (Simya)",
+      "format1": "%d (İçince)"
+    },
+    "CUSTOM_TIN_REGEN": {
+      "default": "Kazanılan Yenilenme:",
+      "format0": "%d Kez (Can)",
+      "format1": "%d Kez (Mana)"
+    },
+    "CUSTOM_BELL_LOOT": {
+      "default": "Bulunan Ganimet:",
+      "format0": "%d Eşya",
+      "format1": "%d Altın",
+      "format2": "%d Yarasa"
+    },
+    "CUSTOM_BELL_BUFFS": {
+      "default": "Kazanılan Güçlendirme:",
+      "format0": "%d Kez (Kıvraklık)",
+      "format1": "%d Kez (Zindelik)",
+      "format2": "%d Kez (Güç)",
+      "format3": "%d Kez (Zihin Gücü)",
+      "format4": "%d Kez (Yenilenme)"
+    },
+    "CUSTOM_BELL_BROKEN": {
+      "default": "Çana Verilen Zarar:",
+      "format1": "%d Tokmak Kırıldı",
+      "format0": "%d Çan Düşürüldü"
+    },
+    "CUSTOM_LEADER_NOVICES": {
+      "default": "Yetiştirilen Komutan:",
+      "format": "%d %s Acemisi"
+    },
+    "CUSTOM_COMBAT_NOVICES": {
+      "default": "Yetiştirilen Asker:",
+      "format": "%d %s Acemisi"
+    },
+    "CUSTOM_STEALTH_NOVICES": {
+      "default": "Yetiştirilen Suikastçı:",
+      "format": "%d %s Acemisi"
+    },
+    "CUSTOM_RANGED_NOVICES": {
+      "default": "Yetiştirilen Nişancı:",
+      "format": "%d %s Acemisi"
+    },
+    "CUSTOM_MAGIC_NOVICES": {
+      "default": "Yetiştirilen Çırak:",
+      "format": "%d %s Acemisi"
+    },
+    "CUSTOM_CRAFTSMEN_NOVICES": {
+      "default": "Yetiştirilen Zanaatkâr:",
+      "format": "%d %s Acemisi"
+    },
+    "CUSTOM_SALESMEN_NOVICES": {
+      "default": "Yetiştirilen Satıcı:",
+      "format": "%d %s Acemisi"
+    },
+    "CUSTOM_COMBAT_MASONRY": {
+      "default": "Taşla Dövüş:",
+      "format0": "%d Kayayla Öldürme",
+      "format1": "%d Değerli Taşla Öldürme",
+      "format2": "%d Taşla Öldürme"
+    },
+    "CUSTOM_UNDEAD_KILLED": {
+      "default": "Öldürülen Yaşayan Ölü:",
+      "format": "%d Öldürme"
+    },
+    "CUSTOM_BEASTS_KILLED": {
+      "default": "Öldürülen Hayvan:",
+      "format": "%d Öldürme"
+    },
+    "CUSTOM_DEMONS_KILLED": {
+      "default": "Kovulan İblis:",
+      "format": "%d Öldürme"
+    },
+    "CUSTOM_KEYLOCK_ALLKEYS": {
+      "default": "Kullanılan Anahtar:",
+      "format0": "Toplam %d Anahtar",
+      "format1": "%d Demir Anahtar",
+      "format2": "%d Bronz Anahtar",
+      "format3": "%d Gümüş Anahtar",
+      "format4": "%d Altın Anahtar"
+    },
+    "CUSTOM_COOK_MEALS": {
+      "default": "Pişirilenler:",
+      "format0": "%d Erzak",
+      "format1": "%d Çeşnili Erzak",
+      "format2": "%d Yağ Topu",
+      "format3": "%d Bulamaç Topu"
+    },
+    "CUSTOM_ATTACKS_PARRIES": {
+      "default": "İsabet Eden Saldırı:",
+      "format0": "%d Vuruş",
+      "format1": "%d Savuşturma"
+    },
+    "CUSTOM_DMG_PARRIES": {
+      "default": "Verilen Toplam Hasar:",
+      "format0": "%d Vuruş Hasarı",
+      "format1": "%d Savuşturma Hasarı"
+    },
+    "CUSTOM_JEWEL_RECRUITS": {
+      "default": "Yoldaş Ücreti:",
+      "format0": "Toplam %d Mücevher",
+      "format1": "%d Çatlak Mücevher",
+      "format2": "%d Kaba Mücevher",
+      "format3": "%d Kusurlu Mücevher",
+      "format4": "%d Kusursuz Mücevher"
+    }
+  }
+}

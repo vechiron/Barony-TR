@@ -1,0 +1,26 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+        "*3Zafer kazanmış olarak geçide adım atıyorsun. Seni neyin beklediğini\n",
+        "bilmiyorsun ama için ferahlıyor. Nedense, Baron'un lanetinin\n",
+        "bu topraklardan kalktığını biliyorsun.\n^",
+        "*4Düşünmeye vakit bulamadan kendini yeniden madenlerin önünde buluyorsun.\n",
+        "Ama bir şey değişmiş: Uzaktaki canavarların ulumaları kesilmiş,\n",
+        "bir zamanlar ürkütücü bir karanlığa bürünen gökyüzü açılıyor,\n",
+        "gün ışığı yeniden görünüyor.\n^",
+        "*3Birden madenin kapıları ardına kadar açılıyor. İçerideki kötülük çıkmasın diye\n",
+        "yıllarca mühürlü kalan kapılardan yüz kadar minnettar insan fırlıyor,\n",
+        "Baron'u yok edeni karşılamaya koşuyor.\n^",
+        "*4Baron'un gücünün cehennemden gelen kaynağı senin için hâlâ bir sır. Biraz\n",
+        "düşününce, işin aslını araştırmak için Büyücüler Loncası'na uğraman\n",
+        "gerektiğine karar veriyorsun. Ama şimdilik, kurtardığın insanların\n",
+        "sevincine ortak oluyorsun..."
+    ],
+    "images": [
+        "*images/ui/Main Menus/Story/black.png",
+        "*images/ui/Main Menus/Story/intro4.png",
+        "*images/ui/Main Menus/Story/Hamlet_Rescue.png",
+        "*images/ui/Main Menus/Story/MagiciansGuild.png"
+    ]
+}

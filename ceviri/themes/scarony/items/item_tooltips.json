@@ -1,0 +1,12 @@
+{
+	"version": 1,
+	"adjectives": {
+		"food_status": {
+			"broken": "Jiletli",
+			"decrepit": "Tarihi Geçmiş",
+			"worn": "Bayat",
+			"serviceable": "Biraz Bayat",
+			"excellent": "Taze"
+		}
+	}
+}

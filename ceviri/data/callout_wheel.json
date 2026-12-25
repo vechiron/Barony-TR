@@ -1,0 +1,1976 @@
+{
+ "version": 1,
+ "panel_center_x_offset": -62,
+ "panel_center_y_offset": -24,
+ "panel_radius": 94,
+ "panel_button_thickness": 52,
+ "panel_inner_circle_radius_offset": -6,
+ "colors": {
+  "title": {
+   "r": 210,
+   "g": 183,
+   "b": 76,
+   "a": 255
+  },
+  "title_creature_highlight": {
+   "r": 255,
+   "g": 255,
+   "b": 255,
+   "a": 255
+  },
+  "banner_default": {
+   "r": 201,
+   "g": 162,
+   "b": 100,
+   "a": 255
+  },
+  "banner_highlight_default": {
+   "r": 255,
+   "g": 255,
+   "b": 255,
+   "a": 255
+  }
+ },
+ "help_strings": {
+  "hungry": "AÇ",
+  "very_hungry": "ÇOK AÇ",
+  "starving": "AÇLIKTAN ÖLÜYOR",
+  "hungry_blood": "AÇ",
+  "very_hungry_blood": "ÇOK AÇ",
+  "starving_blood": "AÇLIKTAN ÖLÜYOR",
+  "healing": "YARALI",
+  "healing_urgent": "YARALI",
+  "low_steam": "KAZAN AZALDI",
+  "empty_steam": "KAZAN BOŞ",
+  "ghost": "ÖLÜ",
+  "separator": "/"
+ },
+ "world_icons": {
+  "tag_spot": {
+   "default": "tag_spot.png",
+   "0": "tagGold_spot.png",
+   "1": "tagGreen_spot.png",
+   "2": "tagRed_spot.png",
+   "3": "tagPink_spot.png",
+   "4": "tagWhite_spot.png"
+  },
+  "tag_spot-interact_me": {
+   "default": "tag_spot-interact_me.png",
+   "0": "tagGold_spot-interact_me.png",
+   "1": "tagGreen_spot-interact_me.png",
+   "2": "tagRed_spot-interact_me.png",
+   "3": "tagPink_spot-interact_me.png",
+   "4": "tagWhite_spot-interact_me.png"
+  },
+  "tag_self_player-wave": {
+   "default": "self_player-wave.png",
+   "0": "self_playerGold-wave.png",
+   "1": "self_playerGreen-wave.png",
+   "2": "self_playerRed-wave.png",
+   "3": "self_playerPink-wave.png",
+   "4": "self_playerWhite-wave.png"
+  },
+  "tag_self_player-wave_display_self": {
+   "default": "btn_locked_wave.png",
+   "0": "btn_playerGold_wave.png",
+   "1": "btn_playerGreen_wave.png",
+   "2": "btn_playerRed_wave.png",
+   "3": "btn_playerPink_wave.png",
+   "4": "btn_playerWhite_wave.png"
+  },
+  "tag_btn_player_wave_hover": {
+   "default": "",
+   "0": "btn_playerGold_wave_hover.png",
+   "1": "btn_playerGreen_wave_hover.png",
+   "2": "btn_playerRed_wave_hover.png",
+   "3": "btn_playerPink_wave_hover.png",
+   "4": "btn_playerWhite_wave_hover.png"
+  },
+  "tag_btn_player_wave": {
+   "default": "",
+   "0": "btn_playerGold_wave.png",
+   "1": "btn_playerGreen_wave.png",
+   "2": "btn_playerRed_wave.png",
+   "3": "btn_playerPink_wave.png",
+   "4": "btn_playerWhite_wave.png"
+  },
+  "tag_btn_player_wave_to_me": {
+   "default": "btn_locked_wave.png",
+   "0": "btn_playerGold_wave_to_me.png",
+   "1": "btn_playerGreen_wave_to_me.png",
+   "2": "btn_playerRed_wave_to_me.png",
+   "3": "btn_playerPink_wave_to_me.png",
+   "4": "btn_playerWhite_wave_to_me.png"
+  },
+  "tag_spot-item": {
+   "default": "tag_spot-item.png",
+   "0": "tagGold_spot-item.png",
+   "1": "tagGreen_spot-item.png",
+   "2": "tagRed_spot-item.png",
+   "3": "tagPink_spot-item.png",
+   "4": "tagWhite_spot-item.png"
+  },
+  "tag_spot-item_me": {
+   "default": "tag_spot-item_me.png",
+   "0": "tagGold_spot-item_me.png",
+   "1": "tagGreen_spot-item_me.png",
+   "2": "tagRed_spot-item_me.png",
+   "3": "tagPink_spot-item_me.png",
+   "4": "tagWhite_spot-item_me.png"
+  },
+  "tag_spot-trap": {
+   "default": "tag_spot-trap.png",
+   "0": "tagGold_spot-trap.png",
+   "1": "tagGreen_spot-trap.png",
+   "2": "tagRed_spot-trap.png",
+   "3": "tagPink_spot-trap.png",
+   "4": "tagWhite_spot-trap.png"
+  },
+  "tag_spot_me": {
+   "default": "tag_spot_me.png",
+   "0": "tagGold_spot_me.png",
+   "1": "tagGreen_spot_me.png",
+   "2": "tagRed_spot_me.png",
+   "3": "tagPink_spot_me.png",
+   "4": "tagWhite_spot_me.png"
+  },
+  "tag_good": {
+   "default": "tag_good.png",
+   "0": "tagGold_good.png",
+   "1": "tagGreen_good.png",
+   "2": "tagRed_good.png",
+   "3": "tagPink_good.png",
+   "4": "tagWhite_good.png"
+  },
+  "tag_good_display_self": {
+   "default": "btn_player_up.png",
+   "0": "btn_playerGold_up.png",
+   "1": "btn_playerGreen_up.png",
+   "2": "btn_playerRed_up.png",
+   "3": "btn_playerPink_up.png",
+   "4": "btn_playerWhite_up.png"
+  },
+  "tag_good-NPC": {
+   "default": "tag_good-NPC.png",
+   "0": "tagGold_good-NPC.png",
+   "1": "tagGreen_good-NPC.png",
+   "2": "tagRed_good-NPC.png",
+   "3": "tagPink_good-NPC.png",
+   "4": "tagWhite_good-NPC.png"
+  },
+  "tag_good-item": {
+   "default": "tag_good-item.png",
+   "0": "tagGold_good-item.png",
+   "1": "tagGreen_good-item.png",
+   "2": "tagRed_good-item.png",
+   "3": "tagPink_good-item.png",
+   "4": "tagWhite_good-item.png"
+  },
+  "tag_good-trap": {
+   "default": "tag_good-trap.png",
+   "0": "tagGold_good-trap.png",
+   "1": "tagGreen_good-trap.png",
+   "2": "tagRed_good-trap.png",
+   "3": "tagPink_good-trap.png",
+   "4": "tagWhite_good-trap.png"
+  },
+  "tag_good-interact": {
+   "default": "tag_good-interact.png",
+   "0": "tagGold_good-interact.png",
+   "1": "tagGreen_good-interact.png",
+   "2": "tagRed_good-interact.png",
+   "3": "tagPink_good-interact.png",
+   "4": "tagWhite_good-interact.png"
+  },
+  "tag_bad": {
+   "default": "tag_bad.png",
+   "0": "tagGold_bad.png",
+   "1": "tagGreen_bad.png",
+   "2": "tagRed_bad.png",
+   "3": "tagPink_bad.png",
+   "4": "tagWhite_bad.png"
+  },
+  "tag_bad_display_self": {
+   "default": "btn_player_down.png",
+   "0": "btn_playerGold_down.png",
+   "1": "btn_playerGreen_down.png",
+   "2": "btn_playerRed_down.png",
+   "3": "btn_playerPink_down.png",
+   "4": "btn_playerWhite_down.png"
+  },
+  "tag_bad-item": {
+   "default": "tag_bad-item.png",
+   "0": "tagGold_bad-item.png",
+   "1": "tagGreen_bad-item.png",
+   "2": "tagRed_bad-item.png",
+   "3": "tagPink_bad-item.png",
+   "4": "tagWhite_bad-item.png"
+  },
+  "tag_bad-trap": {
+   "default": "tag_bad-trap.png",
+   "0": "tagGold_bad-trap.png",
+   "1": "tagGreen_bad-trap.png",
+   "2": "tagRed_bad-trap.png",
+   "3": "tagPink_bad-trap.png",
+   "4": "tagWhite_bad-trap.png"
+  },
+  "tag_bad-interact": {
+   "default": "tag_bad-interact.png",
+   "0": "tagGold_bad-interact.png",
+   "1": "tagGreen_bad-interact.png",
+   "2": "tagRed_bad-interact.png",
+   "3": "tagPink_bad-interact.png",
+   "4": "tagWhite_bad-interact.png"
+  },
+  "tag_bad-NPC": {
+   "default": "tag_bad-NPC.png",
+   "0": "tagGold_bad-NPC.png",
+   "1": "tagGreen_bad-NPC.png",
+   "2": "tagRed_bad-NPC.png",
+   "3": "tagPink_bad-NPC.png",
+   "4": "tagWhite_bad-NPC.png"
+  },
+  "tag_help": {
+   "default": "tag_help.png",
+   "0": "tagGold_help.png",
+   "1": "tagGreen_help.png",
+   "2": "tagRed_help.png",
+   "3": "tagPink_help.png",
+   "4": "tagWhite_help.png"
+  },
+  "tag_help_display_self": {
+   "default": "btn_player_genhelp.png",
+   "0": "btn_playerGold_genhelp.png",
+   "1": "btn_playerGreen_genhelp.png",
+   "2": "btn_playerRed_genhelp.png",
+   "3": "btn_playerPink_genhelp.png",
+   "4": "btn_playerWhite_genhelp.png"
+  },
+  "tag_help-ghost": {
+   "default": "tag_help-ghost.png",
+   "0": "tagGold_help-ghost.png",
+   "1": "tagGreen_help-ghost.png",
+   "2": "tagRed_help-ghost.png",
+   "3": "tagPink_help-ghost.png",
+   "4": "tagWhite_help-ghost.png"
+  },
+  "tag_help-ghost_display_self": {
+   "default": "btn_player_help-ghost.png",
+   "0": "btn_playerGold_help-ghost.png",
+   "1": "btn_playerGreen_help-ghost.png",
+   "2": "btn_playerRed_help-ghost.png",
+   "3": "btn_playerPink_help-ghost.png",
+   "4": "btn_playerWhite_help-ghost.png"
+  },
+  "tag_help-cure": {
+   "default": "tag_help-cure.png",
+   "0": "tagGold_help-cure.png",
+   "1": "tagGreen_help-cure.png",
+   "2": "tagRed_help-cure.png",
+   "3": "tagPink_help-cure.png",
+   "4": "tagWhite_help-cure.png"
+  },
+  "tag_help-cure_display_self": {
+   "default": "btn_player_help-cure.png",
+   "0": "btn_playerGold_help-cure.png",
+   "1": "btn_playerGreen_help-cure.png",
+   "2": "btn_playerRed_help-cure.png",
+   "3": "btn_playerPink_help-cure.png",
+   "4": "btn_playerWhite_help-cure.png"
+  },
+  "tag_help-food": {
+   "default": "tag_help-food.png",
+   "0": "tagGold_help-food.png",
+   "1": "tagGreen_help-food.png",
+   "2": "tagRed_help-food.png",
+   "3": "tagPink_help-food.png",
+   "4": "tagWhite_help-food.png"
+  },
+  "tag_help-food_display_self": {
+   "default": "btn_player_help-food.png",
+   "0": "btn_playerGold_help-food.png",
+   "1": "btn_playerGreen_help-food.png",
+   "2": "btn_playerRed_help-food.png",
+   "3": "btn_playerPink_help-food.png",
+   "4": "btn_playerWhite_help-food.png"
+  },
+  "tag_help-hp": {
+   "default": "tag_help-hp.png",
+   "0": "tagGold_help-hp.png",
+   "1": "tagGreen_help-hp.png",
+   "2": "tagRed_help-hp.png",
+   "3": "tagPink_help-hp.png",
+   "4": "tagWhite_help-hp.png"
+  },
+  "tag_help-hp_display_self": {
+   "default": "btn_player_help-hp.png",
+   "0": "btn_playerGold_help-hp.png",
+   "1": "btn_playerGreen_help-hp.png",
+   "2": "btn_playerRed_help-hp.png",
+   "3": "btn_playerPink_help-hp.png",
+   "4": "btn_playerWhite_help-hp.png"
+  },
+  "tag_help-item": {
+   "default": "tag_help-item.png",
+   "0": "tagGold_help-item.png",
+   "1": "tagGreen_help-item.png",
+   "2": "tagRed_help-item.png",
+   "3": "tagPink_help-item.png",
+   "4": "tagWhite_help-item.png"
+  },
+  "tag_help-npc": {
+   "default": "tag_help-npc.png",
+   "0": "tagGold_help-npc.png",
+   "1": "tagGreen_help-npc.png",
+   "2": "tagRed_help-npc.png",
+   "3": "tagPink_help-npc.png",
+   "4": "tagWhite_help-npc.png"
+  },
+  "tag_move": {
+   "default": "tag_move.png",
+   "0": "tagGold_move.png",
+   "1": "tagGreen_move.png",
+   "2": "tagRed_move.png",
+   "3": "tagPink_move.png",
+   "4": "tagWhite_move.png"
+  },
+  "tag_move_display_self": {
+   "default": "btn_player_point.png",
+   "0": "btn_playerGold_point.png",
+   "1": "btn_playerGreen_point.png",
+   "2": "btn_playerRed_point.png",
+   "3": "btn_playerPink_point.png",
+   "4": "btn_playerWhite_point.png"
+  },
+  "tag_move-exit": {
+   "default": "tag_move-exit.png",
+   "0": "tagGold_move-exit.png",
+   "1": "tagGreen_move-exit.png",
+   "2": "tagRed_move-exit.png",
+   "3": "tagPink_move-exit.png",
+   "4": "tagWhite_move-exit.png"
+  },
+  "tag_move-NPC": {
+   "default": "tag_move-NPC.png",
+   "0": "tagGold_move-NPC.png",
+   "1": "tagGreen_move-NPC.png",
+   "2": "tagRed_move-NPC.png",
+   "3": "tagPink_move-NPC.png",
+   "4": "tagWhite_move-NPC.png"
+  },
+  "thanks": {
+   "default": "self_player-thanks.png",
+   "0": "self_playerGold-thanks.png",
+   "1": "self_playerGreen-thanks.png",
+   "2": "self_playerRed-thanks.png",
+   "3": "self_playerPink-thanks.png",
+   "4": "self_playerWhite-thanks.png"
+  },
+  "thanks_display_self": {
+   "default": "self_player_thanks.png",
+   "0": "btn_playerGold_thanks.png",
+   "1": "btn_playerGreen_thanks.png",
+   "2": "btn_playerRed_thanks.png",
+   "3": "btn_playerPink_thanks.png",
+   "4": "btn_playerWhite_thanks.png"
+  },
+  "mini_spot": {
+   "default": "mini_spot.png",
+   "0": "miniGold_spot.png",
+   "1": "miniGreen_spot.png",
+   "2": "miniRed_spot.png",
+   "3": "miniPink_spot.png",
+   "4": "miniWhite_spot.png"
+  },
+  "mini_no": {
+   "default": "mini_no.png",
+   "0": "miniGold_no.png",
+   "1": "miniGreen_no.png",
+   "2": "miniRed_no.png",
+   "3": "miniPink_no.png",
+   "4": "miniWhite_no.png"
+  },
+  "mini_yes": {
+   "default": "mini_yes.png",
+   "0": "miniGold_yes.png",
+   "1": "miniGreen_yes.png",
+   "2": "miniRed_yes.png",
+   "3": "miniPink_yes.png",
+   "4": "miniWhite_yes.png"
+  },
+  "mini_move": {
+   "default": "mini_move.png",
+   "0": "miniGold_move.png",
+   "1": "miniGreen_move.png",
+   "2": "miniRed_move.png",
+   "3": "miniPink_move.png",
+   "4": "miniWhite_move.png"
+  },
+  "mini_item": {
+   "default": "mini_item.png",
+   "0": "miniGold_item.png",
+   "1": "miniGreen_item.png",
+   "2": "miniRed_item.png",
+   "3": "miniPink_item.png",
+   "4": "miniWhite_item.png"
+  },
+  "mini_help": {
+   "default": "mini_help.png",
+   "0": "miniGold_help.png",
+   "1": "miniGreen_help.png",
+   "2": "miniRed_help.png",
+   "3": "miniPink_help.png",
+   "4": "miniWhite_help.png"
+  },
+  "mini_heal": {
+   "default": "mini_heal.png",
+   "0": "miniGold_heal.png",
+   "1": "miniGreen_heal.png",
+   "2": "miniRed_heal.png",
+   "3": "miniPink_heal.png",
+   "4": "miniWhite_heal.png"
+  },
+  "mini_danger": {
+   "default": "mini_danger.png",
+   "0": "miniGold_danger.png",
+   "1": "miniGreen_danger.png",
+   "2": "miniRed_danger.png",
+   "3": "miniPink_danger.png",
+   "4": "miniWhite_danger.png"
+  }
+ },
+ "panels": [
+  {
+   "direction": "north",
+   "x": -2,
+   "y": -126,
+   "icon_offset_x": 64,
+   "icon_offset_y": 52,
+   "path": "#*images/ui/CalloutWheel/panels/cmd_player_N.png",
+   "path_locked": "#*images/ui/CalloutWheel/panels/cmd_player_N_u.png",
+   "path_hover": "#*images/ui/CalloutWheel/panels/cmd_player_N_h.png",
+   "path_locked_hover": "#*images/ui/CalloutWheel/panels/cmd_player_N_uh.png"
+  },
+  {
+   "direction": "northwest",
+   "x": -76,
+   "y": -114,
+   "icon_offset_x": 68,
+   "icon_offset_y": 68,
+   "path": "#*images/ui/CalloutWheel/panels/cmd_player_NW.png",
+   "path_locked": "#*images/ui/CalloutWheel/panels/cmd_player_NW_u.png",
+   "path_hover": "#*images/ui/CalloutWheel/panels/cmd_player_NW_h.png",
+   "path_locked_hover": "#*images/ui/CalloutWheel/panels/cmd_player_NW_uh.png"
+  },
+  {
+   "direction": "west",
+   "x": -88,
+   "y": -38,
+   "icon_offset_x": 58,
+   "icon_offset_y": 64,
+   "path": "#*images/ui/CalloutWheel/panels/cmd_player_W.png",
+   "path_locked": "#*images/ui/CalloutWheel/panels/cmd_player_W_u.png",
+   "path_hover": "#*images/ui/CalloutWheel/panels/cmd_player_W_h.png",
+   "path_locked_hover": "#*images/ui/CalloutWheel/panels/cmd_player_W_uh.png"
+  },
+  {
+   "direction": "southwest",
+   "x": -76,
+   "y": 34,
+   "icon_offset_x": 72,
+   "icon_offset_y": 60,
+   "path": "#*images/ui/CalloutWheel/panels/cmd_player_SW.png",
+   "path_locked": "#*images/ui/CalloutWheel/panels/cmd_player_SW_u.png",
+   "path_hover": "#*images/ui/CalloutWheel/panels/cmd_player_SW_h.png",
+   "path_locked_hover": "#*images/ui/CalloutWheel/panels/cmd_player_SW_uh.png"
+  },
+  {
+   "direction": "south",
+   "x": -2,
+   "y": 48,
+   "icon_offset_x": 64,
+   "icon_offset_y": 72,
+   "path": "#*images/ui/CalloutWheel/panels/cmd_player_S.png",
+   "path_locked": "#*images/ui/CalloutWheel/panels/cmd_player_S_u.png",
+   "path_hover": "#*images/ui/CalloutWheel/panels/cmd_player_S_h.png",
+   "path_locked_hover": "#*images/ui/CalloutWheel/panels/cmd_player_S_uh.png"
+  },
+  {
+   "direction": "southeast",
+   "x": 74,
+   "y": 34,
+   "icon_offset_x": 58,
+   "icon_offset_y": 60,
+   "path": "#*images/ui/CalloutWheel/panels/cmd_player_SE.png",
+   "path_locked": "#*images/ui/CalloutWheel/panels/cmd_player_SE_u.png",
+   "path_hover": "#*images/ui/CalloutWheel/panels/cmd_player_SE_h.png",
+   "path_locked_hover": "#*images/ui/CalloutWheel/panels/cmd_player_SE_uh.png"
+  },
+  {
+   "direction": "east",
+   "x": 88,
+   "y": -40,
+   "icon_offset_x": 72,
+   "icon_offset_y": 64,
+   "path": "#*images/ui/CalloutWheel/panels/cmd_player_E.png",
+   "path_locked": "#*images/ui/CalloutWheel/panels/cmd_player_E_u.png",
+   "path_hover": "#*images/ui/CalloutWheel/panels/cmd_player_E_h.png",
+   "path_locked_hover": "#*images/ui/CalloutWheel/panels/cmd_player_E_uh.png"
+  },
+  {
+   "direction": "northeast",
+   "x": 74,
+   "y": -114,
+   "icon_offset_x": 60,
+   "icon_offset_y": 66,
+   "path": "#*images/ui/CalloutWheel/panels/cmd_player_NE.png",
+   "path_locked": "#*images/ui/CalloutWheel/panels/cmd_player_NE_u.png",
+   "path_hover": "#*images/ui/CalloutWheel/panels/cmd_player_NE_h.png",
+   "path_locked_hover": "#*images/ui/CalloutWheel/panels/cmd_player_NE_uh.png"
+  },
+  {
+   "direction": "center",
+   "x": -78,
+   "y": -118,
+   "icon_offset_x": 0,
+   "icon_offset_y": 0,
+   "path": "#*images/ui/CalloutWheel/panels/cmd_player_ctr.png",
+   "path_locked": "#*images/ui/CalloutWheel/panels/cmd_player_ctr.png",
+   "path_hover": "#*images/ui/CalloutWheel/panels/cmd_player_ctr_h.png",
+   "path_locked_hover": "#*images/ui/CalloutWheel/panels/cmd_player_ctr_u.png"
+  }
+ ],
+ "icons": [
+  {
+   "action": "look_at",
+   "id": 0,
+   "path": "#*images/ui/CalloutWheel/icons/btn_player_check.png",
+   "path_hover": "#*images/ui/CalloutWheel/icons/btn_player_check_hover.png",
+   "text_maps": [
+    {
+     "default": {
+      "text": "Şuna bakın!",
+      "word_highlights": [],
+      "msg_says": "%s\"Şuna bakın!\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "player_wave": {
+      "text": "%s adlı oyuncuya el salla!",
+      "word_highlights": [0],
+      "msg_emote": "%s, %s adlı oyuncuya el sallıyor!",
+      "msg_emote_you": "%s adlı oyuncuya el sallıyorsun!",
+      "msg_emote_to_you": "%s sana el sallıyor!",
+      "world_icon": "tag_self_player-wave",
+      "world_icon_small": "mini_spot"
+     },
+     "location": {
+      "text": "Burayı işaret et.",
+      "word_highlights": [],
+      "msg_emote": "%s şuradaki bir yeri işaret ediyor.",
+      "msg_emote_you": "Şuradaki bir yeri işaret ediyorsun.",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "item": {
+      "text": "Burada şu var: %s",
+      "word_highlights": [3],
+      "msg_says": "%s\"Burada şu var: %s\"",
+      "world_icon": "tag_spot-item",
+      "world_icon_small": "mini_item"
+     },
+     "item_an": {
+      "text": "Burada şu var: %s",
+      "word_highlights": [3],
+      "msg_says": "%s\"Burada şu var: %s\"",
+      "world_icon": "tag_spot-item",
+      "world_icon_small": "mini_item"
+     },
+     "npc": {
+      "text": "Şurada bir %s var.",
+      "word_highlights": [2],
+      "msg_says": "%s\"Şurada bir %s var.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "npc_named": {
+      "text": "%s burada.",
+      "word_highlights": [0],
+      "msg_says": "%s\"%s burada.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "npc_an": {
+      "text": "Burada bir %s var.",
+      "word_highlights": [2],
+      "msg_says": "%s\"Şurada bir %s var.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "npc_enemy_named": {
+      "text": "Düşman %s burada!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Düşman %s burada!\"",
+      "world_icon": "tag_bad-NPC",
+      "world_icon_small": "mini_spot"
+     },
+     "npc_enemy": {
+      "text": "Düşman %s burada!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Düşman %s burada!\"",
+      "world_icon": "tag_bad-NPC",
+      "world_icon_small": "mini_spot"
+     },
+     "npc_ally": {
+      "text": "Müttefikimiz %s burada.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Müttefikimiz %s burada.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_heal"
+     },
+     "player_look": {
+      "text": "Müttefikimiz %s burada.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Müttefikimiz %s burada.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_heal"
+     },
+     "chest": {
+      "text": "Sandığı göster.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Bir sandık buldum!\"",
+      "world_icon": "tag_spot-item",
+      "world_icon_small": "mini_item"
+     },
+     "switch_on": {
+      "text": "Şu açık şalteri göster.",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şuradaki şalter çekilmiş.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "switch_off": {
+      "text": "Şu kapalı şalteri göster.",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şuradaki şalter çekilmemiş.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "wall_button_on": {
+      "text": "Şu basılı düğmeyi göster.",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şuradaki düğmeye basılmış.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "wall_button_off": {
+      "text": "Şu basılmamış düğmeyi göster.",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şuradaki düğmeye basılmamış.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "wall_lock_on": {
+      "text": "Şu çevrilmiş %s anahtarını göster.",
+      "word_highlights": [1, 2, 3],
+      "msg_says": "%s\"Şuradaki %s anahtarı çevrilmiş.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "wall_lock_off": {
+      "text": "Şu çevrilmemiş %s anahtarını göster.",
+      "word_highlights": [1, 2, 3],
+      "msg_says": "%s\"Şuradaki %s anahtarı çevrilmemiş.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "wall_lock": {
+      "text": "Boş %s kilidini göster.",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şurada boş bir %s kilidi var.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "switch": {
+      "text": "Şalteri göster.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Şurada bir şalter var.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "boulder": {
+      "text": "Kayayı göster.",
+      "word_highlights": [0],
+      "msg_emote": "%s kayayı işaret ediyor.",
+      "msg_emote_you": "Kayayı işaret ediyorsun.",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "trap": {
+      "text": "Burada bir %s var.",
+      "word_highlights": [2],
+      "msg_says": "%s\"Burada bir %s var.\"",
+      "world_icon": "tag_spot-trap",
+      "world_icon_small": "mini_spot"
+     },
+     "generic_interactable": {
+      "text": "Şunu göster: %s.",
+      "word_highlights": [2, 3],
+      "msg_says": "%s\"Şurada bir %s var.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "shrine": {
+      "text": "Sunağı göster.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Şurada bir sunak var.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "bell": {
+      "text": "Çanı göster.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Şurada bir çan var.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "daedalus": {
+      "text": "Daedalus sunağını göster.",
+      "word_highlights": [0, 1],
+      "msg_says": "%s\"Şurada bir Daedalus sunağı var.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "assist_shrine": {
+      "text": "Yardım sunağını göster.",
+      "word_highlights": [0, 1],
+      "msg_says": "%s\"Şurada bir Yardım sunağı var.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "exit": {
+      "text": "Çıkışı göster.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Çıkış şurada.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "secret_exit": {
+      "text": "Gizli bölümün çıkışını göster.",
+      "word_highlights": [0, 1, 2],
+      "msg_emote": "%s gizli bölümün çıkışını gösteriyor.",
+      "msg_emote_you": "Gizli bölümün çıkışını gösteriyorsun.",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "secret_entrance": {
+      "text": "Gizli bölümün girişini göster.",
+      "word_highlights": [0, 1, 2],
+      "msg_emote": "%s gizli bir bölümün girişini gösteriyor.",
+      "msg_emote_you": "Gizli bir bölümün girişini gösteriyorsun.",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "gold": {
+      "text": "Altını göster.",
+      "word_highlights": [0],
+      "msg_emote": "%s yerdeki altını gösteriyor.",
+      "msg_emote_you": "Yerdeki altını gösteriyorsun.",
+      "world_icon": "tag_spot-item",
+      "world_icon_small": "mini_item"
+     },
+     "fountain": {
+      "text": "Çeşmeyi göster.",
+      "word_highlights": [0],
+      "msg_emote": "%s bir çeşmeyi gösteriyor.",
+      "msg_emote_you": "Bir çeşmeyi gösteriyorsun.",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "sink": {
+      "text": "Lavaboyu göster.",
+      "word_highlights": [0],
+      "msg_emote": "%s bir lavaboyu gösteriyor.",
+      "msg_emote_you": "Bir lavaboyu gösteriyorsun.",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "teleporter": {
+      "text": "Geçidi göster.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Burada bir geçit var galiba.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "teleporter_up": {
+      "text": "Yukarı çıkan yolu göster.",
+      "word_highlights": [0, 1],
+      "msg_says": "%s\"Bu merdiven yukarı çıkıyor.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "teleporter_down": {
+      "text": "Aşağı inen yolu göster.",
+      "word_highlights": [0, 1],
+      "msg_says": "%s\"Bu merdiven bizi aşağı indirir.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "bomb": {
+      "text": "Şunu göster: %s.",
+      "word_highlights": [2, 3],
+      "msg_says": "%s\"Buraya bir %s kurulmuş.\"",
+      "world_icon": "tag_spot-trap",
+      "world_icon_small": "mini_spot"
+     },
+     "collider": {
+      "text": "Kırılabildiğini göster: %s.",
+      "word_highlights": [2],
+      "msg_says": "%s\"Bunu kırıp geçebiliriz: %s.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     }
+    }
+   ]
+  },
+  {
+   "action": "player_wave_1",
+   "id": 4,
+   "path": "#*images/ui/CalloutWheel/icons/btn_player_check.png",
+   "path_hover": "#*images/ui/CalloutWheel/icons/btn_player_check_hover.png",
+   "text_maps": [
+    {
+     "player_wave": {
+      "text": "%s adlı oyuncuya el salla!",
+      "word_highlights": [0],
+      "msg_emote": "%s, %s adlı oyuncuya el sallıyor!",
+      "msg_emote_you": "%s adlı oyuncuya el sallıyorsun!",
+      "msg_emote_to_you": "%s sana el sallıyor!",
+      "world_icon": "tag_self_player-wave",
+      "world_icon_small": "mini_spot"
+     },
+     "unavailable": {
+      "text": "Oyuncu şu an yok",
+      "word_highlights": [0, 1, 2, 3],
+      "msg_emote": "",
+      "msg_emote_you": "",
+      "world_icon": "",
+      "world_icon_small": ""
+     }
+    }
+   ]
+  },
+  {
+   "action": "player_wave_2",
+   "id": 6,
+   "path": "#*images/ui/CalloutWheel/icons/btn_player_check.png",
+   "path_hover": "#*images/ui/CalloutWheel/icons/btn_player_check_hover.png",
+   "text_maps": [
+    {
+     "player_wave": {
+      "text": "%s adlı oyuncuya el salla!",
+      "word_highlights": [0],
+      "msg_emote": "%s, %s adlı oyuncuya el sallıyor!",
+      "msg_emote_you": "%s adlı oyuncuya el sallıyorsun!",
+      "msg_emote_to_you": "%s sana el sallıyor!",
+      "world_icon": "tag_self_player-wave",
+      "world_icon_small": "mini_spot"
+     },
+     "unavailable": {
+      "text": "Oyuncu şu an yok",
+      "word_highlights": [0, 1, 2, 3],
+      "msg_emote": "",
+      "msg_emote_you": "",
+      "world_icon": "",
+      "world_icon_small": ""
+     }
+    }
+   ]
+  },
+  {
+   "action": "player_wave_3",
+   "id": 2,
+   "path": "#*images/ui/CalloutWheel/icons/btn_player_check.png",
+   "path_hover": "#*images/ui/CalloutWheel/icons/btn_player_check_hover.png",
+   "text_maps": [
+    {
+     "player_wave": {
+      "text": "%s adlı oyuncuya el salla!",
+      "word_highlights": [0],
+      "msg_emote": "%s, %s adlı oyuncuya el sallıyor!",
+      "msg_emote_you": "%s adlı oyuncuya el sallıyorsun!",
+      "msg_emote_to_you": "%s sana el sallıyor!",
+      "world_icon": "tag_self_player-wave",
+      "world_icon_small": "mini_spot"
+     },
+     "unavailable": {
+      "text": "Oyuncu şu an yok",
+      "word_highlights": [0, 1, 2, 3],
+      "msg_emote": "",
+      "msg_emote_you": "",
+      "world_icon": "",
+      "world_icon_small": ""
+     }
+    }
+   ]
+  },
+  {
+   "action": "help",
+   "id": 3,
+   "path": "#*images/ui/CalloutWheel/icons/btn_player_help.png",
+   "path_hover": "#*images/ui/CalloutWheel/icons/btn_player_help_hover.png",
+   "text_maps": [
+    {
+     "default": {
+      "text": "Yardım çağır!",
+      "word_highlights": [],
+      "msg_emote": "%s yardım çağırıyor!",
+      "msg_emote_you": "Yardım çağırıyorsun!",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "help_all_conditions": {
+      "text": "Yardım çağır! (%s)",
+      "word_highlights": [],
+      "msg_emote": "%s yardım çağırıyor!\n(%s)",
+      "msg_emote_you": "Yardım çağırıyorsun!\n(%s)",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "help_deceased": {
+      "text": "Yardım çağır! (%s)",
+      "word_highlights": [],
+      "msg_emote": "%s yardım çağırıyor!\n(%s)",
+      "msg_emote_you": "Yardım çağırıyorsun!\n(%s)",
+      "world_icon": "tag_help-ghost",
+      "world_icon_small": "mini_help"
+     },
+     "condition_food_hungry": {
+      "text": "Yiyecek lazım! (Aç)",
+      "word_highlights": [2],
+      "msg_says": "%s\"Yiyecek lazım! (Aç)\"",
+      "world_icon": "tag_help-food",
+      "world_icon_small": "mini_help"
+     },
+     "condition_blood_hungry": {
+      "text": "Kan lazım! (Aç)",
+      "word_highlights": [2],
+      "msg_says": "%s\"Kan lazım! (Aç)\"",
+      "world_icon": "tag_help-food",
+      "world_icon_small": "mini_help"
+     },
+     "condition_food_weak": {
+      "text": "Yiyecek lazım! (Açlıktan bitkin)",
+      "word_highlights": [],
+      "msg_says": "%s\"Yiyecek lazım! (Açlıktan bitkin)\"",
+      "world_icon": "tag_help-food",
+      "world_icon_small": "mini_help"
+     },
+     "condition_blood_weak": {
+      "text": "Kan lazım! (Açlıktan bitkin)",
+      "word_highlights": [],
+      "msg_says": "%s\"Kan lazım! (Açlıktan bitkin)\"",
+      "world_icon": "tag_help-food",
+      "world_icon_small": "mini_help"
+     },
+     "condition_steam_empty": {
+      "text": "Kazanım bomboş!",
+      "word_highlights": [],
+      "msg_says": "%s\"Kazanım bomboş!\"",
+      "world_icon": "tag_help-food",
+      "world_icon_small": "mini_help"
+     },
+     "condition_food_starving": {
+      "text": "Açlıktan ölüyorum!",
+      "word_highlights": [],
+      "msg_says": "%s\"Açlıktan ölüyorum!\"",
+      "world_icon": "tag_help-food",
+      "world_icon_small": "mini_help"
+     },
+     "condition_blood_starving": {
+      "text": "Açlıktan ölüyorum! (Kan)",
+      "word_highlights": [],
+      "msg_says": "%s\"Açlıktan ölüyorum! (Kan)\"",
+      "world_icon": "tag_help-food",
+      "world_icon_small": "mini_help"
+     },
+     "condition_heal": {
+      "text": "Beni iyileştirin!",
+      "word_highlights": [],
+      "msg_says": "%s\"Beni iyileştirin!\"",
+      "world_icon": "tag_help-hp",
+      "world_icon_small": "mini_help"
+     },
+     "condition_heal_urgent": {
+      "text": "Canım bitmek üzere!",
+      "word_highlights": [],
+      "msg_says": "%s\"Canım bitmek üzere!\"",
+      "world_icon": "tag_help-hp",
+      "world_icon_small": "mini_help"
+     },
+     "condition_cure_ailment": {
+      "text": "Bana Hastalık Giderme lazım!",
+      "word_highlights": [],
+      "msg_says": "%s\"Bana Hastalık Giderme lazım!\"",
+      "world_icon": "tag_help-cure",
+      "world_icon_small": "mini_help"
+     },
+     "location": {
+      "text": "Yardım lazım!",
+      "word_highlights": [],
+      "msg_emote": "%s yardım istiyor!",
+      "msg_emote_you": "Yardım istiyorsun!",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "item": {
+      "text": "Şu eşya için yardım lazım: %s",
+      "word_highlights": [5],
+      "msg_says": "%s\"Şu eşya için yardım lazım: %s\"",
+      "world_icon": "tag_help-item",
+      "world_icon_small": "mini_help"
+     },
+     "item_an": {
+      "text": "Şu eşya için yardım lazım: %s",
+      "word_highlights": [5],
+      "msg_says": "%s\"Şu eşya için yardım lazım: %s\"",
+      "world_icon": "tag_help-item",
+      "world_icon_small": "mini_help"
+     },
+     "npc": {
+      "text": "Şu %s için yardım lazım!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu %s için yardım lazım!\"",
+      "world_icon": "tag_help-npc",
+      "world_icon_small": "mini_help"
+     },
+     "npc_named": {
+      "text": "%s için yardım lazım!",
+      "word_highlights": [0],
+      "msg_says": "%s\"%s için yardım lazım!\"",
+      "world_icon": "tag_help-npc",
+      "world_icon_small": "mini_help"
+     },
+     "npc_an": {
+      "text": "Şu %s için yardım lazım!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu %s için yardım lazım!\"",
+      "world_icon": "tag_help-npc",
+      "world_icon_small": "mini_help"
+     },
+     "npc_enemy_named": {
+      "text": "%s için yardım lazım!",
+      "word_highlights": [0],
+      "msg_says": "%s\"%s için yardım lazım!\"",
+      "world_icon": "tag_help-npc",
+      "world_icon_small": "mini_help"
+     },
+     "npc_enemy": {
+      "text": "Şu %s için yardım lazım!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu %s için yardım lazım!\"",
+      "world_icon": "tag_help-npc",
+      "world_icon_small": "mini_help"
+     },
+     "npc_ally": {
+      "text": "Müttefikimiz %s yardım istiyor!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Müttefikimiz %s yardım istiyor!\"",
+      "world_icon": "tag_help-npc",
+      "world_icon_small": "mini_help"
+     },
+     "chest": {
+      "text": "Şu sandık için yardım lazım.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu sandık için yardım lazım.\"",
+      "world_icon": "tag_help-item",
+      "world_icon_small": "mini_help"
+     },
+     "switch_on": {
+      "text": "Şu şalter için yardım lazım.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu şalter için yardım lazım.\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "switch_off": {
+      "text": "Şu şalter için yardım lazım.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu şalter için yardım lazım.\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "wall_button_on": {
+      "text": "Şu düğme için yardım lazım.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu düğme için yardım lazım.\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "wall_button_off": {
+      "text": "Şu düğme için yardım lazım.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu düğme için yardım lazım.\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "wall_lock_on": {
+      "text": "Şu çevrilmiş %s anahtarı için yardım lazım.",
+      "word_highlights": [1, 2, 3],
+      "msg_says": "%s\"Şu çevrilmiş %s anahtarı için yardım lazım.\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "wall_lock_off": {
+      "text": "Şu çevrilmemiş %s anahtarı için yardım lazım.",
+      "word_highlights": [1, 2, 3],
+      "msg_says": "%s\"Şu çevrilmemiş %s anahtarı için yardım lazım.\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "wall_lock": {
+      "text": "Şu %s kilidi için yardım lazım.",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu %s kilidi için yardım lazım.\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "switch": {
+      "text": "Şu şalter için yardım lazım.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu şalter için yardım lazım.\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "boulder": {
+      "text": "Şu kaya için yardım lazım.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu kaya için yardım lazım.\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "trap": {
+      "text": "Şurada yardım lazım: %s!",
+      "word_highlights": [3],
+      "msg_says": "%s\"Şurada yardım lazım: %s!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "generic_interactable": {
+      "text": "Şurada yardım lazım: %s!",
+      "word_highlights": [3, 4],
+      "msg_says": "%s\"Şurada yardım lazım: %s!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "shrine": {
+      "text": "Şu sunağın yanında yardım lazım!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu sunağın yanında yardım lazım!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "daedalus": {
+      "text": "Şu Daedalus sunağının yanında yardım lazım!",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu Daedalus sunağının yanında yardım lazım!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "assist_shrine": {
+      "text": "Yardım sunağını kullanmak istiyorum!",
+      "word_highlights": [0, 1],
+      "msg_says": "%s\"Yardım sunağını kullanmak istiyorum!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "bell": {
+      "text": "Şu çanın yanında yardım lazım!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu çanın yanında yardım lazım!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "exit": {
+      "text": "Çıkışta yardım iste.",
+      "word_highlights": [0],
+      "msg_emote": "%s çıkışta yardım istiyor!",
+      "msg_emote_you": "Çıkışta yardım istiyorsun!",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "secret_exit": {
+      "text": "Gizli bölümün çıkışında yardım iste.",
+      "word_highlights": [0, 1, 2],
+      "msg_emote": "%s gizli bölümün çıkışında yardım istiyor!",
+      "msg_emote_you": "Gizli bölümün çıkışında yardım istiyorsun!",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "secret_entrance": {
+      "text": "Gizli bölümün girişinde yardım iste.",
+      "word_highlights": [0, 1, 2],
+      "msg_emote": "%s gizli bölümün girişinde yardım istiyor!",
+      "msg_emote_you": "Gizli bölümün girişinde yardım istiyorsun!",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "gold": {
+      "text": "Bu altını taşımak için yardım lazım.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Bu altını taşımak için yardım lazım.\"",
+      "world_icon": "tag_help-item",
+      "world_icon_small": "mini_help"
+     },
+     "fountain": {
+      "text": "Şu çeşmenin yanında yardım lazım!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu çeşmenin yanında yardım lazım!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "sink": {
+      "text": "Şu lavabonun yanında yardım lazım!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu lavabonun yanında yardım lazım!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "teleporter": {
+      "text": "Şu geçidin yanında yardım lazım!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu geçidin yanında yardım lazım!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "teleporter_up": {
+      "text": "Şu merdivenin yanında yardım lazım!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu merdivenin yanında yardım lazım!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "teleporter_down": {
+      "text": "Şu merdivenin yanında yardım lazım!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu merdivenin yanında yardım lazım!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "bomb": {
+      "text": "Şurada yardım lazım: %s!",
+      "word_highlights": [3, 4],
+      "msg_says": "%s\"Şurada yardım lazım: %s!\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     },
+     "collider": {
+      "text": "Bunu kırmak için yardım lazım: %s.",
+      "word_highlights": [5],
+      "msg_says": "%s\"Bunu kırmak için yardım lazım: %s.\"",
+      "world_icon": "tag_help",
+      "world_icon_small": "mini_help"
+     }
+    }
+   ]
+  },
+  {
+   "action": "move",
+   "id": 1,
+   "path": "#*images/ui/CalloutWheel/icons/btn_player_point.png",
+   "path_hover": "#*images/ui/CalloutWheel/icons/btn_player_point_hover.png",
+   "text_maps": [
+    {
+     "default": {
+      "text": "Buraya gidelim!",
+      "word_highlights": [],
+      "msg_says": "%s\"Buraya gidelim!\"",
+      "world_icon": "tag_move",
+      "world_icon_small": "mini_move"
+     }
+    }
+   ]
+  },
+  {
+   "action": "thanks",
+   "id": 11,
+   "path": "#*images/ui/CalloutWheel/icons/btn_player_up.png",
+   "path_hover": "#*images/ui/CalloutWheel/icons/btn_player_up_hover.png",
+   "text_maps": [
+    {
+     "default": {
+      "text": "%s adlı oyuncuya teşekkür et!",
+      "word_highlights": [0],
+      "msg_emote": "%s, %s adlı oyuncuya teşekkür ediyor!",
+      "msg_emote_you": "%s adlı oyuncuya teşekkür ediyorsun!",
+      "msg_emote_to_you": "%s sana teşekkür ediyor!",
+      "world_icon": "thanks",
+      "world_icon_small": "mini_spot"
+     }
+    }
+   ]
+  },
+  {
+   "action": "affirmative",
+   "id": 7,
+   "path": "#*images/ui/CalloutWheel/icons/btn_player_up.png",
+   "path_hover": "#*images/ui/CalloutWheel/icons/btn_player_up_hover.png",
+   "text_maps": [
+    {
+     "default": {
+      "text": "Başparmağını kaldır.",
+      "word_highlights": [],
+      "msg_emote_you": "Başparmağını kaldırıyorsun!",
+      "msg_emote": "%s başparmağını kaldırıyor!",
+      "world_icon": "tag_good",
+      "world_icon_small": "mini_yes"
+     },
+     "player_thanks": {
+      "text": "%s adlı oyuncuya teşekkür et!",
+      "word_highlights": [0],
+      "msg_emote": "%s, %s adlı oyuncuya teşekkür ediyor!",
+      "msg_emote_you": "%s adlı oyuncuya teşekkür ediyorsun!",
+      "msg_emote_to_you": "%s sana teşekkür ediyor!",
+      "world_icon": "thanks",
+      "world_icon_small": "mini_spot"
+     },
+     "location": {
+      "text": "Burada başparmağını kaldır.",
+      "word_highlights": [],
+      "msg_emote_you": "Burada başparmağını kaldırıyorsun!",
+      "msg_emote": "%s burada başparmağını kaldırıyor!",
+      "world_icon": "tag_good",
+      "world_icon_small": "mini_yes"
+     },
+     "item": {
+      "text": "Bu işe yarar: %s",
+      "word_highlights": [3],
+      "msg_says": "%s\"Bu işe yarar: %s\"",
+      "world_icon": "tag_good-item",
+      "world_icon_small": "mini_yes"
+     },
+     "item_an": {
+      "text": "Bu işe yarar: %s",
+      "word_highlights": [3],
+      "msg_says": "%s\"Bu işe yarar: %s\"",
+      "world_icon": "tag_good-item",
+      "world_icon_small": "mini_yes"
+     },
+     "npc": {
+      "text": "Şu %s meselesini halledelim.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu %s meselesini halledelim.\"",
+      "world_icon": "tag_good-NPC",
+      "world_icon_small": "mini_move"
+     },
+     "npc_named": {
+      "text": "%s meselesini halledelim.",
+      "word_highlights": [0],
+      "msg_says": "%s\"%s meselesini halledelim.\"",
+      "world_icon": "tag_good-NPC",
+      "world_icon_small": "mini_move"
+     },
+     "npc_an": {
+      "text": "Şu %s meselesini halledelim.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu %s meselesini halledelim.\"",
+      "world_icon": "tag_good-NPC",
+      "world_icon_small": "mini_move"
+     },
+     "npc_enemy_named": {
+      "text": "Saldırın: %s!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Saldırın: %s!\"",
+      "world_icon": "tag_good-NPC",
+      "world_icon_small": "mini_move"
+     },
+     "npc_enemy": {
+      "text": "Saldırın: %s!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Saldırın: %s!\"",
+      "world_icon": "tag_good-NPC",
+      "world_icon_small": "mini_move"
+     },
+     "npc_ally": {
+      "text": "Müttefikimiz %s bu işin üstesinden gelir.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Müttefikimiz %s bu işin üstesinden gelir.\"",
+      "world_icon": "tag_good",
+      "world_icon_small": "mini_yes"
+     },
+     "chest": {
+      "text": "Sandığa ben bakarım.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Sandığa ben bakarım.\"",
+      "world_icon": "tag_good-item",
+      "world_icon_small": "mini_yes"
+     },
+     "switch_on": {
+      "text": "Şu şalteri kapatın!",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu şalteri kapatın!\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_yes"
+     },
+     "switch_off": {
+      "text": "Şu şalteri açın!",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu şalteri açın!\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_yes"
+     },
+     "wall_button_on": {
+      "text": "Şu düğme basılı!",
+      "word_highlights": [2],
+      "msg_says": "%s\"Şu düğme basılı!\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_yes"
+     },
+     "wall_button_off": {
+      "text": "Şu düğmeye basın!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu düğmeye basın!\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_yes"
+     },
+     "wall_lock_on": {
+      "text": "Şu %s anahtarını eski hâline çevirin!",
+      "word_highlights": [1, 2, 3, 4, 5],
+      "msg_says": "%s\"Şu %s anahtarını eski hâline çevirin!\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_yes"
+     },
+     "wall_lock_off": {
+      "text": "Şu %s anahtarını çevirin!",
+      "word_highlights": [1, 2, 3],
+      "msg_says": "%s\"Şu %s anahtarını çevirin!\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_yes"
+     },
+     "wall_lock": {
+      "text": "Şu %s kilidini açabilirsiniz.",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu %s kilidini açabilirsiniz.\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_yes"
+     },
+     "switch": {
+      "text": "Şu şalteri kullanabilirsiniz.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu şalteri kullanabilirsiniz.\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_yes"
+     },
+     "boulder": {
+      "text": "Şu kayayı halletmek lazım.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu kayayı halletmek lazım.\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_yes"
+     },
+     "trap": {
+      "text": "Bence şu %s güvenli.",
+      "word_highlights": [2],
+      "msg_says": "%s\"Bence şu %s güvenli.\"",
+      "world_icon": "tag_good-trap",
+      "world_icon_small": "mini_yes"
+     },
+     "generic_interactable": {
+      "text": "Kullanıma hazır: %s.",
+      "word_highlights": [2, 3],
+      "msg_says": "%s\"Kullanıma hazır: %s.\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_spot"
+     },
+     "shrine": {
+      "text": "Sunağı ben kullanacağım.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Sunağı ben kullanacağım.\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_spot"
+     },
+     "daedalus": {
+      "text": "Daedalus sunağını ben kullanacağım.",
+      "word_highlights": [0, 1],
+      "msg_says": "%s\"Daedalus sunağını ben kullanacağım.\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_spot"
+     },
+     "assist_shrine": {
+      "text": "Yardım sunağı kullanıma hazır.",
+      "word_highlights": [0, 1],
+      "msg_says": "%s\"Yardım sunağı kullanıma hazır.\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_spot"
+     },
+     "bell": {
+      "text": "Çanı ben çalacağım.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Çanı ben çalacağım.\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_spot"
+     },
+     "exit": {
+      "text": "Çıkıştan geçmeye hazırım.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Çıkıştan geçmeye hazırım.\"",
+      "world_icon": "tag_move-exit",
+      "world_icon_small": "mini_move"
+     },
+     "secret_exit": {
+      "text": "Gizli bölümden çıkalım.",
+      "word_highlights": [0, 1],
+      "msg_says": "%s\"Çıkalım buradan!\"",
+      "world_icon": "tag_move-exit",
+      "world_icon_small": "mini_move"
+     },
+     "secret_entrance": {
+      "text": "Gizli yoldan gidelim.",
+      "word_highlights": [0, 1],
+      "msg_says": "%s\"Gizli yoldan gidelim.\"",
+      "world_icon": "tag_spot",
+      "world_icon_small": "mini_spot"
+     },
+     "gold": {
+      "text": "Altını ben taşırım.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Altını ben taşırım.\"",
+      "world_icon": "tag_good-item",
+      "world_icon_small": "mini_yes"
+     },
+     "fountain": {
+      "text": "Çeşmeyi ben kullanacağım.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Çeşmeyi ben kullanacağım.\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_spot"
+     },
+     "sink": {
+      "text": "Lavaboyu ben kullanacağım.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Lavaboyu ben kullanacağım.\"",
+      "world_icon": "tag_good-interact",
+      "world_icon_small": "mini_spot"
+     },
+     "teleporter": {
+      "text": "Geçitten geçeceğim.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Geçitten geçeceğim.\"",
+      "world_icon": "tag_move-exit",
+      "world_icon_small": "mini_move"
+     },
+     "teleporter_up": {
+      "text": "Bu merdivenden çıkıyorum.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Bu merdivenden çıkıyorum.\"",
+      "world_icon": "tag_move-exit",
+      "world_icon_small": "mini_move"
+     },
+     "teleporter_down": {
+      "text": "Bu merdivenden iniyorum.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Bu merdivenden iniyorum.\"",
+      "world_icon": "tag_move-exit",
+      "world_icon_small": "mini_move"
+     },
+     "bomb": {
+      "text": "Kullanıma hazır: %s.",
+      "word_highlights": [2, 3],
+      "msg_says": "%s\"Kullanıma hazır: %s.\"",
+      "world_icon": "tag_good-trap",
+      "world_icon_small": "mini_yes"
+     },
+     "collider": {
+      "text": "Bunu kırıp geçelim: %s.",
+      "word_highlights": [3],
+      "msg_says": "%s\"Bunu kırıp geçelim: %s.\"",
+      "world_icon": "tag_good-NPC",
+      "world_icon_small": "mini_help"
+     }
+    }
+   ]
+  },
+  {
+   "action": "negative",
+   "id": 5,
+   "path": "#*images/ui/CalloutWheel/icons/btn_player_down.png",
+   "path_hover": "#*images/ui/CalloutWheel/icons/btn_player_down_hover.png",
+   "text_maps": [
+    {
+     "default": {
+      "text": "Başparmağını aşağı çevir.",
+      "word_highlights": [],
+      "msg_emote_you": "Başparmağını aşağı çeviriyorsun.",
+      "msg_emote": "%s başparmağını aşağı çeviriyor.",
+      "world_icon": "tag_bad",
+      "world_icon_small": "mini_no"
+     },
+     "location": {
+      "text": "Burada başparmağını aşağı çevir.",
+      "word_highlights": [],
+      "msg_emote_you": "Burada başparmağını aşağı çeviriyorsun.",
+      "msg_emote": "%s burada başparmağını aşağı çeviriyor.",
+      "world_icon": "tag_bad",
+      "world_icon_small": "mini_no"
+     },
+     "item": {
+      "text": "Bu bana yaramaz: %s",
+      "word_highlights": [3],
+      "msg_says": "%s\"Bu bana yaramaz: %s\"",
+      "world_icon": "tag_bad-item",
+      "world_icon_small": "mini_no"
+     },
+     "item_an": {
+      "text": "Bu bana yaramaz: %s",
+      "word_highlights": [3],
+      "msg_says": "%s\"Bu bana yaramaz: %s\"",
+      "world_icon": "tag_bad-item",
+      "world_icon_small": "mini_no"
+     },
+     "npc": {
+      "text": "Uzak durun: %s!",
+      "word_highlights": [2],
+      "msg_says": "%s\"Uzak durun: %s!\"",
+      "world_icon": "tag_bad-NPC",
+      "world_icon_small": "mini_no"
+     },
+     "npc_named": {
+      "text": "Uzak durun: %s!",
+      "word_highlights": [2],
+      "msg_says": "%s\"Uzak durun: %s!\"",
+      "world_icon": "tag_bad-NPC",
+      "world_icon_small": "mini_no"
+     },
+     "npc_an": {
+      "text": "Uzak durun: %s!",
+      "word_highlights": [2],
+      "msg_says": "%s\"Uzak durun: %s!\"",
+      "world_icon": "tag_bad-NPC",
+      "world_icon_small": "mini_no"
+     },
+     "npc_enemy_named": {
+      "text": "Kaçın: %s!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Kaçın: %s!\"",
+      "world_icon": "tag_move-NPC",
+      "world_icon_small": "mini_danger"
+     },
+     "npc_enemy": {
+      "text": "Kaçın: %s!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Kaçın: %s!\"",
+      "world_icon": "tag_move-NPC",
+      "world_icon_small": "mini_danger"
+     },
+     "npc_ally": {
+      "text": "Müttefikimiz %s bu işin üstesinden gelemez.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Müttefikimiz %s bu işin üstesinden gelemez.\"",
+      "world_icon": "tag_bad",
+      "world_icon_small": "mini_no"
+     },
+     "chest": {
+      "text": "Bu sandıkta işe yarar bir şey yok.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Bu sandıkta işe yarar bir şey yok.\"",
+      "world_icon": "tag_bad-item",
+      "world_icon_small": "mini_no"
+     },
+     "switch_on": {
+      "text": "Şu şalter açık kalsın!",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu şalter açık kalsın!\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "switch_off": {
+      "text": "Şu şalter kapalı kalsın!",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu şalter kapalı kalsın!\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "wall_button_on": {
+      "text": "Şu düğme basılı kalsın!",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu düğme basılı kalsın!\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "wall_button_off": {
+      "text": "Şu düğmeye dokunmayın!",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu düğmeye dokunmayın!\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "wall_lock_on": {
+      "text": "Şu %s anahtarı çevrilmiş kalsın!",
+      "word_highlights": [1, 2, 3],
+      "msg_says": "%s\"Şu %s anahtarı çevrilmiş kalsın!\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "wall_lock_off": {
+      "text": "Şu %s anahtarını çevirmeyin!",
+      "word_highlights": [1, 2, 3],
+      "msg_says": "%s\"Şu %s anahtarını çevirmeyin!\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "wall_lock": {
+      "text": "Şu %s kilidini açmayın!",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu %s kilidini açmayın!\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "switch": {
+      "text": "Şu şaltere dokunmayın!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu şaltere dokunmayın!\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "boulder": {
+      "text": "Şu kayaya dikkat edin!",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu kayaya dikkat edin!\"",
+      "world_icon": "tag_move-NPC",
+      "world_icon_small": "mini_danger"
+     },
+     "trap": {
+      "text": "Şu %s başımıza iş açabilir.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu %s başımıza iş açabilir.\"",
+      "world_icon": "tag_bad-trap",
+      "world_icon_small": "mini_danger"
+     },
+     "generic_interactable": {
+      "text": "Bunu kullanmayın: %s.",
+      "word_highlights": [2, 3],
+      "msg_says": "%s\"Bunu kullanmayın: %s.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "shrine": {
+      "text": "Şu sunağı kullanmayın.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu sunağı kullanmayın.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "daedalus": {
+      "text": "Şu Daedalus sunağını kullanmayın.",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu Daedalus sunağını kullanmayın.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "assist_shrine": {
+      "text": "Şu Yardım sunağını kullanmayın.",
+      "word_highlights": [1, 2],
+      "msg_says": "%s\"Şu Yardım sunağını kullanmayın.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "bell": {
+      "text": "Şu çanı çalmayın.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Şu çanı çalmayın.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "exit": {
+      "text": "Çıkıştan geçmeye henüz hazır değilim.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Çıkmaya henüz hazır değilim.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "secret_exit": {
+      "text": "Gizli bölümden çıkmaya henüz hazır değilim.",
+      "word_highlights": [0, 1],
+      "msg_says": "%s\"Buradan ayrılmaya henüz hazır değilim.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "secret_entrance": {
+      "text": "Gizli yola girmeyelim.",
+      "word_highlights": [0, 1],
+      "msg_says": "%s\"Gizli yola girmeyelim.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "gold": {
+      "text": "Bu altın bana lazım değil.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Bu altın bana lazım değil.\"",
+      "world_icon": "tag_bad-item",
+      "world_icon_small": "mini_no"
+     },
+     "fountain": {
+      "text": "Bu çeşme bana yaramaz.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Bu çeşme bana yaramaz.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "sink": {
+      "text": "Bu lavabo bana yaramaz.",
+      "word_highlights": [1],
+      "msg_says": "%s\"Bu lavabo bana yaramaz.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "teleporter": {
+      "text": "Geçitten geçmeye henüz hazır değilim.",
+      "word_highlights": [0],
+      "msg_says": "%s\"Geçitten geçmeye henüz hazır değilim.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "teleporter_up": {
+      "text": "Yukarı çıkmaya henüz hazır değilim.",
+      "word_highlights": [],
+      "msg_says": "%s\"Yukarı çıkmaya henüz hazır değilim.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "teleporter_down": {
+      "text": "Aşağı inmeye henüz hazır değilim.",
+      "word_highlights": [],
+      "msg_says": "%s\"Aşağı inmeye henüz hazır değilim.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     },
+     "bomb": {
+      "text": "Buna dokunmayın: %s.",
+      "word_highlights": [2, 3],
+      "msg_says": "%s\"Buna dokunmayın: %s.\"",
+      "world_icon": "tag_bad-trap",
+      "world_icon_small": "mini_no"
+     },
+     "collider": {
+      "text": "Buna dokunmayın: %s.",
+      "word_highlights": [2],
+      "msg_says": "%s\"Buna dokunmayın: %s.\"",
+      "world_icon": "tag_bad-interact",
+      "world_icon_small": "mini_no"
+     }
+    }
+   ]
+  },
+  {
+   "action": "cancel",
+   "id": -1,
+   "path": "",
+   "path_hover": "",
+   "path_active": "",
+   "path_active_hover": "",
+   "text_maps": [
+    {
+     "default": {
+      "text": "İptal",
+      "word_highlights": [
+       0
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "action": "invalid_action",
+   "id": -1,
+   "path": "",
+   "path_hover": "",
+   "path_active": "",
+   "path_active_hover": "",
+   "text_maps": [
+    {
+     "skill_missing_leader": {
+      "text": "Beceri ya da nitelik yetersiz: %d / %d",
+      "word_highlights": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     },
+     "skill_missing_tinker": {
+      "text": "Beceri ya da nitelik yetersiz: %d / %d ",
+      "word_highlights": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     },
+     "command_unavailable": {
+      "text": "%s bu komutu uygulayamaz",
+      "word_highlights": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     },
+     "rest_cooldown": {
+      "text": "Bu komutu her katta yalnızca bir kez kullanabilirsin",
+      "word_highlights": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ]
+     },
+     "tinker_quality_low": {
+      "text": "Daha nitelikli bir %s gerekiyor",
+      "word_highlights": [
+       0,
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12,
+       13,
+       14,
+       15
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+        "*3Geçidin içinden zayıf bir büyü seni Hisar'dan çekip alıyor.\n",
+        "Yer şiddetle sarsılırken ayakların havada süzülüyor.\n",
+        "Borular ve pistonlar boğuk bir gürültüyle yıkılıyor...\n^",
+        "*1Girdilerin köreliyor, bilincinin aktarılışını izliyorsun.\n^",
+        "*2Sistemlerin olağan. Bir büyücü ve bir piskoposla birliktesin.\n",
+        "Yüzlerinde şaşkınlık beliriyor.\n",
+        "Onları doğaüstü kötülükten bir otomatonun kurtarması\n",
+        "ikisini de sarsmış. Bunun nedeni insan olmayışın mı?\n^",
+        "*3Loncalar ve kiliseler aynı görüşte: İnsanların iyiliğini senden\n",
+        "daha iyi gözetecek bir yargıç yok. Kusursuz tarafsızlığına güvenip\n",
+        "yeni Baron olarak yasa işlerini sana emanet ediyorlar.\n^",
+        "*2Hükümlerin yanılmaz... yoksa yanılır mı? Seni bilinçli kılan ne?\n",
+        "Hamlet'i eski görkemine kavuşturuyorsun. Ama gelecekte daha çok güç gerekebilir.\n^",
+        "*1Hep orada bekleyeceğini bildiğin bir güç."
+    ],
+    "images": [
+        "*images/ui/Main Menus/Story/black.png",
+        "*images/ui/Main Menus/Story/white.png",
+        "*images/ui/Main Menus/Story/HeroRescued.png",
+        "*images/ui/Main Menus/Story/throne.png",
+        "*images/ui/Main Menus/Story/intro1.png",
+        "*images/ui/Main Menus/Story/PowerWaiting.png"
+    ]
+}

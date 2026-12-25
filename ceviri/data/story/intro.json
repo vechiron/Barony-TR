@@ -1,0 +1,28 @@
+{
+    "version": 1,
+    "press_a_to_advance": false,
+    "text": [
+        "Bir zamanlar, uzak bir diyarda,## Hamlet adında hareketli\n",
+        "bir kasaba vardı.#### Ticaretin kalbiydi,## yıllar geçtikçe zenginliği hep arttı.\n",
+        "Kıskanç komşuları şehrin kutsandığına inanırdı...####\n",
+        "ta ki Baron Herx başa geçene kadar.\n^",
+        "Zenginlik ve güç hayalleriyle yanıp tutuşan Baron,## efsanevi,\n",
+        "kadim bir hazinenin izini bulmak için## halkına tepeleri zorla kazdırdı.\n",
+        "Efendilerinin boyunduruğundan bunalan halk## onun sonunu hazırladı.####\n",
+        "Topraktan altın çıktığı masalıyla kandırıp onu madenlere kapattılar.\n^",
+        "Zalim efendilerinden kurtulan## Hamlet halkı yeniden refaha kavuştu.####\n",
+        "Ama zamanla## kasabaya tuhaf olaylar musallat oldu.\n",
+        "Sokaklara karanlığın kötücül bulutları çöktü,## topraktan iğrenç\n",
+        "canavarlar fışkırdı## ve madenlerde uğursuz ışıklar yeniden titreşti.\n^",
+        "Baron'un lanetini bozmak için nice maceracı\n",
+        "madenlere indi## ama hiçbiri henüz dönmedi.\n",
+        "Hamlet kasabası kurtuluş için haykırıyor,##\n",
+        "onu lanetinden ancak bir kahraman kurtarabilir..."
+    ],
+    "images": [
+        "images/ui/Main Menus/Story/intro1.png",
+        "images/ui/Main Menus/Story/intro2.png",
+        "images/ui/Main Menus/Story/intro3.png",
+        "images/ui/Main Menus/Story/intro4.png"
+    ]
+}

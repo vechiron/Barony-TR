@@ -1,0 +1,29 @@
+{
+    "version": 1,
+    "press_a_to_advance": true,
+    "text": [
+        "*2Önüne çıkan her iblisi biçe biçe ilerleyip geçide\n",
+        "atlıyorsun.^ Ölümlü ölümsüz hiçbir varlık gücüne karşı koyamaz.\n^",
+        "*2Birden kendini bitkin hâlde, uçsuz bucaksız beyaz bir salonda buluyorsun.\n",
+        "Dev sütunlar gözünün erişemeyeceği yüksekliğe uzanıyor.\n",
+        "*2İçini derin bir huzur kaplıyor, tazeleniyorsun. Herx'in gücünün yok olduğunu\n",
+        "biliyorsun. Ama Baphomet iblislerden yalnızca biriydi. Bir ses seni yatıştırıyor...\n^",
+        "*3\"Lich Herx toz oldu ama daha kurnaz düşmanlar cehennemin kötülüğünden\n",
+        "güç alıyor. Hamlet şimdilik özgür ama dünya güvende değil. Böyle zamanlarda\n",
+        "terazinin kefesine bir yiğit ağırlığını koymalı. Sana bir teklifimiz var...\"\n^",
+        "*2Ansızın bedeninin ölümlüler diyarına geri kaydığını hissediyorsun.\n",
+        "\"Hamlet'teki bütün kötülüğü söküp atmalısın, yoksa barış olmaz.\"\n^",
+        "*2Yenilenmiş bir cesaretle kendini Hamlet'te buluyorsun. Maden kapılarından\n",
+        "yakındaki bir hana kadar büyük bir kutlamanın izleri uzanıyor.\n^",
+        "*1Bu görevde Büyücüler Loncası'nın sana yardım edeceğini biliyorsun..."
+    ],
+    "images": [
+        "images/ui/Main Menus/Story/black.png",
+        "images/ui/Main Menus/Story/white.png",
+        "images/ui/Main Menus/Story/NoEternals.png",
+        "images/ui/Main Menus/Story/Eternals.png",
+        "images/ui/Main Menus/Story/white.png",
+        "images/ui/Main Menus/Story/MagiciansGuild.png",
+        "images/ui/Main Menus/Story/black.png"
+    ]
+}

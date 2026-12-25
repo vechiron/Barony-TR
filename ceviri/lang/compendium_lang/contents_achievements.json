@@ -1,0 +1,19 @@
+{
+    "version": 1,
+    "contents": [
+        {"    KATEGORİLER": "-"},
+        {"MACERA": "adventure"},
+        {"DENEYİM": "experience"},
+        {"SOYTARILIK": "joker"},
+        {"EKİP İŞİ": "teamwork"},
+        {"TEKNİK": "technique"}
+    ],
+    "contents_alphabetical": [
+        {"    KATEGORİLER": "-"},
+        {"DENEYİM": "experience"},
+        {"EKİP İŞİ": "teamwork"},
+        {"MACERA": "adventure"},
+        {"SOYTARILIK": "joker"},
+        {"TEKNİK": "technique"}
+    ]
+}

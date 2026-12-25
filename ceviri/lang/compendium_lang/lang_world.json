@@ -1,0 +1,2905 @@
+{
+    "arcane citadel": {
+        "blurb": [
+            "Ustaca çizilmiş bir plana göre",
+            "kurulan HİSAR, görkemli bir",
+            "üniversite gibi düzenlenmiştir.",
+            "",
+            "Bu ihtişamı ancak son derece güçlü bir",
+            "büyüye ulaşma isteği açıklayabilir."
+        ],
+        "details": [
+            "YAŞAYANLAR:",
+            "Keçi Adamlar, Otomatonlar,",
+            "Incubus'lar, Vampirler, Kristal",
+            "Golemler, Kokatrisler, Gölgeler",
+            "",
+            "Sıkı bir düzenle kurulan bu yapıda, kapalı",
+            "parmaklıklar ve çıkmazlar yüzünden yol",
+            "bulmak öteki zindanlardan zor olabilir.",
+            "",
+            "Kazma ve Kilit Açma büyüleri,",
+            "keşfi epeyce kolaylaştırır.",
+            "",
+            "Kokatris ve golem gibi iri düşmanlara",
+            "karşı köşeye sıkışmamaya bak."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "arrow trap": {
+        "blurb": [
+            "Önce goblinlerin yaptığı sanılan bu",
+            "karmaşık düzeneklerin onlardan",
+            "da eski olduğu artık biliniyor.",
+            "",
+            "Yine de becerikli goblin zanaatkârlar",
+            "onları kendi işlerine uydurdu."
+        ],
+        "details": [
+            "Zindan olağandışı karanlık",
+            "değilse ok tuzağının yüzünde",
+            "her zaman iki meşale asılıdır.",
+            "",
+            "Her tuzağın içinde, hedefe eziyet",
+            "edecek rastgele bir ok türü vardır.",
+            "Tamircilikten anlayan biri maymuncukla",
+            "bu okları alıp tuzağı bozabilir.",
+            "",
+            "Önüne bir eşya atmak da ok",
+            "tuzağını boşa çalıştırır. Bir tuzak",
+            "yalnızca beş kez ok atabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "bell": {
+        "blurb": [
+            "Birçok kasaba ve şehir, halkı",
+            "toplamak ve ortak günlerde herkesi",
+            "neşelendirmek için ÇAN çalar.",
+            "",
+            "Bakımsız kalmış eski çanlar kimi",
+            "zaman görkemli bir biçimde kopar."
+        ],
+        "details": [
+            "BULUNDUĞU YERLER:",
+            "- Harabeler",
+            "- Hisar",
+            "",
+            "ÇAN ÇALINCA:",
+            "- Zindelik (1 dakika)",
+            "- Kıvraklık (1 dakika)",
+            "- Zihin Gücü (1 dakika)",
+            "- Güç (1 dakika)",
+            "- Can/Mana yenilenir",
+            "- 15 kare içindekiler sese gelir",
+            "",
+            "ÇIKABİLECEKLER:",
+            "- %25 İçinde büyü kitabı",
+            "- %25 İçinde altın",
+            "- %25 İçinde yarasalar",
+            "",
+            "Dövüşmekten korkmuyorsan çanı çalmak",
+            "çoğu zaman iyi fikirdir! Her çan, sesini",
+            "duyacak kadar yakındakilere hep aynı",
+            "etkiyi verir. Ama yakın durmanın",
+            "tehlikesi de var: İçinden yarasalar",
+            "dökülebilir ya da çan birden kopabilir!",
+            "",
+            "Düşen çan, altında kalana 80 hasar verir.",
+            "Alçakta asılı çan, kendine fazla güvenen bir",
+            "minotora hasar vermek için de kullanılabilir."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "boulder trap": {
+        "blurb": [
+            "Habercileri tavandaki karanlık",
+            "deliklerdir. Kimine göre bu dev taşlar,",
+            "kazılan toprağın çökmesinden kalmadır.",
+            "",
+            "Kimine göre de tanrıların cezasıdır."
+        ],
+        "details": [
+            "Kaya, kurbanın zırhı ve Bünyesi ne olursa",
+            "olsun 80 hasar verir. Kurban ölmezse",
+            "kaya parçalanıp birkaç taşa ayrılır.",
+            "",
+            "Kayalar yalnızca dosdoğru kuzeye,",
+            "güneye, doğuya ya da batıya yuvarlanır.",
+            "",
+            "Çıkışı kapatacak kayaları",
+            "tanrılar parçalar, moloz",
+            "arasında da bir şans taşı bırakır.",
+            "",
+            "Kaya tuzaklarının çoğu, deliğin",
+            "altına bir şey atarak çalıştırılabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "brams castle": {
+        "blurb": [
+            "Sıradan yollarla ulaşılamayan bu konak,",
+            "Hisar'ın düzeneklerinin derinliklerinde bir",
+            "yerdedir. Ölümsüzler, meraklı gözlerden",
+            "uzakta kendi köşelerini seviyor olmalı."
+        ],
+        "details": [
+            "GİZLİ BÖLÜM HAZİNELERİ:",
+            "- Tayf Cübbesi",
+            "",
+            "Bram'ın Kalesi kaleden çok bir evdir.",
+            "Hizmetkârları karşı koyar ama maceracılar",
+            "odaları tek tek temizleyebilir, sonunda da",
+            "kalenin tepesindeki vampirle karşılaşır.",
+            "",
+            "Dar koridorlarda bunalmamaya",
+            "bak. Hayvansı yoldaşların çoğu üst",
+            "katlara giremez, bunu unutma."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "breakable barriers": {
+        "blurb": [
+            "Bazı engeller ilk bakışta geçilmez",
+            "görünür ama birkaç sert vuruş",
+            "yolu açabilir. Neden yapıldıklarına",
+            "göre her birinin zayıf yanı başkadır."
+        ],
+        "details": [
+            "ENGEL TÜRLERİ:",
+            "- Tahta",
+            "   Yanıcıdır; balta ve yumruktan",
+            "   daha çok hasar alır.",
+            "- Tuğla ve taş",
+            "   Topuzdan daha çok hasar alır.",
+            "- İp gibi olanlar (ağ ve çalılık)",
+            "   Yanıcıdır; balta ve kılıçtan",
+            "   daha çok hasar alır.",
+            "",
+            "Kırılabilen bütün engeller kuvvet,",
+            "yıldırım ve ateş büyülerinden tam hasar",
+            "alır ama soğuktan hiç etkilenmez."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "brimstone boulder": {
+        "blurb": [
+            "Kayalar zaten yeterince",
+            "korkunçtur. Damarlarındaki kükürt",
+            "sayesinde bu cehennemlik tür lavın",
+            "üstünden de yuvarlanır. Bir şeye",
+            "değince alevler içinde patlar.",
+            "UZAK DUR."
+        ],
+        "details": [
+            "Kükürtlü kaya çağırmak yalnızca",
+            "Baphomet'in gücüdür; kurbanın zırhı ve",
+            "Bünyesi ne olursa olsun 50 hasar verir.",
+            "",
+            "Kükürtlü kaya çarpınca patlayıp",
+            "alev sütununa dönüşür, ayrıca",
+            "büyü hasarı verir.",
+            "",
+            "Erimiş tahtta bunlar Baphomet'in",
+            "işine çok yarar: İçinden geçtiği lav",
+            "havuzları, yuvarlanan yıkımdan",
+            "kaçanlara artık sığınak olmaz.",
+            "",
+            "Yine de havada süzülen bir maceracı",
+            "kayalardan kaçabilir; onlar da Baphomet'in",
+            "kendi çağırdığı kulları ezip geçer."
+        ],
+        "details_line_highlights": []
+    },
+    "ceiling trap": {
+        "blurb": [
+            "Büyü enerjisini doğrudan kristal dolu",
+            "tavandan alan bu güvenlik",
+            "düzenekleri, neredeyse hiç bakım",
+            "istemeden davetsiz gelenleri durdurur.",
+            "",
+            "Birkaç çeşidi olan bir yenilik."
+        ],
+        "details": [
+            "TAVAN TUZAĞI TÜRLERİ:",
+            "- Kuvvet Oku",
+            "- Soğuk",
+            "- Ateş Topu",
+            "- Yıldırım",
+            "- Büyü Mermisi",
+            "- Uyku",
+            "- Yavaşlatma",
+            "- Şaşkına Çevirme",
+            "",
+            "Büyü tuzağına benzer ama",
+            "tavan tuzağı yok edilemez.",
+            "",
+            "Yere atılan eşya tuzağı kandırır ama",
+            "durdurmaz, tuzak atışı sürdürür. İki büyü",
+            "arasındaki boşlukta sıyrılıp geçilebilir."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "chest": {
+        "blurb": [
+            "SANDIKTA maceracının işine yarayacak",
+            "değerli hazineler olabilir. İçinden çıkan",
+            "ekipman hiçbir zaman lanetli olmaz. Ne",
+            "yazık ki açılana kadar sandığı",
+            "taklitçiden ayırmak mümkün değildir."
+        ],
+        "details": [
+            "SANDIK TÜRLERİ:",
+            "- %13,5 Silah ve zırh",
+            "- %13,5 Parşömen, büyü malzemesi",
+            "- %13,5 İksir, simya malzemesi",
+            "- %13,5 Alet, tamircilik malzemesi",
+            "- %13,5 Mücevher ve efsunlu takı",
+            "- %13,5 Yiyecek",
+            "- %13,5 Rastgele eşya",
+            "- %5,5 Boş/Çöp",
+            "",
+            "Sandıktan çıkan eşyalar, zindanda",
+            "yerde bulunanlardan çoğu zaman daha",
+            "niteliklidir ve genellikle lanetsizdir.",
+            "",
+            "Sandıklar genellikle %10 ihtimalle",
+            "kilitli, %5 ihtimalle taklitçidir.",
+            "",
+            "Sandığı tamircilik becerisiyle, maymuncukla",
+            "açarsan kilidi de sökülür; sandıktan",
+            "büyülü hurda ve metal hurda çıkar."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "citadel sanctum": {
+        "blurb": [
+            "Hisar'ın aslında ne olduğu tam ortasında",
+            "anlaşılır: Yasak büyüyle başka bir boyuta",
+            "yarık açmak için yapılmış dev bir büyü aygıtı.",
+            "",
+            "Onu yapanlar, neye mal",
+            "olursa olsun koruyacaktır."
+        ],
+        "details": [
+            "Herx, onu lich'e çeviren kötü güçleri",
+            "aldığında büyüye yetenekli değildi. Orpheus",
+            "ile Erudyce ise zaten çok yetenekliydi.",
+            "",
+            "Bu ikilinin büyüleri dövüşte çok daha",
+            "korkutucudur; hele kötü büyüye",
+            "yakın zamanda teslim olduktan sonra.",
+            "",
+            "Erudyce'in soğuk büyüleri, kardeşinin seni",
+            "yakın dövüşte yakalamasını kolaylaştırır!",
+            "",
+            "Kardeşlerden biri ölürse öteki öfkeye",
+            "kapılır ve daha iyi dövüşür. Önceden düşün!"
+        ],
+        "details_line_highlights": []
+    },
+    "cockatrice lair": {
+        "blurb": [
+            "Bu pullu yaratıkların birbirine",
+            "muhtaç olduğu bilinmiyor ama eski",
+            "Kobold resimlerinde Kokatris ile",
+            "Kobold hep yan yanadır. Koboldların",
+            "bu canavarlara taptığı düşünülür."
+        ],
+        "details": [
+            "GİZLİ BÖLÜM HAZİNELERİ:",
+            "- Ejderha Zırhı",
+            "",
+            "Canla başla korunan bu kobold",
+            "labirenti, onların zekâsının ve",
+            "kültürünün bilinen en büyük örneğidir.",
+            "",
+            "Tuzak ve bulmaca dolu bu in, davetsizleri",
+            "dışarıda tutmak için yapılmıştır.",
+            "",
+            "Güçlü efsunlar burada ışınlanmayı,",
+            "kazmayı, kilit açmayı ve havada süzülmeyi",
+            "engeller. Hazine arayan, bu tünelleri zor",
+            "yoldan aşmalı ve kaçabilmeyi ummalıdır."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "containers": {
+        "blurb": [
+            "Zindanda yaşayanlar eşyalarını",
+            "çoğu zaman kaplara doldurur",
+            "ya da kuytu yerlere saklar.",
+            "",
+            "Kırılgan nesneleri kırınca",
+            "içlerinden altın ve eşya çıkabilir."
+        ],
+        "details": [
+            "Kırılan bir kaptan ne çıkacağı, onun",
+            "nerede bulunduğuna göre çok değişir.",
+            "",
+            "En sık çıkanlar, bir avuç altın ya da",
+            "köşeye saklanmış rastgele bir eşyadır.",
+            "",
+            "Nadiren, içine sığınmış küçük bir",
+            "yaratık, hatta küçük bir grup çıkabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "crystal caves": {
+        "blurb": [
+            "Bu son derece nadir kristalin zengin",
+            "kaynağı daha yeni bulunmuştu ki",
+            "Büyücüler Loncası'nın",
+            "başbüyücüleri orayı hemen kapattı.",
+            "Hamlet'in güvenliği için, elbette."
+        ],
+        "details": [
+            "YAŞAYANLAR:",
+            "Koboldlar, Skarabeler, Böceksiler,",
+            "Otomatonlar, Incubus'lar, Kristal",
+            "Golemler, Kokatrisler",
+            "",
+            "YENİ TUZAK:",
+            "Tavan Tuzağı",
+            "",
+            "Bu mağaralardaki kristal, burada",
+            "yaşayanların birçoğuna doğada",
+            "görülmeyecek kadar büyük bir güç verir.",
+            "",
+            "Harabelerden kendine güvenerek",
+            "gelen maceracılar, yeni düşmanlarına",
+            "karşı daha dikkatli olmalı."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "daedalus": {
+        "blurb": [
+            "Minotorla sıkı bir bağı olan DAEDALUS",
+            "SUNAKLARI, minotor ava çıktığında",
+            "hep yakınlarda bir yerde olur.",
+            "",
+            "İşi bilen maceracı onlara dokunur",
+            "ve çabucak kaçma umudu bulur."
+        ],
+        "details": [
+            "Bu sunaklar dokununca ana çıkışa doğru",
+            "döner ve o yöne yol gösteren bir ışın yollar.",
+            "Sunakla çıkış arasındaki harita da açılır!",
+            "",
+            "Minotor gelmeden önceki 30 saniye",
+            "içinde kullanılırsa sunak, kaçana",
+            "bir de hız kutsaması verir.",
+            "",
+            "Daedalus'u sayanlar sayesinde, birlikte",
+            "gezen maceracılar minotorun avlandığı",
+            "yerlerde bile daha rahat ayrılabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "door": {
+        "blurb": [
+            "Açılır, kapanır,",
+            "bazen de kilitli olur!",
+            "",
+            "Parmaklığın tersine KAPI maymuncukla",
+            "ya da kırılarak da açılır. Kapı açmayı",
+            "akıl edemeyen canavar onu kırıp geçer."
+        ],
+        "details": [
+            "Kilitleme büyüsü canavarların kapıyı",
+            "kolayca açmasını önler ama çoğu",
+            "zaten kapıyı kırmakta zorlanmaz.",
+            "Kilitli bile olsa kapıya güvenip",
+            "canavarlardan korunamazsın.",
+            "",
+            "Kilitli kapıyı maymuncukla açmak genellikle",
+            "kırmaktan hızlıdır, tamirciliğini de geliştirir.",
+            "",
+            "Kapılar baltadan, eğitimliysen",
+            "yumruktan da daha çok hasar alır.",
+            "Hasar veren büyüler de işe yarayabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "fountain": {
+        "blurb": [
+            "ÇEŞME suyu maceracıyı ferahlatır ya",
+            "da ona büyü uygular. Bir succubus ya",
+            "da incubus çağırdığı da görülmüştür.",
+            "",
+            "Büyünün tehlikesizi olmaz."
+        ],
+        "details": [
+            "ÇEŞMEYİ KULLANINCA:",
+            "- %40 Rastgele bir iksir etkisi",
+            "- %30 5 HP yenilenir, +Tokluk",
+            "- %20 Succubus/Incubus gelir:",
+            "    Seviye 1-10:",
+            "        - Succubus (%100)",
+            "    Seviye 11-20/Yeraltı Dünyası:",
+            "        - Succubus (%50)",
+            "        - Küçük Incubus (%50)",
+            "    Seviye 21+:",
+            "        - Incubus (%100)",
+            "- %7,5 Giyilen 1 eşya kutsanır",
+            "- %2,5 Giyilen her şey kutsanır",
+            "",
+            "Simyadan anlayanlar, şişesini",
+            "çeşmeden doldururken başına",
+            "succubus ya da incubus sarmaz.",
+            "",
+            "Öte dünyadan gelen bu varlık çeşmeyi",
+            "yeniden doldurur; böylece iksir",
+            "toplamayı birkaç kez deneyebilirsin."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "gnomish mines": {
+        "blurb": [
+            "Hamlet'in madenlerinde altın olduğu",
+            "söylentisi belki de burada başlamıştır.",
+            "",
+            "Bir gnom güruhu servet avına çıktı",
+            "mı açgözlülüğü doymak bilmez."
+        ],
+        "details": [
+            "GİZLİ BÖLÜM HAZİNELERİ:",
+            "- Sfenks Miğferi",
+            "- Kazılacak onlarca altın damarı",
+            "",
+            "Buradaki en büyük ödül, bunca gnomu",
+            "öldürünce kazanılan deneyim olabilir!",
+            "",
+            "Gnomların taşıdığı yıldırım",
+            "asaları ölümcüldür. Ama iyi bir",
+            "pusuyla asalar maceracıların",
+            "eline geçer ve işler tersine döner.",
+            "Sağ kalmak için gizlen."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "gravestone": {
+        "blurb": [
+            "Çoğunun üstünde bir yazı kazılı olan",
+            "MEZAR rahatsız edilirse topraktan bir",
+            "gulyabani çıkabilir. Bazı maceracılar,",
+            "çıkan yaşayan ölüyü öldürmek ya da",
+            "belki dost edinmek için can atar."
+        ],
+        "details": [
+            "MEZAR TAŞINA DOKUNUNCA:",
+            "- %25 Gulyabani uyanır",
+            "    Seviye 1-15:",
+            "        - Gulyabani",
+            "    Seviye 16+/Perili Kale:",
+            "        - Köle Gulyabani",
+            "",
+            "Mezar taşındaki yazı okununca gulyabani",
+            "uyanmazsa, taş artık yalnızca bir engeldir.",
+            "",
+            "Mezar taşını bir tuzak ya da",
+            "bulmaca çalıştırırsa altından",
+            "her zaman bir gulyabani çıkar."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "hall of trials": {
+        "blurb": [
+            "Hiçbir loncaya bağlı olmayan",
+            "maceracıların kurduğu DENEMELER",
+            "SALONU, Herx'in Şeytan'ın Burcu'na",
+            "hapsedilmesinden az sonra açıldı.",
+            "Kurucularına ne olduğunu kimse bilmez."
+        ],
+        "details": [
+            "Bazı maceracılar Denemeler Salonu'nun",
+            "bütün diplomalarını bir kerede almaya",
+            "çalışır. Çoğu ise bu gizemli okula ara sıra",
+            "uğrar, her dalda yavaş yavaş ustalaşır.",
+            "",
+            "Burada kazanılacak en değerli şey",
+            "bilgidir. Öğrenci ödülleri yeni",
+            "şeyler öğrenmenin yolunu açabilir.",
+            "",
+            "Denemeler Salonu'nu tek bir lonca",
+            "kurmadı. Burası, kargaşayı yenmek isteyen",
+            "birleşik loncalar hareketinin ilk eseridir."
+        ],
+        "details_line_highlights": []
+    },
+    "hamlet": {
+        "blurb": [
+            "Geri alınan HAMLET'i, madenlerden yeni",
+            "kurtulan tutsaklar alelacele onardı.",
+            "",
+            "Maden Ağzı'na en yakın olan bu semtte",
+            "Büyücüler Loncası'nın sözü çok geçer."
+        ],
+        "details": [
+            "Dost kahramanlar Hamlet'te başka yerde",
+            "bulunmayan şu dükkânlara girebilir:",
+            "- 2 Silah ve Zırh Dükkânı",
+            "- Bakkal",
+            "- Kuyumcu",
+            "- Asa Dükkânı",
+            "- Kitapçı",
+            "- Simyacı",
+            "- Şarküteri",
+            "",
+            "Hamlet'e gelen canavarlara",
+            "görüldükleri yerde saldırılır. Neyse",
+            "ki hanın yatakhanesinde bir lağım",
+            "girişi var; oradan Büyücüler",
+            "Loncası'nın arkasına güvenle geçilir.",
+            "",
+            "Aşağıda dönüşüm iksirleri saklıdır; bunlarla",
+            "canavarlar da rahatça alışveriş yapar."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "haunted castle": {
+        "blurb": [
+            "Baron, kapatılmadan önce Hamlet",
+            "halkını köle edip içinde yaşayacağı",
+            "bu KALEYİ onlara yaptırdı.",
+            "",
+            "Duvarları, madencilerin",
+            "çıkardığı taşlardan örüldü."
+        ],
+        "details": [
+            "GİZLİ BÖLÜM HAZİNELERİ:",
+            "- Kâhin Adımları",
+            "- Gizli hazine sandıkları",
+            "- 4 Havada Süzülme İksiri",
+            "",
+            "Buradaki gulyabaniler Baron'un malını",
+            "korumakla lanetlidir; eşyasına el",
+            "sürülünce uyanırlar. Yağmalamadan önce",
+            "nasıl kaçacağını ya da savunacağını düşün!",
+            "",
+            "Gizli hazine sandıkları bir şelalenin",
+            "arkasındadır. Kalenin kulelerini",
+            "iyice gez ve oraya giden yolu bul."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "hell": {
+        "blurb": [
+            "İnsanlara acı çektirmek için yaratılmış bir",
+            "boyut; büyülü canavarların da yuvası.",
+            "",
+            "Aşağılık şeytanlar burada hem",
+            "ölümlülerin hem ölümsüzlerin",
+            "diyarına hükmetmenin yolunu arar."
+        ],
+        "details": [
+            "YAŞAYANLAR:",
+            "Succubus'lar, Incubus'lar, Cinler,",
+            "İblisler, Gölgeler, Keçi Adamlar",
+            "",
+            "YENİ TUZAK:",
+            "Çağırma Tuzağı",
+            "",
+            "Cehennemde uzun süre sağ kalan",
+            "azdır. Çevik ayaklarla büyülerden",
+            "kaçarken kazık tuzaklarına da dikkat",
+            "et. Ok tuzakları seni lava itebilir!",
+            "",
+            "Sağ kalmak için çabuk düşünmek gerekir.",
+            "Hastalık Giderme, yanmayı da geçirir."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "herx lair": {
+        "blurb": [
+            "Kadim harabeler, en eski gücün",
+            "akışını yönlendiren bir yere iner.",
+            "",
+            "Ona hükmedecek iradesi olan,",
+            "burada etkisini gösterebilir; çünkü",
+            "diyarlar arasındaki perde incedir."
+        ],
+        "details": [
+            "Buraya mistik küre getiren maceracı,",
+            "onları kuzeydeki odalarda bulunan",
+            "kaidelere koyabilir:",
+            "- Yeşil Küre: DEX ve PER artar",
+            "- Kırmızı Küre: STR ve CON artar",
+            "- Mavi Küre: INT ve Büyü",
+            "    Direnci artar",
+            "",
+            "Herx, düşmanları arenanın ortasına",
+            "yaklaşana kadar bekler, sonra onları gafil",
+            "avlar. Müttefiklerini odanın kenarında tut,",
+            "kendine hazırlanacak zaman tanı.",
+            "Büyü Yansıtma bulundurman önerilir."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "hunters guild": {
+        "blurb": [
+            "Sade öncülerin kurduğu AVCILAR",
+            "LONCASI'nda bugün Haydutlar, Avcılar ve",
+            "Ninjalar çalışır; korkunç tehditleri düzenli",
+            "ve hızlı biçimde ortadan kaldırırlar."
+        ],
+        "details": [
+            "Avcılar Loncası'nın üyeleri iyiliği pusu",
+            "kurarak yapar. Bunu uygarlığa",
+            "hizmetin en ucuz, en az tehlikeli ve bu",
+            "yüzden en ahlaklı yolu sayarlar.",
+            "",
+            "Akıllarına gelen ilk çözüm ölümdür. Bu",
+            "yüzden adları ölüme tapanlara çıkmıştır.",
+            "",
+            "Kendi sözleriyle:",
+            "   Yaşam için ölüm gerekir.",
+            "   Bizim görevimiz, ikisini de",
+            "   hak edeni seçmektir."
+        ],
+        "details_line_highlights": []
+    },
+    "labyrinth": {
+        "blurb": [
+            "Toprak falcılarına göre Bataklık'ın",
+            "suyu bir zamanlar yerin altındaki",
+            "dev bir okyanustan kaynıyordu.",
+            "",
+            "Ama madenciler derinlerde yalnızca",
+            "kuru kum ve harabe buldu."
+        ],
+        "details": [
+            "YAŞAYANLAR:",
+            "Skarabeler, Akrepler, Küçük",
+            "Böceksiler, Goblinler, Troller",
+            "",
+            "YENİ TUZAK:",
+            "Kazık Tuzağı",
+            "",
+            "Büyük ve dolambaçlı labirentler, iki",
+            "tehlikeyle birleşince çok ölümcüldür:",
+            "açlık ve minotorlar. Harita Çıkarma",
+            "büyüsü keşfi hızlandırır. Gizli yolları",
+            "açmak için yanında kazacak bir şey getir."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "lava": {
+        "blurb": [
+            "Bu kıpkızgın, sıvı magma!",
+            "",
+            "İçine düşen her şey",
+            "alevlere gömülüp yok olur;",
+            "sakar maceracılar da."
+        ],
+        "details": [
+            "Lav, giren her şeyi tutuşturan",
+            "ölümcül bir engeldir; içinde yüzmeyi",
+            "denemek için pek bir neden yoktur.",
+            "",
+            "Isısını gerçekten artırmak isteyen",
+            "otomatonlar, lavın verdiği hızlı hasara",
+            "rağmen kısa bir dalışı yararlı bulabilir.",
+            "",
+            "Suda Yürüme sayesinde maceracılar",
+            "ve yoldaşları lava batmaz.",
+            "",
+            "Adına Sıvıda Yürüme demek lazımmış."
+        ],
+        "details_line_highlights": []
+    },
+    "lever": {
+        "blurb": [
+            "ŞALTERLER zindan mimarının",
+            "güvenilir yardımcılarıdır.",
+            "",
+            "Gizli düzeneklerle tuzaktan",
+            "kapıya, hatta büyülü aygıtlara",
+            "kadar her şeyi çalıştırabilirler."
+        ],
+        "details": [
+            "Bazı şalterler süreyle çalışır;",
+            "harekete geçmeleri için birkaç kez",
+            "çevrilmeleri gerekir. Bunlar genellikle",
+            "hız isteyen bir bulmacaya bağlıdır.",
+            "",
+            "Kimi zaman şalterin düzeneği, öteki",
+            "tuzaklara bağlı gizli makinelerle",
+            "iç içe geçer. Bu kafa karıştırabilir",
+            "ama işine yarayacak beklenmedik",
+            "sonuçlar da doğurabilir.",
+            "",
+            "Hayalet oyuncular şalter çekebilir;",
+            "böylece bazı bulmacalarda hile yapılabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "magic trap": {
+        "blurb": [
+            "Bu büyülü sütunlar bir zamanlar burada",
+            "yaşayanların kullandığı büyüyü taşırdı.",
+            "",
+            "Sonradan bozuldular ve",
+            "kargaşa saçar oldular."
+        ],
+        "details": [
+            "BÜYÜ TUZAĞI TÜRLERİ:",
+            "- Kuvvet Oku",
+            "- Soğuk",
+            "- Ateş Topu",
+            "- Yıldırım",
+            "- Büyü Mermisi",
+            "- Uyku",
+            "- Yavaşlatma",
+            "- Şaşkına Çevirme",
+            "",
+            "Kazma yolu olan maceracılar bu",
+            "tuzakları kırabilir, bu da keşfi çok",
+            "kolaylaştırır. Yoldaşların varsa",
+            "şaşkına çeviren tuzaklardan uzak dur!",
+            "Hastalık Giderme dostlukları kurtarır."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "magicians guild": {
+        "blurb": [
+            "Yeniliği ve hırsı besleyen",
+            "BÜYÜCÜLER LONCASI; Sırbilenleri,",
+            "Şifacıları ve Büyücüleri yetiştirir.",
+            "",
+            "Hem yılların bilgeliğinin hem de iyi",
+            "düşünülmemiş devrimlerin kaynağıdır."
+        ],
+        "details": [
+            "Büyücüler Loncası'nın adamları",
+            "her duruma uyan büyücülerdir.",
+            "Alıştırmayı bırakmadıkça çoğu",
+            "büyüyü okuyup ezberleyebilirler.",
+            "",
+            "Çoğunun ikinci bir becerisi vardır; böylece",
+            "büyüyü gerçekten gerektiği ana saklarlar.",
+            "",
+            "Evrenin yapısı üzerine karmaşık bir",
+            "felsefeleri vardır: Elementlerin nasıl",
+            "birleşip maddeyi, ruhlar âlemini ve",
+            "insanın erdemleriyle kusurlarını",
+            "oluşturduğunu düşünürler."
+        ],
+        "details_line_highlights": []
+    },
+    "masons guild": {
+        "blurb": [
+            "Başta yalnızca taş ustalarının loncası",
+            "olan Duvarcılar Loncası, bugün örgütlü",
+            "güç isteyen her işi üstleniyor. Barbarlar,",
+            "Savaşçılar ve Gezginler sık sık üye olur."
+        ],
+        "details": [
+            "Uygarlığın temelini kendilerinin",
+            "attığından hiç kuşku duymayan işçilerin",
+            "ve askerlerin gururlu örgütü.",
+            "",
+            "Öteki loncalar buna katılmayabilir. Ama",
+            "bütün büyük şehirlerin kurulmasını ve",
+            "surlarla çevrilmesini onların güçlü",
+            "kollarına, sağlam sırtlarına borçlu",
+            "olduğumuzu kimse yadsımaz.",
+            "",
+            "Duvarcılar Loncası'nın üyeleri,",
+            "barışı korumayı ve yeni, bereketli",
+            "yarınlar kurmayı görev bilir."
+        ],
+        "details_line_highlights": []
+    },
+    "merchants guild": {
+        "blurb": [
+            "Tüccarların, Makinecilerin ve İksircilerin",
+            "örgütü olan TÜCCARLAR LONCASI, sessiz",
+            "sedasız diyarın en güçlü loncası sayılır.",
+            "",
+            "Kimileri Herx'in de eskiden",
+            "üye olduğunu söyler."
+        ],
+        "details": [
+            "Tüccarlar Loncası'nın üyeleri her işe bir",
+            "çare bulur. Güçleri ya da büyü yetenekleri",
+            "çoğu zaman azdır; başkalarından çok,",
+            "buldukları eşyaya güvenirler.",
+            "",
+            "Lonca, üyelerine ellerindeki",
+            "aletleri tanımayı ve sonuna",
+            "kadar kullanmayı öğretir.",
+            "",
+            "Loncanın desteklediği sınıflar,",
+            "grupta alışılmış maceracıların pek",
+            "aklına gelmeyen çözümler bulur.",
+            "İşin sırrı, duruma uymaktır."
+        ],
+        "details_line_highlights": []
+    },
+    "minehead": {
+        "blurb": [
+            "Hamlet'in yıkıntılarının hemen",
+            "ardında, halkın Baron için köle",
+            "gibi çalıştığı MADEN AĞZI vardır.",
+            "",
+            "Hamlet'in laneti bozulmadıkça",
+            "buraya girenin dönüşü yoktur."
+        ],
+        "details": [
+            "Baron'un lanetini kaldırmaya hazırlanan",
+            "birçok maceracı grubu burada kamp kurar.",
+            "",
+            "Öndeki tehlikeli yola hazırlanırken",
+            "plan yapmak, ekipman ve yiyecek",
+            "değiş tokuş etmek için iyi bir yerdir.",
+            "",
+            "Müttefik büyücüler kitaplarını",
+            "paylaşırsa hepsi kazanır. Kitap dayandığı",
+            "sürece birbirinin büyülerini ezberlemek,",
+            "o kitabın gruba faydasını kat kat artırır."
+        ],
+        "details_line_highlights": []
+    },
+    "mines": {
+        "blurb": [
+            "Önce demir için kazılan, sonra boş yere",
+            "altın aranan MADENLER, Baron Herx'in",
+            "Hamlet madencilerini hapseden paralı",
+            "ordusuna yuva oldu."
+        ],
+        "details": [
+            "YAŞAYANLAR:",
+            "Sıçanlar, İskeletler,",
+            "Örümcekler, Troller, İnsanlar",
+            "",
+            "YENİ TUZAK:",
+            "Kaya Tuzağı",
+            "",
+            "Madenler temel zindan becerilerini sınar:",
+            "pusu kurmak, saldırı engellemek, tuzak",
+            "gözlemek ve yiyeceğini idareli kullanmak.",
+            "",
+            "Kazanamayacağın dövüşe",
+            "girme. Dövüşü kısaltmak için",
+            "düşmanın zayıf yanlarını öğren."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "minetown": {
+        "blurb": [
+            "Madenlerin içinde, Herx'in ordusundan",
+            "gizli bir soluklanma yeri. Hamlet",
+            "madencileri onu masal sanırdı. MADEN",
+            "KASABASI'nı umutlu insanlar mı kurdu,",
+            "yoksa buldular mı, tarih yazmaz."
+        ],
+        "details": [
+            "GİZLİ BÖLÜM HAZİNELERİ:",
+            "- Rastgele dört dükkân",
+            "- Dört hazine sandığı",
+            "- Yoldaş olabilecek birkaç insan",
+            "",
+            "Maden Kasabası'ndaki gizli hazinelere",
+            "ulaşmak için gölü koruyan parmaklıkları",
+            "aşmak gerekir. Kilit Açma, Kazma, kazma",
+            "aleti, hatta Işınlanma bu işi görebilir.",
+            "",
+            "Dört dükkân, dört dükkâncı demektir.",
+            "Hazırlıksız gelen canavarlar için",
+            "Maden Kasabası tehlikeli olabilir."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "minotaur maze": {
+        "blurb": [
+            "Efsaneler, gücü eşsiz eserleri",
+            "saklayan bir labirentten söz eder.",
+            "",
+            "Yüksek duvarları ve geniş koridorları,",
+            "böyle bir hazineyi koruyacak dehşet",
+            "verici irilikteki bir bekçiye göre yapılmıştır."
+        ],
+        "details": [
+            "GİZLİ BÖLÜM HAZİNELERİ:",
+            "- Gungnir",
+            "",
+            "Kapalı parmaklıklar yolunu keserse",
+            "yakındaki bekçi odalarında şalter ara. Kilit",
+            "Açma büyüsü ya da kazmak da işe yarar!",
+            "",
+            "Labirentin başındaki gümüş anahtar,",
+            "ortadaki Gungnir'in yolunu açar. Ama",
+            "mızrağa ihtiyacın yoksa anahtar",
+            "başka yerde de işine yarayabilir!"
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "molten throne": {
+        "blurb": [
+            "Baphomet'in gücünün merkezi. Bu",
+            "şeytan, büyünün ölümlüler",
+            "diyarına daha kolay aktığı bir yer",
+            "seçti; etkisi oraya buradan sızıyor.",
+            "",
+            "Başka diyarlar da böyle yakın olabilir."
+        ],
+        "details": [
+            "Baphomet çok güçlü bir varlıktır ama",
+            "bir maceracının diyarına girmesini",
+            "beklemez. Ölümlüler dünyasını bozmak",
+            "için kukla olarak Herx'i seçmişti.",
+            "",
+            "Yine de hazırlıksız yakalansa bile",
+            "kızgın kükürde olan hâkimiyeti, kötü",
+            "iblislere ve ruhlara verdiği emirler",
+            "sayesinde kolay boyun eğmez.",
+            "",
+            "Yenilirse dikkatli ol: Rakip",
+            "şeytanlar, tahtına konmak",
+            "için minotorlarını yollayabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "murky water": {
+        "blurb": [
+            "Zindanda yaşayanların çoğu, pis",
+            "su birikintilerine girmemeye bakar.",
+            "",
+            "Su öyle yoğun bir çürükle doludur",
+            "ki üstünde hemen her şey yüzer;",
+            "gidecek yeri olan maceracılar da."
+        ],
+        "details": [
+            "Bulanık su genellikle önemsiz",
+            "bir engeldir ama yüzerken",
+            "dövüşmekten kaçınmak gerekir.",
+            "",
+            "Olimpik Yüzme Muskası yüzmenin zorluğunu",
+            "neredeyse bütünüyle giderir; yüzerek",
+            "çabucak kaçmak gerekince de can kurtarır.",
+            "",
+            "Su ateşi söndürür, dönüşümün etkisini de",
+            "yıkayıp götürür. Canavarlar suya",
+            "düşmeden önce alışverişlerini bitirmiş olmalı."
+        ],
+        "details_line_highlights": []
+    },
+    "mystic library": {
+        "blurb": [
+            "Büyücüler Loncası'nın MİSTİK",
+            "KÜTÜPHANE ile hâlâ tuhaf bir bağı",
+            "vardır. Bu cep boyutuna, Hamlet'in çok",
+            "altındaki harabelerden büyüyle girilir."
+        ],
+        "details": [
+            "GİZLİ BÖLÜM HAZİNELERİ:",
+            "- Rastgele büyülü eşya sandıkları",
+            "- Yoldaş olabilecek birkaç insan",
+            "",
+            "Kütüphane, dost maceracılar için",
+            "ödüllerle doludur. Gizli sandıkları",
+            "bulmak için kaz ve havada süzül.",
+            "",
+            "Parşömenler, büyü kitapları ve",
+            "asalar, geç açılan büyücülerin",
+            "ustalaşmasına yardım eder. Büyücü",
+            "olmayanlar da parşömenlerin",
+            "birçoğundan yararlanabilir."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "obelisk": {
+        "blurb": [
+            "Yeraltı Dünyası'nın biçimsiz",
+            "boşluğunda yol bulmak zordur.",
+            "",
+            "Bu sunaklar, kendilerine dokunan",
+            "talihsiz ruhu kaptığı gibi diyarın",
+            "başka bir yerine götürür."
+        ],
+        "details": [
+            "Dikilitaşlar başta rastgele",
+            "görünür ama odaları sırayla",
+            "dolaştırır, sonunda da başa döner.",
+            "",
+            "Bu sayede Yeraltı Dünyası'nın",
+            "çukur denizi gezilebilir. Ama",
+            "maceracı, öte yanda kendisini neyin",
+            "beklediğini hiç bilmeden yollanır.",
+            "",
+            "Kimi maceracılar iksirini hazırlar,",
+            "gizlenir ya da kalkanını kaldırır.",
+            "Kimileri önce bir yoldaşını yollar",
+            "ve sağ kalıp kalmadığına bakar."
+        ],
+        "details_line_highlights": []
+    },
+    "pits": {
+        "blurb": [
+            "Yürüyen zindan halkı, kendini",
+            "ÇUKURLARIN uçsuz bucaksız boşluğuna",
+            "atmayacak kadar akıllıdır.",
+            "Yerçekimine meydan okuyan, sağlam",
+            "yere inmeye baksın; yoksa ölüm kesindir."
+        ],
+        "details": [
+            "Çukurlar, karşı yandaki erişilmez",
+            "hazinelerle maceracıya nispet yapar.",
+            "",
+            "Havada süzülmek iyi bir çözümdür ama",
+            "çoğu zaman duvarları kazarak ya da öteki",
+            "yandaki parmaklıkları açarak da ulaşılır.",
+            "",
+            "Gruplar çukuru, istemediği eşyadan",
+            "kurtulmak için de kullanabilir; böylece",
+            "yoldaşlar lanetli döküntüleri",
+            "karıştırıp vakit kaybetmez."
+        ],
+        "details_line_highlights": []
+    },
+    "portcullis": {
+        "blurb": [
+            "Demir çubukları kaldırılmadan",
+            "geçit vermeyen bir parmaklık.",
+            "",
+            "Çoğu zaman yakındaki bir şalterle açılır",
+            "ama kurnazca bir büyü de aynı işi görebilir."
+        ],
+        "details": [
+            "Her parmaklığın şalteri yoktur. Kilit",
+            "Açma büyüsü, maceracıya zindanın",
+            "birçok zorluğunu ve tuzağını atlatır.",
+            "",
+            "Parmaklığı yalnızca minotor kırabilir. Bu",
+            "yüzden biraz soluklanmak istersen açık bir",
+            "parmaklığı şalterle kapatmak, canavarları",
+            "uzak tutmanın çok güvenilir bir yoludur.",
+            "",
+            "Bazı parmaklıkları bir düzenek açık değil,",
+            "kapalı tutar. Bunlar büyüyle açılmaz."
+        ],
+        "details_line_highlights": []
+    },
+    "ruins": {
+        "blurb": [
+            "Bu efsunlu HARABELERİ hangi eski",
+            "kabilenin kurduğunu kimse bilmez.",
+            "",
+            "Efsaneye göre bir büyü felaketi, koca",
+            "bir şehri sonsuza dek Yeraltı Dünyası'na",
+            "yollamış. Belki de orası burasıdır."
+        ],
+        "details": [
+            "YAŞAYANLAR:",
+            "İblisler, Gnomlar, Genç Vampirler,",
+            "Umacılar, Hasarlı Otomatonlar",
+            "",
+            "YENİ TUZAK:",
+            "Büyü Tuzağı",
+            "",
+            "Harabelerin açık alanlarında yol bulmak",
+            "labirentlerden çok daha kolaydır ama",
+            "tehlike her yandan gelebilir. Başarmak",
+            "için çevreni kollamalı ve sert vurmalısın.",
+            "",
+            "Sırları bulmak için çukurları aş."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "shop": {
+        "blurb": [
+            "DÜKKÂN nerede olursa",
+            "olsun ilk bakışta tanınır.",
+            "",
+            "Canavarlar bile dükkâncıya sataşmaz.",
+            "Ama bedava bir şey bulmak için",
+            "sandıklarını karıştırmana ses çıkarmazlar."
+        ],
+        "details": [
+            "DÜKKÂN TÜRLERİ:",
+            "- Silah ve Zırh",
+            "- Şapka",
+            "- Av Malzemesi",
+            "- Şarküteri",
+            "- Simyacı",
+            "- Hırdavatçı",
+            "- Asa",
+            "- Kitapçı",
+            "- Kuyumcu",
+            "- Bakkal",
+            "",
+            "Her dükkânın tabelası ne sattığını gösterir.",
+            "Her malı yalnızca bakkal satın alır.",
+            "",
+            "Para harcamak genellikle iyi fikirdir!",
+            "Dükkâna sık rastlanmaz; bulmuşken",
+            "malzeme alıp ticaret becerisini",
+            "geliştirmek çoğu zaman akıllıcadır.",
+            "",
+            "Biraz ticaret becerisi ve Karizması",
+            "olan, dükkânın özel stokunu da görür.",
+            "Buradaki tüketilen eşyalar sağlığı",
+            "korur, donanımı bakımlı tutar. Özel",
+            "stok dükkânın türüne göre değişir ve",
+            "çoğu zaman satılan malları tamamlar.",
+            "",
+            "Dükkâncılar, canavarlara ve",
+            "ARANIYOR damgası yemiş maceracılara",
+            "gördükleri yerde saldırır. Arada kalıp",
+            "zarar görmemek için dükkâncıyla",
+            "hedefinin arasında durma."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "sink": {
+        "blurb": [
+            "LAVABO suyu açlığı biraz bastırabilir ama",
+            "su kaynar çıkabilir, borularda balçık",
+            "saklanabilir, tesisat da çabuk bozulur.",
+            "",
+            "En iyisi boş şişeyle kullanmaktır."
+        ],
+        "details": [
+            "LAVABOYU KULLANINCA:",
+            "- %60 Temiz su",
+            "- %20 Kaynar su",
+            "- %10 Balçık",
+            "- %10 Bir yüzük",
+            "",
+            "Lavabonun uygun sıcaklıktaki temiz",
+            "suyu 1 HP yeniler. Az önce karnını",
+            "iyice doyuran biri, aşırı tok olmamak",
+            "için lavabodan içerken dikkat etmeli.",
+            "",
+            "Boş şişe doldururken balçık",
+            "çıkarsa şişeye asit dolar."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "sokoban": {
+        "blurb": [
+            "Buraya girenler izlendiklerini,",
+            "yargılandıklarını, sanki",
+            "sınandıklarını söyler.",
+            "Alaycılara göre bu, ölümlülerin",
+            "açlıktan ölmesini izlemeyi seven",
+            "zalim tanrıların bir oyunudur."
+        ],
+        "details": [
+            "GİZLİ BÖLÜM HAZİNELERİ:",
+            "- Cin Kolçağı",
+            "- Bir servet değerinde altın",
+            "",
+            "Bu bulmacayı çözmek için Güç Yüzüğü",
+            "ya da Güç İksiri kullanıp odadaki",
+            "bütün kayalardan kurtulmak gerekir.",
+            "",
+            "Zafere giden yol, kayaların hepsini",
+            "çukurlara itmektir. Köşeye sıkıştırmamaya",
+            "bak: Kaya geriye çekilemez!",
+            "",
+            "Bulmacayı bitirmek için kaya",
+            "parçalarsan ödül azalır."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "spike trap": {
+        "blurb": [
+            "Bu acımasız düzenekleri",
+            "yapan ya çok zalimdi ya da çok",
+            "iri bir şeyden ödü kopuyordu.",
+            "",
+            "Görmesi ve kaçınması kolaydır...",
+            "bastığın yere bakacak vaktin varsa."
+        ],
+        "details": [
+            "Kazıklar, kurbanın zırhı ve Bünyesi",
+            "ne olursa olsun 50 hasar verir.",
+            "Birçoğu üstünden geçince çalışır;",
+            "havada süzülmek de kurtarmaz.",
+            "",
+            "Tuzağa istemediğin bir eşya atarsan",
+            "kazıklar etkisiz kalır; eşya alınmadıkça",
+            "da genellikle yeniden kurulmaz.",
+            "Böylece dolaşan yoldaşların sağ kalır.",
+            "",
+            "Bu tuzaklar yalnızca alttan fırlarken",
+            "tehlikelidir. Kalkmış kazıkların arasından",
+            "geçersen bazı zorluklarda vakit kazanırsın!"
+        ],
+        "details_line_highlights": []
+    },
+    "summoning trap": {
+        "blurb": [
+            "Gücünü gizemli ayinlerden alan",
+            "ÇAĞIRMA TUZAĞI, boş bir odayı bir anda",
+            "ölümcül bir savaş alanına çevirir.",
+            "",
+            "Bu simgelerin yakınında dikkatli ol.",
+            "Çalışmalarının birçok yolu vardır."
+        ],
+        "details": [
+            "Yerdeki simge burada tuzak",
+            "olduğunu gösterir. Ama yaklaşmak,",
+            "bir şalteri çekmek ya da yerdeki",
+            "adağı almak da onu çalıştırabilir.",
+            "",
+            "Tuzak çalışınca iblis ruhları gürültülü",
+            "patlamalarla bu yana geçer.",
+            "",
+            "Bazı hevesli maceracılar, öldürecek",
+            "daha çok cehennem yaratığı gelsin",
+            "diye bu tuzağa bile bile gider. Ama",
+            "tehlikeli bir iştir: Nasıl bir dövüşün",
+            "beklediğini bilmenin pek yolu yoktur."
+        ],
+        "details_line_highlights": []
+    },
+    "swamps": {
+        "blurb": [
+            "Buranın sık bitkileri Hamlet madenleri",
+            "genişlesin diye yok edildi ama suyu",
+            "seven bu bitkiler çabucak toparlandı.",
+            "",
+            "Ne yazık ki yiyenin aklını",
+            "oynattıkları biliniyor."
+        ],
+        "details": [
+            "YAŞAYANLAR:",
+            "Örümcekler, Goblinler,",
+            "Balçıklar, Gulyabaniler, Troller",
+            "",
+            "YENİ TUZAK:",
+            "Ok Tuzağı",
+            "",
+            "Bataklıkta uzaktan saldıran yeni",
+            "tehlikeler var. Gizlenmek işe yarar!",
+            "",
+            "Asalı goblinlerden sakın. En iyisi",
+            "Büyü Yansıtmadır. Yoksa pusu kur",
+            "ya da uzaktan dövüş ki mermilerden",
+            "kaçabilesin. Tutuşursan suya dal."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "temple": {
+        "blurb": [
+            "Kötü bir tanrı bataklık goblinlerinin",
+            "dualarını duydu ve kan kurbanı sunsunlar",
+            "diye onlara yüzeyde bir yer verdi. Tapınmak",
+            "için bu TAPINAĞA ölümcül bir yoldan gidilir."
+        ],
+        "details": [
+            "GİZLİ BÖLÜM HAZİNELERİ:",
+            "- 4 Güç İksiri",
+            "- Bir yığın altın",
+            "- Birkaç hazine sandığı",
+            "",
+            "Gizli odalar gümüş anahtarla açılır,",
+            "içlerinden daha çok hazine çıkar.",
+            "Dikkatsiz davranırsan ya da tutsakları",
+            "serbest bırakırsan Tapınak'ın tuzakları",
+            "gizli yerlerin yolunu kapatabilir.",
+            "",
+            "Tapınak'ta hata yapmamak için önce",
+            "durup plan yapmak akıllıcadır."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "the church": {
+        "blurb": [
+            "KİLİSE görevlileri, işler çığırından",
+            "çıkana kadar geri planda kalır.",
+            "",
+            "Düzeltilecek bir haksızlık olunca Rahipler,",
+            "Keşişler ve Zangoçlar harekete geçer."
+        ],
+        "details": [
+            "Kilise üyeleri, dünyada olup biteni",
+            "büyük bir amaçla dokunmuş bir",
+            "kumaş gibi görür; ömürlerini onu",
+            "anlamaya ve korumaya adar.",
+            "",
+            "Hırsları azdır, görevliler genellikle",
+            "toplum işlerinden uzak durur. Ama",
+            "tarihin amacından saptığını görürlerse",
+            "hiçbir örgüt onlar kadar birlik olamaz.",
+            "",
+            "Kilisenin adamları işini bilir;",
+            "kolay işe yarayan bedensel ve",
+            "büyülü yetenekleri benimserler."
+        ],
+        "details_line_highlights": []
+    },
+    "transition floor": {
+        "blurb": [
+            "Madenciler daha derine indikçe zindanın",
+            "her katmanı yeni baştan keşfedildi.",
+            "",
+            "Katmanların arasında doğal yarıklar",
+            "vardı. Köprü kurmak gerekiyordu,",
+            "bitmesi çoğu zaman haftalar alıyordu."
+        ],
+        "details": [
+            "Geçiş katlarında tuhaf bir huzur",
+            "vardır; maceracılar burada her",
+            "zamankinden çok daha yavaş acıkır.",
+            "Mola vermek için en uygun yer.",
+            "",
+            "Dikkat et: Hazine sandığının yerinde",
+            "burada da bir taklitçi olabilir.",
+            "",
+            "Madenler ile Bataklık arasındaki geçiş",
+            "katında Yeraltı Dünyası'na açılan",
+            "gizli bir geçit var. Oraya gitmeyi göze",
+            "alana kazacak bir şey gerekir."
+        ],
+        "details_line_highlights": []
+    },
+    "underworld": {
+        "blurb": [
+            "Bu yeraltı mezarları, yeni",
+            "ölen ruhların ilk durağıdır.",
+            "",
+            "Yeraltı Dünyası'nın öteki sakinleri,",
+            "nasıl yaşadıklarına bakıp onları",
+            "daha aşağıya, Cehennem'e atabilir."
+        ],
+        "details": [
+            "YAŞAYANLAR:",
+            "İskeletler, Balçıklar,",
+            "Gulyabaniler, Cinler, Gölgeler",
+            "",
+            "GİZLİ BÖLÜM HAZİNELERİ:",
+            "- Khryselakatos (7. kat)",
+            "",
+            "Yeraltı Dünyası'na iki kez, 5. ve 18.",
+            "kattaki gizli girişlerden inilebilir. İki",
+            "seferinde de, yerdeki kapağı bulup",
+            "Yeraltı Dünyası'nın ikinci katına inen",
+            "maceracıyı ölümcül bir ödül bekler.",
+            "",
+            "Dikkat et, düşmanların çoğu",
+            "çukurun ötesinden de saldırır."
+        ],
+        "details_line_highlights": [
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            },
+            {},
+            {
+                "color": {
+                    "r": 198,
+                    "g": 190,
+                    "b": 179,
+                    "a": 255
+                }
+            },
+            {
+                "color": {
+                    "r": 157,
+                    "g": 129,
+                    "b": 93,
+                    "a": 255
+                }
+            }
+        ]
+    },
+    "cauldron": {
+        "blurb": [
+            "İster iksir kaynat ister sıcak bir yemek",
+            "pişir, sağlam KAZAN her yerde işe yarar.",
+            "Ne yazık ki yanında",
+            "taşınamayacak kadar ağırdır!"
+        ],
+        "details": [
+            "Kazan bulmak, simyadan anlasın anlamasın",
+            "her maceracı için çantada yer açma",
+            "fırsatıdır. Pişirmek her yiyeceği erzaka",
+            "çevirir, şişelemek de iksirleri birleştirir.",
+            "",
+            "İksirle erzak birleştirilince, maceracının",
+            "niteliklerini artıran çeşnili yemekler çıkar.",
+            "",
+            "Simya becerisi 80 ve üstü",
+            "olanlar, hazımsızlık yapmayan",
+            "taze erzak hazırlayabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "workbench": {
+        "blurb": [
+            "Elde taşınan tamir takımı kadar kullanışlı",
+            "olmasa da ÇALIŞMA TEZGÂHI aynı aletleri",
+            "taşır; becerikli maceracı onunla yoluna",
+            "çıkacak engeller için eşya yapar."
+        ],
+        "details": [
+            "Masası sağlam, aletleri ağır olan",
+            "çalışma tezgâhı eskimez; yanında",
+            "tamir takımı olsa bile işine yarar.",
+            "",
+            "Arada bir tamircilik yapmak birçok",
+            "maceracıya iyi gelir; boş şişe, maymuncuk,",
+            "tuzak gibi şeyleri elinin altında tutarsın.",
+            "",
+            "Takımla yalnızca Makineci başlar ama",
+            "tamircilikten biraz anlayan başka",
+            "sınıflar da var. Çalışma tezgâhı, bu",
+            "aletleri onların da kullanmasını sağlar."
+        ],
+        "details_line_highlights": []
+    },
+    "button": {
+        "blurb": [
+            "Şalter gibi DÜĞMEYE de elle basılır ama",
+            "uzaktan bir mermiyle vurmak da",
+            "zindandaki düzenekleri çalıştırır.",
+            "Bazıları bir süre sonra eski hâline döner."
+        ],
+        "details": [
+            "Alçakgönüllü zindan düğmesi",
+            "üstüne söylenecek pek söz yok.",
+            "",
+            "Mimarlar düğmeyi şaltere",
+            "yeğleyebilir: Yerde boş alan istemez,",
+            "yabancıların ulaşmaması gereken",
+            "duvarlarda da daha kolay gizlenir.",
+            "",
+            "Eski hâline dönen düğmeden sakın; çoğu",
+            "zaman bir bulmacanın, belki de",
+            "dikkatsizler için bir tuzağın habercisidir."
+        ],
+        "details_line_highlights": []
+    },
+    "wall locks": {
+        "blurb": [
+            "Çoğu zaman delinmez demir kapıları",
+            "koruyan DUVAR KİLİDİ, kendisiyle",
+            "aynı malzemeden bir anahtar ister.",
+            "Kilitler başka düzenekleri de çalıştırabilir;",
+            "bazıları düzeneği hem açar hem kapatır."
+        ],
+        "details": [
+            "Demir kapılar çoğunlukla değerli eşyayı",
+            "ya da altını koruduğu için anahtar",
+            "bulmak hazine bulmak demektir.",
+            "Demir kapıdaki küçük pencereden önce",
+            "içerideki ödüle göz at; boyun yetiyorsa.",
+            "",
+            "Demir, Bronz ve bazı Gümüş kilitleri",
+            "yeterince usta tamirciler ya da Ana",
+            "Anahtar açabilir. Ama zindanda",
+            "derine indikçe hazinenin değeriyle",
+            "birlikte güvenlik de artar."
+        ],
+        "details_line_highlights": []
+    },
+    "arcane boulder": {
+        "blurb": [
+            "Kayalar zaten ölümcüldür;",
+            "içlerindeki yoğun kristal onlara",
+            "bir de tehlikeli büyü katar.",
+            "",
+            "Büyülü kayalar fizik kurallarını hiçe",
+            "sayar, daha hızlı ve daha güçlü yuvarlanır."
+        ],
+        "details": [
+            "En ölümcül kaya tuzağı budur. Bu",
+            "heybetli kürelerle karşılaşacak",
+            "kadar uzun yaşayan biri, onlardan",
+            "kaçmayı iyi öğrenmiş olmalı.",
+            "",
+            "Dikkat et: Çok daha hızlı düşer ve",
+            "yuvarlanır, sıvıların ve çukurların",
+            "üstünden hiç takılmadan geçer, ezici",
+            "gücüne bir de büyülü patlama eklenir.",
+            "",
+            "İtme ya da Telekinezi bilen, bu büyülü",
+            "özellikleri kendi işine yaratabilir."
+        ],
+        "details_line_highlights": []
+    },
+    "assist shrine": {
+        "blurb": [
+            "YARDIM SUNAĞI eskiden Maden",
+            "Ağzı'nın girişinde yoktu. Kilise'ye",
+            "göre onu oraya Ebedîler koydu:",
+            "''Herx'i yenip lanetini bozacak yiğidi",
+            "kutsasın, umutsuza umut versin.''",
+            "(iyi mi oldu kötü mü, orası ayrı)"
+        ],
+        "details": [
+            "Grup, yardım sunağından eşya alırken",
+            "bilmeli ki alınan yardımın toplamına göre",
+            "yargılanacak. Ustalarla acemilerin",
+            "karışık olduğu gruplarda güçlüler",
+            "zorluğun tamamını üstlenebilir,",
+            "acemilerin işi de çok kolaylaşır.",
+            "",
+            "Tek başına oynayan acemi bir",
+            "kahraman bile daha çok yardım",
+            "alarak büyük işler başarabilir.",
+            "",
+            "Bunda utanılacak bir şey yok!"
+        ],
+        "details_line_highlights": []
+    }
+}
