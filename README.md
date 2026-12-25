@@ -24,6 +24,15 @@ Barony'nin Türkçesi: menüler, sınıflar ve ırklar, beceriler, büyüler, e�
   <a href="https://discord.gg/pGhysmFGEE"><img src="gorseller/dugme-discord.png" width="128" alt="Discord"></a>
 </p>
 
+## Oyunda nasıl görünüyor?
+
+<p align="center">
+  <img src="gorseller/dukkan.png" width="49%" alt="Dükkân. Dükkâncının sözleri: Yüreğinde Noel olmayan, onu bir ağacın altında asla bulamaz.">
+  <img src="gorseller/kitap.png" width="49%" alt="Oyundaki bir kitap: Madenlerin Şiiri. İş arıyorduk, madenlere indik">
+  <img src="gorseller/tabela.png" width="49%" alt="Öğretici tabelası: Yürümek için W A S D tuşlarını kullan. Nesnelerle etkileşmek için F tuşuna bas.">
+  <img src="gorseller/ansiklopedi.png" width="49%" alt="Ansiklopedi: İnsanlar sayfası, istatistikler ve kayıtlar">
+</p>
+
 ## Neler Türkçe?
 
 - **Arayüz ve iletiler:** menüler, ayarlar, lobi, karakter ekranı, zindanda ekrana düşen iletiler, ölüm ve çıkış pencereleri.
@@ -34,7 +43,7 @@ Barony'nin Türkçesi: menüler, sınıflar ve ırklar, beceriler, büyüler, e�
 - **Özel günler:** oyunun aralıkta ve ekimde kendiliğinden açtığı Noel ve Cadılar Bayramı temaları.
 - **Yazı tipleri:** Türkçe harfler oyunun kendi piksel yazısıyla görünür.
 
-Güç, çeviklik gibi niteliklerin dar sütunlardaki kısaltmaları (STR, DEX, AC …) ve programın içine gömülü birkaç düğme (Craft, Repair …) İngilizce kalır.
+Güç, çeviklik gibi niteliklerin dar sütunlardaki kısaltmaları (STR, DEX, AC …) ve programın içine gömülü birkaç yazı (Craft, Repair, sıralamanın altındaki özet …) İngilizce kalır.
 
 ## Gereksinimler
 
@@ -84,7 +93,7 @@ Oyunu kapatın, pencerede **Kaldır**'a basın: oyunun özgün dosyaları yedekt
 
 | dosya (sürüm 1.0.0) | SHA-256 |
 |---|---|
-| `BaronyTR-Kurulum.exe` | `2293dfcec92218813592e72af60345e8e4425f45eff881e7384060b5ff984195` |
+| `BaronyTR-Kurulum.exe` | `a54b69475631d479a99b9b05c0ee30483163a5ba00302b64057b684f006a5e86` |
 | `Node.js-LICENSE.txt` | `ed34dd8e3f0a78dbaf00d0444ce8e285b015b765379c2e17880455f70370f8e9` |
 
 ## Sorun bildirme

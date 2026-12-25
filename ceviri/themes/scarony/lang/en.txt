@@ -4,7 +4,7 @@
 # blank lines are ignored
 
 95 Yaratık#
-116 Yaratıklar#
+116 Yaratık#
 158 Ash#
 159 Bateman#
 160 Chucky#

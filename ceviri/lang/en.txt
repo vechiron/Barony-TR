@@ -35,24 +35,24 @@
 
 # appearance names
 
-20 toprakbekçisi#
-21 kuzeydoğan#
-22 közdağlayan#
-23 çetinsoy#
-24 yücegözcü#
-25 kasvetocağı#
-26 alevçiçeği#
-27 yılantaşı#
-28 yelboyu#
-29 cenkkanı#
-30 değirmenyolu#
-31 güneşsapı#
-32 kilhöyük#
-33 fırtınabekçi#
-34 pazarçukur#
-35 gecetepesi#
-36 koykulesi#
-37 bileytürküsü#
+20 Toprakbekçisi#
+21 Kuzeydoğan#
+22 Közdağlayan#
+23 Çetinsoy#
+24 Yücegözcü#
+25 Kasvetocağı#
+26 Alevçiçeği#
+27 Yılantaşı#
+28 Yelboyu#
+29 Cenkkanı#
+30 Değirmenyolu#
+31 Güneşsapı#
+32 Kilhöyük#
+33 Fırtınabekçi#
+34 Pazarçukur#
+35 Gecetepesi#
+36 Koykulesi#
+37 Bileytürküsü#
 
 
 # appearance descriptions
@@ -151,26 +151,26 @@
 # monster names (plural)
 
 111 hiçbir şey#
-112 İnsanlar#
-113 Sıçanlar#
-114 Goblinler#
-115 Balçıklar#
-116 Troller#
-117 Yarasalar#
-118 Örümcekler#
-119 Gulyabaniler#
-120 İskeletler#
-121 Akrepler#
-122 Cinler#
-123 Yengeçler#
-124 Gnomlar#
-125 İblisler#
-126 Succubuslar#
-127 Taklitçiler#
-128 Lichler#
-129 Minotorlar#
-130 Şeytanlar#
-131 Dükkâncılar#
+112 İnsan#
+113 Sıçan#
+114 Goblin#
+115 Balçık#
+116 Trol#
+117 Yarasa#
+118 Örümcek#
+119 Gulyabani#
+120 İskelet#
+121 Akrep#
+122 Cin#
+123 Yengeç#
+124 Gnom#
+125 İblis#
+126 Succubus#
+127 Taklitçi#
+128 Lich#
+129 Minotor#
+130 Şeytan#
+131 Dükkâncı#
 
 
 # injury types
@@ -541,8 +541,8 @@ ne olduğunu öğrenmeye bak.#
 355 #
 356 #
 357 #
-358 %s hoş geldin diyor:
-%s!#
+358 Ben %s, hoş geldin!
+Dükkânım: %s#
 
 
 # character sheet
@@ -804,7 +804,7 @@ ne olduğunu öğrenmeye bak.#
 523 Kusura bakma, başkasıyla konuşuyorum.#
 524 Git başkasını rahatsız et!#
 525 Seve seve peşinden gelirim %s!#
-526 Düş önüme %s!#
+526 Önden buyur %s!#
 527 Peşindeyim %s!#
 528 Yolu göster %s!#
 529 %s peşinden gelmeye karar verdi!#
@@ -1082,7 +1082,7 @@ Bir tesisatçı çağırsan iyi olur!#
 
 709 Yükleniyor...#
 710 Zindanın %d. katına hoş geldin.#
-711 Hoş geldin! Burası: %s.#
+711 Gizli bir bölüme geldin.#
 712 Kayaya inen kazmaların sesini duyuyorsun.#
 713 Uzaktan kalabalık sokakların uğultusu geliyor.#
 714 Uzaktan ilahi sesleri geliyor.#
@@ -1322,10 +1322,10 @@ Teşekkürler!#
 875 %s birden kırıldı!#
 876 Bir an nerede olduğunu şaşırdın.#
 877 Öfkeli bir %s çağırdın!#
-878 Öfkeli %s çağırdın!#
+878 Birkaç öfkeli %s çağırdın!#
 879 Dost bir %s çağırdın!#
 880  "Emrindeyim efendim."#
-881 Dost %s çağırdın!#
+881 Birkaç dost %s çağırdın!#
 882  "Emrindeyiz efendim."#
 
 
@@ -2454,20 +2454,20 @@ Sende buna uyan bir kayıt yok.#
 
 # monster plurals
 
-2050 Koboldlar#
-2051 Skarabeler#
-2052 Kristal Golemler#
-2053 Incubuslar#
-2054 Vampirler#
-2055 Gölgeler#
-2056 Kokatrisler#
-2057 Böceksiler#
-2058 Keçi Adamlar#
-2059 Otomatonlar#
-2060 Donmuş Lichler#
-2061 Ateşli Lichler#
-2062 Nöbetçi Robotlar#
-2063 Büyü Robotları#
+2050 Kobold#
+2051 Skarabe#
+2052 Kristal Golem#
+2053 Incubus#
+2054 Vampir#
+2055 Gölge#
+2056 Kokatris#
+2057 Böceksi#
+2058 Keçi Adam#
+2059 Otomaton#
+2060 Donmuş Lich#
+2061 Ateşli Lich#
+2062 Nöbetçi Robot#
+2063 Büyü Robotu#
 2064 Jirokopterler#
 2065 Kukla Robotlar#
 
@@ -4480,7 +4480,7 @@ pazarlık sonra!#
 4075 Saldır#
 4076 Savun#
 4077 Gizlen#
-4078 Büyü yap#
+4078 Büyü#
 4079 Kitaptan
 büyü yap#
 4080 Kilit aç#
@@ -4620,7 +4620,7 @@ Patlayabilir!#
 4198 %3.0f%% Değer biçiliyor...#
 
 4199 Taslaklar#
-4200 %s için emir seç...#
+4200 Yoldaşın %s ne yapsın?#
 4201 (Hepsi) #
 4202 Onar#
 4203 Seç#
@@ -4758,7 +4758,7 @@ Tüccarlar Loncası'nın düşmanısın!#
 4311 portal#
 4312 İksirin hiçbir etkisi olmadı.#
 4313 Müttefiklerin arındığını hissediyor!#
-4314 Başa/sona atla#
+4314 Başa/sona#
 4315 Önceki/sonraki sayfa#
 4316 Yukarı/aşağı kaydır#
 4317 %s inecek uygun bir yer bulamadı.#
@@ -4911,7 +4911,7 @@ ve Çık#
 5077 Ölüm mesajları#
 5078 Oyuncular ölünce ölüm iletisi gösterir.#
 
-5079 Klavye ve Fare#
+5079 Klavye/Fare#
 5080 Oyun Kolu#
 5081 Joystick#
 
@@ -5098,7 +5098,7 @@ Basacağın ilk tuş bu eyleme atanacak.#
 5245 LAN#
 5246 Port#
 5247 Platformlar Arası Oyun#
-5248 Platformlar Arası Oyun Açık#
+5248 Platformlar Arası Oyun#
 5249 Epic Online Services üzerinden öteki platformlarla oynamayı açar.#
 
 5250 Oyun Ayarları#
@@ -5144,7 +5144,7 @@ Baron Oldu!#
 5277 XP:
 Altın:
 Zindan Katı:#
-5278 Öldürdüklerin:#
+5278 Avlar:#
 5279 Süre:
 Puan:#
 
@@ -5344,8 +5344,8 @@ Göster#
 MP:#
 5428 Dayanıklılık:
 Zorluk:#
-5429 Sınıf Bilgisini Gizle#
-5430 Sınıf Bilgisini Göster#
+5429 Bilgiyi Gizle#
+5430 Bilgiyi Göster#
 5431 *** Başka bir sınıf önermeden önce %d saniye bekle. ***#
 5432 %s: Bize bir %s lazım.#
 
@@ -5473,10 +5473,10 @@ Adresini Gir#
 Arası#
 
 5535 ÖĞRETİCİLER#
-5536 Maceracılık becerilerini öğreten ve sınayan 10 zorluğun üstesinden gel,
+5536 Maceracılığı öğreten ve sınayan 10 denemeyi aş,
 zindana hazırlan.#
-5537 Deneme#
-5538 En İyi Süre#
+5537 Bölüm#
+5538 Rekor#
 5539 Merkez#
 5540  Denemeler Salonu#
 5541  Deneme 1: Zindanın Temelleri ve Yakın Dövüş#
@@ -5489,9 +5489,9 @@ zindana hazırlan.#
 5548  Deneme 8: İksirler ve Simya#
 5549  Deneme 9: Tamircilik#
 5550  Deneme 10: Tüccarlar ve Dükkânlar#
-5551  Toplam Bitirme Süresi#
-5552 Deneme
-İlerlemesini Sıfırla#
+5551  Toplam Süre#
+5552 İlerlemeyi
+Sıfırla#
 5553 En iyi sürelerini sıfırlamak
 istediğine emin misin?#
 5554 Evet#
@@ -5730,7 +5730,7 @@ seni bu oyundan atarım.#
 5765 AYARLAR#
 5766 CANINA KIY#
 5767 OYUNDAN ÇEKİL#
-5768 OYUNU YENİDEN BAŞLAT#
+5768 YENİDEN BAŞLAT#
 5769 DENEMEYİ TEKRARLA#
 5770 DENEMELERE DÖN#
 5771 ANA MENÜYE ÇIK#
@@ -5879,7 +5879,7 @@ kabul etmiş olursun.#
 5866 Yerel
 Modlar#
 5867 Steam
-Workshop#
+Atölyesi#
 5868 Atölye
 Ürünlerim#
 5869 Bu menüden çıkmak istiyor musun?
@@ -6030,7 +6030,7 @@ Yükle#
 5958 BÜYÜLER#
 5959 Sandık#
 5960 Hepsini Al#
-5961 Beceri Seviyesi:#
+5961 Beceri Düzeyi:#
 5962 Bağlı Nitelik:#
 5963 Saldır#
 5964 Gizlen#
@@ -6220,8 +6220,8 @@ intro - God Rest Ye Merry Gentlemen by NaturesEye#
 Daha sonra tekrar dene.#
 6062 İlk 100#
 6063 Yakınımda#
-6064 Kazanan#
-6065 Kaybeden#
+6064 Bitti#
+6065 Bitmedi#
 6066 En İyi Puan#
 6067 En İyi Süre#
 6068 Tek Kişi#
@@ -6376,7 +6376,7 @@ başka süzgeçler dene.#
 6161 Hepsi#
 6162 Oyun Modu:#
 6163 Süren Etkinlik:#
-6164 Beceriler:#
+6164 Beceri:#
 6165 Yol Açın!
 %s
 Kırıp Geçiyor!#
@@ -6417,8 +6417,8 @@ Gereken Büyü: %d (%s)#
 6192 YETENEKLER:#
 6193 ENVANTER:#
 6194 BİLGİ PUANIN#
-6195 ALFABEYE GÖRE SIRALA#
-6196 BİLİNMEYENLERİ GİZLE#
+6195 ALFABETİK SIRALA#
+6196 BİLİNMEYENİ GİZLE#
 6197 ATK:#
 6198 PWR:#
 6199 HP:#
@@ -6431,7 +6431,7 @@ Gereken Büyü: %d (%s)#
 6206 İBLİS#
 6207 YAPAY VARLIK#
 6208 ELEMENT#
-6209 PUAN#
+6209 BP#
 6210 TAMAMLANAN#
 6211 ARAŞTIR#
 6212 DÜKKÂN TABELALARI#
@@ -6476,11 +6476,11 @@ Gereken Büyü: %d (%s)#
 6250 İSTATİSTİKLER (ZORLU)#
 6251 Ansiklopediyi Aç#
 6252 Yakındaki bir yarasa uyandı!#
-6253 %s fırladı, saklandıkları yer: %s!#
+6253 Birkaç %s fırladı, saklandıkları yer: %s!#
 6254 bir yarasanın dişlerinde kuruyana dek emildi.#
 6255 bir umacıdan ölesiye dayak yedi.#
 6256 Umacı#
-6257 Umacılar#
+6257 Umacı#
 6258 vurdu#
 6259 *homurtu*#
 6260 Bir Daedalus sunağı görüyorsun.#
@@ -6610,10 +6610,10 @@ ayarı açmasını iste.
 6359 Mantarımsı#
 6360 Semender#
 6361 Gremlin#
-6362 Dryadlar#
-6363 Mantarımsılar#
-6364 Semenderler#
-6365 Gremlinler#
+6362 Dryad#
+6363 Mantarımsı#
+6364 Semender#
+6365 Gremlin#
 6366 vurdu#
 6367 vurdu#
 6368 vurdu#
@@ -6826,8 +6826,8 @@ ayarı açmasını iste.
 6567 Taklitçi boşluğa gönderdi: %s!#
 6568 Hortlak Kafatası#
 6569 Mini Taklitçi#
-6570 Hortlak Kafatasları#
-6571 Mini Taklitçiler#
+6570 Hortlak Kafatası#
+6571 Mini Taklitçi#
 6572 vurdu#
 6573 ısırdı#
 6574 *takır tukur*#
@@ -6845,12 +6845,12 @@ ayarı açmasını iste.
 6586 monster_unused_6#
 6587 monster_unused_7#
 6588 monster_unused_8#
-6589 Ruhlandırılmış Eşyalar#
-6590 Alev Elementalleri#
-6591 Hologramlar#
-6592 Güveler#
-6593 Toprak Perileri#
-6594 Ördekler#
+6589 Ruhlandırılmış Eşya#
+6590 Alev Elementali#
+6591 Hologram#
+6592 Güve#
+6593 Toprak Perisi#
+6594 Ördek#
 6595 monster_unused_6s#
 6596 monster_unused_7s#
 6597 monster_unused_8s#

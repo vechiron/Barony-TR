@@ -6,9 +6,9 @@
 98 Kardan Adam#
 103 Elf#
 110 Noel Baba'nın Yardımcısı#
-119 Kardan Adamlar#
-124 Elfler#
-131 Noel Baba'nın Yardımcıları#
+119 Kardan Adam#
+124 Elf#
+131 Noel Baba'nın Yardımcısı#
 158 Blitzen#
 159 Cupid#
 160 Comet#

@@ -303,6 +303,94 @@
         "Sanctum": {
             "display_name": "Kutsal Oda",
             "description": "Bu devasa makinenin ortasında gerçekliğin yasaları çöküyor gibi."
+        },
+        "The Gnomish Mines": {
+            "display_name": "Gnom Madenleri",
+            "description": "Altın kokusu alan gnomlar buraya üşüşmüş."
+        },
+        "Minetown": {
+            "display_name": "Maden Kasabası",
+            "description": "Herx'in ordusundan gizli, huzurlu bir sığınak."
+        },
+        "The Temple": {
+            "display_name": "Tapınak",
+            "description": "Goblinler burada kötü bir tanrıya kurban sunuyor."
+        },
+        "The Haunted Castle": {
+            "display_name": "Perili Kale",
+            "description": "Baron'un gulyabanileri efendilerinin malını hâlâ koruyor."
+        },
+        "Sokoban": {
+            "display_name": "Sokoban",
+            "description": "Burada birileri seni izliyor, sanki sınıyor."
+        },
+        "The Minotaur Maze": {
+            "display_name": "Minotor Labirenti",
+            "description": "Bu geniş koridorlar dev bir bekçiye göre yapılmış."
+        },
+        "The Mystic Library": {
+            "display_name": "Mistik Kütüphane",
+            "description": "Bu cep boyutuna yalnızca büyüyle girilir."
+        },
+        "Underworld": {
+            "display_name": "Yeraltı Dünyası",
+            "description": "Yeni ölen ruhların ilk durağı burası."
+        },
+        "Cockatrice Lair": {
+            "display_name": "Kokatris İni",
+            "description": "Koboldlar bu ini canları pahasına koruyor."
+        },
+        "Bram's Castle": {
+            "display_name": "Bram'ın Kalesi",
+            "description": "Ölümsüzler burada gözlerden uzak yaşıyor."
+        },
+        "Warp Zone": {
+            "display_name": "Geçit Bölgesi",
+            "description": "Buradan başka bir yere geçiliyor."
+        },
+        "Tutorial Hub": {
+            "display_name": "Denemeler Salonu",
+            "description": "Denemelere buradan girilir."
+        },
+        "Tutorial 1: Basics and Melee": {
+            "display_name": "Deneme 1",
+            "description": "Bu denemenin sonundaki çıkışa ulaş."
+        },
+        "Tutorial 2: Ranged Combat": {
+            "display_name": "Deneme 2",
+            "description": "Bu denemenin sonundaki çıkışa ulaş."
+        },
+        "Tutorial 3: Traps": {
+            "display_name": "Deneme 3",
+            "description": "Bu denemenin sonundaki çıkışa ulaş."
+        },
+        "Tutorial 4: Food and Curses": {
+            "display_name": "Deneme 4",
+            "description": "Bu denemenin sonundaki çıkışa ulaş."
+        },
+        "Tutorial 5: Magic": {
+            "display_name": "Deneme 5",
+            "description": "Bu denemenin sonundaki çıkışa ulaş."
+        },
+        "Tutorial 6: Stealth": {
+            "display_name": "Deneme 6",
+            "description": "Bu denemenin sonundaki çıkışa ulaş."
+        },
+        "Tutorial 7: Leadership": {
+            "display_name": "Deneme 7",
+            "description": "Bu denemenin sonundaki çıkışa ulaş."
+        },
+        "Tutorial 8: Potions and Alchemy": {
+            "display_name": "Deneme 8",
+            "description": "Bu denemenin sonundaki çıkışa ulaş."
+        },
+        "Tutorial 9: Tinkering": {
+            "display_name": "Deneme 9",
+            "description": "Bu denemenin sonundaki çıkışa ulaş."
+        },
+        "Tutorial 10: Shops": {
+            "display_name": "Deneme 10",
+            "description": "Bu denemenin sonundaki çıkışa ulaş."
         }
     }
 }

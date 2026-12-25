@@ -189,7 +189,7 @@
   "data/charsheet.json": {
    "tur": "metin",
    "ozgun": "235266056f4b3c2a254b971478416f5fbdc59f9e",
-   "bizim": "d2eddb44e718f09b4152eb1b2f622150a26943d674a51a35a5353b1fc48dc8b3"
+   "bizim": "ef88f9f8c209e050a96d47f2df57beb2f30ad97695c3b620a413eddfe073086e"
   },
   "data/class_descriptions.json": {
    "tur": "metin",
@@ -234,7 +234,7 @@
   "data/scripts/tutorial1/script.json": {
    "tur": "metin",
    "ozgun": "467f3147acafc694c586a6c27edd40d335418d01",
-   "bizim": "c1dfa4441663fd7ff4e947dcbdc066879acc47da40c4d4ea2f59848b880da88b"
+   "bizim": "7036aa8ef7a9afef8db3fad8389aaa72655ff8e00983556e9c5193fa53f44e2c"
   },
   "data/scripts/tutorial10/script.json": {
    "tur": "metin",
@@ -459,7 +459,7 @@
   "fonts/pixel_maz_multiline.ttf": {
    "tur": "fark",
    "ozgun": "6c0c6bd62f77610e0396c8c3773806e4c9f6913a",
-   "bizim": "3971c7018250ec891593382efb526ba6ee5274442c20151082a706b400615291"
+   "bizim": "8caa274e4e220d26b05c31053146334efef28a6b6352d86d47b1061dbe386461"
   },
   "fonts/scream.ttf": {
    "tur": "fark",
@@ -494,7 +494,7 @@
   "lang/compendium_lang/contents_items.json": {
    "tur": "metin",
    "ozgun": "95a8c0fe7b0628d71ee7a468c87efa726bdd80d0",
-   "bizim": "fef44695b831e7e9a7e9ec31463bc94eb129020932b8f785f113c994ba4c5eba"
+   "bizim": "c95d577ac7658b94cd5d7d5cf505775c9036701cb50372504f5809b6997d4829"
   },
   "lang/compendium_lang/contents_magic.json": {
    "tur": "metin",
@@ -544,7 +544,7 @@
   "lang/en.txt": {
    "tur": "metin",
    "ozgun": "dcf60e447c9af1daf84ebbb081810fa4d1c403a9",
-   "bizim": "bae798a893a593502b0856b46d197a2a58aea3902429fc380fdd7efc16596f33"
+   "bizim": "a2c3d204c798e072707c92dfe20a2622ffde5380e5d99dd33f48a69e56afcf91"
   },
   "lang/item_names.json": {
    "tur": "metin",
@@ -654,7 +654,7 @@
   "themes/merry/lang/en.txt": {
    "tur": "metin",
    "ozgun": "32837fe2f9168c9f7c9b032a69d19750ba265cfc",
-   "bizim": "71ae533634571b9d675302ce89911b5cab1483c5b855a03b4b3a2163277212b1"
+   "bizim": "d06d7d06df770ed40e3d4cd82a9006f17fc88b62371f559b75aefae118c60f66"
   },
   "themes/merry/lang/item_names.json": {
    "tur": "metin",
@@ -669,7 +669,7 @@
   "themes/scarony/lang/en.txt": {
    "tur": "metin",
    "ozgun": "3e2517e900e7dfad76c59f5636314b7c1c08cc59",
-   "bizim": "228ee56c534c0b7d84e195c8ec4345875b4bd46806d3ee093faa828b7088b6b6"
+   "bizim": "83bacf8a43ec378b4e4466d4fa3bb005fe10c85bea6557d9bcfe03862dbb7efd"
   },
   "themes/scarony/lang/item_names.json": {
    "tur": "metin",
