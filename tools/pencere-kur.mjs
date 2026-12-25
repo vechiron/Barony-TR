@@ -4,7 +4,8 @@
 // --ayar-kok yedek ve günlük klasörüdür, yoksa %LOCALAPPDATA%\BaronyTR. --sahte-oyun-acik yalnızca sınama içindir: dosya
 // varken oyun açık sayılır. BARONYTR_SINAMA (ortam değişkeni) da öyle: sahte oyunun parmak izlerini taşıyan manifest.
 // manifest.json her dosyanın özgün hâlinin (Steam'in kendi SHA-1'i) ve Türkçesinin (SHA-256) izini taşır. Metinler ceviri/
-// klasöründen gelir; yazı tipleri, haritalar ve resim oyuncunun kendi dosyasından, fark/ kaydıyla üretilir. Önce hepsi
+// klasöründen gelir; yazı tipleri, haritalar ve pencere resmi oyuncunun kendi dosyasından, fark/ kaydıyla üretilir; "kopya"
+// türündeki resim oyunun kendi içindeki eşinden (kaynak) alınır. Önce hepsi
 // hazırlanıp denetlenir, biri tutmazsa oyuna hiçbir şey yazılmaz.
 // Durumlar: yol · ozgun · kurulu · eksik (bir kısmı özgün hâline dönmüş ya da yamanın eski sürümünden) · taninmadi (dokunulmaz)
 // Çıkış: 0 iş oldu · 1 olmadı (nedeni JSON'da "hata").
@@ -100,7 +101,9 @@ function kur() {
   const ozgun = new Map(), yeni = new Map(), geri = new Map();
   for (const r of AD) {
     const o = ozgunu(r); if (!o) throw new Sorun(YEDEK_YOK);
-    let y; try { y = D[r].tur === 'metin' ? fs.readFileSync(path.join(KOK, 'ceviri', r)) : farkUygula(o, fs.readFileSync(path.join(KOK, 'fark', `${r}.fark`))); } catch (e) { ayrinti.push(`${r}: ${e.message}`); }
+    let y;
+    if (D[r].tur === 'kopya') { y = oku(path.join(oyun, D[r].kaynak)); if (!y || ozet('sha256', y) !== D[r].bizim) throw new Sorun(`Oyunun bir resmi eksik ya da değiştirilmiş (${D[r].kaynak}), hiçbir şey değiştirilmedi. ${DOGRULA}`); }
+    else try { y = D[r].tur === 'metin' ? fs.readFileSync(path.join(KOK, 'ceviri', r)) : farkUygula(o, fs.readFileSync(path.join(KOK, 'fark', `${r}.fark`))); } catch (e) { ayrinti.push(`${r}: ${e.message}`); }
     if (!y || ozet('sha256', y) !== D[r].bizim) throw new Sorun(`Programın içindeki Türkçe dosyalar bozuk (${r}), oyuna dokunulmadı. Programı yeniden indirin.`);
     ozgun.set(r, o); yeni.set(r, y);
   }

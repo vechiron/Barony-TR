@@ -471,6 +471,12 @@
    "ozgun": "40acc593e2856c3d6d810aeefa1354bdd6f8bff4",
    "bizim": "8eb2f2ad0ccbfd42359ce36f7f301824982370f6dcaab41752b3c7017ba6b22e"
   },
+  "images/ui/Main Menus/Play/PlayerCreation/RaceSelection/Fill_Checked_00.png": {
+   "tur": "kopya",
+   "kaynak": "images/ui/Main Menus/Play/PlayerCreation/LobbySettings/GameSettings/Fill_Checked_00.png",
+   "ozgun": "7e16e6bc623972098633b27b4342fdb84365bac2",
+   "bizim": "1d8b15065cd115e412144a3f862074d9d991babcfe7aa7c05d649472161e14d1"
+  },
   "items/item_tooltips.json": {
    "tur": "metin",
    "ozgun": "fd6d19876e687efdecbfadec8012b5168c49f38d",

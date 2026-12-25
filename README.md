@@ -84,7 +84,7 @@ Oyunu kapatın, pencerede **Kaldır**'a basın: oyunun özgün dosyaları yedekt
 
 - Programın kodunda internete bağlanan hiçbir şey yoktur; yönetici izni istemez. Alttaki Kick, YouTube ve Discord düğmeleri yalnızca siz tıklarsanız sayfayı tarayıcınızda açar.
 - Oyunun yazı tiplerini ve haritalarını içinde taşımaz, bunları sizin bilgisayarınızdaki dosyalardan üretir. Bir dosyanın özgün hâli ya da sonucu beklenenle aynı değilse oyuna hiçbir şey yazmaz.
-- Yalnızca metin, yazı tipi, yazı taşıyan harita dosyaları ve bir pencere resmi değişir; oyunun programına dokunmaz. Değişen her dosyanın yedeğini önce `%LOCALAPPDATA%\BaronyTR` klasörüne alır.
+- Yalnızca metin, yazı tipi, yazı taşıyan harita dosyaları ve iki menü resmi değişir; oyunun programına dokunmaz. Değişen her dosyanın yedeğini önce `%LOCALAPPDATA%\BaronyTR` klasörüne alır.
 - Steam başarımlarını kapatan dosyalara (eşya değerleri, canavar ve oynanış ayarları) dokunmaz.
 - Oyun açıkken hiçbir şey yazmaz.
 - İmzasız olduğu ve içinde Node.js taşıdığı için bazı antivirüsler uyarı verebilir.
@@ -93,7 +93,7 @@ Oyunu kapatın, pencerede **Kaldır**'a basın: oyunun özgün dosyaları yedekt
 
 | dosya (sürüm 1.0.0) | SHA-256 |
 |---|---|
-| `BaronyTR-Kurulum.exe` | `a54b69475631d479a99b9b05c0ee30483163a5ba00302b64057b684f006a5e86` |
+| `BaronyTR-Kurulum.exe` | `a158c6208295d862a162ebe07526fa1435a15b84f1ba0166004115274054a946` |
 | `Node.js-LICENSE.txt` | `ed34dd8e3f0a78dbaf00d0444ce8e285b015b765379c2e17880455f70370f8e9` |
 
 ## Sorun bildirme
@@ -110,7 +110,7 @@ Yama ücretsiz olarak herkesin kullanımına açık. Beğenip destek olmak istey
 ### Nasıl çalışır?
 
 - Değişecek her dosyanın oyunla geldiği hâlde olduğunu Steam'in kendi parmak iziyle denetler (`manifest.json`).
-- Metinler `ceviri/` klasöründe oyundaki yollarıyla durur. Yazı tipleri, haritalar ve pencere resmi `fark/` klasöründeki fark kayıtlarıyla, oyuncunun kendi dosyasından üretilir.
+- Metinler `ceviri/` klasöründe oyundaki yollarıyla durur. Yazı tipleri, haritalar ve pencere resmi `fark/` klasöründeki fark kayıtlarıyla, oyuncunun kendi dosyasından üretilir. Irk seçimindeki onay işareti oyunun kendi içindeki başka bir resimden kopyalanır.
 - Önce hepsi bellekte hazırlanıp denetlenir, sonra yedek alınır, en son oyuna yazılır. Her dosya önce yanına yazılır, sonra tek adımda yerine geçer.
 - `BaronyTR-Kurulum.exe` küçük bir C# penceresidir. İçinde resmî Node.js v24.22.1, `tools/`, `ceviri/` ve `fark/` sıkıştırılmış olarak durur; bunlar geçici bir klasöre açılır, pencere kapanınca silinir.
 - Node.js kuruluysa pencere olmadan da çalışır: `node tools/pencere-kur.mjs durum --oyun "<oyun klasörü>"` (`kur` ve `geri-al` da var).
