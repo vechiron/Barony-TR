@@ -5738,7 +5738,7 @@ emin misin?#
 5772 MASAÜSTÜNE ÇIK#
 5773 OYNA#
 5774 OYNA#
-5775 MODLU OYNA#
+5775 MODLAR#
 5776 MODLARI KALDIR#
 5777 MACERA ARŞİVİ#
 5778 AYARLAR#
@@ -5901,8 +5901,8 @@ AÇIK#
 başlamadan denetlenemez,
 başarımlar kapalı kalabilir.#
 5877 Kapat#
-5878 Modlu Oyunu
-Başlat#
+5878 Modları
+Yükle#
 5879 Yeni Atölye
 Modu#
 5880 Atölyeye

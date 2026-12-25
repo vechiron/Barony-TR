@@ -45,6 +45,17 @@ Barony'nin Türkçesi: menüler, sınıflar ve ırklar, beceriler, büyüler, e�
 
 Niteliklerin kısaltmaları da Türkçe: STR yerine GÜÇ, DEX yerine ÇEV, WGT yerine YÜK. Oyunun programına gömülü yazılar da çevrildi (sıralamanın özeti, etkinlik yarışlarının kuralları, lobi hataları). Başka oyuncuların lobi adları onların bilgisayarından geldiği için İngilizce görünebilir.
 
+## Mod kullananlar için düzeltmeler
+
+Oyunun mod menüsündeki aksaklıklar da bu yamayla düzelir. Başka modlar kullanıyorsanız:
+
+- **Ana menü yerinde kalır:** mod yüklüyken de **Oyna** oyunu açar, **Modlar** mod listesini. Özgün oyunda Oyna sizi mod listesine götürüyordu.
+- **Geri, modu kaldırmaz:** mod listesinden çıkınca modlarınız yüklü kalır. Listeyi değiştirdiyseniz yeni hâli kendiliğinden yüklenir.
+- **Modları Yükle:** alttaki düğme artık yaptığı işi söyler ve bitince ana menüye döner.
+- **Tatil temaları modu düşürmez:** ayarlardan Noel ya da Cadılar Bayramı temasını açıp kapatmak yüklü modları söküyor, yazıları bozuk gösterebiliyordu. Artık modlar geri takılır.
+
+Türkçe için ayrıca mod yüklemeniz gerekmez, yama oyunun kendisine kurulur.
+
 ## Gereksinimler
 
 - Barony'nin Steam sürümü, Windows 10 ya da 11 (64 bit). Yama oyunun 5.0.2 sürümü için hazırlandı.
@@ -84,16 +95,16 @@ Oyunu kapatın, pencerede **Kaldır**'a basın: oyunun özgün dosyaları yedekt
 
 - Programın kodunda internete bağlanan hiçbir şey yoktur; yönetici izni istemez. Alttaki Kick, YouTube ve Discord düğmeleri yalnızca siz tıklarsanız sayfayı tarayıcınızda açar.
 - Oyunun programını, yazı tiplerini ve haritalarını içinde taşımaz, bunları sizin bilgisayarınızdaki dosyalardan üretir. Bir dosyanın özgün hâli ya da sonucu beklenenle aynı değilse oyuna hiçbir şey yazmaz.
-- Metinler, yazı tipleri, yazı taşıyan haritalar, iki menü resmi ve oyunun programı (`barony.exe`) değişir. Programda yalnızca içine gömülü yazılar Türkçe olur, oyunun işleyişine dokunulmaz. Program tanınmazsa (örneğin oyun güncellendiyse) o atlanır, geri kalan her şey yine kurulur. Değişen her dosyanın yedeğini önce `%LOCALAPPDATA%\BaronyTR` klasörüne alır.
+- Metinler, yazı tipleri, yazı taşıyan haritalar, iki menü resmi ve oyunun programı (`barony.exe`) değişir. Programda içine gömülü yazılar Türkçe olur ve [mod menüsü düzelir](#mod-kullananlar-için-düzeltmeler); savaşa, eşyalara, kayıtlara ve başarımlara dokunulmaz. Program tanınmazsa (örneğin oyun güncellendiyse) o atlanır, geri kalan her şey yine kurulur. Değişen her dosyanın yedeğini önce `%LOCALAPPDATA%\BaronyTR` klasörüne alır.
 - Steam başarımlarını kapatan dosyalara (eşya değerleri, canavar ve oynanış ayarları) dokunmaz.
 - Oyun açıkken hiçbir şey yazmaz.
 - İmzasız olduğu ve içinde Node.js taşıdığı için bazı antivirüsler uyarı verebilir.
 
 İndirdiğiniz dosyayı PowerShell'de `Get-FileHash .\BaronyTR-Kurulum.exe` ile doğrulayabilirsiniz:
 
-| dosya (sürüm 1.0.0) | SHA-256 |
+| dosya (sürüm 1.1.0) | SHA-256 |
 |---|---|
-| `BaronyTR-Kurulum.exe` | `f2a5bae9d020e6090aa373d7297370f96f7f70f83ae270365f14967daedce19a` |
+| `BaronyTR-Kurulum.exe` | `f4e23cdbeeb72bb4a423ac9529f3a36b2881a2b7dcc4d6f2774e439ff5d4bd51` |
 | `Node.js-LICENSE.txt` | `ed34dd8e3f0a78dbaf00d0444ce8e285b015b765379c2e17880455f70370f8e9` |
 
 ## Sorun bildirme
