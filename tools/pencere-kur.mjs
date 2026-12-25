@@ -8,6 +8,8 @@
 // türündeki resim oyunun kendi içindeki eşinden (kaynak) alınır. Önce hepsi
 // hazırlanıp denetlenir, biri tutmazsa oyuna hiçbir şey yazılmaz.
 // manifest'te "secmeli" olan dosya (barony.exe, içine gömülü yazılar) tanınmıyorsa yalnızca o atlanır: oyun güncellenince metinler yine kurulur.
+// "uretilen" dosyayı (books/compiled_books.json) oyun ilk açılışında ve mod yüklerken kendisi yeniden yazar: içeriği ne olursa olsun
+// oyun tanınır, kurarken olduğu gibi yedeklenir, Kaldır geri koyar (metinlere uymazsa oyun açılışta yine kendisi üretir).
 // Durumlar: yol · ozgun · kurulu · eksik (bir kısmı özgün hâline dönmüş ya da yamanın eski sürümünden) · taninmadi (dokunulmaz)
 // Çıkış: 0 iş oldu · 1 olmadı (nedeni JSON'da "hata").
 import fs from 'node:fs';
@@ -56,17 +58,17 @@ function oyunAcikMi() {
   catch { return false; } // tasklist koşmadı: oyun dosyayı tutuyorsa yazma zaten hata verir
 }
 
-/** Her dosyanın hâli: ozgun · bizim · eski (kayıttaki önceki sürümümüz) · yok · yabanci · atla (seçmeli dosya tanınmadı, ona dokunulmaz) */
+/** Her dosyanın hâli: uretilen (oyun kendisi yazmış ya da silinmiş; duruma katılmaz) · ozgun · bizim · eski (kayıttaki önceki sürümümüz) · yok · yabanci · atla (seçmeli dosya tanınmadı, ona dokunulmaz) */
 function hal(r) {
-  const b = oku(path.join(oyun, r)); if (!b) return 'yok';
+  const b = oku(path.join(oyun, r)); if (!b) return D[r].uretilen ? 'uretilen' : 'yok';
   if (ozet('sha1', b) === D[r].ozgun) return 'ozgun';
   const s = ozet('sha256', b);
-  return s === D[r].bizim ? 'bizim' : s === kayit?.dosyalar[r]?.kurulan ? 'eski' : D[r].secmeli ? 'atla' : 'yabanci';
+  return s === D[r].bizim ? 'bizim' : s === kayit?.dosyalar[r]?.kurulan ? 'eski' : D[r].uretilen ? 'uretilen' : D[r].secmeli ? 'atla' : 'yabanci';
 }
 /** Önceki sürümün değiştirip bu sürümün değiştirmediği dosyalar: yalnızca bizim yazdığımız hâldeyse sayılır */
 const artik = () => Object.entries(kayit?.dosyalar ?? {}).filter(([r, k]) => !D[r] && !path.isAbsolute(r) && !r.split(/[\\/]/).includes('..') && oku(path.join(oyun, r)) && ozet('sha256', oku(path.join(oyun, r))) === k.kurulan).map(([r]) => r);
 function olc() {
-  const h = Object.fromEntries(AD.map((r) => [r, hal(r)])), say = (t) => AD.filter((r) => h[r] === t), ar = artik(), atlanan = say('atla'), n = AD.length - atlanan.length;
+  const h = Object.fromEntries(AD.map((r) => [r, hal(r)])), say = (t) => AD.filter((r) => h[r] === t), ar = artik(), atlanan = say('atla'), n = AD.length - atlanan.length - say('uretilen').length;
   const bilinmeyen = [...say('yabanci'), ...say('yok')];
   if (bilinmeyen.length) return { durum: 'taninmadi', bilinmeyen };
   if (say('bizim').length === n && !ar.length) return { durum: 'kurulu', atlanan, ...(atlanan.length ? { aciklama: `Oyunu açabilirsiniz. ${ATLANDI}` } : {}) };
@@ -84,6 +86,8 @@ function durum() {
 /** r'nin özgün içeriği: oyundaki dosya özgünse o, değilse yedeği; ikisi de değilse null */
 function ozgunu(r, sha = D[r].ozgun) {
   for (const k of [oyun, YEDEK]) { const b = oku(path.join(k, r)); if (b && ozet('sha1', b) === sha) return b; }
+  // oyunun kendi ürettiği dosya: yedekteki, yoksa oyundaki hâli (Türkçesi sayılmaz), o da yoksa boş liste: oyun sayıyı tutturamayınca açılışta yeniden üretir
+  if (D[r]?.uretilen) return [YEDEK, oyun].map((k) => oku(path.join(k, r))).find((b) => b && ozet('sha256', b) !== D[r].bizim) ?? Buffer.from('{"version":1,"books":{}}');
   return null;
 }
 const YEDEK_YOK = `Oyunun özgün dosyalarının yedeği bulunamadı, hiçbir şey değiştirilmedi. ${DOGRULA}`;
@@ -117,7 +121,7 @@ function kur() {
     koy(y, o); if (!oku(y)?.equals(o)) throw new Error(`yedek yazılamadı: ${r}`);
   }
   // Kayıt oyuna yazmadan önce konur: yarıda kalırsa yazılanlar yine tanınır
-  koy(KAYIT, JSON.stringify({ tarih: new Date().toISOString(), dosyalar: Object.fromEntries([...LISTE.map((r) => [r, { ozgun: D[r].ozgun, kurulan: D[r].bizim }]), ...[...geri.keys()].map((r) => [r, kayit.dosyalar[r]])]) }, null, 1));
+  koy(KAYIT, JSON.stringify({ tarih: new Date().toISOString(), dosyalar: Object.fromEntries([...LISTE.map((r) => [r, { ozgun: D[r].uretilen ? ozet('sha1', ozgun.get(r)) : D[r].ozgun, kurulan: D[r].bizim }]), ...[...geri.keys()].map((r) => [r, kayit.dosyalar[r]])]) }, null, 1));
   adim('Türkçe oyuna yazılıyor …'); ilerle(60, 95, 1); yazildi = true;
   for (const [r, b] of [...yeni, ...geri]) koy(path.join(oyun, r), b);
   if (olc().durum !== 'kurulu') throw new Error('kurulumdan sonra dosyalar beklenen hâlde değil');

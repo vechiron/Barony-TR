@@ -33,6 +33,7 @@
   },
   "books/compiled_books.json": {
    "tur": "metin",
+   "uretilen": true,
    "ozgun": "be97428dac14b3d915a859fca7861bb0e809c77c",
    "bizim": "df342078820b843c88252dfe1850349a90eeea07d5d142123539c92e3c9aef08"
   },
