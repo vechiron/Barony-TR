@@ -30,7 +30,7 @@ Barony'nin Türkçesi: menüler, sınıflar ve ırklar, beceriler, büyüler, e�
   <img src="gorseller/dukkan.png" width="49%" alt="Dükkân. Dükkâncının sözleri: Yüreğinde Noel olmayan, onu bir ağacın altında asla bulamaz.">
   <img src="gorseller/kitap.png" width="49%" alt="Oyundaki bir kitap: Madenlerin Şiiri. İş arıyorduk, madenlere indik">
   <img src="gorseller/tabela.png" width="49%" alt="Öğretici tabelası: Yürümek için W A S D tuşlarını kullan. Nesnelerle etkileşmek için F tuşuna bas.">
-  <img src="gorseller/ansiklopedi.png" width="49%" alt="Ansiklopedi: İnsanlar sayfası, istatistikler ve kayıtlar">
+  <img src="gorseller/ansiklopedi.png" width="49%" alt="Ansiklopedi: Trol sayfası, istatistikler ve kayıtlar">
 </p>
 
 ## Neler Türkçe?
@@ -43,7 +43,7 @@ Barony'nin Türkçesi: menüler, sınıflar ve ırklar, beceriler, büyüler, e�
 - **Özel günler:** oyunun aralıkta ve ekimde kendiliğinden açtığı Noel ve Cadılar Bayramı temaları.
 - **Yazı tipleri:** Türkçe harfler oyunun kendi piksel yazısıyla görünür.
 
-Güç, çeviklik gibi niteliklerin dar sütunlardaki kısaltmaları (STR, DEX, AC …) ve programın içine gömülü birkaç yazı (Craft, Repair, sıralamanın altındaki özet …) İngilizce kalır.
+Niteliklerin kısaltmaları da Türkçe: STR yerine GÜÇ, DEX yerine ÇEV, WGT yerine YÜK. Oyunun programına gömülü yazılar da çevrildi (sıralamanın özeti, etkinlik yarışlarının kuralları, lobi hataları). Başka oyuncuların lobi adları onların bilgisayarından geldiği için İngilizce görünebilir.
 
 ## Gereksinimler
 
@@ -83,8 +83,8 @@ Oyunu kapatın, pencerede **Kaldır**'a basın: oyunun özgün dosyaları yedekt
 ## Güvenlik
 
 - Programın kodunda internete bağlanan hiçbir şey yoktur; yönetici izni istemez. Alttaki Kick, YouTube ve Discord düğmeleri yalnızca siz tıklarsanız sayfayı tarayıcınızda açar.
-- Oyunun yazı tiplerini ve haritalarını içinde taşımaz, bunları sizin bilgisayarınızdaki dosyalardan üretir. Bir dosyanın özgün hâli ya da sonucu beklenenle aynı değilse oyuna hiçbir şey yazmaz.
-- Yalnızca metin, yazı tipi, yazı taşıyan harita dosyaları ve iki menü resmi değişir; oyunun programına dokunmaz. Değişen her dosyanın yedeğini önce `%LOCALAPPDATA%\BaronyTR` klasörüne alır.
+- Oyunun programını, yazı tiplerini ve haritalarını içinde taşımaz, bunları sizin bilgisayarınızdaki dosyalardan üretir. Bir dosyanın özgün hâli ya da sonucu beklenenle aynı değilse oyuna hiçbir şey yazmaz.
+- Metinler, yazı tipleri, yazı taşıyan haritalar, iki menü resmi ve oyunun programı (`barony.exe`) değişir. Programda yalnızca içine gömülü yazılar Türkçe olur, oyunun işleyişine dokunulmaz. Program tanınmazsa (örneğin oyun güncellendiyse) o atlanır, geri kalan her şey yine kurulur. Değişen her dosyanın yedeğini önce `%LOCALAPPDATA%\BaronyTR` klasörüne alır.
 - Steam başarımlarını kapatan dosyalara (eşya değerleri, canavar ve oynanış ayarları) dokunmaz.
 - Oyun açıkken hiçbir şey yazmaz.
 - İmzasız olduğu ve içinde Node.js taşıdığı için bazı antivirüsler uyarı verebilir.
@@ -93,7 +93,7 @@ Oyunu kapatın, pencerede **Kaldır**'a basın: oyunun özgün dosyaları yedekt
 
 | dosya (sürüm 1.0.0) | SHA-256 |
 |---|---|
-| `BaronyTR-Kurulum.exe` | `8b18b8f6750286302c8100e1b2ce59ec2fcb2d43ef20da9a55d1e4b0dc25441b` |
+| `BaronyTR-Kurulum.exe` | `2793d65331417dee41c5444da1228229a1cd3874b3a00e9fb39fd53e6486ad72` |
 | `Node.js-LICENSE.txt` | `ed34dd8e3f0a78dbaf00d0444ce8e285b015b765379c2e17880455f70370f8e9` |
 
 ## Sorun bildirme
@@ -110,7 +110,7 @@ Yama ücretsiz olarak herkesin kullanımına açık. Beğenip destek olmak istey
 ### Nasıl çalışır?
 
 - Değişecek her dosyanın oyunla geldiği hâlde olduğunu Steam'in kendi parmak iziyle denetler (`manifest.json`).
-- Metinler `ceviri/` klasöründe oyundaki yollarıyla durur. Yazı tipleri, haritalar ve pencere resmi `fark/` klasöründeki fark kayıtlarıyla, oyuncunun kendi dosyasından üretilir. Irk seçimindeki onay işareti oyunun kendi içindeki başka bir resimden kopyalanır.
+- Metinler `ceviri/` klasöründe oyundaki yollarıyla durur. Yazı tipleri, haritalar, pencere resmi ve `barony.exe` `fark/` klasöründeki fark kayıtlarıyla, oyuncunun kendi dosyasından üretilir. Irk seçimindeki onay işareti oyunun kendi içindeki başka bir resimden kopyalanır.
 - Önce hepsi bellekte hazırlanıp denetlenir, sonra yedek alınır, en son oyuna yazılır. Her dosya önce yanına yazılır, sonra tek adımda yerine geçer.
 - `BaronyTR-Kurulum.exe` küçük bir C# penceresidir. İçinde resmî Node.js v24.22.1, `tools/`, `ceviri/` ve `fark/` sıkıştırılmış olarak durur; bunlar geçici bir klasöre açılır, pencere kapanınca silinir.
 - Node.js kuruluysa pencere olmadan da çalışır: `node tools/pencere-kur.mjs durum --oyun "<oyun klasörü>"` (`kur` ve `geri-al` da var).
@@ -123,7 +123,7 @@ Yama ücretsiz olarak herkesin kullanımına açık. Beğenip destek olmak istey
 | `tools/pencere-kur.mjs` | pencerenin çağırdığı giriş: durum, kur, geri al |
 | `tools/ikili-fark.mjs` | fark kaydını oyuncunun dosyasına uygular |
 | `ceviri/` | Türkçe metinler, oyundaki yollarıyla |
-| `fark/` | yazı tiplerinin, haritaların ve bir pencere resminin fark kayıtları |
+| `fark/` | yazı tiplerinin, haritaların, bir pencere resminin ve `barony.exe`nin fark kayıtları |
 | `manifest.json` | her dosyanın özgün ve Türkçe hâlinin parmak izi |
 
 Pencerenin kapak resmi ve logosu oyundan geldiği için depoda değil, yalnızca indirilen programın içindedir.

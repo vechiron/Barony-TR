@@ -83,7 +83,7 @@
     {
      "tag": "STEALTH_BACKSTAB",
      "title": "Arkadan vurma\n ek hasarı:",
-     "value": "%+d ATK",
+     "value": "%+d",
      "realtime_update": true
     },
     {
@@ -103,7 +103,7 @@
    "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Blocking02_32.png",
    "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Blocking02_32Gold.png",
    "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_CON_00.png",
-   "description": "Savunurken Zırh Sınıfı (AC) daha çok artar.\n Elindeki kalkan savunmadığın zaman da AC kazandırır. Yan El eşyaların dövüşte daha geç yıpranır.",
+   "description": "Savunurken Zırh Sınıfı daha çok artar.\n Elindeki kalkan savunmadığın zaman da zırh kazandırır. Yan El eşyaların dövüşte daha geç yıpranır.",
    "legend_text": "Kalkanlar darbe alınca hiç yıpranmaz.",
    "effects_position": {
     "effect_start_offset_x": 72,
@@ -113,18 +113,18 @@
    "effects": [
     {
      "tag": "BLOCK_AC_INCREASE",
-     "title": "Savunurken AC artışı:\n(Kalkan)",
-     "value": "%+d AC"
+     "title": "Savunurken ek zırh:\n(Kalkan)",
+     "value": "%+d"
     },
     {
      "tag": "BLOCK_AC_INCREASE_OFFHAND",
-     "title": "Savunurken AC artışı:\n(Kalkan dışında)",
-     "value": "%+d AC"
+     "title": "Savunurken ek zırh:\n(Kalkan dışında)",
+     "value": "%+d"
     },
     {
      "tag": "PASSIVE_AC_INCREASE",
-     "title": "Sürekli AC artışı:\n(Kalkan)",
-     "value": "%+d AC"
+     "title": "Sürekli zırh artışı:\n(Kalkan)",
+     "value": "%+d"
     },
     {
      "tag": "BLOCK_DEGRADE_NORMAL_CHANCE",
@@ -157,7 +157,7 @@
    "effects": [
     {
      "tag": "WEAPON_DMG_EFFECTIVENESS",
-     "title": "Menzilli ATK\n hasar aralığı:",
+     "title": "Menzilli silah\n hasar aralığı:",
      "value": "%d%% - %d%%",
      "custom_value_width_offset": 32
     },
@@ -168,12 +168,12 @@
     },
     {
      "tag": "RANGED_PIERCE_CHANCE",
-     "title": "Okun delip geçme\n ihtimali:\n (PER ile)",
+     "title": "Okun delip geçme\n ihtimali:\n (ALG ile)",
      "value": "%+d%%"
     },
     {
      "tag": "RANGED_THROWN_DMG",
-     "title": "Fırlatılan silah ATK:",
+     "title": "Fırlatılan silah hasarı:",
      "value": "%+d%%"
     }
    ]
@@ -188,7 +188,7 @@
    "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Unarmed02_32Gold.png",
    "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_STR_00.png",
    "description": "Çıplak elle ve yumruk silahlarıyla verdiğin hasarı artırır. Yumruk silahların daha geç yıpranır, tam güçle vurunca düşmanı geri iter.",
-   "legend_text": "Gizlice arkadan tam güçle vurunca +5 ATK kazanır, düşmanı 1 saniye felç edersin.",
+   "legend_text": "Gizlice arkadan tam güçle vurunca +5 hasar verir, düşmanı 1 saniye felç edersin.",
    "effects_position": {
     "effect_start_offset_x": 72,
     "effect_background_offset_x": 8,
@@ -197,14 +197,14 @@
    "effects": [
     {
      "tag": "WEAPON_DMG_EFFECTIVENESS",
-     "title": "Silahsız ATK\n hasar aralığı:",
+     "title": "Silahsız dövüş\n hasar aralığı:",
      "value": "%d%% - %d%%",
      "custom_value_width_offset": 32
     },
     {
      "tag": "UNARMED_BONUS_DMG",
-     "title": "Silahsız ek ATK:",
-     "value": "%+d ATK"
+     "title": "Silahsız ek hasar:",
+     "value": "%+d"
     },
     {
      "tag": "GLOVE_DEGRADE_CHANCE",
@@ -233,7 +233,7 @@
    "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Swords02_32Gold.png",
    "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_STR_00.png",
    "description": "Kılıçların hasarını artırır, kılıçlar daha geç yıpranır.",
-   "legend_text": "Tam güçle vurunca +5 ATK kazanır, düşmanı 5 saniye kanatırsın.",
+   "legend_text": "Tam güçle vurunca +5 hasar verir, düşmanı 5 saniye kanatırsın.",
    "effects_position": {
     "effect_start_offset_x": 72,
     "effect_background_offset_x": 8,
@@ -242,7 +242,7 @@
    "effects": [
     {
      "tag": "WEAPON_DMG_EFFECTIVENESS",
-     "title": "Kılıç ATK\n hasar aralığı:",
+     "title": "Kılıç\n hasar aralığı:",
      "value": "%d%% - %d%%",
      "custom_value_width_offset": 32
     },
@@ -268,7 +268,7 @@
    "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Polearms02_32Gold.png",
    "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_STR_00.png",
    "description": "Kargıların hasarını artırır, kargılar daha geç yıpranır.",
-   "legend_text": "Tam güçle vurunca +5 ATK kazanır, düşmanı geri itersin.",
+   "legend_text": "Tam güçle vurunca +5 hasar verir, düşmanı geri itersin.",
    "effects_position": {
     "effect_start_offset_x": 72,
     "effect_background_offset_x": 8,
@@ -277,7 +277,7 @@
    "effects": [
     {
      "tag": "WEAPON_DMG_EFFECTIVENESS",
-     "title": "Kargı ATK\n hasar aralığı:",
+     "title": "Kargı\n hasar aralığı:",
      "value": "%d%% - %d%%",
      "custom_value_width_offset": 32
     },
@@ -303,7 +303,7 @@
    "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Axes02_32Gold.png",
    "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_STR_00.png",
    "description": "Baltaların hasarını artırır, baltalar daha geç yıpranır.",
-   "legend_text": "Tam güçle vurunca +10 ATK kazanır, düşmanı 3 saniye yavaşlatırsın.",
+   "legend_text": "Tam güçle vurunca +10 hasar verir, düşmanı 3 saniye yavaşlatırsın.",
    "effects_position": {
     "effect_start_offset_x": 72,
     "effect_background_offset_x": 8,
@@ -312,7 +312,7 @@
    "effects": [
     {
      "tag": "WEAPON_DMG_EFFECTIVENESS",
-     "title": "Balta ATK\n hasar aralığı:",
+     "title": "Balta\n hasar aralığı:",
      "value": "%d%% - %d%%",
      "custom_value_width_offset": 32
     },
@@ -338,7 +338,7 @@
    "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Maces02_32Gold.png",
    "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_STR_00.png",
    "description": "Topuzların hasarını artırır, topuzlar daha geç yıpranır.",
-   "legend_text": "Tam güçle vurunca +5 ATK kazanır, %25 ihtimalle düşmanı 1,5 saniye felç edersin.",
+   "legend_text": "Tam güçle vurunca +5 hasar verir, %25 ihtimalle düşmanı 1,5 saniye felç edersin.",
    "effects_position": {
     "effect_start_offset_x": 72,
     "effect_background_offset_x": 8,
@@ -347,7 +347,7 @@
    "effects": [
     {
      "tag": "WEAPON_DMG_EFFECTIVENESS",
-     "title": "Topuz ATK\n hasar aralığı:",
+     "title": "Topuz\n hasar aralığı:",
      "value": "%d%% - %d%%",
      "custom_value_width_offset": 32
     },
@@ -388,11 +388,11 @@
     {
      "tag": "LEADER_FOLLOWER_SPEED",
      "title": "Yoldaşların ek\n hareket hızı:",
-     "value": "+%d DEX"
+     "value": "+%d ÇEV"
     },
     {
      "tag": "LEADER_CHARM_MONSTER",
-     "title": "Canavar Cezbetme\n temel ihtimali:\n (Beceri + CHR ile)",
+     "title": "Canavar Cezbetme\n temel ihtimali:\n (Beceri + KAR ile)",
      "value": "+%d%%"
     },
     {
@@ -427,7 +427,7 @@
     },
     {
      "tag": "TRADING_SELL_PRICE",
-     "title": "Dükkâna satarken\ndeğer kaybı:\n (Beceri + CHR ile)",
+     "title": "Dükkâna satarken\ndeğer kaybı:\n (Beceri + KAR ile)",
      "value": "%.f%% Altın"
     }
    ]
@@ -441,7 +441,7 @@
    "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Lore02_32.png",
    "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Lore02_32Gold.png",
    "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_PER_00.png",
-   "description": "Eşyalara daha çabuk değer biçer, daha pahalı eşyalara da değer biçebilirsin. PER ne kadar yüksekse o kadar iyi değer biçersin.",
+   "description": "Eşyalara daha çabuk değer biçer, daha pahalı eşyalara da değer biçebilirsin. Algı ne kadar yüksekse o kadar iyi değer biçersin.",
    "legend_text": "Bütün eşyalara %25 daha hızlı değer biçersin. Tanımlanmamış eşyaların kaç altın ettiğini görürsün.",
    "effects_position": {
     "effect_start_offset_x": 88,
@@ -520,12 +520,12 @@
     },
     {
      "tag": "TINKERING_KIT_SCRAP_BONUS",
-     "title": "Sökerken çıkan\n ek hurda:\n (Beceri + PER ile)",
+     "title": "Sökerken çıkan\n ek hurda:\n (Beceri + ALG ile)",
      "value": "+%d%%"
     },
     {
      "tag": "TINKERING_KIT_REPAIR_ITEM",
-     "title": "Onarılabilen en iyi\n Metal/Büyülü eşya:\n (Beceri + PER ile)",
+     "title": "Onarılabilen en iyi\n Metal/Büyülü eşya:\n (Beceri + ALG ile)",
      "value": "%s",
      "auto_resize_value": true
     },
@@ -605,8 +605,8 @@
    "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Sorcery02_32.png",
    "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Sorcery02_32Gold.png",
    "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_INT_00.png",
-   "description": "Büyü kitaplarından daha yüksek kademeli Büyücülük büyüleri öğrenebilirsin. Beceri Uzman düzeyini (60) aşınca INT bu büyülere daha da çok güç verir.",
-   "legend_text": "INT, Büyücülük büyülerine %40 daha çok güç verir; DEX, yapılma sürelerini %100 daha çok kısaltır.",
+   "description": "Büyü kitaplarından daha yüksek kademeli Büyücülük büyüleri öğrenebilirsin. Beceri Uzman düzeyini (60) aşınca Zekâ bu büyülere daha da çok güç verir.",
+   "legend_text": "Zekâ, Büyücülük büyülerine %40 daha çok güç verir; Çeviklik, yapılma sürelerini %100 daha çok kısaltır.",
    "effects_position": {
     "effect_start_offset_x": 72,
     "effect_background_offset_x": 8,
@@ -615,12 +615,12 @@
    "effects": [
     {
      "tag": "MAGIC_SPELLPOWER_INT",
-     "title": "Temel büyü gücü artışı:\n (2x INT ile)",
+     "title": "Temel büyü gücü artışı:\n (2x ZEK ile)",
      "value": "%+d%%"
     },
     {
      "tag": "MAGIC_CURRENT_TIER",
-     "title": "Öğrenilebilen en yüksek\n Büyücülük kademesi:\n (Beceri + INT ile)",
+     "title": "Öğrenilebilen en yüksek\n Büyücülük kademesi:\n (Beceri + ZEK ile)",
      "value": "%s"
     },
     {
@@ -643,7 +643,7 @@
     },
     {
      "tag": "CASTING_SPELLBOOK_FUMBLE",
-     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Büyücülük kademesi:\n (Beceri + INT ile)",
+     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Büyücülük kademesi:\n (Beceri + ZEK ile)",
      "value": "%s"
     }
    ]
@@ -657,8 +657,8 @@
    "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Mysticism02_32.png",
    "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Mysticism02_32Gold.png",
    "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_INT_00.png",
-   "description": "Büyü kitaplarından daha yüksek kademeli Mistisizm büyüleri öğrenebilirsin. Beceri Uzman düzeyini (60) aşınca INT ve CHR bu büyülere daha da çok güç verir.",
-   "legend_text": "INT ve CHR, Mistisizm büyülerine %40 daha çok güç verir; DEX, yapılma sürelerini %100 daha çok kısaltır.",
+   "description": "Büyü kitaplarından daha yüksek kademeli Mistisizm büyüleri öğrenebilirsin. Beceri Uzman düzeyini (60) aşınca Zekâ ve Karizma bu büyülere daha da çok güç verir.",
+   "legend_text": "Zekâ ve Karizma, Mistisizm büyülerine %40 daha çok güç verir; Çeviklik, yapılma sürelerini %100 daha çok kısaltır.",
    "effects_position": {
     "effect_start_offset_x": 72,
     "effect_background_offset_x": 8,
@@ -667,12 +667,12 @@
    "effects": [
     {
      "tag": "MAGIC_SPELLPOWER_INT",
-     "title": "Temel büyü gücü artışı:\n (INT + CHR ile)",
+     "title": "Temel büyü gücü artışı:\n (ZEK + KAR ile)",
      "value": "%+d%%"
     },
     {
      "tag": "MAGIC_CURRENT_TIER",
-     "title": "Öğrenilebilen en yüksek\n Mistisizm kademesi:\n (Beceri + INT ile)",
+     "title": "Öğrenilebilen en yüksek\n Mistisizm kademesi:\n (Beceri + ZEK ile)",
      "value": "%s"
     },
     {
@@ -695,7 +695,7 @@
     },
     {
      "tag": "CASTING_SPELLBOOK_FUMBLE",
-     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Mistisizm kademesi:\n (Beceri + INT ile)",
+     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Mistisizm kademesi:\n (Beceri + ZEK ile)",
      "value": "%s"
     }
    ]
@@ -710,8 +710,8 @@
    "icon_base_path_32px": "#*images/ui/SkillSheet/Icons/Thaumaturgy02_32.png",
    "icon_legend_path_32px": "#*images/ui/SkillSheet/Icons/Thaumaturgy02_32Gold.png",
    "icon_stat_path": "#*images/ui/CharSheet/HUD_CharSheet_CON_00.png",
-   "description": "Büyü kitaplarından daha yüksek kademeli Keramet büyüleri öğrenebilirsin. Beceri Uzman düzeyini (60) aşınca INT ve CON bu büyülere daha da çok güç verir.",
-   "legend_text": "INT ve CON, Keramet büyülerine %40 daha çok güç verir; DEX, yapılma sürelerini %100 daha çok kısaltır.",
+   "description": "Büyü kitaplarından daha yüksek kademeli Keramet büyüleri öğrenebilirsin. Beceri Uzman düzeyini (60) aşınca Zekâ ve Bünye bu büyülere daha da çok güç verir.",
+   "legend_text": "Zekâ ve Bünye, Keramet büyülerine %40 daha çok güç verir; Çeviklik, yapılma sürelerini %100 daha çok kısaltır.",
    "effects_position": {
     "effect_start_offset_x": 72,
     "effect_background_offset_x": 8,
@@ -720,12 +720,12 @@
    "effects": [
     {
      "tag": "MAGIC_SPELLPOWER_INT",
-     "title": "Temel büyü gücü artışı:\n (INT + CON ile)",
+     "title": "Temel büyü gücü artışı:\n (ZEK + BÜN ile)",
      "value": "%+d%%"
     },
     {
      "tag": "MAGIC_CURRENT_TIER",
-     "title": "Öğrenilebilen en yüksek\n Keramet kademesi:\n (Beceri + INT ile)",
+     "title": "Öğrenilebilen en yüksek\n Keramet kademesi:\n (Beceri + ZEK ile)",
      "value": "%s"
     },
     {
@@ -749,7 +749,7 @@
     },
     {
      "tag": "CASTING_SPELLBOOK_FUMBLE",
-     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Keramet kademesi:\n (Beceri + INT ile)",
+     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Keramet kademesi:\n (Beceri + ZEK ile)",
      "value": "%s"
     }
    ]
@@ -773,12 +773,12 @@
    "effects": [
     {
      "tag": "MAGIC_SPELLPOWER_INT",
-     "title": "Temel büyü gücü artışı:\n (INT ile)",
+     "title": "Temel büyü gücü artışı:\n (ZEK ile)",
      "value": "%+d%%"
     },
     {
      "tag": "MAGIC_CURRENT_TIER",
-     "title": "Öğrenilebilen en yüksek\n Büyü kademesi:\n (Beceri + INT ile)",
+     "title": "Öğrenilebilen en yüksek\n Büyü kademesi:\n (Beceri + ZEK ile)",
      "value": "%s"
     },
     {
@@ -808,14 +808,14 @@
    "effects": [
     {
      "tag": "CASTING_MP_REGEN_SKILL_MULTIPLIER",
-     "title": "MP yenilenmesinde INT\n çarpanı (beceriden):",
-     "value": "%dx INT",
+     "title": "Mana yenilemede ZEK\n çarpanı (beceriden):",
+     "value": "%dx ZEK",
      "auto_resize_value": true
     },
     {
      "tag": "CASTING_MP_REGEN",
-     "title": "Temel MP yenilenmesi:\n (Eşya ve ırk etkileri\n hariç)",
-     "value": "Her %.2f sn'de\n1 MP",
+     "title": "Temel mana yenileme:\n (Eşya ve ırk etkileri\n hariç)",
+     "value": "Her %.2f sn'de\n1 mana",
      "auto_resize_value": true
     },
     {
@@ -825,7 +825,7 @@
     },
     {
      "tag": "CASTING_SPELLBOOK_FUMBLE",
-     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Büyü kademesi:\n (Beceri + INT ile)",
+     "title": "Kitaptan hatasız\n yapılabilen en yüksek\n Büyü kademesi:\n (Beceri + ZEK ile)",
      "value": "%s"
     }
    ]

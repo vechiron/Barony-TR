@@ -673,12 +673,12 @@
 			"sign": [
 				"Maceracılar zindanlarda",
 				"yaptıkları işlerden deneyim",
-				"puanı (XP) kazanır.",
+				"puanı kazanır.",
 				"",
-				"100 XP toplayan kahraman",
+				"100 deneyim toplayan kahraman",
 				"seviye atlar; nitelikleri,",
-				"can puanı (HP) ve",
-				"manası (MP) yükselir."
+				"can puanı ve",
+				"manası yükselir."
 			],
 			"attributes": {
 				"font": "fonts/pixel_maz_multiline.ttf#16#2",
@@ -693,8 +693,7 @@
 						2
 					],
 					[
-						0,
-						1
+						0
 					],
 					[],
 					[
@@ -707,12 +706,10 @@
 					],
 					[
 						0,
-						1,
-						2
+						1
 					],
 					[
-						0,
-						1
+						0
 					]
 				]
 			},

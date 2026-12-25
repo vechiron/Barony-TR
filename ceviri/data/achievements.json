@@ -60,7 +60,7 @@
       "icon_unlocked": "BARONY_ACH_ARSENAL.png"
     },
     "BARONY_ACH_BACK_TO_BASICS": {
-      "name": "Yeniden Temel Eğitim",
+      "name": "Temellere Dönüş",
       "description": "Bir Lich ile karşılaştıktan sonra bir Deneme bitir.",
       "lore_points": 1,
       "category": "joker",
@@ -79,7 +79,7 @@
     },
     "BARONY_ACH_BAD_BLOOD": {
       "name": "Kan Davası",
-      "description": "Lanetli sınıfından gerçek bir Vampir olarak silahsız gizli saldırıyla öldürüp toplam 500 HP çal.",
+      "description": "Lanetli sınıfından gerçek bir Vampir olarak silahsız gizli saldırıyla öldürüp toplam 500 can çal.",
       "lore_points": 2,
       "category": "experience",
       "dlc": "myths_outcasts",
@@ -324,7 +324,7 @@
     },
     "BARONY_ACH_BRING_A_TOWEL": {
       "name": "Havlunu Almayı Unutma!",
-      "description": "Bir havluyla kanamanı durdur, yüzündeki turtayı temizle ve ellerindeki yağı sil.",
+      "description": "Bir havluyla kanamanı durdur, yüzündeki pastayı temizle ve ellerindeki yağı sil.",
       "lore_points": 2,
       "category": "technique",
       "icon_locked": "BARONY_ACH_BRING_A_TOWEL_l.png",
@@ -528,7 +528,7 @@
     },
     "BARONY_ACH_EXTERNAL_BATTERY": {
       "name": "Harici Pil",
-      "description": "Hiç MP'n yokken çağırdığın bir iskelet yoldaşın ruhunu geri al.",
+      "description": "Hiç manan yokken çağırdığın bir iskelet yoldaşın ruhunu geri al.",
       "lore_points": 2,
       "category": "technique",
       "dlc": "myths_outcasts",
@@ -940,7 +940,7 @@
     },
     "BARONY_ACH_MASTER": {
       "name": "Usta",
-      "description": "Denemeler Salonu'nun girişinde Usta Kanadı'nı bul.",
+      "description": "Denemeler Salonu'nun girişinde Ustalar Kanadı'nı bul.",
       "lore_points": 4,
       "category": "adventure",
       "icon_locked": "BARONY_ACH_MASTER_l.png",
@@ -1591,7 +1591,7 @@
     },
     "BARONY_ACH_TEMPTRESS": {
       "name": "Baştan Çıkaran",
-      "description": "Gerçek bir Succubus olarak şaşkın ya da sarhoş bir İnsanı yoldaş edin.",
+      "description": "Gerçek bir Succubus olarak kafası karışmış ya da sarhoş bir İnsanı yoldaş edin.",
       "lore_points": 2,
       "category": "teamwork",
       "dlc": "myths_outcasts",
@@ -1649,7 +1649,7 @@
     },
     "BARONY_ACH_THICK_SKULL": {
       "name": "Kalın Kafalı",
-      "description": "Bir Skarabeyi büyüyle öldür.",
+      "description": "Bir Bok Böceğini büyüyle öldür.",
       "lore_points": 1,
       "category": "joker",
       "icon_locked": "BARONY_ACH_THICK_SKULL_l.png",
@@ -1869,7 +1869,7 @@
     },
     "BARONY_ACH_BY_EXAMPLE": {
       "name": "Örnek Olmak",
-      "description": "Yalnızca İlham'ın verdiği ek XP ile yoldaşlarına tam bir seviye kazandır.",
+      "description": "Yalnızca İlham'ın verdiği ek deneyimle yoldaşlarına tam bir seviye kazandır.",
       "lore_points": 3,
       "category": "teamwork",
       "icon_locked": "BARONY_ACH_BY_EXAMPLE_l.png",
@@ -2205,7 +2205,7 @@
       "icon_unlocked": "BARONY_ACH_SECOND_BREAKFAST.png"
     },
     "BARONY_ACH_HAUNTED": {
-      "name": "Hayaletli",
+      "name": "Perili",
       "description": "Tahribat büyüsüyle mezarına zarar verdiğin bir Gölge seni öldürsün.",
       "lore_points": 2,
       "category": "joker",
@@ -2472,7 +2472,7 @@
     },
     "BARONY_ACH_RIZZLERS": {
       "name": "Ağzı Laf Yapanlar",
-      "description": "Grupta bir Ozan ve yanında bir Tüccar, Soytarı ya da Haydut varken, birlikte oynanan bir oyunda Madenlerden kaç.",
+      "description": "Grupta bir Ozan ve yanında bir Tüccar, Soytarı ya da Düzenbaz varken, birlikte oynanan bir oyunda Madenlerden kaç.",
       "lore_points": 2,
       "category": "teamwork",
       "dlc": "deserters_disciples",
@@ -2507,7 +2507,7 @@
     },
     "BARONY_ACH_SOURCE_ENGINE": {
       "name": "Gücün Kaynağı",
-      "description": "Birden çok oyunda Büyücülük odaklarıyla toplam 1000 MP harca.",
+      "description": "Birden çok oyunda Büyücülük odaklarıyla toplam 1000 mana harca.",
       "lore_points": 2,
       "category": "experience",
       "icon_locked": "BARONY_ACH_SOURCE_ENGINE_l.png",

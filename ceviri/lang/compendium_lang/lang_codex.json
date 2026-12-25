@@ -1,22 +1,22 @@
 {
     "ac": {
         "blurb": [
-            "ZIRH SINIFI (AC), her puanı için gelen fiziksel",
+            "ZIRH SINIFI, her puanı için gelen fiziksel",
             "hasarı 1 azaltır; en çok %75'ini keser.",
-            "Savunurken AC fiziksel",
+            "Savunurken zırh fiziksel",
             "hasarın tamamını kesebilir."
         ],
         "details": [
-            "Ne kadar çok AC toplarsan kendini o",
-            "kadar dokunulmaz hissedersin; bu",
+            "Ne kadar çok zırh toplarsan kendini",
+            "o kadar dokunulmaz hissedersin; bu",
             "da elbette büyük bir üstünlüktür.",
             "",
             "Ama tuzakların, büyülerin ve",
-            "durum etkilerinin çoğuna AC engel",
-            "olmaz. Bazı düşman silahları da",
-            "zırh delmek için yapılmıştır.",
+            "durum etkilerinin çoğuna zırh",
+            "engel olmaz. Bazı düşman silahları",
+            "da zırh delmek için yapılmıştır.",
             "",
-            "AC'yi ihmal etme ama",
+            "Zırhı ihmal etme ama",
             "kendine fazla da güvenme!"
         ],
         "details_line_highlights": []
@@ -66,9 +66,9 @@
     },
     "axe skill": {
         "blurb": [
-            "Ağır balta, tahta nesnelere karşı ek ATK",
-            "kazandırır; kilitli kapıyı ya da başıboş",
-            "bir taklitçiyi kırıp geçmeye yarar.",
+            "Ağır balta, tahta nesnelere karşı ek",
+            "hasar kazandırır; kilitli kapıyı ya da",
+            "başıboş bir taklitçiyi kırıp geçmeye yarar.",
             "BALTA BECERİSİNDE efsane olan, efsanevi",
             "vuruşuyla düşmanı her zaman yavaşlatır."
         ],
@@ -122,7 +122,7 @@
             "sürdürüp bir darbeyi göze almak",
             "toplamda daha az hasara mal olur.",
             "",
-            "Unutma, AC büyü hasarını kesmez.",
+            "Unutma, zırh büyü hasarını kesmez.",
             "Büyüye karşı yalnızca kalkanının",
             "özel bir gücü varsa savun."
         ],
@@ -151,7 +151,7 @@
     },
     "chr": {
         "blurb": [
-            "Her KARİZMA (CHR) puanı, dükkâncılarla",
+            "Her KARİZMA (KAR) puanı, dükkâncılarla",
             "alışverişte fiyatları lehine çevirir.",
             "Yoldaşlarının hızını, liderlik becerini ve",
             "karizmaya bağlı büyüleri de geliştirir."
@@ -162,13 +162,13 @@
             "zor işi başkasına yaptırabilir.",
             "",
             "Liderlik becerisi bu niteliğe bağlıdır.",
-            "Yüksek CHR tecrübesizliği kapatır;",
+            "Yüksek karizma tecrübesizliği kapatır;",
             "yoldaş komutlarını erken açar,",
             "cezbetme büyülerini güçlendirir.",
             "",
             "Ticareti de geliştirir; dükkânda iyi",
             "pazarlık etmenin değerini küçümseme.",
-            "Dükkâncının özel stoğuna erken",
+            "Dükkâncının özel stokuna erken",
             "ulaşmak, harika bir macera ile umutsuz",
             "bir macera arasındaki fark olabilir."
         ],
@@ -176,8 +176,8 @@
     },
     "class": {
         "blurb": [
-            "Sınıf; başlangıç becerilerini, HP ve",
-            "MP/EN/ST değerlerini, ekipmanı,",
+            "Sınıf; başlangıç becerilerini, can ve",
+            "mana/enerji/buhar değerlerini, ekipmanı,",
             "büyüleri, nitelikleri ve seviye atlayınca",
             "her niteliğin artma ihtimalini belirler."
         ],
@@ -209,22 +209,22 @@
     },
     "con": {
         "blurb": [
-            "Her BÜNYE (CON) puanı doğal zırh (AC)",
-            "ekler. Bünyesi yüksek olan, zararlı",
-            "durum etkilerini daha çabuk atlatabilir",
-            "ve iyileşirken daha çok can kazanabilir."
+            "Her BÜNYE (BÜN) puanı doğal zırh ekler.",
+            "Bünyesi yüksek olan, zararlı durum",
+            "etkilerini daha çabuk atlatabilir ve",
+            "iyileşirken daha çok can kazanabilir."
         ],
         "details": [
-            "CON'u hızlı gelişen sınıflar,",
-            "ekipman seçerken verdiği AC'ye",
+            "Bünyesi hızlı gelişen sınıflar,",
+            "ekipman seçerken verdiği zırha",
             "değil öteki yararlarına bakabilir.",
             "",
-            "AC'si düşük olanlar ise zırha ve",
+            "Zırhı düşük olanlar ise zırha ve",
             "koruma etkilerine öncelik verebilir.",
             "",
             "Her iki durumda da düşmanların",
             "fiziksel saldırılarından çok hasar",
-            "almamak için AC önemini korur."
+            "almamak için zırh önemini korur."
         ],
         "details_line_highlights": []
     },
@@ -249,13 +249,13 @@
     },
     "dex": {
         "blurb": [
-            "Her ÇEVİKLİK (DEX) puanı,",
+            "Her ÇEVİKLİK (ÇEV) puanı,",
             "ulaşabileceğin hareket hızını ve",
-            "menzilli saldırı (ATK) gücünü artırır."
+            "menzilli saldırıların hasarını artırır."
         ],
         "details": [
             "Hızlı hareket herkesin işine",
-            "yarar ama DEX en çok menzilli",
+            "yarar ama Çeviklik en çok menzilli",
             "saldırıları sevenlere kazandırır.",
             "",
             "Çeviklik menzilli saldırıları güçlendirir, hız",
@@ -265,7 +265,7 @@
             "gelen mermilerden daha kolay sıyrılır.",
             "",
             "Ayağına çabuk olman",
-            "gerekiyorsa DEX şarttır!"
+            "gerekiyorsa Çeviklik şarttır!"
         ],
         "details_line_highlights": []
     },
@@ -314,38 +314,39 @@
     },
     "hp": {
         "blurb": [
-            "CAN PUANI (HP) yaşam gücünü gösterir.",
-            "Her hasar puanı 1 HP götürür, her",
-            "iyileşme puanı 1 HP geri verir. HP'si 0'a",
-            "ya da altına düşen ölür."
+            "CAN PUANI yaşam gücünü gösterir.",
+            "Her hasar puanı 1 can götürür,",
+            "her iyileşme puanı 1 can geri verir.",
+            "Canı 0'a ya da altına düşen ölür."
         ],
         "details": [
             "Macera boyunca seviye atladıkça",
-            "azami HP epey artar ama HP'nin",
+            "azami can epey artar ama canın",
             "yenilenme hızı genelde artmaz.",
             "",
-            "Bu yüzden dövüşlerde az HP",
+            "Bu yüzden dövüşlerde az can",
             "kaybetmeye her zaman dikkat et,",
-            "ağır yara alınca toparlanmak",
-            "için HP yenileyecek bir şeyler edin."
+            "ağır yara alınca toparlanmak için",
+            "can yenileyecek bir şeyler edin."
         ],
         "details_line_highlights": []
     },
     "int": {
         "blurb": [
-            "Her ZEKÂ (INT) puanı, büyü gücünü ve",
-            "MP yenilenmesini yüzde olarak artırır.",
-            "Büyü becerilerine de katkısı vardır,",
-            "daha zor büyüleri ezberlemeni sağlar."
+            "Her ZEKÂ (ZEK) puanı, büyü gücünü ve",
+            "mana yenilenmesini yüzde olarak artırır.",
+            "Büyü becerilerine de katkısı vardır, daha",
+            "zor büyüleri ezberlemeni sağlar."
         ],
         "details": [
-            "INT büyüyü her yönden geliştirir: RGN ve",
-            "PWR artar, büyü öğrenmek kolaylaşır.",
+            "Zekâ büyüyü her yönden",
+            "geliştirir: yenilenme ve Büyü Gücü",
+            "artar, büyü öğrenmek kolaylaşır.",
             "",
-            "Yine de kendini büyüye",
-            "adayanlar, doğrudan RGN ya da",
-            "PWR artıran eşyalardan yalın",
-            "INT'ten daha iyi sonuç alabilir."
+            "Yine de kendini büyüye adayanlar,",
+            "doğrudan yenilenme ya da Büyü",
+            "Gücü artıran eşyalardan yalın",
+            "Zekâdan daha iyi sonuç alabilir."
         ],
         "details_line_highlights": []
     },
@@ -395,10 +396,10 @@
     },
     "leveling up": {
         "blurb": [
-            "Karakter her 100 XP kazandığında",
+            "Karakter her 100 deneyim kazandığında",
             "seviye atlar! Her seviyede herkes",
-            "şunları kazanır: +5 azami HP, +5",
-            "azami MP ve 3 ayrı nitelikte artış."
+            "şunları kazanır: +5 azami can, +5",
+            "azami mana ve 3 ayrı nitelikte artış."
         ],
         "details": [
             "Her beceri bir niteliğe bağlıdır.",
@@ -457,8 +458,9 @@
             "Ezberlediğin büyüyü artık",
             "kitapsız yapabilirsin.",
             "",
-            "MP, EN ve ST büyü yapılırken azar azar",
-            "harcanır; büyü boşa giderse geri gelmez."
+            "Mana, enerji ve buhar büyü",
+            "yapılırken azar azar harcanır;",
+            "büyü boşa giderse geri gelmez."
         ],
         "details": [
             "Büyü listesindeki Hızlı büyü seçeneğiyle",
@@ -467,11 +469,12 @@
             "yapabilirsin. Arada bir gereken önemli",
             "büyüler böylece elinin altında olur.",
             "",
-            "Daha çok PWR için kitaptan yapmayacaksan",
-            "ezberlediğin büyünün kitabını gönül",
-            "rahatlığıyla atabilir ya da satabilirsin.",
-            "Lanetli büyü kitabı okumaktan kaçın, bildiğin",
-            "büyülerden rastgele birini unutturur!"
+            "Daha çok Büyü Gücü için kitaptan",
+            "yapmayacaksan ezberlediğin büyünün",
+            "kitabını gönül rahatlığıyla atabilir ya",
+            "da satabilirsin. Lanetli büyü kitabı",
+            "okumaktan kaçın, bildiğin büyülerden",
+            "rastgele birini unutturur!"
         ],
         "details_line_highlights": []
     },
@@ -499,19 +502,19 @@
     },
     "mp": {
         "blurb": [
-            "Ezberden ya da kitaptan büyü yapmak",
-            "için MANA (MP), ENERJİ (EN) ya da BUHAR",
-            "(ST) gerekir. Elindeki miktar çoğu zaman",
-            "en az büyünün bedeli kadar olmalıdır."
+            "Ezberden ya da kitaptan büyü",
+            "yapmak için MANA, ENERJİ ya da BUHAR",
+            "gerekir. Elindeki miktar çoğu zaman en",
+            "az büyünün bedeli kadar olmalıdır."
         ],
         "details": [
-            "MP yetmiyorsa ölmek üzere olan düşmanı",
-            "büyüsüz bitir. Altınını dükkânlara sakla,",
-            "mana yenileyen iksir satabilirler.",
+            "Mana yetmiyorsa ölmek üzere olan",
+            "düşmanı büyüsüz bitir. Altınını dükkânlara",
+            "sakla, mana yenileyen iksir satabilirler.",
             "",
             "VAMPİRLERİN KAN BÜYÜSÜ:",
-            "Vampirler MP bitince de büyü",
-            "yapabilir, bedelini HP ile öder.",
+            "Vampirler mana bitince de büyü",
+            "yapabilir, bedelini can ile öder.",
             "Süren büyülerde dikkatli ol!",
             "",
             "OTOMATONLARIN BUHARI:",
@@ -709,21 +712,21 @@
     },
     "per": {
         "blurb": [
-            "ALGI (PER) karanlıkta daha uzağı görmeni",
+            "ALGI (ALG) karanlıkta daha uzağı görmeni",
             "sağlar, değer biçmeni kolaylaştırır.",
             "",
-            "PER, menzilli saldırıların hedefin",
+            "Algı, menzilli saldırıların hedefin",
             "zırhını %50 delme ihtimalini de artırır."
         ],
         "details": [
             "Menzilli silahlara ağırlık verenler için",
-            "PER şarttır; çetin düşmanlar menzilli",
+            "Algı şarttır; çetin düşmanlar menzilli",
             "saldırılara daha açık hâle gelir.",
             "",
             "Tamircilik ve değer biçme de",
             "güçlü bir algıdan yararlanır.",
             "",
-            "Değer biçmekte zorlanıyorsan PER'deki",
+            "Değer biçmekte zorlanıyorsan Algıdaki",
             "ufak bir artış çok şey değiştirebilir."
         ],
         "details_line_highlights": []
@@ -750,19 +753,20 @@
     },
     "pwr": {
         "blurb": [
-            "BÜYÜ GÜCÜ (PWR), yapılan büyüleri yüzde",
+            "BÜYÜ GÜCÜ, yapılan büyüleri yüzde",
             "olarak güçlendirir: hasarı, iyileştirmeyi",
             "ya da durum etkisinin süresini artırır."
         ],
         "details": [
             "Bazı büyüler ya tutar ya tutmaz; bu",
-            "yüzden PWR her büyüyü etkilemez.",
+            "yüzden Büyü Gücü her büyüyü etkilemez.",
             "",
             "Ama hasar ve iyileştirme büyülerinde",
             "çok işe yarar, hele büyü kutsanmış",
             "bir kitaptan yapılıyorsa.",
             "",
-            "PWR arttıkça durum etkileri de uzayabilir."
+            "Büyü Gücü arttıkça durum",
+            "etkileri de uzayabilir."
         ],
         "details_line_highlights": []
     },
@@ -812,13 +816,13 @@
     },
     "res": {
         "blurb": [
-            "Büyü hasarı AC'ye takılmaz ama",
-            "BÜYÜ DİRENCİ (RES) alınan hasarı",
-            "yüzde olarak azaltır. Zararlı",
-            "büyü etkilerinin süresini de kısaltır."
+            "Büyü hasarı zırha takılmaz ama",
+            "BÜYÜ DİRENCİ alınan hasarı yüzde",
+            "olarak azaltır. Zararlı büyü",
+            "etkilerinin süresini de kısaltır."
         ],
         "details": [
-            "AC büyülerin hasarını",
+            "Zırh büyülerin hasarını",
             "azaltmadığından büyü direnci",
             "sağlayan şeyler aramak iyi fikirdir.",
             "",
@@ -834,20 +838,20 @@
     "rgn": {
         "blurb": [
             "Zindandakilerin çoğu zamanla",
-            "toparlanır, yitirdiği HP ve MP geri gelir.",
-            "YENİLENME (RGN) arttıkça bu hızlanır."
+            "toparlanır, yitirdiği can ve mana geri",
+            "gelir. YENİLENME arttıkça bu hızlanır."
         ],
         "details": [
-            "HP ve MP çok hızlı tükenebilir ama",
+            "Can ve mana çok hızlı tükenebilir ama",
             "biraz alıştırmayla ne kadar sürede",
             "yenilendiklerini kestirmeye başlarsın.",
             "",
             "Tükendiğinde keşfe çık, çantanı",
             "düzenle, tehlikeden uzak dur;",
-            "RGN'den tam yararlanırsın.",
+            "yenilenmeden tam yararlanırsın.",
             "",
             "Oyun Ayarları'nda açlık",
-            "kapalıysa HP yenilenmez."
+            "kapalıysa can yenilenmez."
         ],
         "details_line_highlights": []
     },
@@ -893,34 +897,36 @@
     },
     "spellbook casting": {
         "blurb": [
-            "Her maceracı yan eline bir büyü kitabı alıp",
-            "içindeki büyüyü yapmayı deneyebilir. INT'i",
-            "yüksek olanlar kitaptan yapınca, ezberden",
-            "yapmaya göre fazladan PWR kazanır."
+            "Her maceracı yan eline bir büyü",
+            "kitabı alıp içindeki büyüyü yapmayı",
+            "deneyebilir. Zekâsı yüksek olanlar",
+            "kitaptan yapınca, ezberden yapmaya",
+            "göre fazladan Büyü Gücü kazanır."
         ],
         "details": [
             "Kendini büyüye adayanlar, en",
             "sevdiği saldırı büyüsünü",
             "elindeki kitapta hazır tutabilir.",
             "",
-            "Kitap daha çok PWR verir, üstelik ezberden",
-            "bir büyü daha hazır durabilir; böylece",
-            "birden çok büyü hemen elinin altında olur.",
+            "Kitap daha çok Büyü Gücü verir,",
+            "üstelik ezberden bir büyü daha",
+            "hazır durabilir; böylece birden çok",
+            "büyü hemen elinin altında olur.",
             "",
-            "Yan eldeki kitap her ekipman",
-            "gibi kutsanabilir, bu da kitabın",
-            "PWR'sini çok artırır. Güvendiğin",
+            "Yan eldeki kitap her ekipman gibi",
+            "kutsanabilir, bu da kitabın Büyü",
+            "Gücünü çok artırır. Güvendiğin",
             "kitabı Efsunlu Tüy ile onar!"
         ],
         "details_line_highlights": []
     },
     "stats metastats": {
         "blurb": [
-            "Nitelikler karakterin gücünü ölçer,",
-            "her becerinin temelinde biri vardır:",
-            "STR, CON, DEX, INT, PER, CHR. PWR, AC,",
-            "RGN ve ATK gibi türetilmiş nitelikler ise",
-            "seviye atlayınca doğrudan artmaz."
+            "Nitelikler karakterin gücünü ölçer, her",
+            "becerinin temelinde biri vardır: Güç, Bünye,",
+            "Çeviklik, Zekâ, Algı, Karizma. Büyü Gücü, zırh,",
+            "yenilenme ve hasar gibi türetilmiş nitelikler",
+            "ise seviye atlayınca doğrudan artmaz."
         ],
         "details": [
             "Her maceracıya başka nitelikler gerekir.",
@@ -961,17 +967,17 @@
     },
     "str": {
         "blurb": [
-            "Her GÜÇ (STR) puanı yakın dövüş saldırı",
-            "(ATK) gücünü artırır. Güçlü maceracılar",
-            "daha ağır ekipmanı, çantasında daha",
-            "çok yükü yavaşlamadan taşır."
+            "Her GÜÇ puanı yakın dövüş hasarını",
+            "artırır. Güçlü maceracılar daha",
+            "ağır ekipmanı, çantasında daha çok",
+            "yükü yavaşlamadan taşır."
         ],
         "details": [
             "Yakın dövüşe dayanan bir karakter,",
-            "STR arttıkça her zaman kazançlı çıkar.",
+            "Güç arttıkça her zaman kazançlı çıkar.",
             "",
             "Yakın dövüş gücünü daha da artırmak",
-            "için STR veren ekipmana öncelik ver."
+            "için Güç veren ekipmana öncelik ver."
         ],
         "details_line_highlights": []
     },
@@ -1017,14 +1023,14 @@
     },
     "thrown": {
         "blurb": [
-            "Fırlatılan silahlar zırh deler, DEX",
+            "Fırlatılan silahlar zırh deler, Çeviklik",
             "arttıkça daha çok hasar verir.",
             "",
             "FIRLATMADAN önce güç toplamak,",
             "menzili ve hasarı epeyce artırır."
         ],
         "details": [
-            "Fırlatılan silahlar hedefin AC'sini",
+            "Fırlatılan silahlar hedefin zırhını",
             "%50 azaltır, çetin düşmanları",
             "bile çabucak devirebilir.",
             "",
@@ -1065,7 +1071,7 @@
         "blurb": [
             "TİCARET BECERİSİ, alırken de",
             "satarken de altınının hakkını almanı",
-            "sağlar. Dükkâncıyı özel stoğundaki",
+            "sağlar. Dükkâncıyı özel stokundaki",
             "sarf eşyalarını satmaya yalnızca",
             "ticaretten anlayan biri ikna edebilir."
         ],
@@ -1077,7 +1083,7 @@
             "Yani 100 altınlık eşya, beceriyi",
             "%100 ihtimalle artırır.",
             "",
-            "Dükkânın özel stoğundaki eşyalar",
+            "Dükkânın özel stokundaki eşyalar",
             "hem beceriyi büyük ihtimalle artırır",
             "hem de çoğu zaman yanında",
             "bulunması yararlı şeylerdir. Beceri",
@@ -1140,7 +1146,7 @@
         ],
         "details": [
             "Bütün yakın dövüş silahları ve menzilli",
-            "silahlar yıprandıkça ATK kaybeder.",
+            "silahlar yıprandıkça hasar kaybeder.",
             "",
             "Hasarlı bir silaha bağlanıp kalma.",
             "",
@@ -1156,9 +1162,9 @@
     "wgt": {
         "blurb": [
             "Kuşandığın ve çantanda duran her eşya",
-            "AĞIRLIK (WGT) ekler. STR yükseldikçe",
-            "yavaşlamadan daha çok WGT taşırsın.",
-            "WGT ne kadar çoksa o kadar yavaşlarsın."
+            "YÜK ekler. Güç yükseldikçe",
+            "yavaşlamadan daha çok yük taşırsın.",
+            "Yük ne kadar çoksa o kadar yavaşlarsın."
         ],
         "details": [
             "Birçok maceracı gördüğü her",
@@ -1176,18 +1182,18 @@
     "xp": {
         "blurb": [
             "Bir becerisi her arttığında karakter 2",
-            "DENEYİM PUANI (XP) kazanır. Canavar",
-            "öldürmek de zorluğuna göre XP verir.",
+            "DENEYİM PUANI kazanır. Canavar öldürmek",
+            "de zorluğuna göre deneyim verir.",
             "",
-            "100 XP toplayınca seviye atlarsın!"
+            "100 deneyim toplayınca seviye atlarsın!"
         ],
         "details": [
-            "Vaktin varsa XP için öldürecek canavar",
-            "ve türlü becerileri geliştirecek fırsat",
-            "ara. Yeterince seviye atlamadan hızla",
-            "inmek çoğu zaman ölümle biter!",
+            "Vaktin varsa deneyim için öldürecek",
+            "canavar ve türlü becerileri geliştirecek",
+            "fırsat ara. Yeterince seviye atlamadan",
+            "hızla inmek çoğu zaman ölümle biter!",
             "",
-            "Birlikte oynarken dövüşten gelen XP",
+            "Birlikte oynarken dövüşten gelen deneyim",
             "bütün oyuncular arasında paylaşılır.",
             "",
             "Bir becerin sonuna kadar geliştiyse",
@@ -1199,10 +1205,10 @@
     "sorcery skill": {
         "blurb": [
             "BÜYÜCÜLÜK BECERİSİ, daha ileri Büyücülük",
-            "büyüleri öğrenmeni sağlar ve bu",
-            "büyülerin PWR'sini artırır. Büyücülükte",
-            "efsane olan, Büyücülük büyülerini daha",
-            "hızlı yapar ve daha da çok PWR kazanır."
+            "büyüleri öğrenmeni sağlar ve bu büyülerin",
+            "Büyü Gücünü artırır. Büyücülükte efsane",
+            "olan, Büyücülük büyülerini daha hızlı",
+            "yapar ve daha da çok Büyü Gücü kazanır."
         ],
         "details": [
             "Büyücülük, macerada en dolaysız",
@@ -1223,10 +1229,10 @@
     "thaumaturgy skill": {
         "blurb": [
             "KERAMET BECERİSİ, daha ileri Keramet",
-            "büyüleri öğrenmeni sağlar ve bu",
-            "büyülerin PWR'sini artırır. Keramette",
-            "efsane olan, Keramet büyülerini daha",
-            "hızlı yapar ve daha da çok PWR kazanır."
+            "büyüleri öğrenmeni sağlar ve bu büyülerin",
+            "Büyü Gücünü artırır. Keramette efsane",
+            "olan, Keramet büyülerini daha hızlı yapar",
+            "ve daha da çok Büyü Gücü kazanır."
         ],
         "details": [
             "Dindar maceracıların gözde okuludur.",
@@ -1247,10 +1253,10 @@
     "mysticism skill": {
         "blurb": [
             "MİSTİSİZM BECERİSİ, daha ileri Mistisizm",
-            "büyüleri öğrenmeni sağlar ve bu",
-            "büyülerin PWR'sini artırır. Mistisizmde",
-            "efsane olan, Mistisizm büyülerini daha",
-            "hızlı yapar ve daha da çok PWR kazanır."
+            "büyüleri öğrenmeni sağlar ve bu büyülerin",
+            "Büyü Gücünü artırır. Mistisizmde efsane",
+            "olan, Mistisizm büyülerini daha hızlı yapar",
+            "ve daha da çok Büyü Gücü kazanır."
         ],
         "details": [
             "Mistiklerin büyüleri daha çok denetim",
@@ -1278,11 +1284,12 @@
             "büyü güç toplayabilir."
         ],
         "details": [
-            "Yan elden büyü yapılan eşyaların üç",
-            "türü, üç ana büyü okuluna karşılık gelir.",
-            "O okulun büyülerine ek PWR verir, kendi",
-            "büyülü etkilerini de taşırlar. Dördüncü",
-            "tür ise Bilgi becerisinden yararlanır.",
+            "Yan elden büyü yapılan eşyaların",
+            "üç türü, üç ana büyü okuluna",
+            "karşılık gelir. O okulun büyülerine",
+            "ek Büyü Gücü verir, kendi büyülü",
+            "etkilerini de taşırlar. Dördüncü tür",
+            "ise Bilgi becerisinden yararlanır.",
             "",
             "KAYNAK ODAĞI:",
             "Daha incelikli büyülerini hazır",
@@ -1305,7 +1312,7 @@
             "OZAN ÇALGILARI:",
             "Oyuncuya, yakındaki müttefik ve yoldaşlara",
             "durmadan güçlü destekler verir. Çalgıcı,",
-            "doğaüstü yararlar için ezgisine MP",
+            "doğaüstü yararlar için ezgisine mana",
             "akıtırken Bilgi ve Karizma ona yardım eder."
         ],
         "details_line_highlights": [

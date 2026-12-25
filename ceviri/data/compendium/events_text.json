@@ -64,7 +64,7 @@
     {
       "CONSUMED": {
         "default": "Tüketilen:",
-        "scrolls": "Okunan Parşömen (Tanımlanmış):",
+        "scrolls": "Okunan Parşömen (Tanımlı):",
         "defensive potions": "İçilen Şişe:",
         "booze": "İçilen Şişe:",
         "offensive potions": "İçilen Şişe:",
@@ -145,8 +145,8 @@
     },
     {
       "TRADING_GOLD_EARNED": {
-        "default": "Satıştan Kazanılan Altın:",
-        "format": "%dG"
+        "default": "Satıştan Kazanılan:",
+        "format": "%d Altın"
       }
     },
     {
@@ -208,7 +208,7 @@
     },
     {
       "INSPIRATION_XP": {
-        "default": "YOLDAŞLARA İLHAM XP'Sİ:"
+        "default": "YOLDAŞLARA İLHAM DENEYİMİ:"
       }
     },
     {
@@ -280,7 +280,7 @@
         "booze": "Fırlatarak Vurulan Hedef:",
         "offensive potions": "Fırlatarak Vurulan Hedef:",
         "water": "Fırlatarak Vurulan Hedef:",
-        "cream pie": "Fırlatarak Vurulan Hedef:",
+        "cream pie": "Vurulan Hedef:",
         "format": "%d Vuruş",
         "format_cream pie": "%d Palyaço"
       }
@@ -323,13 +323,13 @@
     },
     {
       "FEATHER_SPELLBOOKS": {
-        "default": "Tamir Edilen Büyü Kitabı:",
+        "default": "Tamir Edilen:",
         "format": "%d Büyü Kitabı"
       }
     },
     {
       "CONSUMED_UNIDENTIFIED": {
-        "default": "Okunan Parşömen (Tanımlanmamış):",
+        "default": "Okunan Parşömen (Tanımsız):",
         "format": "%d Kez"
       }
     },
@@ -347,7 +347,7 @@
     },
     {
       "SPELLBOOK_CASTS": {
-        "default": "Kitaptan Yapılan Toplam Büyü:",
+        "default": "Kitaptan Yapılan Büyü:",
         "format": "%d Kez"
       }
     },
@@ -552,8 +552,8 @@
     },
     {
       "SHOP_GOLD_EARNED": {
-        "default": "Satıştan Kazanılan Altın:",
-        "format": "%dG"
+        "default": "Satıştan Kazanılan:",
+        "format": "%d Altın"
       }
     },
     {
@@ -567,7 +567,7 @@
     },
     {
       "TRAP_DAMAGE": {
-        "default": "Tuzaklardan Alınan Toplam Hasar:"
+        "default": "Tuzaklardan Alınan Hasar:"
       }
     },
     {
@@ -682,8 +682,8 @@
     },
     {
       "SHOP_SPENT": {
-        "default": "Dükkânda Harcanan Altın:",
-        "format": "%dG"
+        "default": "Dükkânda Harcanan:",
+        "format": "%d Altın"
       }
     },
     {
@@ -710,8 +710,8 @@
     },
     {
       "PITS_ITEMS_VALUE_LOST": {
-        "default": "Derinliklere Düşen Eşya Değeri:",
-        "format": "%dG"
+        "default": "Düşen Eşyanın Değeri:",
+        "format": "%d Altın"
       }
     },
     {
@@ -734,7 +734,7 @@
     {
       "RACE_RECRUITS": {
         "default": "En Çok Yoldaş Edinen:",
-        "format": "%s (%d Yoldaş)"
+        "format": "%s (%d)"
       }
     },
     {
@@ -757,32 +757,32 @@
     },
     {
       "XP_KILLS": {
-        "default": "Öldürerek Kazanılan XP:",
-        "format": "%d XP"
+        "default": "Öldürerek Kazanılan:",
+        "format": "%d Deneyim"
       }
     },
     {
       "XP_SKILLS": {
-        "default": "Beceriyle Kazanılan XP:",
-        "format": "%d XP"
+        "default": "Beceriyle Kazanılan:",
+        "format": "%d Deneyim"
       }
     },
     {
       "XP_MAX_IN_FLOOR": {
-        "default": "Bir Katta En Çok XP:",
-        "format": "%d XP"
+        "default": "Bir Katta En Çok Deneyim:",
+        "format": "%d Deneyim"
       }
     },
     {
       "XP_MAX_INSTANCE": {
-        "default": "Tek Öldürmede En Çok XP:",
-        "format": "%d XP"
+        "default": "Tek Öldürmede En Çok:",
+        "format": "%d Deneyim"
       }
     },
     {
       "CLASS_LVL_MAX": {
         "default": "En Yüksek Seviye:",
-        "format": "LVL %d (%s)"
+        "format": "Sv. %d (%s)"
       }
     },
     {
@@ -817,43 +817,43 @@
     {
       "STAT_MAX": {
         "default": "STAT_MAX",
-        "str": "Ekipman/Etkiden En Çok STR:",
-        "dex": "Ekipman/Etkiden En Çok DEX:",
-        "con": "Ekipman/Etkiden En Çok CON:",
-        "int": "Ekipman/Etkiden En Çok INT:",
-        "per": "Ekipman/Etkiden En Çok PER:",
-        "chr": "Ekipman/Etkiden En Çok CHR:",
+        "str": "Ekipman/Etkiden En Çok GÜÇ:",
+        "dex": "Ekipman/Etkiden En Çok ÇEV:",
+        "con": "Ekipman/Etkiden En Çok BÜN:",
+        "int": "Ekipman/Etkiden En Çok ZEK:",
+        "per": "Ekipman/Etkiden En Çok ALG:",
+        "chr": "Ekipman/Etkiden En Çok KAR:",
         "format": "+%d %s"
       }
     },
     {
       "CLASS_STAT_STR_MAX": {
         "default": "CLASS_STAT_STR_MAX",
-        "str": "En Yüksek Temel STR:",
-        "format": "%d STR (%s)"
+        "str": "En Yüksek Temel GÜÇ:",
+        "format": "%d GÜÇ (%s)"
       }
     },
     {
       "STAT_INCREASES": {
         "default": "STAT_INCREASES",
-        "str": "Kazanılan Toplam STR:",
-        "dex": "Kazanılan Toplam DEX:",
-        "con": "Kazanılan Toplam CON:",
-        "int": "Kazanılan Toplam INT:",
-        "per": "Kazanılan Toplam PER:",
-        "chr": "Kazanılan Toplam CHR:",
+        "str": "Kazanılan Toplam GÜÇ:",
+        "dex": "Kazanılan Toplam ÇEV:",
+        "con": "Kazanılan Toplam BÜN:",
+        "int": "Kazanılan Toplam ZEK:",
+        "per": "Kazanılan Toplam ALG:",
+        "chr": "Kazanılan Toplam KAR:",
         "format": "%d Puan"
       }
     },
     {
       "STAT_DOUBLED": {
         "default": "STAT_DOUBLED",
-        "str": "+2 STR Gelen Seviye:",
-        "con": "+2 CON Gelen Seviye:",
-        "dex": "+2 DEX Gelen Seviye:",
-        "int": "+2 INT Gelen Seviye:",
-        "per": "+2 PER Gelen Seviye:",
-        "chr": "+2 CHR Gelen Seviye:",
+        "str": "+2 GÜÇ Gelen Seviye:",
+        "con": "+2 BÜN Gelen Seviye:",
+        "dex": "+2 ÇEV Gelen Seviye:",
+        "int": "+2 ZEK Gelen Seviye:",
+        "per": "+2 ALG Gelen Seviye:",
+        "chr": "+2 KAR Gelen Seviye:",
         "format": "%d Kez"
       }
     },
@@ -865,8 +865,8 @@
     },
     {
       "CLASS_HP_MAX": {
-        "default": "En Yüksek Toplam Can:",
-        "format": "%d Can (%s)"
+        "default": "En Yüksek Can:",
+        "format": "%d (%s)"
       }
     },
     {
@@ -877,8 +877,8 @@
     },
     {
       "CLASS_MP_MAX": {
-        "default": "En Yüksek Toplam Mana:",
-        "format": "%d Mana (%s)"
+        "default": "En Yüksek Mana:",
+        "format": "%d (%s)"
       }
     },
     {
@@ -888,49 +888,49 @@
     },
     {
       "CLASS_SKILL_MAX": {
-        "default": "Ulaşılan En Yüksek Beceri:",
+        "default": "En Yüksek Beceri:",
         "format": "%d (%s)"
       }
     },
     {
       "CLASS_SKILL_UPS_RUN_MAX": {
-        "default": "Bir Oyunda En Çok Beceri Artışı:",
+        "default": "Beceri Artışı Rekoru:",
         "format": "%d (%s)"
       }
     },
     {
       "CLASS_STAT_DEX_MAX": {
         "default": "CLASS_STAT_DEX_MAX",
-        "dex": "En Yüksek Temel DEX:",
-        "format": "%d DEX (%s)"
+        "dex": "En Yüksek Temel ÇEV:",
+        "format": "%d ÇEV (%s)"
       }
     },
     {
       "CLASS_STAT_CON_MAX": {
         "default": "CLASS_STAT_CON_MAX",
-        "con": "En Yüksek Temel CON:",
-        "format": "%d CON (%s)"
+        "con": "En Yüksek Temel BÜN:",
+        "format": "%d BÜN (%s)"
       }
     },
     {
       "CLASS_STAT_INT_MAX": {
         "default": "CLASS_STAT_INT_MAX",
-        "int": "En Yüksek Temel INT:",
-        "format": "%d INT (%s)"
+        "int": "En Yüksek Temel ZEK:",
+        "format": "%d ZEK (%s)"
       }
     },
     {
       "CLASS_STAT_PER_MAX": {
         "default": "CLASS_STAT_PER_MAX",
-        "per": "En Yüksek Temel PER:",
-        "format": "%d PER (%s)"
+        "per": "En Yüksek Temel ALG:",
+        "format": "%d ALG (%s)"
       }
     },
     {
       "CLASS_STAT_CHR_MAX": {
         "default": "CLASS_STAT_CHR_MAX",
-        "chr": "En Yüksek Temel CHR:",
-        "format": "%d CHR (%s)"
+        "chr": "En Yüksek Temel KAR:",
+        "format": "%d KAR (%s)"
       }
     },
     {
@@ -941,7 +941,7 @@
     {
       "CLASS_RES_MAX": {
         "default": "En Yüksek Büyü Direnci:",
-        "format": "+%d%% RES"
+        "format": "+%d%%"
       }
     },
     {
@@ -962,8 +962,8 @@
     },
     {
       "CLASS_AC_MAX": {
-        "default": "En Yüksek Toplam AC:",
-        "format": "%d AC (%s)"
+        "default": "En Yüksek Zırh:",
+        "format": "%d (%s)"
       }
     },
     {
@@ -980,7 +980,7 @@
     },
     {
       "MP_SPENT_RUN": {
-        "default": "Bir Oyunda En Çok Mana Harcaması:",
+        "default": "Bir Oyunda En Çok Harcama:",
         "format": "%d Mana"
       }
     },
@@ -992,26 +992,26 @@
     },
     {
       "CLASS_LVL_WON_MAX": {
-        "default": "En Yüksek Seviyede Zafer:",
-        "format": "LVL %d (%s)"
+        "default": "En Yüksek Zafer:",
+        "format": "Sv. %d (%s)"
       }
     },
     {
       "CLASS_LVL_WON_MIN": {
-        "default": "En Düşük Seviyede Zafer:",
-        "format": "LVL %d (%s)"
+        "default": "En Düşük Zafer:",
+        "format": "Sv. %d (%s)"
       }
     },
     {
       "CLASS_GAMES_WON_CLASSIC": {
         "default": "CLASS_GAMES_WON_CLASSIC",
-        "format": "%s (%d Klasik Zafer)"
+        "format": "%s (%d Klasik)"
       }
     },
     {
       "CLASS_GAMES_WON_HELL": {
         "default": "CLASS_GAMES_WON_HELL",
-        "format": "%s (%d Cehennem Zaferi)"
+        "format": "%s (%d Cehennem)"
       }
     },
     {
@@ -1027,13 +1027,13 @@
     {
       "RACE_GAMES_WON_CLASSIC": {
         "default": "RACE_GAMES_WON_CLASSIC",
-        "format": "%s (%d Klasik Zafer)"
+        "format": "%s (%d Klasik)"
       }
     },
     {
       "RACE_GAMES_WON_HELL": {
         "default": "RACE_GAMES_WON_HELL",
-        "format": "%s (%d Cehennem Zaferi)"
+        "format": "%s (%d Cehennem)"
       }
     },
     {
@@ -1049,7 +1049,7 @@
     },
     {
       "CLASS_PWR_MAX": {
-        "default": "INT'ten En Yüksek PWR:",
+        "default": "En Çok ZEK Katkısı:",
         "format": "+%d%% (%s)"
       }
     },
@@ -1076,43 +1076,43 @@
     {
       "RGN_HP_RATE_MAX": {
         "default": "En Hızlı Can Yenilenmesi:",
-        "format": "%h%% Can RGN"
+        "format": "%h%%"
       }
     },
     {
       "RGN_MP_RATE_MAX": {
         "default": "En Hızlı Mana Yenilenmesi:",
-        "format": "%e%% Mana RGN"
+        "format": "%e%%"
       }
     },
     {
       "CLASS_WGT_MAX": {
-        "default": "Taşınan En Çok WGT:",
+        "default": "Taşınan En Çok Yük:",
         "format": "%d (%s)"
       }
     },
     {
       "CLASS_WGT_MAX_MOVE_100": {
-        "default": "En Yüksek Hızda En Çok WGT:",
+        "default": "Tam Hızda En Çok Yük:",
         "format": "%d (%s)"
       }
     },
     {
       "MELEE_HITS": {
-        "default": "Yakın Dövüşte Toplam Vuruş:",
+        "default": "Yakın Dövüş Vuruşu:",
         "format": "%d Vuruş"
       }
     },
     {
       "MELEE_DMG_TOTAL": {
         "default": "Verilen Toplam Hasar:",
-        "melee": "Yakın Dövüşte Toplam Hasar:",
+        "melee": "Yakın Dövüş Hasarı:",
         "format": "%d Hasar"
       }
     },
     {
       "CLASS_MELEE_HITS_RUN": {
-        "default": "Bir Oyunda En Çok Vuruş:",
+        "default": "Vuruş Rekoru:",
         "format": "%d (%s)"
       }
     },
@@ -1130,13 +1130,13 @@
     },
     {
       "CRITS_DMG_TOTAL": {
-        "default": "Kritik Vuruşla Toplam Hasar:",
+        "default": "Kritik Vuruş Hasarı:",
         "format": "%d Can"
       }
     },
     {
       "CLASS_CRITS_HITS_RUN": {
-        "default": "Bir Oyunda En Çok Kritik Vuruş:",
+        "default": "Kritik Vuruş Rekoru:",
         "format": "%d (%s)"
       }
     },
@@ -1148,7 +1148,7 @@
     },
     {
       "CLASS_WGT_SLOWEST": {
-        "default": "Ölürken En Çok WGT:",
+        "default": "Ölürken En Çok Yük:",
         "format": "%d (%s)"
       }
     },
@@ -1188,7 +1188,7 @@
     },
     {
       "CLASS_RANGED_HITS_RUN": {
-        "default": "Bir Oyunda En Çok Vuruş:",
+        "default": "Vuruş Rekoru:",
         "format": "%d (%s)"
       }
     },
@@ -1216,7 +1216,7 @@
     },
     {
       "CLASS_THROWN_HITS_RUN": {
-        "default": "Bir Oyunda En Çok Vuruş:",
+        "default": "Vuruş Rekoru:",
         "format": "%d (%s)"
       }
     },
@@ -1234,19 +1234,19 @@
     },
     {
       "FLANK_DMG": {
-        "default": "Yandan Vurarak Toplam Hasar:",
+        "default": "Yandan Vuruş Hasarı:",
         "format": "%d Hasar"
       }
     },
     {
       "CLASS_FLANK_HITS_RUN": {
-        "default": "Bir Oyunda En Çok Yandan Vuruş:",
+        "default": "Vuruş Rekoru:",
         "format": "%d (%s)"
       }
     },
     {
       "CLASS_FLANK_DMG_RUN": {
-        "default": "Bir Oyunda En Çok Yandan Hasar:",
+        "default": "Hasar Rekoru:",
         "format": "%d Hasar"
       }
     },
@@ -1258,13 +1258,13 @@
     },
     {
       "CLASS_BACKSTAB_KILLS_RUN": {
-        "default": "Bir Oyunda Arkadan Öldürme:",
+        "default": "Öldürme Rekoru:",
         "format": "%d (%s)"
       }
     },
     {
       "CLASS_BACKSTAB_HITS_RUN": {
-        "default": "Bir Oyunda Arkadan Vuruş:",
+        "default": "Vuruş Rekoru:",
         "format": "%d (%s)"
       }
     },
@@ -1281,13 +1281,13 @@
     },
     {
       "CLASS_BLOCK_DEFENDED": {
-        "default": "En Çok Savunulan Vuruş:",
+        "default": "En Çok Savunulan:",
         "format": "%d (%s)"
       }
     },
     {
       "CLASS_BLOCK_UNDEFENDED": {
-        "default": "En Çok Savunmasız Yenen Vuruş:",
+        "default": "En Çok Savunmasız:",
         "format": "%d (%s)"
       }
     },
@@ -1305,13 +1305,13 @@
     },
     {
       "CLASS_SPELL_CASTS_RUN": {
-        "default": "Bir Oyunda En Çok Yapılan Büyü:",
+        "default": "Büyü Yapma Rekoru:",
         "format": "%d (%s)"
       }
     },
     {
       "CLASS_SPELL_FIZZLES_RUN": {
-        "default": "Bir Oyunda En Çok Boşa Giden Büyü:",
+        "default": "Boşa Büyü Rekoru:",
         "format": "%d (%s)"
       }
     },
@@ -1324,7 +1324,7 @@
     },
     {
       "CLASS_SNEAK_SKILLUP_FLOOR": {
-        "default": "Bir Katta En Çok Beceri Artışı:",
+        "default": "Bir Katta Beceri Artışı:",
         "format": "%d (%s)"
       }
     },
@@ -1365,13 +1365,13 @@
     },
     {
       "CLASS_SPELLBOOK_CASTS_RUN": {
-        "default": "Bir Oyunda En Çok Yapılan Büyü:",
+        "default": "Büyü Yapma Rekoru:",
         "format": "%d (%s)"
       }
     },
     {
       "CLASS_SPELLBOOK_FIZZLES_RUN": {
-        "default": "Bir Oyunda En Çok Boşa Giden Büyü:",
+        "default": "Boşa Büyü Rekoru:",
         "format": "%d (%s)"
       }
     },
@@ -1389,37 +1389,37 @@
     },
     {
       "CLASS_SKILL_UPS_ALL_RUN": {
-        "default": "Bir Oyunda En Çok Beceri Artışı:",
+        "default": "Beceri Artışı Rekoru:",
         "format": "%d (%s)"
       }
     },
     {
       "CLASS_WGT_EQUIPPED_MAX": {
-        "default": "Kuşanılan En Çok WGT:",
+        "default": "Kuşanılan En Çok Yük:",
         "format": "%d (%s)"
       }
     },
     {
       "CLASS_PWR_MAX_CASTED": {
-        "default": "En Yüksek PWR ile Yapılan Büyü:",
+        "default": "En Güçlü Büyü:",
         "format": "%d%% (%s)"
       }
     },
     {
       "PWR_MAX_EQUIP": {
-        "default": "Ekipman/Etkiden En Çok PWR:",
+        "default": "Eşya/Etkiden En Çok Büyü Gücü:",
         "format": "+%d%%"
       }
     },
     {
       "PWR_MAX_SPELLBOOK": {
-        "default": "Büyü Kitabından En Çok PWR:",
+        "default": "Kitaptan En Çok Büyü Gücü:",
         "format": "+%d%%"
       }
     },
     {
       "RES_DMG_TAKEN": {
-        "default": "Büyülere Kaybedilen Toplam Can:",
+        "default": "Büyülere Kaybedilen:",
         "format": "%d Can"
       }
     },
@@ -1443,14 +1443,14 @@
     },
     {
       "AC_EFFECTIVENESS_MAX": {
-        "default": "Kutsamadan En Çok AC % Engelleme:",
+        "default": "Kutsamayla En Çok Engelleme:",
         "format": "%d%%"
       }
     },
     {
       "AC_EQUIPMENT_MAX": {
-        "default": "Ekipmandan En Yüksek AC:",
-        "format": "+%d AC"
+        "default": "Ekipmandan En Yüksek Zırh:",
+        "format": "+%d Zırh"
       }
     },
     {
@@ -1823,8 +1823,8 @@
     },
     {
       "KILL_XP": {
-        "default": "Öldürerek Kazanılan XP:",
-        "format": "%d XP"
+        "default": "Öldürerek Kazanılan:",
+        "format": "%d Deneyim"
       }
     },
     {
@@ -1841,8 +1841,8 @@
     },
     {
       "CONTAINER_GOLD": {
-        "default": "Bulunan Altın:",
-        "format": "%dG"
+        "default": "Bulunan:",
+        "format": "%d Altın"
       }
     },
     {
@@ -1971,7 +1971,7 @@
     },
     {
       "HUMANS_SAVED": {
-        "default": "Kurtarılan İnsan:",
+        "default": "Kurtarılan:",
         "format": "Hamlet'e Dönen %d Kişi"
       }
     },
@@ -2001,8 +2001,8 @@
     },
     {
       "GOLD_LEFT_BEHIND": {
-        "default": "Yerde Bırakılan Altın:",
-        "format": "%dG"
+        "default": "Yerde Bırakılan:",
+        "format": "%d Altın"
       }
     },
     {
@@ -2020,12 +2020,12 @@
     {
       "ITEM_VALUE_LEFT_BEHIND": {
         "default": "Yerde Kalan Eşyanın Değeri:",
-        "format": "%dG"
+        "format": "%d Altın"
       }
     },
     {
       "OFFHAND_CASTING_MP": {
-        "default": "Büyüye Harcanan Toplam Mana:",
+        "default": "Büyüye Harcanan:",
         "format": "%d Mana"
       }
     },
@@ -2038,39 +2038,39 @@
     },
     {
       "OFFHAND_CHARGING_TIME_RUN": {
-        "default": "Bir Oyunda En Uzun Büyü Yapma:",
+        "default": "Bir Oyunda En Uzun Büyü:",
         "format": "%t",
         "format_time": "%02d:%02d:%02d"
       }
     },
     {
       "OFFHAND_CHR_MAX": {
-        "default": "Büyü Yaparken En Yüksek CHR:",
-        "format": "%d CHR"
+        "default": "Büyü Yaparken En Yüksek KAR:",
+        "format": "%d KAR"
       }
     },
     {
       "GOLD_COLLECTED": {
-        "default": "Toplanan Toplam Altın:",
-        "format": "%dG"
+        "default": "Toplam Toplanan:",
+        "format": "%d Altın"
       }
     },
     {
       "GOLD_COLLECTED_RUN": {
-        "default": "Bir Oyunda En Çok Toplanan Altın:",
-        "format": "%dG"
+        "default": "Bir Oyunda En Çok Toplanan:",
+        "format": "%d Altın"
       }
     },
     {
       "GOLD_CASTED": {
-        "default": "Büyünün Tükettiği Altın:",
-        "format": "%dG"
+        "default": "Büyünün Tükettiği:",
+        "format": "%d Altın"
       }
     },
     {
       "GOLD_CASTED_RUN": {
-        "default": "Bir Oyunda En Çok Tüketilen Altın:",
-        "format": "%dG"
+        "default": "Bir Oyunda En Çok Tüketilen:",
+        "format": "%d Altın"
       }
     },
     {
@@ -2302,11 +2302,11 @@
     },
     "CUSTOM_CLASS_LEAST_GAMES_WON_CLASSIC": {
       "default": "En Az Zafer:",
-      "format": "%s (%d Klasik Zafer)"
+      "format": "%s (%d Klasik)"
     },
     "CUSTOM_CLASS_LEAST_GAMES_WON_HELL": {
       "default": "En Az Zafer:",
-      "format": "%s (%d Cehennem Zaferi)"
+      "format": "%s (%d Cehennem)"
     },
     "CUSTOM_SKILL_TOTAL_LVLS_SWORD": {
       "default": "Kazanılan Kılıç Puanı:",
@@ -2385,7 +2385,7 @@
       "format": "%d Puan"
     },
     "CUSTOM_LEGEND_SKILL_MELEE_100": {
-      "default": "En Çok Efsane Olan Beceri:",
+      "default": "En Çok Efsane Olan:",
       "format": "%s (%d)"
     },
     "CUSTOM_LEGEND_TOTAL_PROCS": {
@@ -2446,7 +2446,7 @@
       "format": "%d Cehennem Zaferi"
     },
     "CUSTOM_SKILLS_GAINED_FOR_CLASS": {
-      "default": "Kazanılan Toplam Beceri Puanı:",
+      "default": "Kazanılan Beceri Puanı:",
       "format": "%d Puan"
     },
     "CUSTOM_CLASS_PLAYTIME": {
@@ -2471,22 +2471,22 @@
     },
     "CUSTOM_MOST_SKILL_GAINS": {
       "default": "Gözde Beceri:",
-      "format": "%s (%d Puan)"
+      "format": "%s (%d)"
     },
     "CUSTOM_LEAST_SKILL_GAINS": {
       "default": "Boşlanan Beceri:",
-      "format": "%s (%d Puan)"
+      "format": "%s (%d)"
     },
     "CUSTOM_LEGEND_SKILL_SUM": {
       "default": "Efsaneye Ulaşan Beceri:",
       "format": "%d Kez"
     },
     "CUSTOM_HP_MP_RGN": {
-      "default": "Toplam Yenilenme:",
+      "default": "Yenilenen:",
       "format": "%s Can / %s Mana"
     },
     "CUSTOM_HP_MP_RGN_RUN": {
-      "default": "Bir Oyunda En Çok Yenilenme:",
+      "default": "Yenilenme Rekoru:",
       "format": "%s Can / %s Mana"
     },
     "CUSTOM_BIOME_COMPLETIONS": {
@@ -2539,12 +2539,12 @@
     },
     "CUSTOM_LEVEL_STATS": {
       "default": "Karakter:",
-      "format0": "En Yüksek Seviye: LVL %d",
-      "format1": "En Düşük Seviye: LVL %d",
-      "format2": "En Çok Altın: %dG"
+      "format0": "En Yüksek Seviye: %d",
+      "format1": "En Düşük Seviye: %d",
+      "format2": "En Çok Altın: %d"
     },
     "CUSTOM_SOKOBAN": {
-      "default": "Sokoban Bulmacası:",
+      "default": "Sokoban:",
       "format0": "Toplam Çözüm: %d",
       "format2": "Kusursuz Çözüm: %d",
       "format1": "En Hızlı Çözüm: %t",
@@ -2562,7 +2562,7 @@
       "format2": "Tek Kişilik Oyun: %d",
       "format3": "Çevrimiçi Oyun: %d",
       "format4": "LAN Oyunu: %d",
-      "format5": "Bölünmüş Ekran Oyunu: %d",
+      "format5": "Bölünmüş Ekran: %d",
       "format_time": "%02d:%02d:%02d"
     },
     "CUSTOM_RACE_LEAST_GAMES_WON": {
@@ -2571,11 +2571,11 @@
     },
     "CUSTOM_RACE_LEAST_GAMES_WON_CLASSIC": {
       "default": "En Az Zafer:",
-      "format": "%s (%d Klasik Zafer)"
+      "format": "%s (%d Klasik)"
     },
     "CUSTOM_RACE_LEAST_GAMES_WON_HELL": {
       "default": "En Az Zafer:",
-      "format": "%s (%d Cehennem Zaferi)"
+      "format": "%s (%d Cehennem)"
     },
     "CUSTOM_TINKERKIT_SCRAPS": {
       "default": "Sökülen Hurda:",
@@ -2620,11 +2620,11 @@
     },
     "CUSTOM_BELL_BUFFS": {
       "default": "Kazanılan Güçlendirme:",
-      "format0": "%d Kez (Kıvraklık)",
-      "format1": "%d Kez (Zindelik)",
-      "format2": "%d Kez (Güç)",
-      "format3": "%d Kez (Zihin Gücü)",
-      "format4": "%d Kez (Yenilenme)"
+      "format0": "%d (Kıvraklık)",
+      "format1": "%d (Zindelik)",
+      "format2": "%d (Güç)",
+      "format3": "%d (Zihin Gücü)",
+      "format4": "%d (Yenilenme)"
     },
     "CUSTOM_BELL_BROKEN": {
       "default": "Çana Verilen Zarar:",
@@ -2632,31 +2632,31 @@
       "format0": "%d Çan Düşürüldü"
     },
     "CUSTOM_LEADER_NOVICES": {
-      "default": "Yetiştirilen Komutan:",
+      "default": "Yetişen Komutan:",
       "format": "%d %s Acemisi"
     },
     "CUSTOM_COMBAT_NOVICES": {
-      "default": "Yetiştirilen Asker:",
+      "default": "Yetişen Asker:",
       "format": "%d %s Acemisi"
     },
     "CUSTOM_STEALTH_NOVICES": {
-      "default": "Yetiştirilen Suikastçı:",
+      "default": "Yetişen Suikastçı:",
       "format": "%d %s Acemisi"
     },
     "CUSTOM_RANGED_NOVICES": {
-      "default": "Yetiştirilen Nişancı:",
+      "default": "Yetişen Nişancı:",
       "format": "%d %s Acemisi"
     },
     "CUSTOM_MAGIC_NOVICES": {
-      "default": "Yetiştirilen Çırak:",
+      "default": "Yetişen Çırak:",
       "format": "%d %s Acemisi"
     },
     "CUSTOM_CRAFTSMEN_NOVICES": {
-      "default": "Yetiştirilen Zanaatkâr:",
+      "default": "Yetişen Zanaatkâr:",
       "format": "%d %s Acemisi"
     },
     "CUSTOM_SALESMEN_NOVICES": {
-      "default": "Yetiştirilen Satıcı:",
+      "default": "Yetişen Satıcı:",
       "format": "%d %s Acemisi"
     },
     "CUSTOM_COMBAT_MASONRY": {
@@ -2678,7 +2678,7 @@
       "format": "%d Öldürme"
     },
     "CUSTOM_KEYLOCK_ALLKEYS": {
-      "default": "Kullanılan Anahtar:",
+      "default": "Kullanılan:",
       "format0": "Toplam %d Anahtar",
       "format1": "%d Demir Anahtar",
       "format2": "%d Bronz Anahtar",
@@ -2698,9 +2698,9 @@
       "format1": "%d Savuşturma"
     },
     "CUSTOM_DMG_PARRIES": {
-      "default": "Verilen Toplam Hasar:",
-      "format0": "%d Vuruş Hasarı",
-      "format1": "%d Savuşturma Hasarı"
+      "default": "Toplam Hasar:",
+      "format0": "%d (Vuruş)",
+      "format1": "%d (Savuşturma)"
     },
     "CUSTOM_JEWEL_RECRUITS": {
       "default": "Yoldaş Ücreti:",

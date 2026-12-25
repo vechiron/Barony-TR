@@ -173,13 +173,13 @@
             "Tüylerinin büyülü olduğu düşünülür."
         ],
         "abilities": [
-            "- Taş Kan",
+            "- Kan Taşlaşması",
             "- Havada Süzülme",
             "- Çifte Vuruş"
         ],
         "inventory": [
             "- Efsunlu Tüy",
-            "- Taş Kan Kitabı",
+            "- Kan Taşlaşması Kitabı",
             "- Değerli Taşlar",
             "- İksirler"
         ]
@@ -544,7 +544,7 @@
             "- Arbalet",
             "- Çelik, Kristal kargılar",
             "- İçki Şişesi",
-            "- Şaşkınlık İksiri",
+            "- Kafa Karıştırma İksiri",
             "- Balo Maskesi",
             "- Ayna Kalkan"
         ]
@@ -767,7 +767,7 @@
     },
     "scarab": {
         "blurb": [
-            "Dayanıklı SKARABENİN yoğun, büyülü",
+            "Dayanıklı BOK BÖCEĞİNİN yoğun, büyülü",
             "maddeleri oyduğu söylenir; kabuğundaki",
             "güçlü büyü direnci de bundandır.",
             "",
@@ -1024,7 +1024,7 @@
             "büyüden doğduğuna inanır: Biri",
             "neredeyse öteki de oraya gelir.",
             "",
-            "Söylentiye göre XYGGI adlı skarabede",
+            "Söylentiye göre XYGGI adlı bok böceğinde",
             "ikisi de ürkütücü ölçüde vardır."
         ],
         "abilities": [

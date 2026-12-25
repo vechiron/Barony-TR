@@ -7,6 +7,7 @@
 // klasöründen gelir; yazı tipleri, haritalar ve pencere resmi oyuncunun kendi dosyasından, fark/ kaydıyla üretilir; "kopya"
 // türündeki resim oyunun kendi içindeki eşinden (kaynak) alınır. Önce hepsi
 // hazırlanıp denetlenir, biri tutmazsa oyuna hiçbir şey yazılmaz.
+// manifest'te "secmeli" olan dosya (barony.exe, içine gömülü yazılar) tanınmıyorsa yalnızca o atlanır: oyun güncellenince metinler yine kurulur.
 // Durumlar: yol · ozgun · kurulu · eksik (bir kısmı özgün hâline dönmüş ya da yamanın eski sürümünden) · taninmadi (dokunulmaz)
 // Çıkış: 0 iş oldu · 1 olmadı (nedeni JSON'da "hata").
 import fs from 'node:fs';
@@ -40,6 +41,7 @@ const ACIKLAMA = {
   taninmadi: 'Oyun güncellenmiş ya da dosyaları değiştirilmiş. Bu yama oyunun bu hâline kurulamaz, hiçbir şeye dokunulmadı.',
 };
 
+const ATLANDI = 'Oyun güncellendiği için programın içindeki birkaç yazı İngilizce kalır, gerisi Türkçedir.';
 const D = JSON.parse(fs.readFileSync(process.env.BARONYTR_SINAMA || path.join(KOK, 'manifest.json'), 'utf8')).dosyalar, AD = Object.keys(D);
 const ozet = (tur, b) => crypto.createHash(tur).update(b).digest('hex');
 const oku = (f) => { try { return fs.readFileSync(f); } catch (e) { if (['ENOENT', 'ENOTDIR'].includes(e.code)) return null; throw e; } };
@@ -54,22 +56,22 @@ function oyunAcikMi() {
   catch { return false; } // tasklist koşmadı: oyun dosyayı tutuyorsa yazma zaten hata verir
 }
 
-/** Her dosyanın hâli: ozgun · bizim · eski (kayıttaki önceki sürümümüz) · yok · yabanci */
+/** Her dosyanın hâli: ozgun · bizim · eski (kayıttaki önceki sürümümüz) · yok · yabanci · atla (seçmeli dosya tanınmadı, ona dokunulmaz) */
 function hal(r) {
   const b = oku(path.join(oyun, r)); if (!b) return 'yok';
   if (ozet('sha1', b) === D[r].ozgun) return 'ozgun';
   const s = ozet('sha256', b);
-  return s === D[r].bizim ? 'bizim' : s === kayit?.dosyalar[r]?.kurulan ? 'eski' : 'yabanci';
+  return s === D[r].bizim ? 'bizim' : s === kayit?.dosyalar[r]?.kurulan ? 'eski' : D[r].secmeli ? 'atla' : 'yabanci';
 }
 /** Önceki sürümün değiştirip bu sürümün değiştirmediği dosyalar: yalnızca bizim yazdığımız hâldeyse sayılır */
 const artik = () => Object.entries(kayit?.dosyalar ?? {}).filter(([r, k]) => !D[r] && !path.isAbsolute(r) && !r.split(/[\\/]/).includes('..') && oku(path.join(oyun, r)) && ozet('sha256', oku(path.join(oyun, r))) === k.kurulan).map(([r]) => r);
 function olc() {
-  const h = Object.fromEntries(AD.map((r) => [r, hal(r)])), say = (t) => AD.filter((r) => h[r] === t), ar = artik();
+  const h = Object.fromEntries(AD.map((r) => [r, hal(r)])), say = (t) => AD.filter((r) => h[r] === t), ar = artik(), atlanan = say('atla'), n = AD.length - atlanan.length;
   const bilinmeyen = [...say('yabanci'), ...say('yok')];
   if (bilinmeyen.length) return { durum: 'taninmadi', bilinmeyen };
-  if (say('bizim').length === AD.length && !ar.length) return { durum: 'kurulu' };
-  if (say('ozgun').length === AD.length && !ar.length) return { durum: 'ozgun' };
-  return { durum: 'eksik', aciklama: say('eski').length || ar.length ? ACIKLAMA.eski : ACIKLAMA.eksik };
+  if (say('bizim').length === n && !ar.length) return { durum: 'kurulu', atlanan, ...(atlanan.length ? { aciklama: `Oyunu açabilirsiniz. ${ATLANDI}` } : {}) };
+  if (say('ozgun').length === n && !ar.length) return { durum: 'ozgun', atlanan };
+  return { durum: 'eksik', atlanan, aciklama: say('eski').length || ar.length ? ACIKLAMA.eski : ACIKLAMA.eksik };
 }
 
 function durum() {
@@ -98,8 +100,9 @@ function kur() {
   if (d.durum === 'taninmadi') throw new Sorun(`${ACIKLAMA.taninmadi} ${DOGRULA}`);
   if (d.durum === 'kurulu') { ilerle(100, 100, 1); return 'Türkçe zaten kurulu, dosyaları yerinde. Oyunu açabilirsiniz.'; }
   adim('Türkçe dosyalar hazırlanıyor …'); ilerle(5, 40, 1);
-  const ozgun = new Map(), yeni = new Map(), geri = new Map();
-  for (const r of AD) {
+  const ozgun = new Map(), yeni = new Map(), geri = new Map(), LISTE = AD.filter((r) => !d.atlanan.includes(r));
+  for (const r of d.atlanan) ayrinti.push(`atlandı (tanınmadı): ${r}`);
+  for (const r of LISTE) {
     const o = ozgunu(r); if (!o) throw new Sorun(YEDEK_YOK);
     let y;
     if (D[r].tur === 'kopya') { y = oku(path.join(oyun, D[r].kaynak)); if (!y || ozet('sha256', y) !== D[r].bizim) throw new Sorun(`Oyunun bir resmi eksik ya da değiştirilmiş (${D[r].kaynak}), hiçbir şey değiştirilmedi. ${DOGRULA}`); }
@@ -114,12 +117,12 @@ function kur() {
     koy(y, o); if (!oku(y)?.equals(o)) throw new Error(`yedek yazılamadı: ${r}`);
   }
   // Kayıt oyuna yazmadan önce konur: yarıda kalırsa yazılanlar yine tanınır
-  koy(KAYIT, JSON.stringify({ tarih: new Date().toISOString(), dosyalar: Object.fromEntries([...AD.map((r) => [r, { ozgun: D[r].ozgun, kurulan: D[r].bizim }]), ...[...geri.keys()].map((r) => [r, kayit.dosyalar[r]])]) }, null, 1));
+  koy(KAYIT, JSON.stringify({ tarih: new Date().toISOString(), dosyalar: Object.fromEntries([...LISTE.map((r) => [r, { ozgun: D[r].ozgun, kurulan: D[r].bizim }]), ...[...geri.keys()].map((r) => [r, kayit.dosyalar[r]])]) }, null, 1));
   adim('Türkçe oyuna yazılıyor …'); ilerle(60, 95, 1); yazildi = true;
   for (const [r, b] of [...yeni, ...geri]) koy(path.join(oyun, r), b);
   if (olc().durum !== 'kurulu') throw new Error('kurulumdan sonra dosyalar beklenen hâlde değil');
-  adim(`${AD.length} dosya yazıldı ve denetlendi.`); ilerle(100, 100, 1);
-  return 'Türkçe kuruldu. Oyunu açabilirsiniz, dil seçmeniz gerekmez.';
+  adim(`${LISTE.length} dosya yazıldı ve denetlendi.`); ilerle(100, 100, 1);
+  return d.atlanan.length ? `Türkçe kuruldu. ${ATLANDI}` : 'Türkçe kuruldu. Oyunu açabilirsiniz, dil seçmeniz gerekmez.';
 }
 
 function geriAl() {
@@ -127,7 +130,7 @@ function geriAl() {
   if (d.durum === 'taninmadi') throw new Sorun(`${ACIKLAMA.taninmadi} ${DOGRULA}`);
   if (d.durum === 'ozgun') return 'Türkçe zaten kurulu değil.';
   adim('Oyunun özgün dosyaları geri konuyor …'); ilerle(10, 90, 1);
-  const hepsi = new Map([...AD.filter((r) => hal(r) !== 'ozgun').map((r) => [r, D[r].ozgun]), ...artik().map((r) => [r, kayit.dosyalar[r].ozgun])].map(([r, s]) => [r, ozgunu(r, s)]));
+  const hepsi = new Map([...AD.filter((r) => !['ozgun', 'atla'].includes(hal(r))).map((r) => [r, D[r].ozgun]), ...artik().map((r) => [r, kayit.dosyalar[r].ozgun])].map(([r, s]) => [r, ozgunu(r, s)]));
   if ([...hepsi.values()].includes(null)) throw new Sorun(YEDEK_YOK);
   yazildi = true;
   for (const [r, b] of hepsi) koy(path.join(oyun, r), b);

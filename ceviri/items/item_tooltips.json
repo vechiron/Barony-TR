@@ -167,13 +167,13 @@
    "unknown": "Bilinmeyen"
   },
   "stat_short_name": {
-   "STR": "STR",
-   "DEX": "DEX",
-   "CON": "CON",
-   "INT": "INT",
-   "PER": "PER",
-   "CHR": "CHR",
-   "AC": "AC"
+   "STR": "GÜÇ",
+   "DEX": "ÇEV",
+   "CON": "BÜN",
+   "INT": "ZEK",
+   "PER": "ALG",
+   "CHR": "KAR",
+   "AC": "Zırh"
   },
   "stat_long_name": {
    "STR": "Güç",
@@ -213,8 +213,8 @@
    "EFF_WATERBREATHING": "[Su Altında Nefes] kazandırır",
    "EFF_STRANGULATION": "[Boğulma] uygular",
    "EFF_QUIVER_HUNTING": "[Av] hasarı ekler",
-   "EFF_QUIVER_HUNTING2": "[3 sn] boyunca [Zehir/Yavaşlatma] uygular",
-   "EFF_QUIVER_SILVER": "[Kutsal Darbe] hasarı ekler",
+   "EFF_QUIVER_HUNTING2": "[3 sn] [Zehir/Yavaşlatma] uygular",
+   "EFF_QUIVER_SILVER": "[Kutsal Vuruş] hasarı ekler",
    "EFF_QUIVER_PIERCING": "+%50 [Zırh Delme]",
    "EFF_QUIVER_SWIFT": "[Hızlı Doldurma] kazandırır",
    "EFF_QUIVER_KNOCKBACK": "İsabet edince [Geri İtme] uygular",
@@ -344,23 +344,23 @@
    "%+d%% büyü hasarı (%s)"
   ],
   "template_armor_base_ac": [
-   "%+d AC (eşyanın kendisi)"
+   "%+d Zırh (eşyanın kendisi)"
   ],
   "template_armor_beatitude_ac": [
-   "%+d AC (%s)"
+   "%+d Zırh (%s)"
   ],
   "template_armor_shield_bonus": [
-   "+%d AC her zaman (%s becerisi)",
-   "+%d AC savunurken (%s becerisi)"
+   "+%d Zırh her zaman (%s becerisi)",
+   "+%d Zırh, savunurken (%s)"
   ],
   "template_tool_shield_bonus": [
-   "+%d AC savunurken (%s becerisi)"
+   "+%d Zırh, savunurken (%s)"
   ],
   "template_armor_shield_resistance_bonus": [
    "* Savunurken ek +%30\n [Büyü Direnci]"
   ],
   "template_shield_description": [
-   "Savunurken ek AC sağlar."
+   "Savunurken ek zırh sağlar."
   ],
   "template_mirror_shield_description": [
    "Savunurken bütün büyü mermilerini yansıtan, kırılgan bir kalkan."
@@ -370,10 +370,10 @@
    "Çantayı çıkarırsan içindeki bütün eşyalar yere düşer."
   ],
   "template_torch_description": [
-   "Elde tutuldukça yanıp tükenir. Savunurken ek AC sağlar ve daha çok aydınlatır."
+   "Elde tutuldukça yanıp tükenir. Savunurken ek zırh sağlar ve daha çok aydınlatır."
   ],
   "template_shard_description": [
-   "Hiç sönmeyen, kırılgan bir ışık kaynağı. Savunurken ek AC sağlar ve daha çok aydınlatır."
+   "Hiç sönmeyen, kırılgan bir ışık kaynağı. Savunurken ek zırh verir, daha çok aydınlatır."
   ],
   "template_shield_brittle": [
    "Savunurken darbe alınca yıpranma ihtimali +%100"
@@ -385,7 +385,7 @@
    "Uzaktan yetişen yakın dövüş silahı. Kritik vuruş için [Saldır] tuşunu basılı tut."
   ],
   "template_knuckles_description": [
-   "Ana el boşken ATK sağlar."
+   "Ana el boşken hasar sağlar."
   ],
   "template_thrown_description": [
    "Fırlatma silahı. Hasarı ve mesafeyi artırmak için [Saldır] tuşunu basılı tut."
@@ -449,7 +449,7 @@
    "Kazanda iyi yanar."
   ],
   "template_tool_sentrybot_description": [
-   "Yerleştirmek için kuşan ve [Saldır] tuşuna bas."
+   "Yerleştirmek için kuşanıp [Saldır] tuşuna bas."
   ],
   "template_spellbot_rate_of_fire": [
    "%+d%% atış hızı"
@@ -467,13 +467,13 @@
    "En iyisi söküp hurda çıkarmak."
   ],
   "template_tool_dummybot_description": [
-   "Yerleştirmek için kuşan ve [Saldır] tuşuna bas."
+   "Yerleştirmek için kuşanıp [Saldır] tuşuna bas."
   ],
   "template_tool_gyrobot_description": [
-   "Yerleştirmek için kuşan ve [Saldır] tuşuna bas."
+   "Yerleştirmek için kuşanıp [Saldır] tuşuna bas."
   ],
   "template_tool_decoy_description": [
-   "Yerleştirmek için kuşan ve [Saldır] tuşuna bas.",
+   "Yerleştirmek için kuşanıp [Saldır] tuşuna bas.",
    "Sesi duvarların ardından duyulur."
   ],
   "template_tool_mirror_description": [
@@ -499,17 +499,17 @@
    "En iyisi söküp hurda çıkarmak."
   ],
   "template_tool_bomb_description": [
-   "Yerleştirmek için kuşan ve [Saldır] tuşuna bas.",
+   "Yerleştirmek için kuşanıp [Saldır] tuşuna bas.",
    "Yüzeylere ve nesnelere yapışır."
   ],
   "template_tool_bomb_lockpickable": [
    "* Yerleştirdikten sonra elinde maymuncukla [Saldır] tuşuna basarsan tetiklenme biçimi değişir"
   ],
   "template_bomb_atk_stat_per": [
-   "%+d ATK (%d%% PER)"
+   "%+d Hasar (%d%% ALG)"
   ],
   "template_tool_teleport_bomb_description": [
-   "Yerleştirmek için kuşan ve [Saldır] tuşuna bas.",
+   "Yerleştirmek için kuşanıp [Saldır] tuşuna bas.",
    "Maymuncukla ayarlarsan başka bir ışınlanma tuzağının varış yeri olur."
   ],
   "template_tool_decoy_range": [
@@ -536,22 +536,22 @@
    "Yemek için konserve açacağı gerekir."
   ],
   "template_weapon_base_atk": [
-   "%+d ATK (eşyanın kendisi)"
+   "%+d Hasar (eşyanın kendisi)"
   ],
   "template_weapon_beatitude_atk": [
-   "%+d ATK (%s)"
+   "%+d Hasar (%s)"
   ],
   "template_weapon_on_degraded_atk": [
-   "%+d ATK (Niteliği: %s)"
+   "%+d Hasar (Niteliği: %s)"
   ],
   "template_armor_on_degraded_ac": [
-   "%+d AC (Niteliği: %s)"
+   "%+d Zırh (Niteliği: %s)"
   ],
   "template_weapon_mace_effects": [
    "İsabet edince zırh kırma ihtimali +%10"
   ],
   "template_weapon_axe_effects": [
-   "* Ahşap nesnelere daha yüksek ATK"
+   "* Ahşap nesnelere daha yüksek hasar"
   ],
   "template_weapon_sword_effects": [
    "İsabet edince [Kanama] ihtimali +%10"
@@ -566,7 +566,7 @@
    "%+d%% etkinlik (%s becerisi)"
   ],
   "template_weapon_skill_modifier_range": [
-   "* ATK değişkenliği (%d%% - %d%%)",
+   "* Hasar değişkenliği (%d%% - %d%%)",
    "(%s becerisi)"
   ],
   "template_when_equipped_text": [
@@ -576,22 +576,22 @@
    "Kuşanınca:"
   ],
   "template_player_atk_stat_str": [
-   "%+d%% ATK (STR)"
+   "%+d%% Hasar (GÜÇ)"
   ],
   "template_player_atk_stat_scepter": [
-   "%+d%% ATK (50%% STR)"
+   "%+d%% Hasar (50%% GÜÇ)"
   ],
   "template_player_atk_stat_whip": [
-   "%+d%% ATK (50%% STR + DEX)"
+   "%+d%% Hasar (50%% GÜÇ + ÇEV)"
   ],
   "template_knuckles_base_ac": [
-   "%+d AC / ATK (eşyanın kendisi)"
+   "%+d Zırh / Hasar (eşyanın kendisi)"
   ],
   "template_knuckles_beatitude_ac": [
-   "%+d AC / ATK (%s)"
+   "%+d Zırh / Hasar (%s)"
   ],
   "template_ranged_armor_pierce": [
-   "%+d%% Zırh Delme ihtimali (PER)"
+   "%+d%% Zırh Delme ihtimali (ALG)"
   ],
   "template_ranged_quiver_augment": [
    "* Sadağın etkisi buna da işler",
@@ -601,16 +601,16 @@
    "%+d%% temel atış hızı"
   ],
   "template_player_unarmed_atk_stat_str": [
-   "%+d%% ATK (STR)"
+   "%+d%% Hasar (GÜÇ)"
   ],
   "template_ring_unarmed_atk": [
-   "%+d Silahsız ATK (%s)"
+   "%+d Silahsız Hasar (%s)"
   ],
   "template_player_atk_stat_dex": [
-   "%+d%% ATK (DEX)"
+   "%+d%% Hasar (ÇEV)"
   ],
   "template_knuckle_skill_modifier": [
-   "%+d ATK (%s becerisi)"
+   "%+d Hasar (%s becerisi)"
   ],
   "template_knuckle_knockback_modifier": [
    "+%d%% Geri İtme (kritik vuruşta)"
@@ -661,10 +661,10 @@
    "%+d hasar (%s becerisi)"
   ],
   "template_quiver_silver_attributes": [
-   "Yaşayan ölülere ve iblislere +%50 ATK [Kutsal Darbe]"
+   "Yaşayan ölülere ve iblislere +%50 Hasar [Kutsal Vuruş]"
   ],
   "template_quiver_piercing_attributes": [
-   "* [Zırh Delme] hedefin AC'sinin %50'sini yok sayar"
+   "* [Zırh Delme] hedefin zırhının %50'sini yok sayar"
   ],
   "template_quiver_swift_attributes": [
    "Atışlar arasında doldurma süresi %50 daha kısa [Hızlı Doldurma]"
@@ -676,7 +676,7 @@
    "* Durum etkisi yüzünden kımıldayamayan hedefler [Geri İtme] ile daha uzağa savrulur"
   ],
   "template_quiver_hunting_attributes": [
-   "Büyük küçük bütün hayvanlara +%50 ATK [Av]"
+   "Büyük küçük bütün hayvanlara +%50 Hasar [Av]"
   ],
   "template_attributes_text_armor_conditional_tags": [
    "STR",
@@ -727,14 +727,14 @@
    "EFF_ROOTED"
   ],
   "template_armor_stat_bonus": [
-   "%+d %s (eşyanın kendisi)",
-   "%+d %s (%s)"
+   "%+d%.0s nitelik (eşyanın kendisi)",
+   "%+d%.0s nitelik (%s)"
   ],
   "template_armor_resist_icon": [
    "direnci:\n[%s] hasarına\n"
   ],
   "template_equipment_effect_feather": [
-   "%+d eşya ağırlığı (%s)"
+   "%+d eşya yükü (%s)"
   ],
   "template_equipment_effect_waterwalking": [
    "* Kuşanan, suyun ve lavın üstünde yürür [Suda Yürüme]"
@@ -825,7 +825,7 @@
    "* Her kullanışta %20 ihtimalle yıpranır"
   ],
   "template_food_puke_chance": [
-   "%+d%% [Mide Bozulması] ihtimali (Niteliği: %s)"
+   "%+d%% [Mide Bozulması] (Niteliği: %s)"
   ],
   "template_food_on_eating": [
    "Yiyince ya da içince:"
@@ -846,7 +846,7 @@
    "Büyüyü öğrenmek için gereken: %d (%s)"
   ],
   "template_spellbook_magic_current": [
-   "Şu anki %s + INT: %d (%s)"
+   "Şu anki %s + ZEK: %d (%s)"
   ],
   "template_spellbook_icon_damage_bonus": [
    "Kitaptan yapmanın etkisi:",
@@ -902,7 +902,7 @@
    "[Uyku] uygular"
   ],
   "template_icon_spell_confuse": [
-   "[Şaşkınlık] uygular"
+   "[Kafa Karışıklığı] yapar"
   ],
   "template_icon_spell_slow": [
    "[Yavaşlatma] uygular"
@@ -1018,7 +1018,7 @@
    "[Korku] uygular"
   ],
   "template_icon_spell_strike": [
-   "Gücünü toplayıp silahsız bir vuruş\nyaparsın: +400%% ATK"
+   "Gücünü toplayıp silahsız bir vuruş\nyaparsın: +400%% Hasar"
   ],
   "template_icon_spell_detect_food": [
    "Bulunduğun zindan katındaki",
@@ -1330,7 +1330,7 @@
   ],
   "template_icon_spell_guard_body": [
    "Her [Şarj] için",
-   "[AC] artar"
+   "[Zırh] artar"
   ],
   "template_desc_spell_guard_body": [
    "Fiziksel darbe aldıkça",
@@ -1340,7 +1340,7 @@
   ],
   "template_icon_spell_guard_spirit": [
    "Her [Şarj] için",
-   "[RES] artar"
+   "[Büyü Direnci] artar"
   ],
   "template_desc_spell_guard_spirit": [
    "Büyüyle vuruldukça",
@@ -1350,7 +1350,7 @@
   ],
   "template_icon_spell_divine_guard": [
    "Her [Şarj] için",
-   "[AC / RES] artar"
+   "[Zırh / Büyü Direnci] artar"
   ],
   "template_desc_spell_divine_guard": [
    "Her türlü darbede",
@@ -1359,7 +1359,7 @@
    "[Sürdürülen] etkiyi açıp kapatır."
   ],
   "template_icon_spell_prof_nimbleness": [
-   "+DEX / +Beceri kazandırır:",
+   "+ÇEV / +Beceri kazandırır:",
    "[Tamircilik], [Menzilli],",
    "[Kılıç], [Gizlilik]",
    "",
@@ -1370,7 +1370,7 @@
    "kademesine göre etki verir."
   ],
   "template_icon_spell_prof_counsel": [
-   "+INT / +Beceri +PWR kazandırır:",
+   "+ZEK / +Beceri +Büyü Gücü kazandırır:",
    "[Büyücülük], [Mistisizm]"
   ],
   "template_desc_spell_prof_counsel": [
@@ -1379,7 +1379,7 @@
   ],
   "template_icon_spell_prof_greater_might": [
    "[İtme] kazandırır",
-   "+STR / +Beceri: [Topuz],",
+   "+GÜÇ / +Beceri: [Topuz],",
    "[Balta], [Kargı]",
    "",
    ""
@@ -1390,7 +1390,7 @@
   ],
   "template_icon_spell_prof_sturdiness": [
    "[+Azami Can] kazandırır",
-   "+CON / +Beceri: [Engelleme]"
+   "+BÜN / +Beceri: [Engelleme]"
   ],
   "template_desc_spell_prof_sturdiness": [
    "Kuşanmışken [Büyü Yap] tuşu",
@@ -1413,7 +1413,7 @@
    ""
   ],
   "template_desc_spell_pinpoint": [
-   "Kutsal darbe, onu tetikleyen vuruşun",
+   "Kutsal vuruş, onu tetikleyen vuruşun",
    "hasarına göre artar.",
    "Kuşanmışken [Büyü Yap] tuşu",
    "hedefin yerini sana sezdirir."
@@ -1505,7 +1505,7 @@
   "template_desc_spell_true_blood": [],
   "template_icon_spell_divine_zeal": [
    "%+d%% Yakın Dövüş Hasarı",
-   "Zayıf düşmanlara [Kutsal Darbe]"
+   "Zayıf düşmanlara [Kutsal Vuruş]"
   ],
   "template_desc_spell_divine_zeal": [
    "Kuşanmışken [Büyü Yap] tuşu",
@@ -1522,7 +1522,7 @@
   ],
   "template_icon_spell_maximise": [
    "%+d [Büyütme] uygular",
-   "+STR/+CON/-DEX"
+   "+GÜÇ/+BÜN/-ÇEV"
   ],
   "template_desc_spell_maximise": [
    "Üst üste yapıldıkça etkisi artar,",
@@ -1532,7 +1532,7 @@
   ],
   "template_icon_spell_minimise": [
    "%+d [Küçültme] uygular",
-   "-STR/-CON/+DEX"
+   "-GÜÇ/-BÜN/+ÇEV"
   ],
   "template_desc_spell_minimise": [
    "Üst üste yapıldıkça etkisi artar,",
@@ -1771,7 +1771,7 @@
   "template_icon_spell_cowardice": [
    "%+d [Korkaklık] uygular",
    "Dövüşte [Geri Çekilmeye] zorlar",
-   "-STR/-CON"
+   "-GÜÇ/-BÜN"
   ],
   "template_desc_spell_cowardice": [
    "Kuşanmışken [Büyü Yap] tuşu",
@@ -1807,7 +1807,7 @@
   "template_icon_spell_spirit_weapon": [
    "Bir süre yakında dövüşen",
    "bir [Ruh Silahı] çağırır",
-   "%+d STR"
+   "%+d GÜÇ"
   ],
   "template_desc_spell_spirit_weapon": [
    "Kuşanmışken [Büyü Yap] tuşu",
@@ -1816,7 +1816,7 @@
   "template_icon_spell_adorcism": [
    "Seçtiğin silahı [Ruhlandırır],",
    "silah bir süre yakında dövüşür",
-   "%+d STR"
+   "%+d GÜÇ"
   ],
   "template_desc_spell_adorcism": [
    "Kuşanmışken [Büyü Yap] tuşuna bas,",
@@ -1941,7 +1941,7 @@
    "[Zemin Hedefi] etkisini başlatır."
   ],
   "template_icon_spell_force_shield": [
-   "%+d AC kazandırır",
+   "%+d Zırh kazandırır",
    "([Yan El] eşyalarına)"
   ],
   "template_desc_spell_force_shield": [
@@ -1966,7 +1966,7 @@
    "[Mermi] atar."
   ],
   "template_icon_spell_lighten_load": [
-   "%+d [WGT Azalması]"
+   "%+d [Yük Azalması]"
   ],
   "template_desc_spell_lighten_load": [
    "Kuşanmışken [Büyü Yap] tuşu",
@@ -2015,7 +2015,7 @@
   "template_icon_spell_demesne_door": [
    "Bir kapı ağzını [Efsunlar]",
    "İçinden geçen müttefikler",
-   "+STR/+CON/+INT kazanır"
+   "+GÜÇ/+BÜN/+ZEK kazanır"
   ],
   "template_desc_spell_demesne_door": [
    "Kuşanmışken [Büyü Yap] tuşu",
@@ -2162,7 +2162,7 @@
    "[Köklenme] uygular"
   ],
   "template_desc_spell_slam": [
-   "Hedefin STR ve CON değeri ne kadar",
+   "Hedefin Güç ve Bünye değeri ne kadar",
    "yüksekse düşünce o kadar hasar alır.",
    "Kuşanmışken [Büyü Yap] tuşu",
    "[Zemin Hedefi] etkisini başlatır."
@@ -2345,21 +2345,21 @@
    "[Mermi] atar."
   ],
   "template_spell_cost": [
-   "Bedel: %d MP"
+   "Bedel: %d Mana"
   ],
   "template_spell_cost_gold": [
-   "Bedel: %d MP %d Altın"
+   "Bedel: %d Mana %d Altın"
   ],
   "template_spell_cost_dominate": [
-   "Bedel: %d + ?? MP"
+   "Bedel: %d + ?? Mana"
   ],
   "template_spell_cost_demon_illusion": [
-   "Bedel: %d MP",
+   "Bedel: %d Mana",
    "10%% Azami Can "
   ],
   "template_spell_cost_sustained": [
-   "Bedel: %d MP",
-   "(1 MP/%1.2fsn)"
+   "Bedel: %d Mana",
+   "(1 mana/%1.2fsn)"
   ],
   "template_spell_damage_bonus": [
    "Büyünün değerleri (%s):",
@@ -2370,23 +2370,23 @@
   "template_spell_damage_bonus_pwr": [
    "Büyünün değerleri (%s):",
    "%+d temel %s",
-   "%+.f%% %s (PWR)"
+   "%+.f%% %s (Büyü Gücü)"
   ],
   "template_spell_cast_time": [
    "Büyüyü Yapma Süresi:",
    "%+.2fsn temel süre",
-   "%+.2fsn (DEX/etkiler)"
+   "%+.2fsn (ÇEV/etkiler)"
   ],
   "template_spell_distance": [
    "%+.1f kare temel mesafe",
-   "%+.1f kare mesafe (PER/etkiler)"
+   "%+.1f kare mesafe (ALG/etkiler)"
   ],
   "template_spell_generic_bonus_pwr": [
    "Büyünün değerleri (%s):",
-   "%+.f%% %s (PWR)"
+   "%+.f%% %s (Büyü Gücü)"
   ],
   "template_spell_damage_bonus_pwr_dual": [
-   "Büyünün değerleri (%s):\n%+d temel %s\n%+.f%% %s (PWR)\n%+d temel %s\n%+.f%% %s (PWR)"
+   "Büyünün değerleri (%s):\n%+d temel %s\n%+.f%% %s (Büyü Gücü)\n%+d temel %s\n%+.f%% %s (Büyü Gücü)"
   ],
   "template_spell_cast_success": [
    "^Düşük %s becerisinin cezası:",
@@ -2419,7 +2419,7 @@
    "Özellikler:",
    "* Çağrılan müttefikin seviyesi sonraki çağırışlarda korunur, her 5 seviyede ekipmanı gelişir (en çok 30. seviye)",
    "* Rütbesi yükseldikçe mana bedeli artar",
-   "* Mistisizm becerisi + INT Uzman (60) düzeyindeyse bir müttefik daha çağrılır",
+   "* Mistisizm becerisi + ZEK Uzman (60) düzeyindeyse bir müttefik daha çağrılır",
    "",
    "Yoldaş komutları:",
    "* [Ruhu Bırak] çağrılanları yok eder ve kalan canlarına göre mana kazandırır"
@@ -2435,16 +2435,16 @@
   ],
   "template_attr_spell_charm": [
    "Cezbetme ihtimali:",
-   "+30%% [Şaşkın] ya da [Sarhoş] canavarlarda",
-   "%+d%% (INT)",
-   "%+d%% (CHR + Liderlik becerisi)"
+   "+30%% [Kafası Karışık]/[Sarhoş] canavarlarda",
+   "%+d%% (ZEK)",
+   "%+d%% (KAR + Liderlik becerisi)"
   ],
   "template_attr_spell_dominate": [
    "Özellikler:",
    "* Boyun eğdirdiğin canavarlar Liderlik becerisinin müttefik sınırını aşabilir",
    "",
    "Boyun Eğdirme mana bedeli:",
-   "* Canavar zayıfladıkça bedel düşer (örneğin 20 canı kalmış canavar 41 MP)",
+   "* Canavar zayıfladıkça bedel düşer (örneğin 20 canı kalmış canavar 41 mana)",
    ""
   ],
   "template_attr_spell_revert_form": [
@@ -2453,24 +2453,24 @@
   ],
   "template_attr_spell_blood_waves": [
    "Özellikler:",
-   "* Her +1 INT için +3 büyü hasarı",
+   "* Her +1 ZEK için +3 büyü hasarı",
    ""
   ],
   "template_attr_spell_magicians_armor": [
    "Özellikler:",
-   "* INT + Büyücülük toplamının\nher 20 puanı için azami şarj +1"
+   "* ZEK + Büyücülük toplamının\nher 20 puanı için azami şarj +1"
   ],
   "template_attr_spell_breathe_fire": [
    "Özellikler:",
-   "* Her 50 Maks MP için +1 MP Maliyeti",
-   "* %40 MP'nin altındayken +%100 MP Maliyeti",
+   "* Her 50 azami mana için +1 mana bedeli",
+   "* Mana %40'ın altındayken +%100 mana bedeli",
    ""
   ],
   "template_attr_magicstaff_charm": [
    "",
    "Cezbetme ihtimali:",
-   "+30%% [Şaşkın] ya da [Sarhoş] canavarlarda",
-   "%+d%% (CHR + Liderlik becerisi)"
+   "+30%% [Kafası Karışık]/[Sarhoş] canavarlarda",
+   "%+d%% (KAR + Liderlik becerisi)"
   ],
   "template_magicstaff_degrade_chance": [
    "Özellikler:",
@@ -2482,7 +2482,7 @@
   ],
   "template_spellbook_degrade_chance": [
    "* Okuyunca %100 ihtimalle yıpranır",
-   "* Kitaptan büyü yapınca %12 ihtimalle yıpranır"
+   "* Kitaptan yapınca %12 ihtimalle yıpranır"
   ]
  },
  "tooltips": {
@@ -2599,7 +2599,7 @@
     },
     {
      "fully_charged": [
-      "Tam güçle fırlatınca +3 ATK"
+      "Tam güçle fırlatınca +3 Hasar"
      ]
     },
     {
@@ -2662,7 +2662,7 @@
     },
     {
      "EFF_DUST_BALL": [
-      "* [Tozlanma] PER'i düşürür, görünürlüğü artırır"
+      "* [Tozlanma] Algıyı düşürür, görünürlüğü artırır"
      ]
     },
     {
@@ -2689,14 +2689,19 @@
     },
     {
      "fully_charged": [
-      "Tam güçle fırlatınca +3 ATK"
+      "Tam güçle fırlatınca +3 Hasar"
      ]
     }
    ],
    "size": {
     "max_width": 0,
     "min_width": 316,
-    "max_header_width": 290
+    "max_header_width": 290,
+    "item_overrides": {
+     "grease_ball": {
+      "min_width": 334
+     }
+    }
    }
   },
   "tooltip_gem_glass": {
@@ -2723,7 +2728,7 @@
     },
     {
      "degrade": [
-      "İsabet edince parçalanma ihtimali +%50"
+      "İsabette parçalanma ihtimali +%50"
      ]
     },
     {
@@ -2751,7 +2756,7 @@
     },
     {
      "fully_charged": [
-      "Tam güçle fırlatınca +3 ATK"
+      "Tam güçle fırlatınca +3 Hasar"
      ]
     },
     {
@@ -2760,7 +2765,7 @@
    ],
    "size": {
     "max_width": 0,
-    "min_width": 304,
+    "min_width": 314,
     "max_header_width": 290
    }
   },
@@ -2788,7 +2793,7 @@
     },
     {
      "degrade": [
-      "İsabet edince parçalanma ihtimali +%50"
+      "İsabette parçalanma ihtimali +%50"
      ]
     },
     {
@@ -2816,7 +2821,7 @@
     },
     {
      "fully_charged": [
-      "Tam güçle fırlatınca +3 ATK"
+      "Tam güçle fırlatınca +3 Hasar"
      ]
     },
     {
@@ -3049,7 +3054,7 @@
     }
    ],
    "size": {
-    "min_width": 200
+    "min_width": 240
    }
   },
   "tooltip_scroll_blank": {
@@ -3065,7 +3070,7 @@
     }
    ],
    "description": [
-    "Üstüne büyülü sözler yazılabilir."
+    "Üstüne büyü yazılabilir."
    ],
    "details": [
     {
@@ -3209,7 +3214,7 @@
      "conditional_attribute": "spell_vampiric_aura"
     },
     {
-     "text": "Büyüyü yapanı [Can/Mana] ile yeniler",
+     "text": "Büyüyü yapana [Can/Mana] verir",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_drain_soul"
     },
@@ -3219,7 +3224,7 @@
      "conditional_attribute": "spell_charm"
     },
     {
-     "text": "Sıçan formu şunları verir:\n+DEX +INT +PER",
+     "text": "Sıçan formu şunları verir:\n+ÇEV +ZEK +ALG",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_rat_form"
     },
@@ -3229,7 +3234,7 @@
      "conditional_attribute": "spell_rat_form"
     },
     {
-     "text": "Eklembacaklı formu şunları verir:\n+STR +CON +PER",
+     "text": "Eklembacaklı formu şunları verir:\n+GÜÇ +BÜN +ALG",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_spider_form"
     },
@@ -3239,7 +3244,7 @@
      "conditional_attribute": "spell_spider_form"
     },
     {
-     "text": "Trol formu şunları verir:\n+STR +CON -DEX",
+     "text": "Trol formu şunları verir:\n+GÜÇ +BÜN -ÇEV",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_troll_form"
     },
@@ -3249,17 +3254,17 @@
      "conditional_attribute": "spell_troll_form"
     },
     {
-     "text": "Cin formu şunları verir:\n+INT +PER ve [Havada Süzülme]",
+     "text": "Cin formu şunları verir:\n+ZEK +ALG ve [Havada Süzülme]",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_imp_form"
     },
     {
-     "text": "[Yıldırım] [Şaşkına Çevirme]\n[Element Odağı] büyülerini verir",
+     "text": "[Yıldırım] [Kafa Karıştırma]\n[Element Odağı] büyülerini verir",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_imp_form"
     },
     {
-     "text": "[Ağa Takılma] [Yavaşlatır], yakın dövüş\nvuruşlarına [Geri İtme] ekler",
+     "text": "[Ağa Takılma] [Yavaşlatır], yakın\ndövüş vuruşlarına [Geri İtme] ekler",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_spray_web"
     },
@@ -3359,17 +3364,17 @@
      "conditional_attribute": "spell_prof_counsel"
     },
     {
-     "text": "Yenen yiyecek bir süre [Can/Mana]\nyenileyen [Beslenme]\netkisini verir",
+     "text": "Yenen yiyecek bir süre\n[Can/Mana] yenileyen\n[Beslenme] etkisini verir",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_bless_food"
     },
     {
-     "text": "Hedefin alacağı bir sonraki darbeye\n %+d [Kutsal Darbe] Hasarı",
+     "text": "Hedefin alacağı bir sonraki darbeye\n %+d [Kutsal Vuruş] Hasarı",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_pinpoint"
     },
     {
-     "text": "%+d%% [Kutsal Darbe] Hasarı\n(tetikleyen darbede giden cana göre)",
+     "text": "%+d%% [Kutsal Vuruş] Hasarı\n(tetikleyen darbede giden cana göre)",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_pinpoint"
     },
@@ -3379,12 +3384,12 @@
      "conditional_attribute": "spell_turn_undead"
     },
     {
-     "text": "Etki Gücü:\n%+d [Kutsal Darbe] Hasarı\n[Korku] uygular",
+     "text": "Etki Gücü:\n%+d [Kutsal Vuruş] Hasarı\n[Korku] uygular",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_turn_undead"
     },
     {
-     "text": "Etki Gücü:\n%+d [Kutsal Darbe] Hasarı\n[Korku/Kutsal Ateş] uygular",
+     "text": "Etki Gücü:\n%+d [Kutsal Vuruş] Hasarı\n[Korku/Kutsal Ateş] uygular",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_turn_undead"
     },
@@ -3394,17 +3399,17 @@
      "conditional_attribute": "spell_blood_ward"
     },
     {
-     "text": "[Büyütme] uygulanan hedef\nölünce daha çok XP verir",
+     "text": "[Büyütme] uygulanan hedef\nölünce daha çok deneyim verir",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_maximise"
     },
     {
-     "text": "[Küçültme] uygulanan hedef\nölünce daha az XP verir",
+     "text": "[Küçültme] uygulanan hedef\nölünce daha az deneyim verir",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_minimise"
     },
     {
-     "text": "Mana bedelini azaltır, mana bitince\ncandan harcatır ve büyünün\nyeniden yapılma süresini kısaltır",
+     "text": "Mana bedelini azaltır, mana\nbitince candan harcatır, büyünün\nyeniden yapılma süresini kısaltır",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_overcharge"
     },
@@ -3459,12 +3464,12 @@
      "conditional_attribute": "spell_flame_elemental"
     },
     {
-     "text": "Geride kalan bozuk zemin\nhedeflerin [AC/Hız] değerini düşürür",
+     "text": "Geride kalan bozuk zemin\nhedeflerin [Zırh/Hız]\ndeğerini düşürür",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_disrupt_earth"
     },
     {
-     "text": "Geride kalan bozuk zemin hedeflerin\n[AC/Hız] değerini düşürür ve her seferinde\n%+d Büyü Hasarı verir",
+     "text": "Geride kalan bozuk zemin\nhedefin [Zırh/Hız] değerini düşürür,\nher seferinde %+d Büyü Hasarı verir",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_earth_spines"
     },
@@ -3479,12 +3484,12 @@
      "conditional_attribute": "spell_earth_elemental"
     },
     {
-     "text": "Süresi bitince toplanacak yiyecek bırakır",
+     "text": "Süresi bitince yiyecek bırakır",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_mushroom"
     },
     {
-     "text": "Süresi bitince toplanacak yiyecek bırakır",
+     "text": "Süresi bitince yiyecek bırakır",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_shrub"
     },
@@ -3499,7 +3504,7 @@
      "conditional_attribute": "spell_bladevines"
     },
     {
-     "text": "Hedefin dirençlerini azaltır,\nen çok %+d kez (CHR)",
+     "text": "Hedefin dirençlerini azaltır,\nen çok %+d kez (KAR)",
      "icon_path": "#*images/ui/HUD/statusfx/magic_effect.png",
      "conditional_attribute": "spell_breathe_fire"
     },
@@ -3679,7 +3684,7 @@
       "min_width": 280
      },
      "spell_drain_soul": {
-      "min_width": 280
+      "min_width": 306
      },
      "spell_vampiric_aura": {
       "min_width": 316
@@ -3694,7 +3699,7 @@
       "min_width": 290
      },
      "spell_spider_form": {
-      "min_width": 290
+      "min_width": 298
      },
      "spell_troll_form": {
       "min_width": 290
@@ -3787,7 +3792,7 @@
       "min_width": 300
      },
      "spell_pinpoint": {
-      "min_width": 324
+      "min_width": 332
      },
      "spell_donation": {
       "min_width": 300
@@ -3853,7 +3858,7 @@
       "min_width": 300
      },
      "spell_overcharge": {
-      "min_width": 300
+      "min_width": 304
      },
      "spell_envenom_weapon": {
       "min_width": 330
@@ -3868,7 +3873,7 @@
       "min_width": 310
      },
      "spell_blood_waves": {
-      "min_width": 290
+      "min_width": 310
      },
      "spell_booby_trap": {
       "min_width": 280
@@ -4093,7 +4098,7 @@
       "min_width": 300
      },
      "spell_earth_spines": {
-      "min_width": 300
+      "min_width": 322
      },
      "spell_lightning_nexus": {
       "min_width": 280
@@ -4150,10 +4155,10 @@
       "min_width": 300
      },
      "spell_thorns": {
-      "min_width": 300
+      "min_width": 310
      },
      "spell_bladevines": {
-      "min_width": 300
+      "min_width": 310
      },
      "spell_bastion_mushroom": {
       "min_width": 280
@@ -4323,7 +4328,7 @@
   "tooltip_readable_book": {
    "description": "template_readable_book_description",
    "size": {
-    "min_width": 280
+    "min_width": 310
    }
   },
   "tooltip_scrap_metal": {
@@ -4335,7 +4340,7 @@
   "tooltip_scrap_magic": {
    "description": "template_scrap_magic_description",
    "size": {
-    "min_width": 260
+    "min_width": 296
    }
   },
   "tooltip_enchanted_feather": {
@@ -4345,11 +4350,11 @@
   },
   "tooltip_tool_tinkering_kit": {
    "description": [
-    "Eline al, yerdeki eşyaları söküp hurda çıkarmak için\n[Savun] tuşunu basılı tut.",
-    "Envanterindeki eşyaları Yapmak, Sökmek ya da Onarmak için Tamir seçeneğini kullan."
+    "Yerdeki eşyaları söküp hurda\nalmak için kuşan ve [Savun] tuşunu basılı tut.",
+    "Eşya Yapmak, envanterindekileri Sökmek ya da Onarmak için Tamir seçeneğini kullan."
    ],
    "size": {
-    "min_width": 340
+    "min_width": 364
    }
   },
   "tooltip_tool_mirror": {
@@ -4361,13 +4366,13 @@
   "tooltip_tool_towel": {
    "icons": [
     {
-     "text": "[Yağlanma], [Kirlenme]\nve [Kanama] etkilerini giderir",
+     "text": "[Yağlanma], [Kirlenme] ve\n[Kanama] etkilerini giderir",
      "icon_path": "images/ui/HUD/statusfx/grease.png"
     }
    ],
    "description": "template_tool_towel_description",
    "size": {
-    "min_width": 240
+    "min_width": 286
    }
   },
   "tooltip_tool_beartrap": {
@@ -4436,7 +4441,7 @@
     "Simya becerin arttıkça iksirlerin güçlenir."
    ],
    "size": {
-    "min_width": 300
+    "min_width": 334
    }
   },
   "tooltip_tool_sentrybot": {
@@ -4560,7 +4565,7 @@
     },
     {
      "dummybot_info": [
-      "* Düşmanları üstüne çekmekte iyidir",
+      "* Düşmanları üstüne iyi çeker",
       "* Temel düzeye kadar dövüş\ntalimi için kullanılabilir"
      ]
     }
@@ -4572,7 +4577,7 @@
   "tooltip_tool_duck": {
    "icons": [
     {
-     "text": "Kısa süre [Dikkat Dağıtma] uygular\nHedef bir sonraki darbede\nseni fark etmez",
+     "text": "Kısa süreli [Dikkat Dağıtma]:\nHedef bir sonraki darbede\nseni fark etmez",
      "icon_path": "images/ui/HUD/HUD_Ghost_Spirit_Attack.png"
     }
    ],
@@ -4603,13 +4608,13 @@
     }
    ],
    "size": {
-    "min_width": 340
+    "min_width": 354
    }
   },
   "tooltip_tool_gyrobot": {
    "icons": [
     {
-     "text": "%d HP",
+     "text": "%d Can",
      "icon_path": "#*images/ui/HUD/HUD_CharSheet_AC_00.png",
      "conditional_attribute": "TINKERBOT_HPAC"
     },
@@ -4636,7 +4641,7 @@
     },
     {
      "gyrobot_info": [
-      "* Kattan çıkarken etkin Tamircilik müttefiklerini kendiliğinden yanına alır"
+      "* Kattan çıkarken etkin Tamircilik müttefiklerini kendisi toplar"
      ]
     },
     {
@@ -4864,7 +4869,8 @@
     "item_overrides": {
      "tool_blindfold_focus": {
       "max_header_width": 200,
-      "min_width": 270
+      "min_width": 308,
+      "max_width": 308
      }
     }
    }
@@ -5088,7 +5094,7 @@
      "conditional_attribute": "PUSH"
     },
     {
-     "text": "+%d [Azami Can] [Azami Mana] kazandırır",
+     "text": "+%d [Azami Can] ve\n[Azami Mana] kazandırır",
      "icon_path": "images/ui/HUD/statusfx/fortify_hpmp.png",
      "conditional_attribute": "EFF_RING_RESOLVE"
     }
@@ -5145,7 +5151,21 @@
    "size": {
     "max_width": 290,
     "min_width": 280,
-    "max_header_width": 290
+    "max_header_width": 290,
+    "item_overrides": {
+     "ring_slowdigestion": {
+      "min_width": 322,
+      "max_width": 322
+     },
+     "ring_invisibility": {
+      "min_width": 292,
+      "max_width": 292
+     },
+     "ring_levitation": {
+      "min_width": 330,
+      "max_width": 330
+     }
+    }
    }
   },
   "tooltip_quiver": {
@@ -5560,6 +5580,9 @@
     "item_overrides": {
      "amulet_burningresist": {
       "min_width": 340
+     },
+     "amulet_waterbreathing": {
+      "min_width": 324
      }
     }
    }
@@ -5575,7 +5598,7 @@
    "description": "template_amulet_description_single_use",
    "size": {
     "max_width": 320,
-    "min_width": 280,
+    "min_width": 298,
     "max_header_width": 320
    }
   },
@@ -5655,7 +5678,7 @@
     {
      "EFF_ROOTED": [
       "* [Köklenme] bitince yere düşer",
-      "* Etki süresi DEX/PER ve hazırlanma süresiyle artar"
+      "* Etki süresi ÇEV/ALG ve hazırlanma süresiyle artar"
      ]
     },
     {
@@ -5690,7 +5713,7 @@
     },
     {
      "fully_charged": [
-      "Tam güçle fırlatınca +3 ATK / +%25 Zırh Delme"
+      "Tam güçle fırlatınca +3 Hasar / +%25 Zırh Delme"
      ]
     },
     {
@@ -5698,7 +5721,7 @@
     }
    ],
    "size": {
-    "min_width": 304
+    "min_width": 314
    }
   },
   "tooltip_boomerang": {
@@ -5720,7 +5743,7 @@
     },
     {
      "powerful_when_repaired": [
-      "* Onarılınca alışılmadık ölçüde güçlüdür"
+      "* Onarılınca olağandan güçlüdür"
      ]
     },
     {
@@ -5745,7 +5768,7 @@
     },
     {
      "fully_charged": [
-      "Tam güçle fırlatınca\n +3 ATK / +%25 Zırh Delme"
+      "Tam güçle fırlatınca\n +3 Hasar / +%25 Zırh Delme"
      ]
     },
     {
@@ -5753,7 +5776,7 @@
     }
    ],
    "size": {
-    "min_width": 304
+    "min_width": 314
    }
   },
   "tooltip_thrown_bouncy": {
@@ -5810,7 +5833,7 @@
     },
     {
      "fully_charged": [
-      "Tam güçle fırlatınca\n +3 ATK / +%25 Zırh Delme"
+      "Tam güçle fırlatınca\n +3 Hasar / +%25 Zırh Delme"
      ]
     },
     {
@@ -5818,7 +5841,7 @@
     }
    ],
    "size": {
-    "min_width": 304
+    "min_width": 314
    }
   },
   "tooltip_armor_shield": {
@@ -5922,8 +5945,8 @@
      "frypan_cooking": [
       "* Pişirmek için yakında kamp ateşi",
       " ya da yakılacak bolca meşale gerekir",
-      "* Pişirme menüsünü hemen açmak için kuşanmışken",
-      " [Savun] tuşunu basılı tutup [Kullan] tuşuna bas"
+      "* Pişirme menüsünü hemen açmak için",
+      " kuşan, [Savun] basılıyken [Kullan] tuşuna bas"
      ]
     },
     {
@@ -6223,7 +6246,7 @@
      "conditional_attribute": "EFF_FOCI_PEACE"
     },
     {
-     "text": "Kutsaması: [Saflık]\nEn yüksek etki: [Kademe %s]\nDurum etkilerini [Giderir], her [%d-%dsn] bir\n\n",
+     "text": "Kutsaması: [Saflık]\nEn yüksek etki: [Kademe %s]\nDurum etkisi [Giderir], her [%d-%dsn] bir\n\n",
      "icon_path": "items/images/symbol_purity.png",
      "conditional_attribute": "EFF_FOCI_PURITY"
     },
@@ -6233,7 +6256,7 @@
      "conditional_attribute": "EFF_FOCI_PROVIDENCE"
     },
     {
-     "text": "Kutsaması: [Adalet]\nEn yüksek etki: [Kademe %s]\n[%d-%d%%] [Kutsal Darbe] Hasarı\n\n",
+     "text": "Kutsaması: [Adalet]\nEn yüksek etki: [Kademe %s]\n[%d-%d%%] [Kutsal Vuruş] Hasarı\n\n",
      "icon_path": "items/images/symbol_justice.png",
      "conditional_attribute": "EFF_FOCI_JUSTICE"
     },
@@ -6243,7 +6266,7 @@
      "conditional_attribute": "EFF_FOCI_SANCTUARY"
     },
     {
-     "text": "Şarj Bedeli: %d MP",
+     "text": "Şarj Bedeli: %d Mana",
      "icon_path": "#*images/ui/Inventory/tooltips/HUD_Tooltip_Icon_ManaRegen_00.png",
      "conditional_attribute": "FOCI_MP_COST"
     },
@@ -6276,7 +6299,7 @@
       "Her 4 şarj turunda Etki Gücü +1",
       "%+.1fsn temel şarj turu süresi",
       "%+.1fsn etki süresi (her turda)",
-      "* CHR, en yüksek Etki Gücünü artırır",
+      "* Karizma, en yüksek Etki Gücünü artırır",
       "* Etki Gücünün bir sonraki artışı: %s"
      ]
     },
@@ -6288,8 +6311,8 @@
     },
     {
      "foci_mp_cost": [
-      "%+d MP (her turda)",
-      "* CHR sayesinde bedelsiz turlar: %s (her %s turda)",
+      "%+d Mana (her turda)",
+      "* Karizma sayesinde bedelsiz turlar: %s (her %s turda)",
       "* Bedelin bir sonraki iyileşmesi: %s",
       "",
       "%s Becerisinin Katkısı:",
@@ -6330,7 +6353,7 @@
      "conditional_attribute": "EFF_FOCI_SUPPRESS"
     },
     {
-     "text": "Şarj Bedeli: %d MP",
+     "text": "Şarj Bedeli: %d Mana",
      "icon_path": "#*images/ui/Inventory/tooltips/HUD_Tooltip_Icon_ManaRegen_00.png",
      "conditional_attribute": "FOCI_MP_COST"
     },
@@ -6341,7 +6364,7 @@
     }
    ],
    "description": [
-    "Kuşanmışken [Savun] tuşunu basılı tutunca\nşarj olur; ne kadar uzun tutarsan etki o kadar uzun sürer. Bırakınca\nalandaki düşmanlara etkisini uygular."
+    "Kuşanmışken [Savun] tuşunu basılı tutunca\nşarj olur; ne kadar uzun tutarsan etki o kadar uzun sürer. Bırakınca alandaki düşmanlara etkisini uygular."
    ],
    "details": [
     {
@@ -6371,8 +6394,8 @@
     },
     {
      "foci_mp_cost": [
-      "%+d MP (her turda)",
-      "* CHR sayesinde bedelsiz turlar: %s (her %s turda)",
+      "%+d Mana (her turda)",
+      "* Karizma sayesinde bedelsiz turlar: %s (her %s turda)",
       "* Bedelin bir sonraki iyileşmesi: %s",
       "",
       "%s Becerisinin Katkısı:",
@@ -6413,7 +6436,7 @@
      "conditional_attribute": "EFF_FOCI_MAGE_NEEDLES"
     },
     {
-     "text": "Şarj Bedeli: %d MP",
+     "text": "Şarj Bedeli: %d Mana",
      "icon_path": "#*images/ui/Inventory/tooltips/HUD_Tooltip_Icon_ManaRegen_00.png",
      "conditional_attribute": "FOCI_MP_COST"
     },
@@ -6424,7 +6447,7 @@
     }
    ],
    "description": [
-    "Kuşanmışken [Savun] tuşunu basılı tutunca\niçindeki büyüyü durmadan yapar. Hedefe üst\nüste isabet ettikçe etki süresi uzar."
+    "Kuşanmışken [Savun] tuşunu basılı tutunca\niçindeki büyüyü durmadan yapar. Hedefe\nüst üste isabet ettikçe etki süresi uzar."
    ],
    "details": [
     {
@@ -6467,8 +6490,8 @@
     },
     {
      "foci_mp_cost": [
-      "%+d MP (her turda)",
-      "* CHR sayesinde bedelsiz turlar: %s (her %s turda)",
+      "%+d Mana (her turda)",
+      "* Karizma sayesinde bedelsiz turlar: %s (her %s turda)",
       "* Bedelin bir sonraki iyileşmesi: %s",
       "",
       "%s Becerisinin Katkısı:",
@@ -6484,32 +6507,32 @@
   "tooltip_instrument": {
    "icons": [
     {
-     "text": "[Flüt] İlhamı kazandırır:\nEn yüksek etki: [Kademe %s]\n[%d-%d] +DEX / [%d-%d%%] +Kritik Vuruş Hızı\n\n",
+     "text": "[Flüt] İlhamı kazandırır:\nEn yüksek etki: [Kademe %s]\n[%d-%d] +ÇEV / [%d-%d%%] +Kritik Vuruş Hızı\n\n",
      "icon_path": "items/images/flute.png",
      "conditional_attribute": "EFF_INSTRUMENT_FLUTE"
     },
     {
-     "text": "[Lir] İlhamı kazandırır:\nEn yüksek etki: [Kademe %s]\n[%d-%d] +PER / [%d-%d%%] +Hasar Direnci\n\n",
+     "text": "[Lir] İlhamı kazandırır:\nEn yüksek etki: [Kademe %s]\n[%d-%d] +ALG / [%d-%d%%] +Hasar Direnci\n\n",
      "icon_path": "items/images/lyre.png",
      "conditional_attribute": "EFF_INSTRUMENT_LYRE"
     },
     {
-     "text": "[Davul] İlhamı kazandırır:\nEn yüksek etki: [Kademe %s]\n[%d-%d] +STR / [%d-%d%%] +Yakın Dövüşte Zırh Delme\n\n",
+     "text": "[Davul] İlhamı kazandırır:\nEn yüksek etki: [Kademe %s]\n[%d-%d] +GÜÇ / [%d-%d%%] +Zırh Delme (yakın)\n\n",
      "icon_path": "items/images/drum.png",
      "conditional_attribute": "EFF_INSTRUMENT_DRUM"
     },
     {
-     "text": "[Ut] İlhamı kazandırır:\nEn yüksek etki: [Kademe %s]\n[%d-%d%%] +PWR / [%d-%d%%] +Sıyrılma\n\n",
+     "text": "[Ut] İlhamı kazandırır:\nEn yüksek etki: [Kademe %s]\n[%d-%d%%] +Büyü Gücü / [%d-%d%%] +Sıyrılma\n\n",
      "icon_path": "items/images/lute.png",
      "conditional_attribute": "EFF_INSTRUMENT_LUTE"
     },
     {
-     "text": "[Boru] İlhamı kazandırır:\nEn yüksek etki: [Kademe %s]\n[%d-%d] +CON / [%d-%d] +Karşılık Hasarı\n\n",
+     "text": "[Boru] İlhamı kazandırır:\nEn yüksek etki: [Kademe %s]\n[%d-%d] +BÜN / [%d-%d] +Karşılık Hasarı\n\n",
      "icon_path": "items/images/horn.png",
      "conditional_attribute": "EFF_INSTRUMENT_HORN"
     },
     {
-     "text": "Çalma Bedeli: %d%% Azami MP",
+     "text": "Çalma Bedeli: %d%% Azami Mana",
      "icon_path": "#*images/ui/Inventory/tooltips/HUD_Tooltip_Icon_ManaRegen_00.png",
      "conditional_attribute": "EFF_INSTRUMENT_MP_COST"
     }
@@ -6526,9 +6549,9 @@
     {
      "instrument_casting": [
       "Çalgının Etkileri:",
-      "%+d MP (her çalma turunda)",
+      "%+d Mana (her çalma turunda)",
       "* İlk turda etki Kademe I'den başlar",
-      "* CHR, nitelik ve kademe katkısını artırır,",
+      "* Karizma, nitelik ve kademe katkısını artırır,",
       "en yüksek etkiye daha az turda ulaştırır",
       "* Niteliğin bir sonraki artışı: %s",
       "* Kademenin bir sonraki artışı: %s"
@@ -6539,7 +6562,7 @@
       "",
       "Çalma Turu Süresi:",
       "* Her turda etkinin süresi ve gücü artar",
-      "%+.1fsn çalma turu süresi (CHR)",
+      "%+.1fsn çalma turu süresi (KAR)",
       "",
       "Etki Süresi:",
       "%+.1fsn her turda (Bilgi becerisi)",
@@ -6758,6 +6781,12 @@
      },
      "cloak_guardian": {
       "min_width": 310
+     },
+     "cloak_invisibility": {
+      "min_width": 230
+     },
+     "artifact_cloak": {
+      "min_width": 268
      }
     }
    }
@@ -6895,7 +6924,7 @@
     },
     {
      "EFF_BLEED_ENERGIZE": [
-      "[Kanama] başlatınca +10 sn [Mana Yenilenmesi]"
+      "+10 sn [Mana Yenilenmesi]: [Kanama] başlatınca"
      ]
     },
     {
@@ -6931,7 +6960,7 @@
      "conditional_attribute": "PER"
     },
     {
-     "text": "%d%% değerli taşlara değer biçme hızı",
+     "text": "%d%% taşlara değer biçme hızı",
      "icon_path": "images/ui/SkillSheet/Icons/Appraisal01.png",
      "conditional_attribute": "EFF_MONOCLE_APPRAISE"
     }
@@ -7040,7 +7069,7 @@
     "max_header_width": 220,
     "item_overrides": {
      "mask_shaman": {
-      "min_width": 270,
+      "min_width": 274,
       "max_header_width": 270
      },
      "tool_glasses": {
@@ -7203,6 +7232,10 @@
      },
      "bone_boots": {
       "min_width": 260
+     },
+     "steel_boots_levitation": {
+      "min_width": 268,
+      "max_width": 268
      }
     }
    }
@@ -7372,16 +7405,20 @@
       "min_width": 260
      },
      "robe_wizard": {
-      "min_width": 360
+      "min_width": 362,
+      "max_width": 362
      },
      "robe_healer": {
-      "min_width": 360
+      "min_width": 362,
+      "max_width": 362
      },
      "robe_cultist": {
-      "min_width": 360
+      "min_width": 362,
+      "max_width": 362
      },
      "robe_monk": {
-      "min_width": 360
+      "min_width": 362,
+      "max_width": 362
      },
      "shawl": {
       "min_width": 260
@@ -7541,7 +7578,7 @@
      "icon_path": "#*images/ui/HUD/HUD_CharSheet_AC_00.png"
     },
     {
-     "text": "%+d Silahsız ATK",
+     "text": "%+d Silahsız Hasar",
      "icon_path": "#*images/ui/SkillSheet/Icons/Unarmed01.png"
     }
    ],
@@ -7654,7 +7691,7 @@
     }
    ],
    "size": {
-    "min_width": 296
+    "min_width": 336
    }
   },
   "tooltip_mace_flail": {
@@ -7664,15 +7701,15 @@
      "icon_path": "#*images/ui/SkillSheet/Icons/Maces01.png"
     },
     {
-     "text": "Sıradan savuruşlar:\n%+d%% ATK ([Topuz] becerisi)\nYakındakine [Geri İtme] uygular",
+     "text": "Sıradan savuruşlar:\n%+d%% Hasar ([Topuz] becerisi)\nYakındakine [Geri İtme] uygular",
      "icon_path": "#*images/ui/Inventory/tooltips/tooltip_icons/genericeffect.png",
      "conditional_attribute": "EFF_FLAIL"
     }
    ],
    "description": [
-    "Uzaktan yetişen yakın dövüş silahı. Durmadan",
+    "Menzili uzun yakın dövüş silahı. Durmadan",
     "savurmak için [Saldır] tuşunu basılı tut.",
-    "Birkaç savuruştan sonra kritik vuruş yapar."
+    "Birkaç savuruştan sonra kritik vurur."
    ],
    "details": [
     {
@@ -7732,7 +7769,7 @@
     }
    ],
    "size": {
-    "min_width": 320
+    "min_width": 338
    }
   },
   "tooltip_mace_shillelagh": {
@@ -7742,7 +7779,7 @@
      "icon_path": "#*images/ui/SkillSheet/Icons/Maces01.png"
     },
     {
-     "text": "Üstünde kötü etki olan düşmana vurunca:\nSilahın ATK değerinin [%d-%d%%] kadarı\nek Büyü Hasarı olur ([Mistisizm] becerisi)",
+     "text": "Üstünde kötü etki olan düşmana vurunca:\nSilahın hasarının [%d-%d%%] kadarı\nek Büyü Hasarı olur ([Mistisizm] becerisi)",
      "icon_path": "#*images/ui/Inventory/tooltips/tooltip_icons/genericeffect.png",
      "conditional_attribute": "EFF_SHILLELAGH"
     }
@@ -7773,9 +7810,9 @@
       "",
       "Vurunca eklenen büyü hasarı:",
       "* Hedefte tek kötü etki varsa ek temel hasar,",
-      "vuranın ATK değerinin %50'si kadardır,",
+      "vuranın hasarının %50'si kadardır,",
       "sonraki her kötü etki %25 daha ekler",
-      "* Bu ATK, kritik vuruş ve silah becerisinin",
+      "* Bu hasar, kritik vuruş ve silah becerisinin",
       "hasar değişkenliği katılmadan hesaplanır"
      ]
     },
@@ -7822,7 +7859,7 @@
     }
    ],
    "size": {
-    "min_width": 366
+    "min_width": 368
    }
   },
   "tooltip_mace_artifact": {
@@ -7832,7 +7869,7 @@
      "icon_path": "#*images/ui/SkillSheet/Icons/Maces01_Gold.png"
     },
     {
-     "text": "Kuşanmışken:\n+Temel [Mana Yenilenmesini] güçlendirir\n+Çok konuşur",
+     "text": "Kuşanmışken:\n+Temel [Mana Yenilenmesini] artırır\n+Çok konuşur",
      "icon_path": "#*images/ui/Inventory/tooltips/tooltip_icons/legendary.png",
      "conditional_attribute": "EFF_ARTIFACT_MACE"
     }
@@ -7889,7 +7926,7 @@
     }
    ],
    "size": {
-    "min_width": 310
+    "min_width": 336
    }
   },
   "tooltip_sword": {
@@ -7960,7 +7997,7 @@
     }
    ],
    "size": {
-    "min_width": 304
+    "min_width": 336
    }
   },
   "tooltip_sword_rapier": {
@@ -7970,7 +8007,7 @@
      "icon_path": "#*images/ui/SkillSheet/Icons/Swords01.png"
     },
     {
-     "text": "-50%% DEX'ten gelen ATK (sıradan saldırıda)\n+25%% [Kritik] Hasar\n%+d [Karşı Vuruş] Kılıç Hasarı",
+     "text": "-50%% Çeviklik hasarı (sıradan saldırı)\n+25%% [Kritik] Hasar\n%+d [Karşı Vuruş] Kılıç Hasarı",
      "icon_path": "#*images/ui/Inventory/tooltips/tooltip_icons/genericeffect.png"
     }
    ],
@@ -7999,8 +8036,8 @@
      "weapon_parry_ac": [
       "",
       "Karşı Vuruş:",
-      "* [Karşı Vuruş] sırasında elindeki kalkanın AC'si sayılmaz",
-      "%+d AC [Karşı Vuruş] sırasında (silahın ATK'sı ve Kılıç becerisi)"
+      "* [Karşı Vuruş] sırasında elindeki kalkanın zırhı sayılmaz",
+      "%+d Zırh [Karşı Vuruş] sırasında (silahın hasarı ve Kılıç becerisi)"
      ]
     },
     {
@@ -8074,9 +8111,9 @@
      "weapon_parry_ac": [
       "",
       "Savuşturma:",
-      "* [Savuşturma] sırasında elindeki kalkanın AC'si sayılmaz",
-      "%+d AC [Savuşturma] sırasında",
-      "(silahın ATK'sı ve Kılıç becerisi)"
+      "* [Savuşturma] sırasında elindeki kalkanın zırhı sayılmaz",
+      "%+d Zırh [Savuşturma] sırasında",
+      "(silahın hasarı ve Kılıç becerisi)"
      ]
     },
     {
@@ -8132,7 +8169,7 @@
      "icon_path": "#*images/ui/SkillSheet/Icons/Swords01_Gold.png"
     },
     {
-     "text": "Vurunca bir ihtimal: (%.f%%)\n+[Yanma] uygular\n+%.f%% [Kutsal Darbe] hasarı",
+     "text": "Vurunca bir ihtimal: (%.f%%)\n+[Yanma] uygular\n+%.f%% [Kutsal Vuruş] hasarı",
      "icon_path": "#*images/ui/Inventory/tooltips/tooltip_icons/legendary.png",
      "conditional_attribute": "EFF_ARTIFACT_SWORD"
     }
@@ -8155,7 +8192,7 @@
     },
     {
      "artifact_sword": [
-      "* [Kutsal Darbe], yaşayan ölülere ve iblislere ek hasar verir",
+      "* [Kutsal Vuruş], yaşayan ölülere ve iblislere ek hasar verir",
       "* Kırılmaz"
      ]
     },
@@ -8190,7 +8227,7 @@
     }
    ],
    "size": {
-    "min_width": 320
+    "min_width": 336
    }
   },
   "tooltip_axe": {
@@ -8261,7 +8298,7 @@
     }
    ],
    "size": {
-    "min_width": 296
+    "min_width": 336
    }
   },
   "tooltip_axe_artifact": {
@@ -8328,7 +8365,7 @@
     }
    ],
    "size": {
-    "min_width": 296
+    "min_width": 336
    }
   },
   "tooltip_whip": {
@@ -8357,7 +8394,7 @@
      "whip_attributes": [
       "+%50 saldırı menzili",
       "Yandan vuruşta [Kanama] ihtimali +%20",
-      "Silah düşürten vuruşta [Kanama] ihtimali +%100",
+      "Silah düşürtünce [Kanama] ihtimali +%100",
       "* Kırılmaz"
      ]
     },
@@ -8365,8 +8402,8 @@
      "whip_disarm": [
       "",
       "Silah düşürtme ihtimali:",
-      "+%33 [Sarhoş] ya da [Şaşkın] düşmanlarda",
-      "+%100 [Hareketsiz] ya da [Bocalayan] düşmanlarda"
+      "+%33 [Sarhoş]/[Kafası Karışık] düşmanlarda",
+      "+%100 [Hareketsiz]/[Bocalayan] düşmanlarda"
      ]
     },
     {
@@ -8400,7 +8437,7 @@
     },
     {
      "whip_base_effects": [
-      "%+d%% Zırh Delme ihtimali (PER)"
+      "%+d%% Zırh Delme ihtimali (ALG)"
      ]
     },
     {
@@ -8411,7 +8448,7 @@
     }
    ],
    "size": {
-    "min_width": 360
+    "min_width": 368
    }
   },
   "tooltip_polearm": {
@@ -8482,7 +8519,7 @@
     }
    ],
    "size": {
-    "min_width": 316
+    "min_width": 336
    }
   },
   "tooltip_polearm_artifact": {
@@ -8515,7 +8552,7 @@
     },
     {
      "artifact_spear": [
-      "* [Zırh Delme] hedefin AC'sinin %50'sini yok sayar",
+      "* [Zırh Delme] zırhın %50'sini yok sayar",
       "* Kırılmaz"
      ]
     },
@@ -8550,7 +8587,7 @@
     }
    ],
    "size": {
-    "min_width": 330
+    "min_width": 336
    }
   },
   "tooltip_food_small": {
@@ -8574,33 +8611,33 @@
     }
    ],
    "size": {
-    "min_width": 300
+    "min_width": 312
    }
   },
   "tooltip_food_ration": {
    "icons": [
     {
-     "text": "[+4 STR] [+4 DEX] verir\nSüre: [60 sn]",
+     "text": "[+4 GÜÇ] [+4 ÇEV] verir\nSüre: [60 sn]",
      "icon_path": "*images/ui/HUD/statusfx/Ration_spicy.png",
      "conditional_attribute": "EFF_RATION_SPICY"
     },
     {
-     "text": "[+4 INT] [+25%% PWR] verir\nSüre: [60 sn]",
+     "text": "[+4 ZEK] [+25%% Büyü Gücü] verir\nSüre: [60 sn]",
      "icon_path": "*images/ui/HUD/statusfx/Ration_sour.png",
      "conditional_attribute": "EFF_RATION_SOUR"
     },
     {
-     "text": "[+4 CON] [+4 PER] verir\nSüre: [60 sn]",
+     "text": "[+4 BÜN] [+4 ALG] verir\nSüre: [60 sn]",
      "icon_path": "*images/ui/HUD/statusfx/Ration_bitter.png",
      "conditional_attribute": "EFF_RATION_BITTER"
     },
     {
-     "text": "[+4 STR] [+4 CON] verir\nSüre: [60 sn]",
+     "text": "[+4 GÜÇ] [+4 BÜN] verir\nSüre: [60 sn]",
      "icon_path": "*images/ui/HUD/statusfx/Ration_hearty.png",
      "conditional_attribute": "EFF_RATION_HEARTY"
     },
     {
-     "text": "[+4 CHR] [+20%% RES] verir\nSüre: [60 sn]",
+     "text": "[+4 KAR] [+20%% Büyü Direnci] verir\nSüre: [60 sn]",
      "icon_path": "*images/ui/HUD/statusfx/Ration_herbal.png",
      "conditional_attribute": "EFF_RATION_HERBAL"
     },
@@ -8636,7 +8673,12 @@
     }
    ],
    "size": {
-    "min_width": 300
+    "min_width": 312,
+    "item_overrides": {
+     "food_ration_herbal": {
+      "min_width": 312
+     }
+    }
    }
   },
   "tooltip_food_large": {
@@ -8660,7 +8702,7 @@
     }
    ],
    "size": {
-    "min_width": 300
+    "min_width": 312
    }
   },
   "tooltip_food_med": {
@@ -8684,7 +8726,7 @@
     }
    ],
    "size": {
-    "min_width": 310
+    "min_width": 312
    }
   },
   "tooltip_food_creampie": {
@@ -8714,7 +8756,7 @@
     }
    ],
    "size": {
-    "min_width": 280
+    "min_width": 312
    }
   },
   "tooltip_food_tin": {
@@ -8762,8 +8804,8 @@
     }
    ],
    "size": {
-    "min_width": 300,
-    "max_width": 300,
+    "min_width": 312,
+    "max_width": 312,
     "max_header_width": 260
    }
   },
@@ -8942,7 +8984,7 @@
   "tooltip_potion_confusion": {
    "icons": [
     {
-     "text": "[Şaşkınlık] uygular\nSüre: [%dsn]",
+     "text": "[Kafa Karışıklığı] yapar\nSüre: [%dsn]",
      "icon_path": "items/images/spells/confuse.png"
     }
    ],
@@ -8992,7 +9034,7 @@
     },
     {
      "potion_extrahealing_bonus": [
-      "* %+d Can (CON)"
+      "* %+d Can (BÜN)"
      ]
     },
     {
@@ -9031,7 +9073,7 @@
     },
     {
      "potion_healing_bonus": [
-      "* %+d Can (CON)"
+      "* %+d Can (BÜN)"
      ]
     },
     {
@@ -9143,7 +9185,7 @@
     },
     {
      "potion_restoremagic_bonus": [
-      "* %+d Mana (INT)"
+      "* %+d Mana (ZEK)"
      ]
     },
     {
@@ -9445,7 +9487,7 @@
     }
    ],
    "size": {
-    "min_width": 284
+    "min_width": 314
    }
   },
   "tooltip_potion_thunderstorm": {
@@ -9591,7 +9633,7 @@
     }
    ],
    "size": {
-    "min_width": 320,
+    "min_width": 334,
     "max_header_width": 320
    }
   },
@@ -9740,7 +9782,7 @@
      "conditional_attribute": "EFF_SKILL_4"
     },
     {
-     "text": "[Seviye Atlama: +INT] kazandırır",
+     "text": "[Seviye Atlama: +ZEK] kazandırır",
      "icon_path": "#*images/ui/HUD/HUD_CharSheet_INT_00.png",
      "conditional_attribute": "EFF_GROWTH_INT"
     },
@@ -9810,7 +9852,7 @@
      "conditional_attribute": "EFF_STRAFE"
     },
     {
-     "text": "%+d%% [Altın Ağırlığında Azalma]",
+     "text": "%+d%% [Altın Yükünde Azalma]",
      "icon_path": "#*images/ui/Inventory/tooltips/tooltip_icons/feather.png",
      "conditional_attribute": "EFF_MASK_GOLDEN"
     },
@@ -9820,7 +9862,7 @@
      "conditional_attribute": "EFF_SKILL_2"
     },
     {
-     "text": "Fırlatılan iksirlere, simya\npatlamalarına ve püskürtmelere karşı\n[Sıçrama Bağışıklığı] kazandırır\n\n",
+     "text": "Fırlatılan iksirlere, simya\npatlamalarına, püskürtmelere karşı\n[Sıçrama Bağışıklığı] kazandırır\n\n",
      "icon_path": "images/ui/HUD/statusfx/splash_protection.png",
      "conditional_attribute": "EFF_HAZARD_GOGGLES"
     },
@@ -9840,7 +9882,7 @@
      "conditional_attribute": "EFF_SKILL_8"
     },
     {
-     "text": "%+d [Ödüllü] canavar işaretler\n(zindan katına girince)\n",
+     "text": "%+d canavarı [Ödüllü] yapar\n(zindan katına girince)\n",
      "icon_path": "images/ui/HUD/statusfx/targeting.png",
      "conditional_attribute": "EFF_BOUNTY"
     },
@@ -9935,7 +9977,7 @@
      "conditional_attribute": "EFF_HOOD_WHISPERS"
     },
     {
-     "text": "Yakından saldıranı [Yatıştırma]\nve saldırıdan sıyrılma ihtimali verir\n",
+     "text": "Yakından saldıranı [Yatıştırma]\nve sıyrılma ihtimali verir\n",
      "icon_path": "items/images/spells/charm.png",
      "conditional_attribute": "EFF_SILKEN_BOW"
     },
@@ -9992,20 +10034,20 @@
     },
     {
      "EFF_THORNS": [
-      "* [Karşılık], sana hasar veren",
+      "* [Karşılık], sana vuran",
       "yakın dövüşçüye hasar verir"
      ]
     },
     {
      "EFF_INSPIRATION": [
-      "* [İlham], düşük seviyeli müttefiklere",
-      "daha çok XP kazandırır"
+      "* [İlham], alt seviye müttefiklere",
+      "daha çok deneyim kazandırır"
      ]
     },
     {
      "EFF_CELEBRATION": [
-      "* [Kutlama], seviye atlayınca azami cana",
-      "göre dolan canı artırır"
+      "* [Kutlama], seviye atlayınca",
+      "azami cana göre dolan canı artırır"
      ]
     },
     {
@@ -10022,13 +10064,13 @@
     },
     {
      "EFF_HOOD_WHISPERS": [
-      "* Menzilli [Arkadan Vurma] ATK'sı",
+      "* Menzilli [Arkadan Vurma] hasarı",
       "%s becerisiyle artar"
      ]
     },
     {
      "EFF_MARIGOLD1": [
-      "* Mide bozan yiyeceklerde etkisi yoktur"
+      "* Mide bozan yiyecekte etkisizdir"
      ]
     },
     {
@@ -10083,10 +10125,10 @@
       "min_width": 260
      },
      "hat_circlet_wisdom": {
-      "min_width": 260
+      "min_width": 292
      },
      "mask_tech_goggles": {
-      "min_width": 280
+      "min_width": 290
      },
      "mask_eyepatch": {
       "min_width": 260
@@ -10101,7 +10143,7 @@
       "min_width": 280
      },
      "mask_hazard_goggles": {
-      "min_width": 320
+      "min_width": 328
      },
      "hat_plumed_cap": {
       "min_width": 280
@@ -10110,7 +10152,7 @@
       "min_width": 280
      },
      "hat_chef": {
-      "min_width": 280
+      "min_width": 284
      },
      "hat_turban": {
       "min_width": 280
@@ -10122,10 +10164,10 @@
       "min_width": 300
      },
      "hat_silken_bow": {
-      "min_width": 260
+      "min_width": 286
      },
      "hat_hood_whispers": {
-      "min_width": 280
+      "min_width": 326
      },
      "hat_hood_assassin": {
       "min_width": 280
@@ -10149,16 +10191,31 @@
       "min_width": 320
      },
      "mask_steel_visor": {
-      "min_width": 280
+      "min_width": 282
      },
      "mask_crystal_visor": {
-      "min_width": 280
+      "min_width": 282
      },
      "mask_artifact_visor": {
-      "min_width": 280
+      "min_width": 282
      },
      "mask_marigold": {
       "min_width": 280
+     },
+     "mask_masquerade": {
+      "min_width": 240
+     },
+     "mask_mouth_rose": {
+      "min_width": 240
+     },
+     "mask_spooky": {
+      "min_width": 264
+     },
+     "hat_bountyhunter": {
+      "min_width": 288
+     },
+     "hat_hood_apprentice": {
+      "min_width": 226
      }
     }
    }

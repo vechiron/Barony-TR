@@ -230,7 +230,7 @@
             "name_unidentified": "İksir"
         },
         "potion_confusion": {
-            "name_identified": "Şaşkınlık İksiri",
+            "name_identified": "Kafa Karıştırma İksiri",
             "name_unidentified": "İksir"
         },
         "potion_extrahealing": {
@@ -458,7 +458,7 @@
             "name_unidentified": "Büyü Kitabı"
         },
         "spellbook_confuse": {
-            "name_identified": "Şaşkına Çevirme Kitabı",
+            "name_identified": "Kafa Karıştırma Kitabı",
             "name_unidentified": "Büyü Kitabı"
         },
         "spellbook_slow": {
@@ -622,8 +622,8 @@
             "name_unidentified": "Ekmek"
         },
         "food_creampie": {
-            "name_identified": "Kremalı Turta",
-            "name_unidentified": "Kremalı Turta"
+            "name_identified": "Kremalı Pasta",
+            "name_unidentified": "Kremalı Pasta"
         },
         "food_cheese": {
             "name_identified": "Peynir",
@@ -786,7 +786,7 @@
             "name_unidentified": "Siyah Pelerin"
         },
         "magicstaff_stoneblood": {
-            "name_identified": "Taş Kan Asası",
+            "name_identified": "Kan Taşlaşması Asası",
             "name_unidentified": "Büyülü Asa"
         },
         "magicstaff_bleed": {
@@ -810,7 +810,7 @@
             "name_unidentified": "Büyü Kitabı"
         },
         "spellbook_stoneblood": {
-            "name_identified": "Taş Kan Kitabı",
+            "name_identified": "Kan Taşlaşması Kitabı",
             "name_unidentified": "Büyü Kitabı"
         },
         "spellbook_bleed": {
@@ -2130,7 +2130,7 @@
             "name": "Uyku"
         },
         "spell_confuse": {
-            "name": "Şaşkına Çevirme"
+            "name": "Kafa Karıştırma"
         },
         "spell_slow": {
             "name": "Yavaşlatma"
@@ -2166,7 +2166,7 @@
             "name": "İskelet Çağırma"
         },
         "spell_stoneblood": {
-            "name": "Taş Kan"
+            "name": "Kan Taşlaşması"
         },
         "spell_bleed": {
             "name": "Kan Akıtma"

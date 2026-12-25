@@ -715,7 +715,7 @@
 		"tutorial5l": {
 			"sign": [
 				"Bazı büyüleri ezberlemek",
-				"daha yüksek INT ya da büyü",
+				"daha yüksek Zekâ ya da büyü",
 				"becerisi ister.",
 				"",
 				"$ $",
@@ -936,7 +936,7 @@
 				"Hazırladığın büyüyü",
 				"$ ile yap.",
 				"",
-				"Her büyü MP harcar,",
+				"Her büyü mana harcar,",
 				"miktarı büyüye bağlıdır."
 			],
 			"attributes": {
@@ -1289,12 +1289,12 @@
 		},
 		"tutorial5t": {
 			"sign": [
-				"Büyücü şapkası INT",
+				"Büyücü şapkası Zekâ",
 				"değerini artırabilir, bu da",
 				"büyü yeteneğini geliştirir.",
 				"$",
 				"Kutsanmış büyücü şapkası",
-				"INT değerini daha da artırır."
+				"Zekânı daha da artırır."
 			],
 			"attributes": {
 				"font": "fonts/pixelmix.ttf#16#2",
@@ -1317,9 +1317,9 @@
 						0
 					],
 					[
+						1,
 						2,
-						3,
-						4
+						3
 					]
 				]
 			},
@@ -1417,7 +1417,7 @@
 			"sign": [
 				"Sürdürülen büyüler",
 				"yapıldıktan sonra açık",
-				"kalır, MP harcamayı sürdürür.",
+				"kalır ve mana harcar.",
 				"",
 				"$",
 				"",
@@ -1458,8 +1458,8 @@
 						2
 					],
 					[
-						1,
-						2
+						2,
+						3
 					],
 					[],
 					[],
@@ -1540,10 +1540,10 @@
 		"tutorial5y": {
 			"sign": [
 				"$$",
-				"MP zamanla, yavaş yavaş",
-				"yenilenir (RGN).",
+				"Mana zamanla, yavaş yavaş",
+				"yenilenir.",
 				"Mana Yenileme İksiri",
-				"bulursan MP anında dolar."
+				"bulursan manan anında dolar."
 			],
 			"attributes": {
 				"font": "fonts/pixelmix.ttf#16#2",
@@ -1558,8 +1558,7 @@
 						0
 					],
 					[
-						0,
-						1
+						0
 					],
 					[
 						0,

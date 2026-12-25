@@ -115,10 +115,10 @@
     "KAZAN DURUMU: ÇOK DÜŞÜK"
    ],
    "desc": [
-    "Normalin iki katı hızla HT üretir; HT kapasitenin %50'sinden azsa dört katına çıkar\nHT kapasitenin %25'inden azsa Çeviklik düşer",
-    "Düzenli olarak HT üretir\nHT kapasitenin %25'inden azsa Çeviklik düşer",
-    "Kazan boş olduğu için HT hızla azalıyor, 0 HT'de arıza çıkabilir\nHT kapasitenin %25'inden azsa Çeviklik düşer\n- Güç\n- Algı",
-    "Kazan boş olduğu için HT hızla azalıyor, 0 HT'de arıza çıkabilir\nHT kapasitenin %25'inden azsa Çeviklik düşer"
+    "Normalin iki katı hızla ısı üretir; ısı kapasitenin %50'sinden azsa dört katına çıkar\nIsı kapasitenin %25'inden azsa Çeviklik düşer",
+    "Düzenli olarak ısı üretir\nIsı kapasitenin %25'inden azsa Çeviklik düşer",
+    "Kazan boş olduğu için ısı hızla azalıyor, 0 ısıda arıza çıkabilir\nIsı kapasitenin %25'inden azsa Çeviklik düşer\n- Güç\n- Algı",
+    "Kazan boş olduğu için ısı hızla azalıyor, 0 ısıda arıza çıkabilir\nIsı kapasitenin %25'inden azsa Çeviklik düşer"
    ],
    "img_path": [
     "*images/system/Hunger_boiler.png",
@@ -319,7 +319,7 @@
    "id": -24,
    "internal_name": "EFF_INSPIRATION",
    "name": "İLHAM",
-   "desc": "Seviyesi seninkinden düşük müttefik oyuncular ve yoldaşlar daha çok XP kazanır",
+   "desc": "Seviyesi seninkinden düşük müttefik oyuncular ve yoldaşlar daha çok deneyim kazanır",
    "img_path": "*images/ui/HUD/statusfx/inspiration.png",
    "img_from_spell_id": -1,
    "tooltip_width": 250
@@ -436,7 +436,7 @@
   "EFF_CONFUSED": {
    "id": 3,
    "internal_name": "EFF_CONFUSED",
-   "name": "ŞAŞKINLIK",
+   "name": "KAFA KARIŞIKLIĞI",
    "desc": "Hareketlerin tersine döner",
    "img_path": "",
    "img_from_spell_id": 11
@@ -665,10 +665,10 @@
     "CİN FORMU"
    ],
    "desc": [
-    "+ DEX/INT/PER\nDaha hızlı yüzersin\nSeviye atlayınca DEX/INT kazanma ihtimalin artar\n(Yalnızca Şaman) [Yiyecek Sezme] ve [Hız] büyülerini yapabilirsin",
-    "+ PER/STR/CON\nSeviye atlayınca PER/CON kazanma ihtimalin artar\n(Yalnızca Şaman) [Ağ Püskürtme] ve [Zehir] büyülerini yapabilirsin",
-    "+ STR/CON\n- DEX\nSeviye atlayınca STR/CON kazanma ihtimalin artar\n(Yalnızca Şaman) [Güçlü Vuruş], [Korku] ve [Trol Kanı] büyülerini yapabilirsin",
-    "Havada süzülürsün\n+ INT/PER\nSeviye atlayınca CHR/INT kazanma ihtimalin artar\n(Yalnızca Şaman) [Yıldırım], [Şaşkına Çevirme] ve [Element Odağı] büyülerini yapabilirsin"
+    "+ ÇEV/ZEK/ALG\nDaha hızlı yüzersin\nSeviye atlayınca ÇEV/ZEK kazanma ihtimalin artar\n(Yalnızca Şaman) [Yiyecek Sezme] ve [Hız] büyülerini yapabilirsin",
+    "+ ALG/GÜÇ/BÜN\nSeviye atlayınca ALG/BÜN kazanma ihtimalin artar\n(Yalnızca Şaman) [Ağ Püskürtme] ve [Zehir] büyülerini yapabilirsin",
+    "+ GÜÇ/BÜN\n- ÇEV\nSeviye atlayınca GÜÇ/BÜN kazanma ihtimalin artar\n(Yalnızca Şaman) [Güçlü Vuruş], [Korku] ve [Trol Kanı] büyülerini yapabilirsin",
+    "Havada süzülürsün\n+ ZEK/ALG\nSeviye atlayınca KAR/ZEK kazanma ihtimalin artar\n(Yalnızca Şaman) [Yıldırım], [Kafa Karıştırma] ve [Element Odağı] büyülerini yapabilirsin"
    ],
    "img_path": "",
    "img_from_spell_id": [
@@ -833,7 +833,7 @@
     "FLÜT (KADEME IV)"
    ],
    "desc": [
-    "%+d DEX",
+    "%+d ÇEV",
     "%+d%% Kritik Hazırlanma Hızı"
    ],
    "img_path": "*images/ui/HUD/statusfx/ensemble_flute.png",
@@ -850,7 +850,7 @@
     "LİR (KADEME IV)"
    ],
    "desc": [
-    "%+d PER",
+    "%+d ALG",
     "%+d%% Hasar Direnci"
    ],
    "img_path": "*images/ui/HUD/statusfx/ensemble_lyre.png",
@@ -867,7 +867,7 @@
     "DAVUL (KADEME IV)"
    ],
    "desc": [
-    "%+d STR",
+    "%+d GÜÇ",
     "%+d%% ihtimalle yakın dövüş saldırıların zırh deler"
    ],
    "img_path": "*images/ui/HUD/statusfx/ensemble_drum.png",
@@ -884,7 +884,7 @@
     "UT (KADEME IV)"
    ],
    "desc": [
-    "%+d%% PWR",
+    "%+d%% Büyü Gücü",
     "%+d%% Sıyrılma"
    ],
    "img_path": "*images/ui/HUD/statusfx/ensemble_lute.png",
@@ -901,7 +901,7 @@
     "BORU (KADEME IV)"
    ],
    "desc": [
-    "%+d CON",
+    "%+d BÜN",
     "%+d Karşılık Hasarı (yakından saldırana)"
    ],
    "img_path": "*images/ui/HUD/statusfx/ensemble_horn.png",
@@ -912,7 +912,7 @@
    "id": 52,
    "internal_name": "EFF_LIFT",
    "name": "HAVAYA KALDIRMA",
-   "desc": "Hareket edemezsin\nEtki bitince CON değerine bağlı hasar alırsın",
+   "desc": "Hareket edemezsin\nEtki bitince Bünye değerine bağlı hasar alırsın",
    "img_path": "",
    "img_from_spell_id": 185
   },
@@ -920,7 +920,7 @@
    "id": 53,
    "internal_name": "EFF_GUARD_SPIRIT",
    "name": "RUH KORUMASI",
-   "desc": "+RES\nSürdükçe şarj biriktirir\nSaldırılar şarjı tüketir",
+   "desc": "+Büyü Direnci\nSürdükçe şarj biriktirir\nSaldırılar şarjı tüketir",
    "img_path": "",
    "img_from_spell_id": 71,
    "use_entry_for_sustained_spell": 71
@@ -929,7 +929,7 @@
    "id": 54,
    "internal_name": "EFF_GUARD_BODY",
    "name": "BEDEN KORUMASI",
-   "desc": "+AC\nSürdükçe şarj biriktirir\nSaldırılar şarjı tüketir",
+   "desc": "+Zırh\nSürdükçe şarj biriktirir\nSaldırılar şarjı tüketir",
    "img_path": "",
    "img_from_spell_id": 70,
    "use_entry_for_sustained_spell": 70
@@ -938,7 +938,7 @@
    "id": 55,
    "internal_name": "EFF_DIVINE_GUARD",
    "name": "İLAHİ KORUMA",
-   "desc": "+AC\n+RES\nSürdükçe şarj biriktirir\nSaldırılar şarjı tüketir",
+   "desc": "+Zırh\n+Büyü Direnci\nSürdükçe şarj biriktirir\nSaldırılar şarjı tüketir",
    "img_path": "",
    "img_from_spell_id": 72,
    "use_entry_for_sustained_spell": 72
@@ -947,7 +947,7 @@
    "id": 56,
    "internal_name": "EFF_NIMBLENESS",
    "name": "ATİKLİK",
-   "desc": "+DEX",
+   "desc": "+ÇEV",
    "img_path": "",
    "img_from_spell_id": 73
   },
@@ -955,7 +955,7 @@
    "id": 57,
    "internal_name": "EFF_GREATER_MIGHT",
    "name": "ULU GÜÇ",
-   "desc": "+STR\n+İtme",
+   "desc": "+GÜÇ\n+İtme",
    "img_path": "",
    "img_from_spell_id": 74
   },
@@ -963,7 +963,7 @@
    "id": 58,
    "internal_name": "EFF_COUNSEL",
    "name": "ÖĞÜT",
-   "desc": "+INT",
+   "desc": "+ZEK",
    "img_path": "",
    "img_from_spell_id": 75
   },
@@ -971,7 +971,7 @@
    "id": 59,
    "internal_name": "EFF_STURDINESS",
    "name": "DAYANIKLILIK",
-   "desc": "+CON",
+   "desc": "+BÜN",
    "img_path": "",
    "img_from_spell_id": 76
   },
@@ -1037,7 +1037,7 @@
    "id": 67,
    "internal_name": "EFF_DIVINE_ZEAL",
    "name": "İLAHİ GAYRET",
-   "desc": "Fiziksel saldırıların, kutsal darbeden etkilenen düşmanlara ek Kutsal Darbe hasarı verir",
+   "desc": "Fiziksel saldırıların, kutsal vuruştan etkilenen düşmanlara ek Kutsal Vuruş hasarı verir",
    "img_path": "",
    "img_from_spell_id": 94,
    "use_entry_for_sustained_spell": 94
@@ -1046,7 +1046,7 @@
    "id": 68,
    "internal_name": "EFF_MAXIMISE",
    "name": "BÜYÜTME",
-   "desc": "+STR\n+CON\n-DEX\nÖldürülünce daha çok XP verir",
+   "desc": "+GÜÇ\n+BÜN\n-ÇEV\nÖldürülünce daha çok deneyim verir",
    "img_path": "",
    "img_from_spell_id": 96
   },
@@ -1054,7 +1054,7 @@
    "id": 69,
    "internal_name": "EFF_MINIMISE",
    "name": "KÜÇÜLTME",
-   "desc": "+DEX\n-STR\n-CON\nÖldürülünce daha az XP verir",
+   "desc": "+ÇEV\n-GÜÇ\n-BÜN\nÖldürülünce daha az deneyim verir",
    "img_path": "",
    "img_from_spell_id": 97
   },
@@ -1062,7 +1062,7 @@
    "id": 70,
    "internal_name": "EFF_WEAKNESS",
    "name": "ZAYIFLIK",
-   "desc": "Yakın dövüş ATK değerin düşer",
+   "desc": "Yakın dövüş hasarın düşer",
    "img_path": "",
    "img_from_spell_id": 43
   },
@@ -1070,7 +1070,7 @@
    "id": 71,
    "internal_name": "EFF_INCOHERENCE",
    "name": "AFALLAMA",
-   "desc": "PWR değerin düşer",
+   "desc": "Büyü Gücün düşer",
    "img_path": "",
    "img_from_spell_id": 99
   },
@@ -1078,7 +1078,7 @@
    "id": 72,
    "internal_name": "EFF_OVERCHARGE",
    "name": "AŞIRI YÜKLEME",
-   "desc": "Şunlara +PWR verir:\n-Büyülü asalar\n-Yan El büyü kitapları\n-Büyü odakları",
+   "desc": "Şunlara +Büyü Gücü verir:\n-Büyülü asalar\n-Yan El büyü kitapları\n-Büyü odakları",
    "img_path": "",
    "img_from_spell_id": 100,
    "use_entry_for_sustained_spell": 100
@@ -1160,7 +1160,7 @@
    "id": 82,
    "internal_name": "EFF_COURAGE",
    "name": "CESARET",
-   "desc": "+STR\n+CON",
+   "desc": "+GÜÇ\n+BÜN",
    "img_path": "",
    "img_from_spell_id": 124
   },
@@ -1168,7 +1168,7 @@
    "id": 83,
    "internal_name": "EFF_COWARDICE",
    "name": "KORKAKLIK",
-   "desc": "-CON\n-STR",
+   "desc": "-BÜN\n-GÜÇ",
    "img_path": "",
    "img_from_spell_id": 123
   },
@@ -1221,7 +1221,7 @@
    "id": 89,
    "internal_name": "EFF_FORCE_SHIELD",
    "name": "KİNETİK KALKAN",
-   "desc": "Yan El eşyalarına AC ekler",
+   "desc": "Yan El eşyalarına zırh ekler",
    "img_path": "",
    "img_from_spell_id": 149,
    "use_entry_for_sustained_spell": 149
@@ -1230,7 +1230,7 @@
    "id": 90,
    "internal_name": "EFF_LIGHTEN_LOAD",
    "name": "YÜK HAFİFLETME",
-   "desc": "Envanter ağırlığı (WGT) seni daha az yavaşlatır (SPD)",
+   "desc": "Taşıdığın yük seni daha az yavaşlatır",
    "img_path": "",
    "img_from_spell_id": 152,
    "use_entry_for_sustained_spell": 152
@@ -1257,7 +1257,7 @@
    "id": 93,
    "internal_name": "EFF_DEMESNE_DOOR",
    "name": "KONAK KAPISI",
-   "desc": "+AC\n+ATK\n+PWR",
+   "desc": "+Zırh\n+Hasar\n+Büyü Gücü",
    "img_path": "",
    "img_from_spell_id": 159,
    "use_entry_for_sustained_spell": 159
@@ -1302,7 +1302,7 @@
    "id": 98,
    "internal_name": "EFF_MAGIC_WELL",
    "name": "BÜYÜ KUYUSU",
-   "desc": "Etki sürerken harcadığın her mana PWR değerini artırır",
+   "desc": "Etki sürerken harcadığın her mana Büyü Gücünü artırır",
    "img_path": "",
    "img_from_spell_id": 177,
    "use_entry_for_sustained_spell": 177
@@ -1319,7 +1319,7 @@
    "id": 100,
    "internal_name": "EFF_ABSORB_MAGIC",
    "name": "BÜYÜ EMME",
-   "desc": "Üzerine gelen büyü mermilerini yok eder\nYok edilen her büyü, yapacağın bir sonraki büyünün PWR değerini artırır",
+   "desc": "Üzerine gelen büyü mermilerini yok eder\nYok edilen her büyü, yapacağın bir sonraki büyünün Büyü Gücünü artırır",
    "img_path": "",
    "img_from_spell_id": 155,
    "use_entry_for_sustained_spell": 155
@@ -1411,10 +1411,10 @@
     "Büyüme, seviye atlayınca ve belli bir ihtimalle su içince ilerler",
     "Sporların etkisi daha hızlı işler",
     "Büyü hasarı ve menzilli saldırı alınca da spor saçarsın",
-    "%+d AC / Zehir Hasarı",
+    "%+d Zırh / Zehir Hasarı",
     "%+d%% Fiziksel Direnç",
-    "%+d%% PWR",
-    "%+d%% MP RGN",
+    "%+d%% Büyü Gücü",
+    "%+d%% Mana Yenilenmesi",
     "%+d%% Hareket Hızı",
     "%+d%% Uyguladığın Zehrin Hızı",
     "%+d%% Filizlendirme Hasarı",
@@ -1458,7 +1458,7 @@
    "desc": [
     "Yavaşlarsın",
     "Dikenler ve Kılıç Sarmaşıkları köklerine de geçer",
-    "Her büyüme kademesi için +10 PWR"
+    "Her büyüme kademesi için +10 Büyü Gücü"
    ],
    "img_path": "",
    "img_from_spell_id": 204,
@@ -1476,7 +1476,7 @@
    "id": 116,
    "internal_name": "EFF_FOCI_LIGHT_JUSTICE",
    "name": "ADALET",
-   "desc": "Fiziksel saldırıların ek Kutsal Darbe hasarı verir",
+   "desc": "Fiziksel saldırıların ek Kutsal Vuruş hasarı verir",
    "img_path": "",
    "img_from_spell_id": 211
   },
@@ -1500,7 +1500,7 @@
    "id": 119,
    "internal_name": "EFF_FOCI_LIGHT_SANCTUARY",
    "name": "SIĞINAK",
-   "desc": "AC değerini artırır",
+   "desc": "Zırhını artırır",
    "img_path": "",
    "img_from_spell_id": 214
   },
@@ -1525,7 +1525,7 @@
    "id": 122,
    "internal_name": "EFF_DISRUPTED",
    "name": "SARSILMA",
-   "desc": "Yavaşlarsın, AC değerin düşer",
+   "desc": "Yavaşlarsın, zırhın düşer",
    "img_path": "",
    "img_from_spell_id": 180
   },
@@ -1565,7 +1565,7 @@
    "id": 127,
    "internal_name": "EFF_PINPOINT_DAMAGE",
    "name": "YER SAPTAMA",
-   "desc": "Büyüyü yapan sana saldırınca ek Kutsal Darbe hasarı alırsın",
+   "desc": "Büyüyü yapan sana saldırınca ek Kutsal Vuruş hasarı alırsın",
    "img_path": "",
    "img_from_spell_id": 78,
    "never_display": true
@@ -1580,10 +1580,10 @@
     "TAŞ YÜREK"
    ],
    "desc": [
-    "Coşku (FR) %60'ın altına düşünce biter\nHavada süzülürsün\n+PWR/-CON (CHR değerine göre)\n+%25 Ateş Direnci\nFR zamanla azalır",
-    "Coşku (FR) %60'ın altına düşünce biter\nBüyüler mana harcamaz\nAteş Püskürtme daha güçlüdür\nHavada süzülürsün\n+PWR/-CON (CHR değerine göre)\n+%25 Ateş Direnci\nFR zamanla azalır",
-    "Coşku (FR) %40'ın üstüne çıkınca biter\n+STR/CON (CHR değerine göre)\n-DEX (CHR değerine göre)",
-    "Coşku (FR) %40'ın üstüne çıkınca biter\nYakın dövüş hasarı almazsın\n+STR/CON (CHR değerine göre)\n-DEX (CHR değerine göre)"
+    "Coşku %60'ın altına düşünce biter\nHavada süzülürsün\n+Büyü Gücü/-BÜN (Karizma değerine göre)\n+%25 Ateş Direnci\nCoşku zamanla azalır",
+    "Coşku %60'ın altına düşünce biter\nBüyüler mana harcamaz\nAteş Püskürtme daha güçlüdür\nHavada süzülürsün\n+Büyü Gücü/-BÜN (Karizma değerine göre)\n+%25 Ateş Direnci\nCoşku zamanla azalır",
+    "Coşku %40'ın üstüne çıkınca biter\n+GÜÇ/BÜN (Karizma değerine göre)\n-ÇEV (Karizma değerine göre)",
+    "Coşku %40'ın üstüne çıkınca biter\nYakın dövüş hasarı almazsın\n+GÜÇ/BÜN (Karizma değerine göre)\n-ÇEV (Karizma değerine göre)"
    ],
    "img_path": [
     "*images/ui/HUD/statusfx/heart_radiant.png",
@@ -1626,7 +1626,7 @@
    "id": 132,
    "internal_name": "EFF_SIGIL",
    "name": "MÜHÜR",
-   "desc": "Daha çok iyileşirsin\nDüşmanlar ek Kutsal Darbe hasarı alır",
+   "desc": "Daha çok iyileşirsin\nDüşmanlar ek Kutsal Vuruş hasarı alır",
    "img_path": "",
    "img_from_spell_id": 222,
    "tooltip_width": 260

@@ -3,9 +3,10 @@
 import { gzipSync, gunzipSync } from 'node:zlib';
 const BLOK = 16;
 
-export function farkCikar(eski, yeni) {
+/** yerinde: yalnızca aynı yerdeki baytlar kopyalanır (büyük ama az değişen dosya: dizin kurulmaz) */
+export function farkCikar(eski, yeni, yerinde = false) {
   const dizin = new Map(), parca = [Buffer.from('BFK1'), sayi(yeni.length)];
-  for (let i = 0; i + BLOK <= eski.length; i += 4) { const k = eski.toString('latin1', i, i + BLOK); if (!dizin.has(k)) dizin.set(k, i); }
+  if (!yerinde) for (let i = 0; i + BLOK <= eski.length; i += 4) { const k = eski.toString('latin1', i, i + BLOK); if (!dizin.has(k)) dizin.set(k, i); }
   let i = 0, bas = 0;
   const yeniyiYaz = (son) => { if (son > bas) parca.push(Buffer.from([2]), sayi(son - bas), yeni.subarray(bas, son)); };
   while (i < yeni.length) {

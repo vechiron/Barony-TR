@@ -10,7 +10,7 @@
 1900 Barbar#
 1901 Savaşçı#
 1902 Şifacı#
-1903 Haydut#
+1903 Düzenbaz#
 1904 Gezgin#
 1905 Rahip#
 1906 Tüccar#
@@ -102,10 +102,10 @@
 # baron herx subtitles
 
 70 "Yolun açık olsun fani."#
-71 "Haydi hayırlısı insan."#
-72 "E, bol şans insan."#
+71 "Her şey gönlünce olsun insan."#
+72 "Pekâlâ, iyi şanslar insan."#
 73 "Hahahahaha!"#
-74 "Minotorumun karnı aç!"#
+74 "Minotorum aç!"#
 75 "Hayvanım insan etine hasret..."#
 76 "Minotor yola çıktı..."#
 77 "Hmm... kapıma bir fani daha düştü..."#
@@ -248,7 +248,7 @@
 190 Şarküteri#
 191 Hırdavatçı#
 192 Av Malzemeleri#
-193 Bakkal#
+193 Market#
 
 
 # shopkeeper lines
@@ -599,9 +599,9 @@ Dükkânım: %s#
 387 Büyün kapıyı paramparça etti!#
 388 Büyün sandalyeyi paramparça etti!#
 389 Büyün masayı paramparça etti!#
-390 %s bir anda şaşkına döndü!#
-391 %s bir anda şaşkına döndü!#
-392 Bir anda şaşkına döndün!#
+390 %s bir anda neye uğradığını şaşırdı!#
+391 %s bir anda neye uğradığını şaşırdı!#
+392 Bir anda kafan karıştı!#
 393 %s yavaşladı!#
 394 %s yavaşladı!#
 395 Bir anda yavaşladın!#
@@ -862,7 +862,7 @@ Dükkânım: %s#
 "Yeraltı dünyasına inen iki gizli yol var."
 "Vallahi doğru!"#
 552 "Biliyor muydun?"
-"Bakkallar ne versen satın alır."
+"Marketler ne versen satın alır."
 "Vallahi doğru!"#
 553 "Biliyor muydun?"
 "Bazı iksirler yalnızca belli renklerde olur."
@@ -1359,7 +1359,7 @@ Teşekkürler!#
 906 Ayı kapanını kurdun.#
 907 %s yedin.#
 908 Öğk! Bu bozulmuş!#
-909 Turta suratına fırladı!
+909 Pasta suratına fırladı!
  *ŞLAP*#
 910 Yüzün gözün krema içinde!#
 911 Mmm, nefis!#
@@ -1603,10 +1603,10 @@ Teşekkürler!#
  Minotor geldi!#
 1116 Kafanın içinde bir ses duyuyorsun...#
 1117 zaman = %4d ms#
-1118 %s oyunu durdurdu.#
-1119 %s oyunu sürdürdü.#
+1118 %s oyunu duraklattı.#
+1119 %s oyunu devam ettirdi.#
 1120 %s oyundan ayrıldı.#
-1121 Kendiliğinden kaydediliyor...#
+1121 Otomatik kaydediliyor...#
 1122 %s ile alışverişe başladın.#
 1123 %s satın aldın, %d altın verdin.#
 1124 Satamıyorsun:
@@ -2436,7 +2436,7 @@ Sende buna uyan bir kayıt yok.#
 # monsters, reserve 2000-2049 for monster names, 2050 - 2099 for plurals, 2100-2150 for injury types
 
 2000 Kobold#
-2001 Skarabe#
+2001 Bok Böceği#
 2002 Kristal Golem#
 2003 Incubus#
 2004 Vampir#
@@ -2455,7 +2455,7 @@ Sende buna uyan bir kayıt yok.#
 # monster plurals
 
 2050 Kobold#
-2051 Skarabe#
+2051 Bok Böceği#
 2052 Kristal Golem#
 2053 Incubus#
 2054 Vampir#
@@ -2492,7 +2492,7 @@ Sende buna uyan bir kayıt yok.#
 
 # additional obituary messages (2150-2199)
 2150 kobold çetelerinin kurbanı oldu.#
-2151 skarabe çenesinin gücünü hafife aldı.#
+2151 bok böceği çenesinin gücünü hafife aldı.#
 2152 bir kristal golemle duvar arasında sıkışıp kaldı.#
 2153 incubusa "dur" demeyi unuttu.#
 2154 vampire kan bağışladı.#
@@ -2692,7 +2692,7 @@ ama gücün yetmedi, yerine döndü!#
 2376 Bir kaide görüyorsun.#
 2377 Bir kaidenin üstünde gizemli bir küre görüyorsun.#
 2378 Merdivenden çıktın.#
-2379 Dostun %s seviye atladı!#
+2379 Müttefikin %s seviye atladı!#
 2380 Duvar pek sağlam! Çizik bile atamadın!#
 2381 Görünmez bir güç ayaklarını yere çekti!#
 2382 Buranın havası çevrende usul usul dönüyor sanki.#
@@ -2742,7 +2742,7 @@ ama gücün yetmedi, yerine döndü!#
 2415 Havalanmaya başladın.#
 2416 Her yerin kaşınıyor.#
 2417 Yüzük parmağını hafifçe çekiştirdi.#
-2418 Bu çizmeler tüy gibi hafif.#
+2418 Bu botlar tüy gibi hafif.#
 2419 Ayağındakiler seni yerden kaldırdı!#
 
 #New spell effects (2420-2440)
@@ -2815,8 +2815,8 @@ büyü yansıtman bozuldu!#
 2481 Şapka aklına fikirler getiriyor sanki.#
 2482 İçinden bir şeye yumruk atmak geliyor.#
 2483 Şapka keyfini yerine getirdi sanki.#
-2484 Çizmelerin içi yumuş yumuş.#
-2485 Bu çizmeler de pek rahatmış!#
+2484 Botların içi yumuş yumuş.#
+2485 Bu botlar da pek rahatmış!#
 2486 Bu bir görünmezlik peleriniymiş!#
 2487 Pelerin kalın ama rahat.#
 2488 Pelerinin bedeninde hafifçe titreşiyor.#
@@ -2833,7 +2833,7 @@ büyü yansıtman bozuldu!#
 2497 Bir yatak görüyorsun.#
 
 #More character creation screen stuff.
-2498 Rastgele Ad#
+2498 Rastgele İsim#
 
 2499 Bir ranza görüyorsun.#
 2500 Bir kürsü görüyorsun.#
@@ -2874,15 +2874,15 @@ büyü yansıtman bozuldu!#
 2531 atılan: #
 2532 yakın: #
 2533 %+10d TOPLAM SALDIRI#
-2534 %+3d nitelikten (STR)#
-2535 %+3d nitelikten (DEX)#
+2534 %+3d nitelikten (GÜÇ)#
+2535 %+3d nitelikten (ÇEV)#
 2536 %+3d ekipmandan#
 2537 %+3d beceriden#
 2538 %+3d silahtan#
 2539 %3d%% oynama (beceriden)#
 2540 alet:  #
 2541 asa: #
-2542 Hasar:%11d ATK#
+2542 Hasar:%11d#
 
 # 2543 - 2549 attacking text, misc
 2543 %s gafil avlandı!#
@@ -3844,7 +3844,7 @@ büyü yansıtman bozuldu!#
 3471 İçteki iblisi çağıracak yer yok!#
 3472 %s içindeki iblisi ortaya çıkarmana izin vermiyor!#
 3473 %s içindeki iblisi ortaya çıkarmana izin vermiyor!#
-3474 HT#
+3474 Isı#
 3475 Şekil değiştirmenin etkisi geçerken derin çatlıyor...#
 3476 Can yenilenmen normale döndü.#
 3477 Mana yenilenmen normale döndü.#
@@ -4109,9 +4109,9 @@ bulgularını çözmeye yetmiyor.#
 3740 %s okunla alev aldı!#
 3741 Alevli bir ok seni tutuşturdu!#
 3742 Bir ok çarptı, geriye savruldun!#
-3743 %s gümüş okunla kutsal bir darbe aldı!#
-3744 %s gümüş okunla kutsal bir darbe aldı!#
-3745 Gümüş bir okla kutsal bir darbe aldın!#
+3743 %s gümüş okunla kutsal bir vuruş aldı!#
+3744 %s gümüş okunla kutsal bir vuruş aldı!#
+3745 Gümüş bir okla kutsal bir vuruş aldın!#
 3746 %s eline geri döndü!#
 3747 %s okun etkisiyle uyuştu!#
 3748 %s okun etkisiyle uyuştu!#
@@ -4120,14 +4120,14 @@ bulgularını çözmeye yetmiyor.#
 3751 %s av okunla vuruldu!#
 3752 Etine bir av oku saplandı!#
 3753 Dökülen kan sana güç veriyor!#
-3754 %s Dyrnwyn'den kutsal bir darbe aldı!#
-3755 %s Dyrnwyn'den kutsal bir darbe aldı!#
+3754 %s Dyrnwyn'den kutsal bir vuruş aldı!#
+3755 %s Dyrnwyn'den kutsal bir vuruş aldı!#
 3756 %s Dyrnwyn'in alevleriyle tutuştu!#
 3757 %s Dyrnwyn'in alevleriyle tutuştu!#
 3758 %s Parashu'dan kritik bir darbe aldı!#
 3759 %s Parashu'dan kritik bir darbe aldı!#
-3760 %s zırhından delindi, Gungnir içinden geçti!#
-3761 %s zırhından delindi, Gungnir içinden geçti!#
+3760 %s zırhına güvendi, Gungnir deldi geçti!#
+3761 %s zırhına güvendi, Gungnir deldi geçti!#
 3762 Önünde birden bir sadak belirdi!#
 3763 bir #
 3764 DEPRECATED_SPELL_NAME#
@@ -4253,11 +4253,11 @@ bulgularını çözmeye yetmiyor.#
 3872 Tuzağı etkisiz hâle getirdin!#
 3873 Bu tuzak zaten boşaltılmış!#
 3874 Silah gibi salladığın şeyi yiyemezsin!#
-3875 %s turtayı yedi, hem de suratına!
+3875 %s pastayı yedi, hem de suratına!
  *ŞLAP*#
-3876 %s turtayı yedi, hem de suratına!
+3876 %s pastayı yedi, hem de suratına!
  *ŞLAP*#
-3877 Uçan bir turta suratına yapıştı!
+3877 Uçan bir pasta suratına yapıştı!
  *ŞLAP*#
 3878 %s kör oldu!#
 3879 %s kör oldu!#
@@ -4484,7 +4484,7 @@ pazarlık sonra!#
 4079 Kitaptan
 büyü yap#
 4080 Kilit aç#
-4081 Kurcala#
+4081 Tamirat#
 4082 Fırlat#
 4083 Asa kullan#
 4084 Kaz#
@@ -4676,7 +4676,7 @@ Patlayabilir!#
 4249 Kanunsuz#
 4250 Melun#
 
-4251 %d Ticaret becerisi + CHR gerekir#
+4251 %d Ticaret becerisi + KAR gerekir#
 
 # shop try to buy hidden item
 4252 Kusura bakma, onu öyle 
@@ -4687,11 +4687,11 @@ kusura bakma.#
 müşterilerim için.#
 
 # shop buy added consumables
-4255 Özel stoğumdan, yalnız
+4255 Özel stokumdan, yalnız
 senin için.#
 4256 Onu herkese satmam,
 bilesin.#
-4257 Sınırlı stoğumdan
+4257 Sınırlı stokumdan
 ufak bir şey.#
 4258 Bakıyorum özel mallarımı
 beğendin.#
@@ -4755,7 +4755,7 @@ Tüccarlar Loncası'nın düşmanısın!#
 4308 Bir heykel görüyorsun.#
 4309 sunak#
 4310 merdiven#
-4311 portal#
+4311 geçit#
 4312 İksirin hiçbir etkisi olmadı.#
 4313 Müttefiklerin arındığını hissediyor!#
 4314 Başa/sona#
@@ -5117,7 +5117,7 @@ Basacağın ilk tuş bu eyleme atanacak.#
 5263 Ölümden Sonra Envanteri Koru#
 5264 Ölen oyuncu sonraki katta dirilince envanteri yanında kalır.#
 5265 Fazladan Can#
-5266 Oyuna seni bir kez ölümden kurtaran Can Kurtaran Muska ile başlarsın.#
+5266 Oyuna seni bir kez ölümden kurtaran Can Kurtarma Muskası ile başlarsın.#
 5267 Hileler#
 5268 Oyun sırasında hile kodlarının kullanılabilmesini açar ya da kapatır.#
 
@@ -5125,7 +5125,7 @@ Basacağın ilk tuş bu eyleme atanacak.#
 5270 SIRALAMA#
 5271 Burada Yatıyor
 %s
-Toprağı Bol Olsun#
+Huzur İçinde Yatsın#
 5272 Yol Açın!
 %s
 Zaferle Geliyor!#
@@ -5141,7 +5141,7 @@ Baron Oldu!#
 5276 Titreyin!
 %s
 Baron Oldu!#
-5277 XP:
+5277 Deneyim:
 Altın:
 Zindan Katı:#
 5278 Avlar:#
@@ -5166,16 +5166,16 @@ Puan:#
 5295 Ölünce eşyaların kaldı.#
 5296 Fazladan canın vardı.#
 5297 Lanetliydin.#
-5298 LVL %d %s %s#
+5298 Sv. %d %s %s#
 5299 %d/100
 %d
 %d#
-5300 STR#
-5301 DEX#
-5302 CON#
-5303 INT#
-5304 PER#
-5305 CHR#
+5300 GÜÇ#
+5301 ÇEV#
+5302 BÜN#
+5303 ZEK#
+5304 ALG#
+5305 KAR#
 5306 Hiç puan yok.#
 5307 Puanlar indiriliyor...#
 5308 Yerel
@@ -5244,7 +5244,7 @@ Oda kodu geçersiz.#
 5348 Barbar#
 5349 Savaşçı#
 5350 Şifacı#
-5351 Haydut#
+5351 Düzenbaz#
 5352 Gezgin#
 5353 Rahip#
 5354 Tüccar#
@@ -5275,8 +5275,8 @@ Oda kodu geçersiz.#
 
 5378 Açlık Devre Dışı#
 5379 Minotor Devre Dışı#
-5380 Can Kurtaran
-Muska Açık#
+5380 Can Kurtarma
+Muskası Açık#
 5381 Ölünce Eşyaları Koru#
 5382 Tuzaklar Devre Dışı#
 5383 Dost Ateşi Kapalı#
@@ -5337,8 +5337,8 @@ Gizle#
 Göster#
 
 5426 SINIF SEÇİMİ#
-5427 HP:
-MP:#
+5427 CAN:
+MAN:#
 5428 Dayanıklılık:
 Zorluk:#
 5429 Bilgiyi Gizle#
@@ -5346,8 +5346,8 @@ Zorluk:#
 5431 *** Başka bir sınıf önermeden önce %d saniye bekle. ***#
 5432 %s: Bize bir %s lazım.#
 
-5433 AD:#
-5434 Oyuncu %d için bir ad gir#
+5433 İSİM:#
+5434 Oyuncu %d için bir isim gir#
 5435 Oyun Ayarlarını Gör#
 5436 *** Grubuna bir sınıf önermek için [LB]'ye bas ***#
 5437 *** Grubuna bir sınıf önermek için [L]'ye bas ***#
@@ -5415,7 +5415,7 @@ Lobi kilitli.#
 5483 Lobi listesi alınıyor...#
 5484 İptal#
 5485 ÇEVRİMİÇİ LOBİLER#
-5486 Süzgeçler#
+5486 Filtreler#
 5487 Katılınamayanlar#
 5488 Yalnızca arkadaşlar#
 5489 Başarımlar açık#
@@ -5465,7 +5465,7 @@ Adresini Gir#
 5530  Oyuncu#
 5531  Sürüm#
 5532  Ping#
-5533 Süzgeç Ayarları#
+5533 Filtre Ayarları#
 5534 Platform
 Arası#
 
@@ -5585,7 +5585,7 @@ Sv%d#
 5612 ANSİKLOPEDİ#
 5613 YÜKSEK PUANLAR#
 5614 SIRALAMA#
-5615 HİKÂYENİN BAŞI#
+5615 HİKÂYE GİRİŞİ#
 5616 EMEĞİ GEÇENLER#
 5617 ANA MENÜYE DÖN#
 
@@ -5613,7 +5613,8 @@ başlatınca geçerli olur.#
 
 5633 Ölmek istediğine emin misin?
 Bunun dönüşü yok.#
-5634 Canına Kıy#
+5634 Hayatı
+Sonlandır#
 5635 İptal#
 5636 Oyundan çekiliyor musun?
 Bu karakter temelli kaybolacak.#
@@ -5728,7 +5729,7 @@ emin misin?#
 5763 ANSİKLOPEDİ#
 5764 BAŞARIMLAR#
 5765 AYARLAR#
-5766 CANINA KIY#
+5766 HAYATI SONLANDIR#
 5767 OYUNDAN ÇEKİL#
 5768 YENİDEN BAŞLAT#
 5769 DENEMEYİ TEKRARLA#
@@ -6049,7 +6050,7 @@ Yükle#
 5976 Oyunu Duraklat#
 5977 Büyü Listesi#
 5978 Beceri Sayfası#
-5979 Envanteri Kendiliğinden Sırala#
+5979 Envanteri Otomatik Sırala#
 5980 Yoldaşa Emir Ver#
 5981 Yoldaş Emirlerini Göster#
 5982 Sonraki Yoldaşa Geç#
@@ -6230,14 +6231,14 @@ Daha sonra tekrar dene.#
 6071 Canavar#
 6072 Normal#
 6073 Zorlu#
-6074 Süzgeci
+6074 Filtreyi
 Uygula#
 6075 Hisar#
 6076 Klasik#
 6077 Cehennem#
-6078 Sıralama Süzgeçleri#
+6078 Sıralama Filtreleri#
 6079 Sıralama
-Süzgeçleri#
+Filtreleri#
 6080 Derinlik#
 6081 Taklitçinin kapağı açıldı!#
 6082 Dur! O sandık değil, taklitçi!#
@@ -6251,12 +6252,12 @@ Süzgeçleri#
 6090 Gözlük hiçbir işe yaramıyor!#
 6091 *öhö öhö*#
 6092 Şapkanın altında piştin!#
-6093 ATK#
-6094 AC#
-6095 PWR#
-6096 RES#
-6097 RGN#
-6098 WGT#
+6093 HASAR#
+6094 ZIRH#
+6095 BÜYÜ#
+6096 DİR#
+6097 YEN#
+6098 YÜK#
 6099 Hata: Kayıt yüklenemedi: "%s".
 Hata kodu: %d
 
@@ -6272,8 +6273,8 @@ yüklü olduğu doğrulanamadı.#
 6103 Etki Çarpanı:#
 6104 %s okunla gafil avlandı!#
 6105 %s okunla gafil avlandı!#
-6106 / 100 XP#
-6107 XP#
+6106 / 100 Deneyim#
+6107 Deneyim#
 6108 Bu sıralamada henüz puanın 
 yok, bu yüzden yakınındakiler 
 gösterilemiyor.#
@@ -6361,9 +6362,9 @@ değiştirilemez!#
 6148 7.1 Surround Ses#
 6149 7.1.4 Surround Ses#
 6150 Kullandığın hoparlör düzenini seç.#
-6151 Bu süzgeçle puan bulunamadı.
+6151 Bu filtreyle puan bulunamadı.
 Daha çok sonuç görmek için
-başka süzgeçler dene.#
+başka filtreler dene.#
 6152 yarışı kaybetti.#
 6153 Yarış#
 6154 Yarışın Gidişatı#
@@ -6412,18 +6413,18 @@ Gereken Büyü: %d (%s)#
 6187 KULLANIM İPUÇLARI#
 6188 AYRINTILAR#
 6189 İSTATİSTİKLER#
-6190 LVL #
+6190 SEVİYE #
 6191 HASAR TÜRLERİNİN ETKİSİ:#
 6192 YETENEKLER:#
 6193 ENVANTER:#
 6194 BİLGİ PUANIN#
 6195 ALFABETİK SIRALA#
 6196 BİLİNMEYENİ GİZLE#
-6197 ATK:#
-6198 PWR:#
-6199 HP:#
-6200 AC:#
-6201 SPD:#
+6197 HSR:#
+6198 BÜY:#
+6199 CAN:#
+6200 ZRH:#
+6201 HIZ:#
 6202 İNSANSI#
 6203 HAYVANSI HALK#
 6204 HAYVAN#
@@ -6681,8 +6682,8 @@ ayarı açmasını iste.
 6429 %s kilidi maymuncukla sıfırlanamıyor gibi.#
 6430 Bu %s kilidi zaten maymuncukla açılmış.#
 6431 Şarkının etkisi daha fazla uzatılamaz!#
-6432 %s zırhından delindi!#
-6433 %s zırhından delindi!#
+6432 %s zırhına güvendi, vuruşun deldi geçti!#
+6433 %s zırhına güvendi, vuruşun deldi geçti!#
 6434 %s darbeni savuşturdu!#
 6435 %s darbeni savuşturdu!#
 6436 %s sana vurdu ama darbeyi savuşturdun!#
@@ -6760,8 +6761,8 @@ ayarı açmasını iste.
 6507 Kanın normale döndü...#
 6508 Saldırıların kutsal ışıkla efsunlandı!#
 6509 Kutsal ışık saldırılarından silindi...#
-6510 %s kutsal bir darbe aldı!#
-6511 %s kutsal bir darbe aldı!#
+6510 %s kutsal bir vuruş aldı!#
+6511 %s kutsal bir vuruş aldı!#
 6512 Çalgıyı Değiştir#
 6513 Dönüştürülecek çalgıyı seç:#
 6514 Şu eşya değiştirilemez:
@@ -6796,7 +6797,7 @@ ayarı açmasını iste.
 6541 Dönüştürülecek silahı seç:#
 6542 Dönüştürülecek eşyayı seç:#
 6543 Dönüştürülecek mücevheri seç:#
-6544 Dönüşeceği Şey:#
+6544 Vereceği Altın:#
 6545 Metalurji#
 6546 Toprak Simyası#
 6547 Anahtar Döv#
@@ -6807,8 +6808,8 @@ ayarı açmasını iste.
 6552 Mana yetmiyor#
 6553 Dönüştürdün: %s, kullandığın:
  %s.#
-6554 %dG dönüştürdün,
- kullandığın: %s.#
+6554 %d altına dönüştürdün:
+ %s.#
 6555 Mana Bedeli:#
 6556 Odağı Değiştir#
 6557 Bir boşluk sandığını uyandırdın!#
@@ -6987,7 +6988,7 @@ ayarı açmasını iste.
  %s.#
 6723 Arındırılamaz:
  %s.#
-6724 %dG elde ettin,
+6724 %d altın elde ettin,
  tahrip ettiğin: %s.#
 6725 Artık daha yenilir duruyor: %s.#
 6726 Daha fazla kutsanamaz#
@@ -7107,7 +7108,7 @@ Deserters & Disciples DLC'si gerekiyor!
 6839 Tükendi: %s!#
 6840 İkon düşmanlarını hareketsiz bıraktı!#
 6841 İkon düşmanlarını oldukları yere çiviledi!#
-6842 Süzülen Büyüler:
+6842 Filtrelenen Büyüler:
 %s#
 6843 Kullan#
 6844 Çal#
@@ -7216,8 +7217,8 @@ Deserters & Disciples DLC'si gerekiyor!
 6947 Yakında sezilecek canavar yok.#
 6948 Yakında yeri saptanacak başka canavar yok.#
 6949 Yakında yeri saptanacak canavar yok.#
-6950 %s tam isabetle kutsal bir darbe aldı!#
-6951 %s tam isabetle kutsal bir darbe aldı!#
+6950 %s tam isabetle kutsal bir vuruş aldı!#
+6951 %s tam isabetle kutsal bir vuruş aldı!#
 6952 Alanı ilahi bir mühürle kapladın!#
 6953 Alanı ilahi bir sığınağa çevirdin!#
 6954 %s altın karşılığı hizmetine girdi!#
@@ -7229,8 +7230,8 @@ Deserters & Disciples DLC'si gerekiyor!
 6960 Ana anahtarın hasar gördü.#
 6961 Ana anahtarın kırıldı.#
 6962 Gücün daha fazla yaratığa boyun eğdirmeye yetmiyor.#
-6963 Skarabe seni zayıflık lanetine uğrattı!#
-6964 Skarabe seni daha ağır bir zayıflık lanetine uğrattı!#
+6963 Bok böceği seni zayıflık lanetine uğrattı!#
+6964 Bok böceği seni daha ağır bir zayıflık lanetine uğrattı!#
 6965 Yok#
 6966 %s boyun eğmedi, nüfuzun yetmiyor!#
 6967 %s boyun eğmedi, nüfuzun yetmiyor!#
